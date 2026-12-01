@@ -20,8 +20,14 @@ can be used here with attribution. It was made with Claude in eScriptorium from 
   vol. IV as a dictionary (8,172 entries), 399 plant profiles drawn from Löw's text, and the 11 figures.
 - Quality: a working transcription, not proofread against the print. 7,013 readings are marked `[?]`, the
   Syriac is unchecked throughout, and the order of mixed Arabic, Syriac, Hebrew and German runs is
-  uncertain in places (its README says so). Check it against this repository's gold page (I 194) before
-  relying on it.
+  uncertain in places (its README says so).
+- Compared with this repository's gold page I 194 (1-Dec-2026): the German, Hebrew, Arabic and
+  transliterations of the main text match word for word, once formatting is set aside (italics, small
+  caps, superscripts). One Greek word differs: ἀλχυόνιον in Itkin's text, ἀλκυόνιον in the gold. The
+  Syriac differs at the same places that [the gold notes](data/gold/I/194.notes.md) list as unverified,
+  and Itkin marks each of them `[?]`; in two of them his reading (ܐܩܘܢܘܣ, and ܕܘܫܢܬܐ with ܕ, which fits
+  the dot in the print) matches other Opus runs rather than the gold. So the gold's Syriac is no better
+  attested than his. Footnotes are placed after the paragraph they belong to.
 
 ## Read the results
 
