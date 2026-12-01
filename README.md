@@ -6,6 +6,23 @@ Test pipeline for OCR of Immanuel Löw, *Die Flora der Juden* (Vienna/Leipzig 19
 Proof of concept on 9 pages: fetch page images, OCR them with several engines, score them
 against hand-corrected pages, and translate them into English.
 
+## A full transcription by Igor Mendel Itkin (Dec 2026)
+
+Igor Mendel Itkin has published a transcription of all four volumes:
+[mitkin89/loew-flora-der-juden](https://github.com/mitkin89/loew-flora-der-juden), version 1.0.0
+(1-Dec-2026, [doi:10.5281/zenodo.24701838](https://doi.org/10.5281/zenodo.24701838)), CC BY 4.0, so it
+can be used here with attribution. It was made with Claude in eScriptorium from the same Frankfurt scans.
+
+- Text: one JSON file, 158 sections (each plant family of vols. I–III, the prefaces, the 40 chapters of
+  vol. IV, the addenda, corrections and indexes), 27,179 paragraphs, with the printed page marks
+  (`[S. n]`, `[II, S. n]`). The addenda and corrections of vol. IV also appear at the pages they correct.
+- Also: the tables of contents with page numbers, 459 resolved abbreviations, the plant-name index of
+  vol. IV as a dictionary (8,172 entries), 399 plant profiles drawn from Löw's text, and the 11 figures.
+- Quality: a working transcription, not proofread against the print. 7,013 readings are marked `[?]`, the
+  Syriac is unchecked throughout, and the order of mixed Arabic, Syriac, Hebrew and German runs is
+  uncertain in places (its README says so). Check it against this repository's gold page (I 194) before
+  relying on it.
+
 ## Read the results
 
 **Reading edition (web):** https://openseforim.org/loew/ — German and English side by
@@ -304,6 +321,8 @@ bridged. Pages OCR'd before that used the old crop; their text was complete.
 4. Abbreviation expansion: move it from the model to a deterministic step after translation
    (as in Bekiut), with tooltip or bracket display.
 5. Other targets: see [TARGETS.md](TARGETS.md).
+6. Decide whether to build the reader on Itkin's full transcription (see above) instead of running
+   the OCR for the remaining pages.
 
 ## Abbreviations and bibliography
 
