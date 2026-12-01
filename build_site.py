@@ -305,26 +305,39 @@ Numbers link to the footnotes below.</p></details>
 
 
 def index_html() -> str:
-    li = lambda ds: "".join(f'<li><a href="{d["slug"]}.html"><strong>{html.escape(d["title"])}</strong></a>'
-                            f'<span>{html.escape(d["sub"])}</span></li>' for d in ds)
-    items = li(DOCS) + "</ul><h2>Tables of contents</h2><ul class=\"docs\">" + li(CONTENTS)
+    """Home page: the contents in the shared Open Seforim layout (openseforim-site/tools/toc.py): the plant
+    entries in one list; the volumes' tables of contents and the abbreviations apart; the notes folded below."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "openseforim-site" / "tools"))
+    import toc
+    def item(d):
+        plain = d["sub"].split(" · ")[0]
+        return {"href": f'{d["slug"]}.html', "n": "",
+                "title": f'<i>{html.escape(d["title"])}</i> ({html.escape(plain[:1].lower() + plain[1:])})'}
+    extras = ("Löw's tables of contents of the four volumes, and the abbreviations",
+              [(f'{d["slug"]}.html', html.escape(d["title"])) for d in CONTENTS]
+              + [("abbreviations.html", "Abbreviations and short references")])
+    contents = toc.render([{"title": None, "sections": [{"label": "Plants", "items": [item(d) for d in DOCS]}]}],
+                          extras=extras, note="A sample: one whole entry (Pistacia) and two single pages so far.")
     body = f"""{header("index.html")}
 <main class="index">
 <h1>Immanuel Löw, <i>Die Flora der Juden</i></h1>
+<p class="sub">The plants of Jewish literature (1924–34), in German with an English translation</p>
+{contents}
+<details class="os-edition"><summary>About this edition: the book and the method</summary>
 <p class="lede">Vienna and Leipzig, 1924–34, four volumes in five: the standard reference on plants in
 Jewish literature, in German, with Hebrew, Aramaic, Syriac, Arabic and Greek on every page.
 This reading edition gives the German text and an English translation of a few
 pages.</p>
-<ul class="docs">{items}</ul>
 <h2>What this is, and what it is not</h2>
 <ul class="plain">
 <li>The transcription and the translation are made with Claude Opus 5.5. One page (Bd. I p. 194)
 was checked by hand; its Syriac words are not yet verified.</li>
 <li>Abbreviations are expanded from Löw's own list in Bd. IV pp. 731–740 where possible
 (<a href="abbreviations.html">table</a>).</li>
-<li>Each page links to the scan: please check it before citing anything.</li>
 <li>Code, data, method and costs: <a href="{REPO}">{REPO.split("//")[1]}</a>.</li>
 </ul>
+</details>
+<p class="sub">Each page links to the scan: please check it before citing anything.</p>
 </main>"""
     return page_html("Löw, Flora der Juden · reading edition", body,
                      "German text and English translation of pages of Immanuel Löw, Die Flora der Juden")
