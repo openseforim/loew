@@ -25,9 +25,9 @@ can be used here with attribution. It was made with Claude in eScriptorium from 
   transliterations of the main text match word for word, once formatting is set aside (italics, small
   caps, superscripts). One Greek word differs: ἀλχυόνιον in Itkin's text, ἀλκυόνιον in the gold. The
   Syriac differs at the same places that [the gold notes](data/gold/I/194.notes.md) list as unverified,
-  and Itkin marks each of them `[?]`; in two of them his reading (ܐܩܘܢܘܣ, and ܕܘܫܢܬܐ with ܕ, which fits
-  the dot in the print) matches other Opus runs rather than the gold. So the gold's Syriac is no better
-  attested than his. Footnotes are placed after the paragraph they belong to.
+  and Itkin marks each of them `[?]`. His first word, ܐܩܘܢܘܣ, matches two other Opus runs rather than the
+  gold, and his resin word, ܕܘܫܢܬܐ, starts with ܕ, which fits the dot in the print. So the gold's Syriac
+  is no better attested than his. Footnotes are placed after the paragraph they belong to.
 
 ## Read the results
 
