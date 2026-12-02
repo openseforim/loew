@@ -1,4 +1,6 @@
-# low-flora
+# Immanuel Löw, *Die Flora der Juden*: German text and English translation (sample)
+
+**Read it online: <https://openseforim.org/loew/>**
 
 Cite as: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24458145.svg)](https://doi.org/10.5281/zenodo.24458145) (Zenodo; this DOI always points to the newest release)
 
