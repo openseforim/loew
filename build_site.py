@@ -461,9 +461,9 @@ if __name__ == "__main__":
 def _os_postbuild():
     import subprocess
     from pathlib import Path as _P
-    claude = _P(__file__).resolve().parents[1]
+    docs = _P(__file__).resolve().parent / "docs"   # not by the folder's name: CI checks the repo out as "reader"
     # the shared post-build pass of the build kit (openseforim/kit: py -3.13 -m pip install -e ../openseforim-kit)
-    subprocess.run([sys.executable, "-m", "oskit.postbuild", "loew", str(claude / "low-flora/docs")], check=True)
+    subprocess.run([sys.executable, "-m", "oskit.postbuild", "loew", str(docs)], check=True)
 
 
 if __name__ == "__main__":
