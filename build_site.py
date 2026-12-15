@@ -305,10 +305,9 @@ Numbers link to the footnotes below.</p></details>
 
 
 def index_html() -> str:
-    """Home page: the contents in the shared Open Seforim layout (openseforim-site/tools/toc.py): the plant
+    """Home page: the contents in the shared Open Seforim layout (oskit.toc, the build kit): the plant
     entries in one list; the volumes' tables of contents and the abbreviations apart; the notes folded below."""
-    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "openseforim-site" / "tools"))
-    import toc
+    from oskit import toc  # the shared build kit (openseforim/kit, module oskit.toc)
     def item(d):
         plain = d["sub"].split(" · ")[0]
         return {"href": f'{d["slug"]}.html', "n": "",
@@ -458,15 +457,13 @@ if __name__ == "__main__":
 
 
 # --- Open Seforim post-build: canonical and social tags, descriptions, lang, CSS/JS version stamps.
-# The tool lives in the org site clone (openseforim-site/tools/postbuild.py); the build stops if it is missing or fails.
+# The tool is in the build kit (oskit.postbuild, repo openseforim/kit); the build stops if it fails.
 def _os_postbuild():
     import subprocess
     from pathlib import Path as _P
     claude = _P(__file__).resolve().parents[1]
-    tool = claude / "openseforim-site" / "tools" / "postbuild.py"
-    if not tool.exists():
-        sys.exit(f"Open Seforim postbuild not found: {tool} (clone openseforim-site beside this repo)")
-    subprocess.run([sys.executable, str(tool), "loew", str(claude / "low-flora/docs")], check=True)
+    # the shared post-build pass of the build kit (openseforim/kit: py -3.13 -m pip install -e ../openseforim-kit)
+    subprocess.run([sys.executable, "-m", "oskit.postbuild", "loew", str(claude / "low-flora/docs")], check=True)
 
 
 if __name__ == "__main__":
