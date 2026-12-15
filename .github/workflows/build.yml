@@ -7,11 +7,12 @@ on:
   workflow_dispatch:
 jobs:
   build:
-    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.5.0
+    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.5.1
     with:
       slug: loew
-      kit-ref: v0.5.0
+      kit-ref: v0.5.1
       build: python build_site.py
+      pip: requests
       deploy: false
       compare: true
     permissions:

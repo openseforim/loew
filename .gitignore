@@ -10,7 +10,9 @@ wheels/
 .venv
 data/raw/*/
 data/preview/
-data/cache/
+# the IIIF manifests stay in git: the build reads them (CI must not fetch them from Frankfurt)
+data/cache/*
+!data/cache/manifests/
 tessdata/
 logs/
 .venv-kraken/
