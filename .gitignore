@@ -20,3 +20,6 @@ data/ocr/_raw/
 data/gold/**/*.scan.jpg
 *.bak
 blog/
+
+# built by GitHub Actions (.github/workflows/build.yml), not committed
+docs/*.html
