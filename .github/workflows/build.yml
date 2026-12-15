@@ -1,0 +1,18 @@
+# Build this reader on GitHub Actions with the shared build kit (openseforim/kit).
+# Check mode: the run builds the pages and compares them with the pages in git; it does not publish.
+name: build
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  build:
+    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.5.0
+    with:
+      slug: loew
+      kit-ref: v0.5.0
+      build: python build_site.py
+      deploy: false
+      compare: true
+    permissions:
+      contents: read
