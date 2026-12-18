@@ -17,10 +17,10 @@ on:
         default: false
 jobs:
   build:
-    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.9.0
+    uses: openseforim/kit/.github/workflows/build-reader.yml@v0
     with:
       slug: loew
-      kit-ref: v0.9.0
+      kit-ref: v0
       build: python build_site.py
       pip: requests
       deploy: true
