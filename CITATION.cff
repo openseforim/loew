@@ -9,10 +9,19 @@ abstract: "German text and English translation of sample pages and the contents 
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/loew/"
 repository-code: "https://github.com/openseforim/loew"
+languages:
+  - eng
+  - deu
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Immanuel Löw"
+  - "plants"
+  - "botany"
+  - "Talmud realia"
+  - "Flora der Juden"
+  - "German"
 doi: "10.5281/zenodo.24458145"
