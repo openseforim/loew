@@ -2,9 +2,9 @@
   var store={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},
              set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
   document.querySelectorAll('[data-toggle]').forEach(function(box){
-    var cls=box.getAttribute('data-toggle'), saved=store.get('lf-'+cls);
+    var cls=box.getAttribute('data-toggle'), key='lf-v6-'+cls, saved=store.get(key);
     if(saved!==null) box.checked = saved==='1';
-    var apply=function(){document.body.classList.toggle(cls, box.checked); store.set('lf-'+cls, box.checked?'1':'0');};
+    var apply=function(){document.body.classList.toggle(cls, box.checked); store.set(key, box.checked?'1':'0');};
     box.addEventListener('change', apply); apply();
   });
   var f=document.getElementById('filter');

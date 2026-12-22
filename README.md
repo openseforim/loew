@@ -7,10 +7,23 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** Sample · selected pages
+- **Status:** Sample · selected pages; Vol. I: Apocynaceae
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
+
+## Volume I: Apocynaceae (pp. 205–212)
+
+The German is from Igor Mendel Itkin (ed.), *Immanuel Löw, Die Flora der Juden – digital edition*, v1.0.0, 2026
+([DOI 10.5281/zenodo.24701838](https://doi.org/10.5281/zenodo.24701838), CC BY 4.0), extracted with
+`scripts/extract_itkin.py`. Doubtful readings were checked on the Frankfurt UB scans; transcription errors found
+in Itkin's edition are listed in [ITKIN-ERRATA.md](ITKIN-ERRATA.md).
+
+The text has two levels, as in the other Open Seforim prose readers: each row is one of Löw's printed paragraphs
+(35), and inside it the German and the English are aligned sentence by sentence (179 pairs). **Display → Rows**
+switches between Paragraphs and Sentences. The data: [German](data/entries/i-apocynaceae/de.json) ·
+[English](data/entries/i-apocynaceae/en.json); each block is one sentence pair, and `"para"` is the number of the
+printed paragraph. The translation stays close to the German; citations are inline, smaller and lighter.
 
 ## A full transcription by Igor Mendel Itkin (Dec 2026)
 

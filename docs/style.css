@@ -9,8 +9,8 @@ header.site .brand{color:var(--fg);text-decoration:none;font-weight:600}
 header.site .brand span{color:var(--muted);font-weight:400}
 header.site nav a{margin-left:1rem;text-decoration:none}
 header.site nav a[aria-current]{text-decoration:underline}
-main{max-width:1200px;margin:0 auto;padding:1rem}
-main.index{max-width:760px}
+main.doc{max-width:1200px;margin:0 auto;padding:1rem}
+main.index{max-width:760px;margin:0 auto;padding:1rem}
 h1{font-size:1.9rem;margin:.6rem 0 .2rem}
 .sub,.lede{color:var(--muted)}
 .lede{font-size:1.05rem}
@@ -18,20 +18,66 @@ ul.docs{list-style:none;padding:0}
 ul.docs li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column}
 ul.docs li span{color:var(--muted);font-size:.95rem}
 ul.plain li{margin:.3rem 0}
+.source-attrib{font-size:.88rem;color:var(--muted);border-left:3px solid var(--line);padding:.25rem .7rem;margin:.5rem 0}
+nav.crumb{font-size:.88rem;color:var(--muted);margin-bottom:.3rem}
+header.chapter h1{margin-top:.1rem}
+/* Modern Open Seforim 50/50 reader rules for German-source Itkin pages (matches zunz-vortraege) */
+main.prose .row p.he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr!important;text-align:left!important;font-size:.96rem!important;line-height:1.65!important;color:var(--os-muted,var(--muted,#6b665d))}
+main.prose .row p.en,main.prose .row div.en{line-height:1.65;margin:0}
+main.prose .row div.en > p{margin:0}
+main.prose .row div.en > p + p,main.prose .row div.en > p + ul,main.prose .row div.en > ul + p{margin-top:.7em}
+main.prose .row div.en ul.en-list{margin:.45em 0 .1em;padding-left:1.3em}
+main.prose .row div.en ul.en-list li{margin:.28em 0;line-height:1.58}
+main.prose .row p.he.src bdi.heb,main.prose .row .en bdi.heb{font-size:1.12em;unicode-bidi:isolate}
+main.prose .row.head p{font-weight:600;font-size:1.05rem}
+main.prose .row{display:grid;grid-template-columns:2.4rem 1fr 1fr;column-gap:22px;align-items:start;padding-top:10px;padding-bottom:10px;border-bottom:1px solid var(--os-rule,var(--rule,var(--line)))}
+p.title-he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr;text-align:left;font-style:italic;color:var(--os-muted,var(--muted));margin:.2em 0 0;font-size:1rem}
+.summary-box{background:var(--panel,var(--hl,#f2efe7));border:1px solid var(--rule,var(--line,#e4e0d6));border-left:3px solid var(--accent,#8a3b12);border-radius:4px;padding:.9rem 1.15rem;margin:.8rem 0 1.4rem;max-width:100%}
+.summary-box h2{margin:0 0 .45rem;font-size:.86rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted,#6b665d);font-family:system-ui,sans-serif}
+.summary-box p{margin:0 0 .55rem;font-size:.96rem;line-height:1.58}
+.summary-box p:last-of-type{margin-bottom:.65rem}
+.summary-box .meta-grid{display:grid;gap:.28rem;font-size:.9rem;color:var(--fg);padding-top:.45rem;border-top:1px solid var(--rule,var(--line,#e4e0d6))}
+.trans-notes{margin:1.6em 0 2em;padding-top:.6em;border-top:1px solid var(--os-rule,var(--rule,var(--line)))}
+.trans-notes h2.fnhead{margin-top:.4em}
+.tn-list{list-style:none;padding:0;margin:.4em 0 0;font-size:.92rem;line-height:1.58}
+.tn-list li{padding:.32em 0;border-bottom:1px solid var(--os-rule,var(--rule,var(--line)))}
+.tn-lbl,.warn-lbl{font:600 .8rem system-ui,sans-serif;color:var(--accent,#8a3b12);margin-right:.35em}
+sup.tn a{font:600 .7rem system-ui,sans-serif;color:var(--accent,#8a3b12);text-decoration:none;padding:0 .1em}
+main.prose a.warn{font:600 .72rem system-ui,sans-serif;color:var(--accent,#8a3b12);text-decoration:none;vertical-align:super;margin-left:2px}
+.ed-subhead{font-size:1.15rem;margin:1.8em 0 .45em;padding-bottom:.25em;border-bottom:1px solid var(--rule,var(--line));color:var(--fg)}
+details.botlist{background:var(--panel,var(--hl,#f2efe7));border:1px solid var(--rule,var(--line,#e4e0d6));border-radius:4px;padding:.45rem .85rem;margin:.8rem 0 1.2rem}
+details.botlist > summary{cursor:pointer;font:.88rem system-ui,sans-serif;color:var(--muted,#6b665d);font-weight:600}
+details.botlist > summary:hover{color:var(--accent,#8a3b12)}
+details.botlist .blk.prose{margin-top:.6rem}
+body.mute-cit .cit{color:var(--os-muted,var(--muted,#77736b));font-size:.86em}
+body:not(.mute-cit) .cit{color:inherit;font-size:inherit}
+main.prose .row.fnrow p{font-size:.9rem!important;line-height:1.55!important}
+@media (max-width:720px){main.prose .row{grid-template-columns:1fr;gap:.35rem}main.prose .row p.he.src{order:-1}}
+/* Rows: Sentences (os.js puts each sentence pair of a .row.segd in div.os-pair, English first): the German stays
+   at the left and the English at the right; 'dense' lets the German go back into the line of its English
+   (as in zunz-vortraege) */
+@media (min-width:721px){html.os-sent main.prose .row.segd{grid-auto-flow:row dense}
+html.os-sent main.prose .row.segd .os-pair>p.he.src{grid-column:2}
+html.os-sent main.prose .row.segd .os-pair>p.en{grid-column:3}}
+@media (max-width:720px){main.prose .row .os-pair>p.en{margin-top:.35em}
+html.os-sent main.prose .row.segd .os-pair+.os-pair{margin-top:.9em;padding-top:.8em}}
+main.flora-entry .row .cit{color:var(--os-muted,var(--muted,#706b62));font-size:.83em}
+main.flora-entry .row>*{min-width:0;overflow-wrap:anywhere}
+main.flora-entry .row{scroll-margin-top:6rem}
 details.about{background:var(--panel);padding:.6rem .9rem;border-radius:6px;margin:.8rem 0}
 details.about p{margin:.5rem 0 0;font-size:.95rem}
 .toggles{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin:.8rem 0;font-size:.95rem}
 .scans{display:flex;gap:.6rem;overflow-x:auto;padding:.4rem 0 .8rem;border-bottom:1px solid var(--line)}
 .scans a{flex:0 0 auto;text-align:center;text-decoration:none;font-size:.8rem;color:var(--muted)}
 .scans img{display:block;width:80px;height:auto;border:1px solid var(--line);background:#fff}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:2rem;border-bottom:1px solid var(--line)}
-.cols-head{font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);padding:.6rem 0 .2rem}
-.cell p,.cell h3{margin:.7rem 0}
-.cell h3{font-size:1.05rem}
-.cell.de{color:var(--muted)}
-body:not(.show-de) .row{grid-template-columns:1fr;max-width:760px}
-body:not(.show-de) .cell.de{display:none}
-.row.note{font-size:.9rem}
+main.doc .row{display:grid;grid-template-columns:1fr 1fr;gap:2rem;border-bottom:1px solid var(--line)}
+main.doc .cols-head{font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);padding:.6rem 0 .2rem}
+main.doc .cell p,main.doc .cell h3{margin:.7rem 0}
+main.doc .cell h3{font-size:1.05rem}
+main.doc .cell.de{color:var(--muted)}
+body:not(.show-de) main.doc .row{grid-template-columns:1fr;max-width:760px}
+body:not(.show-de) main.doc .cell.de{display:none}
+main.doc .row.note{font-size:.9rem}
 h2#notes{margin-top:2rem}
 bdi.heb{font-family:"Noto Serif Hebrew",serif;font-size:1.08em}
 bdi.syc{font-family:"Noto Sans Syriac",sans-serif;font-size:1.08em}
@@ -52,4 +98,4 @@ table.abbr{width:100%;border-collapse:collapse;font-size:.92rem}
 table.abbr th,table.abbr td{text-align:left;vertical-align:top;padding:.35rem .5rem;border-bottom:1px solid var(--line)}
 table.abbr td:first-child{white-space:nowrap;font-weight:600}
 footer{max-width:1200px;margin:2rem auto;padding:1rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
-@media (max-width:760px){body{font-size:16px}.row{grid-template-columns:1fr;gap:0}.cell.de{border-bottom:1px dashed var(--line)}table.abbr td:nth-child(3),table.abbr th:nth-child(3){display:none}}
+@media (max-width:760px){body{font-size:16px}main.doc .row{grid-template-columns:1fr;gap:0}main.doc .cell.de{border-bottom:1px dashed var(--line)}table.abbr td:nth-child(3),table.abbr th:nth-child(3){display:none}}

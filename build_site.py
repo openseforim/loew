@@ -35,6 +35,58 @@ DOCS = [
     {"slug": "citrus-III-287", "kind": "page", "vol": "III", "pages": [287],
      "title": "Citrus", "sub": "The etrog · Bd. III p. 287 · one page"},
 ]
+# Volume I plant families (from Itkin's CC BY 4.0 digital edition, v1.0.0, DOI 10.5281/zenodo.24701838)
+VOL1_DOCS = [
+    {"slug": "i-acanthaceae", "kind": "entry", "entry": "i-acanthaceae", "vol": "I",
+     "pages": [45, 46, 47], "source": "itkin", "title": "Acanthaceae (Acanthus family)",
+     "short": "Vol. I: Acanthaceae", "sub": "Bd. I pp. 45–47 · bear’s breeches, acanthus ornament"},
+    {"slug": "i-aceraceae", "kind": "entry", "entry": "i-aceraceae", "vol": "I",
+     "pages": [], "source": "itkin", "title": "Aceraceae (Maple family)",
+     "short": "Vol. I: Aceraceae", "sub": "Bd. I p. 47 · maple and related genera"},
+    {"slug": "i-apocynaceae", "kind": "entry", "entry": "i-apocynaceae", "vol": "I",
+     "pages": [205, 206, 207, 208, 209, 210, 211, 212], "source": "itkin",
+     "title": "Apocynaceae",
+     "short": "Vol. I: Apocynaceae", "sub": "Volume I, pp. 205–212"},
+    {"slug": "i-araceae", "kind": "entry", "entry": "i-araceae", "vol": "I",
+     "pages": [213, 214, 215, 216, 217, 218], "source": "itkin",
+     "title": "Araceae (Arum family)",
+     "short": "Vol. I: Araceae", "sub": "Bd. I pp. 213–218 · arum, cuckoo-pint, dragon arum, taro"},
+    {"slug": "i-araliaceae", "kind": "entry", "entry": "i-araliaceae", "vol": "I",
+     "pages": [219, 220, 221], "source": "itkin", "title": "Araliaceae (Ivy family)",
+     "short": "Vol. I: Araliaceae", "sub": "Bd. I pp. 219–221 · Hedera (ivy)"},
+    {"slug": "i-aristolochiaceae", "kind": "entry", "entry": "i-aristolochiaceae", "vol": "I",
+     "pages": [222, 223], "source": "itkin", "title": "Aristolochiaceae (Birthwort family)",
+     "short": "Vol. I: Aristolochiaceae", "sub": "Bd. I pp. 222–223 · birthwort, wild ginger (Asarum)"},
+]
+# Volume IV sections (from Igor Mendel Itkin's CC BY 4.0 digital edition, v1.0.0, DOI 10.5281/zenodo.24701838)
+ITKIN_DOI = "https://doi.org/10.5281/zenodo.24701838"
+ITKIN_REPO = "https://github.com/mitkin89/loew-flora-der-juden"
+ITKIN_CREDIT = (
+    'German text from Igor Mendel Itkin (ed.), <i>Immanuel Löw, Die Flora der Juden – digital edition</i>, '
+    f'v1.0.0 (2026), <a href="{ITKIN_DOI}">DOI 10.5281/zenodo.24701838</a> '
+    '(<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>); '
+    'all <code>[?]</code> readings and footnotes checked against the Frankfurt UB IIIF scans.'
+)
+VOL4_DOCS = [
+    {"slug": "iv-vorwort", "kind": "entry", "entry": "iv-vorwort", "vol": "IV", "pages": [],
+     "source": "itkin", "title": "Preface (Alexander Kohut Memorial Foundations)",
+     "short": "Preface", "sub": "Bd. IV · English preface on the Alexander Kohut Memorial Foundations"},
+    {"slug": "iv-01-einleitung", "kind": "entry", "entry": "iv-01-einleitung", "vol": "IV",
+     "pages": list(range(1, 10)), "source": "itkin", "title": "1. Einleitung (Introduction)",
+     "short": "Ch. 1: Einleitung", "sub": "Bd. IV pp. 1–9 · method, scope, and earlier literature"},
+    {"slug": "iv-02-natursinn", "kind": "entry", "entry": "iv-02-natursinn", "vol": "IV",
+     "pages": list(range(10, 28)), "source": "itkin", "title": "2. Natursinn (Sense of Nature)",
+     "short": "Ch. 2: Natursinn", "sub": "Bd. IV pp. 10–27 · observation of nature and etymology"},
+    {"slug": "iv-03-pflanzen-der-bibel", "kind": "entry", "entry": "iv-03-pflanzen-der-bibel", "vol": "IV",
+     "pages": list(range(28, 40)), "source": "itkin",
+     "title": "3. Pflanzen der Bibel (Plants of the Bible)",
+     "short": "Ch. 3: Pflanzen der Bibel",
+     "sub": "Bd. IV pp. 28–39 · Hebrew list, frequency, Luther, groupings, and count"},
+    {"slug": "iv-04-mischnische-einteilung", "kind": "entry", "entry": "iv-04-mischnische-einteilung", "vol": "IV",
+     "pages": list(range(40, 43)), "source": "itkin",
+     "title": "4. Mišnische Einteilung der Pflanzen (Mishnaic Classification)",
+     "short": "Ch. 4: Mišnische Einteilung", "sub": "Bd. IV pp. 40–42 · plant categories and terminology"},
+]
 # tables of contents: page keys as in data/raw (Roman numerals, or scanNNNN for an unnumbered page)
 CONTENTS = [
     {"slug": "contents-I-1", "kind": "entry", "entry": "toc-I-1", "vol": "I", "pages": ["scan0017", "XII"],
@@ -53,7 +105,7 @@ for c in CONTENTS:
     c["contents"] = True
 
 RTL_OR_GREEK = r"[֐-׿יִ-ﭏ؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿܀-ݏͰ-Ͽἀ-῿]"
-_TAIL = r"[^\s\[\]<>()*†,;:.?!]*"  # a run ends before Latin punctuation and footnote marks
+_TAIL = r"[^\s\[\]<>(){}*†,;:.?!]*"  # a run ends before Latin punctuation, braces, and footnote marks
 # a run stays within one script: "קנמון Κίννάμον" is two runs (Hebrew RTL, Greek LTR), not one
 # Hebrew run; before 02-Nov-2026 neighbouring words of different scripts merged (8 cases in the books)
 _SCRIPTS = [r"[\u0590-\u05FF\uFB1D-\uFB4F]", r"[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]",
@@ -72,8 +124,23 @@ def mark_key(mark: str) -> str:
 
 
 def scan_ids(vol: str) -> dict[str, str]:
-    """page key (printed page, or scanNNNN for an unnumbered page) -> IIIF image id."""
-    return {c["printed_page"] or f"scan{c['scan_index']:04d}": c["image_id"] for c in fetch.canvases(vol)}
+    """page key (printed page, or scanNNNN for an unnumbered page) -> IIIF image id.
+    Also interpolates unnumbered chapter-opening Arabic pages (e.g. Vol. IV scan 17 = p. 1,
+    scan 44 = p. 28, scan 56 = p. 40) from neighboring numbered canvases."""
+    cs = fetch.canvases(vol)
+    ids: dict[str, str] = {}
+    for i, c in enumerate(cs):
+        if c["printed_page"]:
+            ids[c["printed_page"]] = c["image_id"]
+        else:
+            ids[f"scan{c['scan_index']:04d}"] = c["image_id"]
+            prev_p = cs[i - 1]["printed_page"] if i > 0 else None
+            next_p = cs[i + 1]["printed_page"] if i + 1 < len(cs) else None
+            if prev_p and next_p and prev_p.isdigit() and next_p.isdigit() and int(next_p) - int(prev_p) == 2:
+                ids.setdefault(str(int(prev_p) + 1), c["image_id"])
+            elif next_p == "2" and (not prev_p or not prev_p.isdigit()):
+                ids.setdefault("1", c["image_id"])
+    return ids
 
 
 def page_label(key) -> str:
@@ -92,9 +159,22 @@ def script_class(run: str) -> str:
     return "heb"
 
 
+def scan_img_url(vol: str, page_key: str, img_id: str) -> str:
+    """Return local cropped/deskewed scan path if built in docs/scans/, else Frankfurt IIIF URL."""
+    if page_key.isdigit():
+        name = f"{vol}_p{int(page_key):03d}.jpg"
+        if (OUT / "scans" / name).exists():
+            return f"scans/{name}"
+    return f"{IIIF}/{img_id}/full/1000,/0/default.jpg"
+
+
 def inline(text: str, page: int, ctx: dict) -> str:
     """One paragraph of text -> HTML. ctx: vol, ids (page -> image id), notes ((page, mark) -> n)."""
-    s = html.escape(text, quote=False).replace("&lt;i&gt;", "<i>").replace("&lt;/i&gt;", "</i>")
+    s = html.escape(text, quote=False)
+    for tag in ("i", "b", "small"):
+        s = s.replace(f"&lt;{tag}&gt;", f"<{tag}>").replace(f"&lt;/{tag}&gt;", f"</{tag}>")
+    s = s.replace("&lt;br&gt;", "<br>").replace("&lt;br/&gt;", "<br>").replace("&lt;br /&gt;", "<br>")
+    s = s.replace('&lt;span class="cit"&gt;', '<span class="cit">').replace("&lt;/span&gt;", "</span>")
     s = re.sub(r"\^\{(.+?)\}", r"<sup>\1</sup>", s)
     s = re.sub(r"_\{(.+?)\}", r"<sub>\1</sub>", s)
     # printed line breaks: re-join words split at a line end ("Te-\nrebinthus"), but keep the
@@ -126,6 +206,22 @@ def inline(text: str, page: int, ctx: dict) -> str:
     s = EXPANSION.sub(lambda m: f'<abbr title="{html.escape(m.group(2), quote=True)}">{m.group(1)}</abbr>'
                                 f'<span class="exp"> [={m.group(2)}]</span>', s)
 
+    # Translator's note calls ({tn:a}) and uncertain-reading warning marks ({warn:1})
+    seen_tn = ctx.setdefault("_seen_tn", set())
+    def _tn_repl(m):
+        tid = m.group(1)
+        id_attr = f' id="tr-{tid}"' if tid not in seen_tn else ""
+        seen_tn.add(tid)
+        return f'<sup class="tn"><a href="#tn-{tid}"{id_attr} title="Translator’s note {tid}">{tid}</a></sup>'
+    s = re.sub(r"\{tn:([a-zA-Z0-9]+)\}", _tn_repl, s)
+
+    seen_wr = ctx.setdefault("_seen_wr", set())
+    def _wr_repl(m):
+        wid = m.group(1)
+        id_attr = f' id="wr-{wid}"' if wid not in seen_wr else ""
+        seen_wr.add(wid)
+        return f'<a class="warn" href="#wn-{wid}"{id_attr} title="Uncertain reading or reference">⚠{wid}</a>'
+    s = re.sub(r"\{warn:(\d+)\}", _wr_repl, s)
     # footnote marks and page marks, in reading order (a page mark changes the page for what follows)
     out, cur = [], str(page)
     for part in re.split(r"(\[p\. [^\]\s]+\])", s):
@@ -134,8 +230,14 @@ def inline(text: str, page: int, ctx: dict) -> str:
             cur = m.group(1)
             img = ctx["ids"].get(cur)
             href = f"{VIEWER}/{img}" if img else "#"
-            out.append(f'<a class="pg" href="{href}" target="_blank" rel="noopener" '
-                       f'title="Scan of this page">{page_label(cur)}</a>')
+            if ctx.get("scanlink") and img:
+                scan_img = scan_img_url(ctx.get("vol", "I"), cur, img)
+                lbl = html.escape(f'{ctx.get("vol", "I")}, p. {cur}', quote=True)
+                out.append(f'<a class="scanlink" href="{VIEWER}/{img}" data-scan-img="{scan_img}" '
+                           f'data-scan-label="{lbl}" title="Scan of {lbl}">p.&nbsp;{cur}</a>')
+            else:
+                out.append(f'<a class="pg" href="{href}" target="_blank" rel="noopener" '
+                           f'title="Scan of this page">{page_label(cur)}</a>')
             continue
         def note(n):
             num = ctx["notes"].get((cur, mark_key(n.group(1))))
@@ -169,13 +271,50 @@ def paragraph_page(text: str, start: str) -> str:
     return marks[-1] if marks else start
 
 
+def render_en_cell(text: str, start_page: str, ctx: dict, expand_fn, cite_fn) -> tuple[str, str]:
+    """Render an aligned English cell for modern (v6+) prose pages.
+    Supports logical subparagraphs separated by \\n\\n and compact bulleted lists
+    whose consecutive lines start with '- '. Returns (html, ending_page)."""
+    cur_pg = str(start_page)
+    has_multi = "\n\n" in text or any(ln.lstrip().startswith("- ") for ln in text.split("\n"))
+    if not has_multi:
+        h = inline(text, cur_pg, ctx)
+        h = expand_fn(h)
+        h = cite_fn(h)
+        return f'<p class="en" lang="en">{h}</p>', paragraph_page(text, cur_pg)
+
+    chunks = [c.strip() for c in re.split(r"\n\s*\n", text.strip()) if c.strip()]
+    parts: list[str] = []
+    for chunk in chunks:
+        lines = [ln.strip() for ln in chunk.split("\n") if ln.strip()]
+        if all(ln.startswith("- ") for ln in lines):
+            items: list[str] = []
+            for ln in lines:
+                raw_item = ln[2:].strip()
+                ih = inline(raw_item, cur_pg, ctx)
+                ih = expand_fn(ih)
+                ih = cite_fn(ih)
+                cur_pg = paragraph_page(raw_item, cur_pg)
+                items.append(f"<li>{ih}</li>")
+            parts.append(f'<ul class="en-list">{"".join(items)}</ul>')
+        else:
+            joined = "\n".join(lines)
+            ph = inline(joined, cur_pg, ctx)
+            ph = expand_fn(ph)
+            ph = cite_fn(ph)
+            cur_pg = paragraph_page(joined, cur_pg)
+            parts.append(f"<p>{ph}</p>")
+    return f'<div class="en" lang="en">{"".join(parts)}</div>', cur_pg
+
+
 def load_doc(doc: dict) -> dict:
     """-> {"de": [blocks], "en": [blocks], "de_notes", "en_notes"}; every block has "page"."""
     if doc["kind"] == "entry":
         de = json.loads((DATA / "entries" / doc["entry"] / "de.json").read_text(encoding="utf-8"))
         en = json.loads((DATA / "entries" / doc["entry"] / "en.json").read_text(encoding="utf-8"))
         return {"de": de["main"], "en": en["main"], "de_notes": de["notes"], "en_notes": en["notes"],
-                "rules": en["meta"].get("rules", "?")}
+                "rules": en["meta"].get("rules", "?"), "overview": en.get("overview"),
+                "trans_notes": en.get("trans_notes", []), "warnings": en.get("warnings", [])}
     vol, page = doc["vol"], doc["pages"][0]
     ocr = json.loads((DATA / "ocr" / OCR_SOURCE / vol / f"{page}.json").read_text(encoding="utf-8"))
     gold = DATA / "gold" / vol / f"{page}.txt"
@@ -196,6 +335,32 @@ def load_doc(doc: dict) -> dict:
 
 FONTS = ("https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400"
          "&family=Noto+Serif+Hebrew&family=Noto+Sans+Syriac&family=Noto+Naskh+Arabic&display=swap")
+FONTS_EXTRA_ONLY = ("https://fonts.googleapis.com/css2?family=Noto+Sans+Syriac&family=Noto+Naskh+Arabic&display=swap")
+
+
+def reader_page_html(title: str, body: str, desc: str = "") -> str:
+    """Modern Open Seforim prose reader shell (matches zunz-vortraege / arukh / geonic-glossaries)."""
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(title)}</title>
+<meta name="description" content="{html.escape(desc, quote=True)}">
+<link rel="stylesheet" href="/assets/reader.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/assets/os.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{FONTS_EXTRA_ONLY}">
+<script src="/assets/os.js" defer></script>
+</head>
+<body class="">
+{body}
+<script src="app.js"></script>
+</body>
+</html>
+"""
 
 
 def page_html(title: str, body: str, desc: str = "") -> str:
@@ -245,11 +410,226 @@ def doc_html(doc: dict) -> str:
         keymap[(str(n["page"]), mark_key(n.get("marker", "")))] = i
     rows = []
     pages = [str(p) for p in doc["pages"]]
-    cur = {"de": pages[0], "en": pages[0]}
+    cur = {"de": pages[0] if pages else "V", "en": pages[0] if pages else "V"}
     lines = doc.get("contents", False)
     names = common_names(doc)
     en_line = 0  # line number in the English contents list, as in plant_names.json
-    for de, en in zip(d["de"], d["en"]):
+    is_itkin = doc.get("source") == "itkin"
+    seen_abbrevs: set[str] = set()
+    if is_itkin:
+        scripts_dir = str(ROOT / "scripts")
+        if scripts_dir not in sys.path:
+            sys.path.insert(0, scripts_dir)
+        import loew_abbrevs as _loew_abbrevs
+        import loew_cite as _loew_cite
+        # Modern Open Seforim 50/50 prose reader layout (zunz-vortraege / arukh contract)
+        oleander = doc["slug"] == "i-apocynaceae"
+        body_parts: list[str] = []
+        last_page = None
+        botlist_buf: list[str] = []
+
+        def _flush_botlist():
+            if botlist_buf:
+                cnt = len(botlist_buf)
+                body_parts.append(
+                    f'<details class="botlist"><summary>Botanical &amp; regional name list ({cnt} {"entry" if cnt == 1 else "entries"})</summary>'
+                    f'<div class="blk prose">{"".join(botlist_buf)}</div></details>'
+                )
+                botlist_buf.clear()
+
+        seen_tn_doc: set[str] = set()
+        seen_wr_doc: set[str] = set()
+        # Two levels (as in the other prose readers): a row is one of Löw's printed paragraphs ("para" in
+        # de.json/en.json); inside it each aligned sentence pair is a <span class="s" data-s="N"> in both
+        # columns, which os.js shows as "Rows: Paragraphs / Sentences". Blocks without "para" are one row each.
+        groups: list[list[int]] = []
+        for i, de in enumerate(d["de"]):
+            pk = de.get("para")
+            if groups and pk is not None and d["de"][groups[-1][0]].get("para") == pk:
+                groups[-1].append(i)
+            else:
+                groups.append([i])
+        for row_idx, grp in enumerate(groups, 1):
+            de, en = d["de"][grp[0]], d["en"][grp[0]]
+            row_pg = de.get("page") or cur["de"]
+            de_parts: list[str] = []
+            en_parts: list[str] = []
+            for i in grp:
+                b_de, b_en = d["de"][i], d["en"][i]
+                seg_pg = b_de.get("page") or cur["de"]
+                ctx = {"ids": ids, "notes": keymap, "lang": "de", "lines": lines,
+                       "scanlink": True, "vol": doc["vol"],
+                       "_seen_tn": seen_tn_doc, "_seen_wr": seen_wr_doc}
+                text = inline(b_de["text"], cur["de"], ctx)
+                # a scan badge on the German where a new leaf begins (once per leaf on the oleander page)
+                if 'class="scanlink"' not in text and str(seg_pg) in ids and (
+                        (not oleander and i == grp[0]) or (oleander and str(seg_pg) != last_page)):
+                    img = ids[str(seg_pg)]
+                    scan_img = scan_img_url(doc["vol"], str(seg_pg), img)
+                    slbl = html.escape(f'{doc["vol"]}, p. {seg_pg}', quote=True)
+                    text = (f'<a class="scanlink" href="{VIEWER}/{img}" data-scan-img="{scan_img}" '
+                            f'data-scan-label="{slbl}" title="Scan of {slbl}">p.&nbsp;{seg_pg}</a> {text}')
+                cur["de"] = paragraph_page(b_de["text"], cur["de"])
+                last_page = str(cur["de"])
+                de_parts.append(text)
+                ctx = {**ctx, "lang": "en"}
+                en_html, cur["en"] = render_en_cell(
+                    b_en["text"], cur["en"], ctx,
+                    lambda s: _loew_abbrevs.expand_html(s, seen_abbrevs), _loew_cite.link)
+                if oleander:
+                    # One marker per leaf keeps the scan viewer in print order.
+                    en_html = re.sub(r'<a class="scanlink" [^>]*>[^<]*</a> *', '', en_html)
+                en_parts.append(en_html)
+            single = [re.fullmatch(r'<p class="en" lang="en">(.*)</p>', x, re.S) for x in en_parts]
+            segd = len(grp) > 1 and all(single)
+            if segd:
+                de_in = " ".join(f'<span class="s" data-s="{k}">{t}</span>' for k, t in enumerate(de_parts, 1))
+                en_in = " ".join(f'<span class="s" data-s="{k}">{m.group(1)}</span>' for k, m in enumerate(single, 1))
+                cells = [f'<p class="he src" lang="de" dir="ltr">{de_in}</p>', f'<p class="en" lang="en">{en_in}</p>']
+            else:
+                if len(grp) > 1:
+                    print(f'{doc["slug"]}: paragraph {row_idx} has an English list or subparagraphs; shown without sentence pairs')
+                cells = [f'<p class="he src" lang="de" dir="ltr">{" ".join(de_parts)}</p>', "".join(en_parts)]
+            is_head = de["type"] == "heading"
+            row_cls = ("row head" if is_head else "row") + (" segd" if segd else "")
+            end_pg = cur["de"]
+            pages_lbl = f"p. {row_pg}" if str(end_pg) == str(row_pg) else f"pp. {row_pg}–{end_pg}"
+            lbl = html.escape(f"row {row_idx}, {pages_lbl}", quote=True)
+            row_html = f'<div class="{row_cls}" id="u{row_idx}" data-label="{lbl}"><a class="ln" href="#u{row_idx}">{row_idx}</a>{"".join(cells)}</div>'
+            subhead = en.get("subhead")
+            if en.get("group") == "botlist":
+                botlist_buf.append(row_html)
+            else:
+                _flush_botlist()
+                if subhead:
+                    sh = html.escape(subhead, quote=False).replace("&lt;i&gt;", "<i>").replace("&lt;/i&gt;", "</i>")
+                    body_parts.append(f'<h2 class="ed-subhead">{sh}</h2>')
+                body_parts.append(row_html)
+        _flush_botlist()
+
+        note_rows: list[str] = []
+        for i, (de, en) in enumerate(zip(d["de_notes"], d["en_notes"]), 1):
+            cells = []
+            for lang, b in (("de", de), ("en", en)):
+                ctx = {"ids": ids, "notes": {}, "lang": lang, "scanlink": True, "vol": doc["vol"],
+                       "_seen_tn": seen_tn_doc, "_seen_wr": seen_wr_doc}
+                ntext = inline(b["text"], b["page"], ctx)
+                if lang == "en":
+                    ntext = _loew_abbrevs.expand_html(ntext, seen_abbrevs)
+                    ntext = _loew_cite.link(ntext)
+                cls = "he src" if lang == "de" else "en"
+                dir_attr = ' lang="de" dir="ltr"' if lang == "de" else ' lang="en"'
+                pg_span = f'<span class="fnpage">p.&nbsp;{html.escape(str(b["page"]))}</span> '
+                back = f'<a class="fnback" href="#{lang}-r{i}" title="Back to text">↩</a>'
+                cells.append(f'<p class="{cls}" id="{lang}-n{i}"{dir_attr}>{pg_span}{ntext} {back}</p>')
+            nlbl = html.escape(f"note {i} (p. {de['page']})", quote=True)
+            note_rows.append(f'<div class="row fnrow" id="fn-{i}" data-label="{nlbl}"><a class="ln" href="#fn-{i}">{i}</a>{"".join(cells)}</div>')
+        notes_html = f'<h2 class="fnhead" id="notes">Notes</h2>\n<div class="blk prose notes-blk">{"".join(note_rows)}</div>' if note_rows else ""
+
+        tn_items: list[str] = []
+        for wn in d.get("warnings", []):
+            wid = html.escape(str(wn["id"]), quote=True)
+            wctx = {"ids": ids, "notes": {}, "lang": "en", "scanlink": True, "vol": doc["vol"]}
+            wtxt = _loew_cite.link(inline(wn["text"], pages[0] if pages else "1", wctx))
+            tn_items.append(
+                f'<li id="wn-{wid}"><span class="warn-lbl">⚠{wid}</span> {wtxt} '
+                f'<a class="fnback" href="#wr-{wid}" title="Back to text">↩</a></li>'
+            )
+        for tn in d.get("trans_notes", []):
+            tid = html.escape(str(tn["id"]), quote=True)
+            tctx = {"ids": ids, "notes": {}, "lang": "en", "scanlink": True, "vol": doc["vol"]}
+            ttxt = _loew_cite.link(inline(tn["text"], pages[0] if pages else "1", tctx))
+            tn_items.append(
+                f'<li id="tn-{tid}"><span class="tn-lbl">{tid}.</span> {ttxt} '
+                f'<a class="fnback" href="#tr-{tid}" title="Back to text">↩</a></li>'
+            )
+        tn_html = (
+            f'<section class="trans-notes" id="trans-notes" aria-label="Translator’s Notes">'
+            f'<h2 class="fnhead">Translator’s Notes &amp; Textual Queries</h2>'
+            f'<ul class="tn-list">{"".join(tn_items)}</ul></section>'
+            if tn_items else ""
+        )
+
+        ov_html = ""
+        ov = d.get("overview")
+        if isinstance(ov, dict):
+            chips = []
+            if ov.get("plants"):
+                chips.append(f'<div><b>Plants:</b> {html.escape(ov["plants"])}</div>')
+            if ov.get("hebrew_names"):
+                chips.append(f'<div><b>Hebrew / Aramaic:</b> <span class="he-inline" lang="he" dir="rtl">{html.escape(ov["hebrew_names"])}</span></div>')
+            if ov.get("key_sources"):
+                chips.append(f'<div><b>Key Jewish sources:</b> {html.escape(ov["key_sources"])}</div>')
+            raw_sum = ov.get("summary", "")
+            sum_paras = raw_sum if isinstance(raw_sum, list) else [p.strip() for p in re.split(r"\n\s*\n", raw_sum) if p.strip()]
+            sum_html = "".join(f"<p>{html.escape(p)}</p>" for p in sum_paras)
+            ov_html = (
+                '<section class="summary-box" aria-label="Summary">'
+                '<h2>Summary</h2>'
+                f'{sum_html}'
+                + (f'<div class="meta-grid">{"".join(chips)}</div>' if chips else "")
+                + '</section>'
+            )
+
+        style_note = (
+            'rules v6: modern scholarly English for a general educated readership, with expanded scholarly shorthand, subparagraphs, lists, and translator’s notes'
+            if d["rules"] == "v6"
+            else (
+                'rules v5: readable modern English with expanded citations, editorial subheadings, and muted bibliographic parentheses'
+                if d["rules"] == "v5"
+                else ('rules v4: modern, readable scholarly English' if d["rules"] == "v4"
+                      else f'rules {d["rules"]}')
+            )
+        )
+        about_txt = (
+            f'Left: {ITKIN_CREDIT} '
+            'Right: English translation by Gemini (Antigravity), directed and reviewed by Ezra Brand '
+            f'({style_note}). '
+            'Hebrew-script words are not transliterated; Syriac words show Hebrew letters and Arabic/Greek words show '
+            'academic transliteration when you point at them. Dotted words are abbreviations: point at them for the '
+            'expansion. Click any “p. N” badge or use the <b>Scan</b> button to view the cropped, deskewed Frankfurt page scan beside the text. '
+            'Numbers link to Löw’s footnotes below; letters and ⚠ marks link to translator’s notes and textual queries.'
+        )
+        if oleander:
+            about_txt = (ITKIN_CREDIT.split("; all")[0] + ". "
+                "English draft by Gemini, revised by OpenAI Codex. "
+                "Each row pairs a German sentence, clause or catalogue entry with its English translation. Numbers link to Löw’s notes and later additions. "
+                "Letters identify translator’s notes. A warning mark indicates an uncertain reading. "
+                "On desktop, turn on Scan to see the Frankfurt pages alongside the text. On mobile, tap a page number.")
+            low_class = " flora-entry"
+        else:
+            low_class = ""
+        crumb = (f'<nav class="crumb" aria-label="Parts"><span><a href="index.html">All sections</a> · '
+                 f'{html.escape(doc.get("short", doc["title"]))}</span></nav>')
+        low_toggles = (
+            '<div class="toggles" role="group" aria-label="Reading options">'
+            '<label><input type="checkbox" data-toggle="mute-cit"> Mute citations</label>'
+            '<label><input type="checkbox" data-toggle="show-exp"> Abbreviations inline</label>'
+            '<label><input type="checkbox" data-toggle="show-tr"> Transliterations inline</label>'
+            '</div>'
+        )
+        if oleander:
+            low_toggles = low_toggles.replace(
+                '<label><input type="checkbox" data-toggle="mute-cit"> Mute citations</label>', '')
+        body = (
+            f'<header class="chapter">{crumb}'
+            f'<p class="title-he src" lang="de" dir="ltr">Immanuel Löw, Die Flora der Juden</p>'
+            f'<h1>{html.escape(doc["title"])}</h1>'
+            f'<p class="sub">{html.escape(doc["sub"])}</p>'
+            f'<details class="about"><summary>About this text</summary><p class="meta">{about_txt}</p>{low_toggles if oleander else ""}</details>'
+            f'{"" if oleander else low_toggles}'
+            f'</header>'
+            f'<main class="prose{low_class}">'
+            f'{ov_html}'
+            f'<div class="blk prose">{"".join(body_parts)}</div>'
+            f'{notes_html}'
+            f'{tn_html}'
+            f'</main>'
+        )
+        return reader_page_html(f"{doc['title']} — Löw, Flora der Juden", body, doc["sub"])
+
+    for row_idx, (de, en) in enumerate(zip(d["de"], d["en"]), 1):
+        row_pg = de.get("page") or cur["de"]
         cells = []
         for lang, b in (("de", de), ("en", en)):
             ctx = {"ids": ids, "notes": keymap, "lang": lang, "lines": lines}
@@ -270,33 +650,40 @@ def doc_html(doc: dict) -> str:
             cur[lang] = paragraph_page(b["text"], cur[lang])
             tag = "h3" if b["type"] == "heading" else "p"
             cells.append(f'<div class="cell {lang}" lang="{"de" if lang == "de" else "en"}"><{tag}>{text}</{tag}></div>')
-        rows.append(f'<div class="row">{"".join(cells)}</div>')
+        lbl = html.escape(f"row {row_idx}, p. {row_pg}", quote=True)
+        rows.append(f'<div class="row" id="u{row_idx}" data-label="{lbl}">{"".join(cells)}</div>')
     notes = []
     for i, (de, en) in enumerate(zip(d["de_notes"], d["en_notes"]), 1):
         cells = []
         for lang, b in (("de", de), ("en", en)):
             ctx = {"ids": ids, "notes": {}, "lang": lang}
+            ntext = inline(b["text"], b["page"], ctx)
             cells.append(f'<div class="cell {lang}" id="{lang}-n{i}"><p><a class="fnback" href="#{lang}-r{i}">{i}</a> '
-                         f'<span class="pgref">{page_label(b["page"])}</span> {inline(b["text"], b["page"], ctx)}</p></div>')
-        notes.append(f'<div class="row note">{"".join(cells)}</div>')
+                         f'<span class="pgref">{page_label(b["page"])}</span> {ntext}</p></div>')
+        nlbl = html.escape(f"note {i} (p. {de['page']})", quote=True)
+        notes.append(f'<div class="row note fnrow" id="fn-{i}" data-label="{nlbl}">{"".join(cells)}</div>')
     thumbs = "".join(
         f'<a href="{VIEWER}/{ids[p]}" target="_blank" rel="noopener" title="Scan of this page">'
         f'<img loading="lazy" src="{IIIF}/{ids[p]}/full/160,/0/default.jpg" alt="Scan" width="160">'
         f'<span>{page_label(p)}</span></a>' for p in pages if p in ids)
     notes_html = f'<h2 id="notes">Notes</h2>\n{"".join(notes)}' if notes else ""
+    about_txt = (
+        "Left: Löw's German text as transcribed by Claude Opus 5.5 (Bd. I p. 194 checked by hand, the rest "
+        f'not). Right: an English translation by Claude Opus 5.5 (rules {d["rules"]}; v3 writes Eretz Yisrael for Palestine). '
+        'Hebrew-script words are not transliterated; Syriac, Arabic and Greek words show a transliteration when you point at them '
+        '(Syriac in Hebrew letters). Dotted words are abbreviations: point at them for the expansion '
+        '(from Löw\'s own list where possible; “?” = not known). “p. 194” links to the scan of that page. '
+        'Numbers link to the footnotes below.'
+    )
+    doc_head = f'<h1>{html.escape(doc["title"])}</h1>\n<p class="sub">{html.escape(doc["sub"])}</p>'
+    scans_html = f'<div class="scans" aria-label="Scans">{thumbs}</div>'
     body = f"""{header("")}
 <main class="doc">
-<h1>{html.escape(doc["title"])}</h1>
-<p class="sub">{html.escape(doc["sub"])}</p>
+{doc_head}
 <details class="about"><summary>How to read this page</summary>
-<p>Left: Löw's German text as transcribed by Claude Opus 5.5 (Bd. I p. 194 checked by hand, the rest
-not). Right: an English translation by Claude Opus 5.5 (rules {d["rules"]}; v3 writes Eretz Yisrael for Palestine). Hebrew-script words are
-not transliterated; Syriac, Arabic and Greek words show a transliteration when you point at them
-(Syriac in Hebrew letters). Dotted words are abbreviations: point at them for the expansion
-(from Löw's own list where possible; “?” = not known). “p. 194” links to the scan of that page.
-Numbers link to the footnotes below.</p></details>
+<p>{about_txt}</p></details>
 {TOGGLES.format(cn=CN_TOGGLE if names else "")}
-<div class="scans" aria-label="Scans">{thumbs}</div>
+{scans_html}
 <div class="cols-head row"><div class="cell de">German (Löw)</div><div class="cell en">English</div></div>
 {"".join(rows)}
 {notes_html}
@@ -305,18 +692,37 @@ Numbers link to the footnotes below.</p></details>
 
 
 def index_html() -> str:
-    """Home page: the contents in the shared Open Seforim layout (oskit.toc, the build kit): the plant
-    entries in one list; the volumes' tables of contents and the abbreviations apart; the notes folded below."""
+    """Home page: the contents in the shared Open Seforim layout (oskit.toc, the build kit): Vol. IV sections
+    and the sample plant entries; the volumes' tables of contents and the abbreviations apart; the notes folded below."""
     from oskit import toc  # the shared build kit (openseforim/kit, module oskit.toc)
     def item(d):
         plain = d["sub"].split(" · ")[0]
         return {"href": f'{d["slug"]}.html', "n": "",
                 "title": f'<i>{html.escape(d["title"])}</i> ({html.escape(plain[:1].lower() + plain[1:])})'}
+    def v4_item(d):
+        pg = d["sub"].split(" · ")[0]
+        return {"href": f'{d["slug"]}.html', "n": "",
+                "title": f'{html.escape(d["title"])} ({html.escape(pg)})'}
+    def v1_item(d):
+        pg = d["sub"].split(" · ")[0]
+        return {"href": f'{d["slug"]}.html', "n": "",
+                "title": f'{html.escape(d["title"])} ({html.escape(pg)})'}
+    v1_built = [d for d in VOL1_DOCS if (DATA / "entries" / d["entry"] / "en.json").exists()]
+    v4_built = [d for d in VOL4_DOCS if (DATA / "entries" / d["entry"] / "en.json").exists()]
+    groups = []
+    if v1_built:
+        groups.append({"title": None, "sections": [{"label": "Volume I — Plant Families",
+                                                    "items": [v1_item(d) for d in v1_built]}]})
+    groups.append({"title": None, "sections": [{"label": "Sample plant entries (Volumes I–III)",
+                                                "items": [item(d) for d in DOCS]}]})
+    if v4_built:
+        groups.append({"title": None, "sections": [{"label": "Volume IV — Summary (Zusammenfassung)",
+                                                    "items": [v4_item(d) for d in v4_built]}]})
     extras = ("Löw's tables of contents of the four volumes, and the abbreviations",
               [(f'{d["slug"]}.html', html.escape(d["title"])) for d in CONTENTS]
               + [("abbreviations.html", "Abbreviations and short references")])
-    contents = toc.render([{"title": None, "sections": [{"label": "Plants", "items": [item(d) for d in DOCS]}]}],
-                          extras=extras, note="A sample: one whole entry (Pistacia) and two single pages so far.")
+    contents = toc.render(groups, extras=extras,
+                          note="In progress: sample entries, and the chapters with a sentence-aligned translation so far.")
     body = f"""{header("index.html")}
 <main class="index">
 <h1>Immanuel Löw, <i>Die Flora der Juden</i></h1>
@@ -324,12 +730,11 @@ def index_html() -> str:
 {contents}
 <details class="os-edition"><summary>About this edition: the book and the method</summary>
 <p class="lede">Vienna and Leipzig, 1924–34, four volumes in five: the standard reference on plants in
-Jewish literature, in German, with Hebrew, Aramaic, Syriac, Arabic and Greek on every page.
-This reading edition gives the German text and an English translation of a few
-pages.</p>
+Jewish literature, in German, with Hebrew, Aramaic, Syriac, Arabic and Greek on every page.</p>
 <h2>What this is, and what it is not</h2>
 <ul class="plain">
-<li>The transcription and the translation are made with Claude Opus 5.5. One page (Bd. I p. 194)
+<li><b>Volume IV sections:</b> {ITKIN_CREDIT} Translated with Gemini (Antigravity), directed and reviewed by Ezra Brand.</li>
+<li><b>Sample pages (Vols. I–III):</b> transcribed and translated with Claude Opus 5.5. One page (Bd. I p. 194)
 was checked by hand; its Syriac words are not yet verified.</li>
 <li>Abbreviations are expanded from Löw's own list in Bd. IV pp. 731–740 where possible
 (<a href="abbreviations.html">table</a>).</li>
@@ -339,7 +744,7 @@ was checked by hand; its Syriac words are not yet verified.</li>
 <p class="sub">Each page links to the scan: please check it before citing anything.</p>
 </main>"""
     return page_html("Löw, Flora der Juden · reading edition", body,
-                     "German text and English translation of pages of Immanuel Löw, Die Flora der Juden")
+                     "German text and English translation of Immanuel Löw, Die Flora der Juden")
 
 
 def abbreviations_html() -> str:
@@ -373,8 +778,8 @@ header.site .brand{color:var(--fg);text-decoration:none;font-weight:600}
 header.site .brand span{color:var(--muted);font-weight:400}
 header.site nav a{margin-left:1rem;text-decoration:none}
 header.site nav a[aria-current]{text-decoration:underline}
-main{max-width:1200px;margin:0 auto;padding:1rem}
-main.index{max-width:760px}
+main.doc{max-width:1200px;margin:0 auto;padding:1rem}
+main.index{max-width:760px;margin:0 auto;padding:1rem}
 h1{font-size:1.9rem;margin:.6rem 0 .2rem}
 .sub,.lede{color:var(--muted)}
 .lede{font-size:1.05rem}
@@ -382,20 +787,66 @@ ul.docs{list-style:none;padding:0}
 ul.docs li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column}
 ul.docs li span{color:var(--muted);font-size:.95rem}
 ul.plain li{margin:.3rem 0}
+.source-attrib{font-size:.88rem;color:var(--muted);border-left:3px solid var(--line);padding:.25rem .7rem;margin:.5rem 0}
+nav.crumb{font-size:.88rem;color:var(--muted);margin-bottom:.3rem}
+header.chapter h1{margin-top:.1rem}
+/* Modern Open Seforim 50/50 reader rules for German-source Itkin pages (matches zunz-vortraege) */
+main.prose .row p.he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr!important;text-align:left!important;font-size:.96rem!important;line-height:1.65!important;color:var(--os-muted,var(--muted,#6b665d))}
+main.prose .row p.en,main.prose .row div.en{line-height:1.65;margin:0}
+main.prose .row div.en > p{margin:0}
+main.prose .row div.en > p + p,main.prose .row div.en > p + ul,main.prose .row div.en > ul + p{margin-top:.7em}
+main.prose .row div.en ul.en-list{margin:.45em 0 .1em;padding-left:1.3em}
+main.prose .row div.en ul.en-list li{margin:.28em 0;line-height:1.58}
+main.prose .row p.he.src bdi.heb,main.prose .row .en bdi.heb{font-size:1.12em;unicode-bidi:isolate}
+main.prose .row.head p{font-weight:600;font-size:1.05rem}
+main.prose .row{display:grid;grid-template-columns:2.4rem 1fr 1fr;column-gap:22px;align-items:start;padding-top:10px;padding-bottom:10px;border-bottom:1px solid var(--os-rule,var(--rule,var(--line)))}
+p.title-he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr;text-align:left;font-style:italic;color:var(--os-muted,var(--muted));margin:.2em 0 0;font-size:1rem}
+.summary-box{background:var(--panel,var(--hl,#f2efe7));border:1px solid var(--rule,var(--line,#e4e0d6));border-left:3px solid var(--accent,#8a3b12);border-radius:4px;padding:.9rem 1.15rem;margin:.8rem 0 1.4rem;max-width:100%}
+.summary-box h2{margin:0 0 .45rem;font-size:.86rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted,#6b665d);font-family:system-ui,sans-serif}
+.summary-box p{margin:0 0 .55rem;font-size:.96rem;line-height:1.58}
+.summary-box p:last-of-type{margin-bottom:.65rem}
+.summary-box .meta-grid{display:grid;gap:.28rem;font-size:.9rem;color:var(--fg);padding-top:.45rem;border-top:1px solid var(--rule,var(--line,#e4e0d6))}
+.trans-notes{margin:1.6em 0 2em;padding-top:.6em;border-top:1px solid var(--os-rule,var(--rule,var(--line)))}
+.trans-notes h2.fnhead{margin-top:.4em}
+.tn-list{list-style:none;padding:0;margin:.4em 0 0;font-size:.92rem;line-height:1.58}
+.tn-list li{padding:.32em 0;border-bottom:1px solid var(--os-rule,var(--rule,var(--line)))}
+.tn-lbl,.warn-lbl{font:600 .8rem system-ui,sans-serif;color:var(--accent,#8a3b12);margin-right:.35em}
+sup.tn a{font:600 .7rem system-ui,sans-serif;color:var(--accent,#8a3b12);text-decoration:none;padding:0 .1em}
+main.prose a.warn{font:600 .72rem system-ui,sans-serif;color:var(--accent,#8a3b12);text-decoration:none;vertical-align:super;margin-left:2px}
+.ed-subhead{font-size:1.15rem;margin:1.8em 0 .45em;padding-bottom:.25em;border-bottom:1px solid var(--rule,var(--line));color:var(--fg)}
+details.botlist{background:var(--panel,var(--hl,#f2efe7));border:1px solid var(--rule,var(--line,#e4e0d6));border-radius:4px;padding:.45rem .85rem;margin:.8rem 0 1.2rem}
+details.botlist > summary{cursor:pointer;font:.88rem system-ui,sans-serif;color:var(--muted,#6b665d);font-weight:600}
+details.botlist > summary:hover{color:var(--accent,#8a3b12)}
+details.botlist .blk.prose{margin-top:.6rem}
+body.mute-cit .cit{color:var(--os-muted,var(--muted,#77736b));font-size:.86em}
+body:not(.mute-cit) .cit{color:inherit;font-size:inherit}
+main.prose .row.fnrow p{font-size:.9rem!important;line-height:1.55!important}
+@media (max-width:720px){main.prose .row{grid-template-columns:1fr;gap:.35rem}main.prose .row p.he.src{order:-1}}
+/* Rows: Sentences (os.js puts each sentence pair of a .row.segd in div.os-pair, English first): the German stays
+   at the left and the English at the right; 'dense' lets the German go back into the line of its English
+   (as in zunz-vortraege) */
+@media (min-width:721px){html.os-sent main.prose .row.segd{grid-auto-flow:row dense}
+html.os-sent main.prose .row.segd .os-pair>p.he.src{grid-column:2}
+html.os-sent main.prose .row.segd .os-pair>p.en{grid-column:3}}
+@media (max-width:720px){main.prose .row .os-pair>p.en{margin-top:.35em}
+html.os-sent main.prose .row.segd .os-pair+.os-pair{margin-top:.9em;padding-top:.8em}}
+main.flora-entry .row .cit{color:var(--os-muted,var(--muted,#706b62));font-size:.83em}
+main.flora-entry .row>*{min-width:0;overflow-wrap:anywhere}
+main.flora-entry .row{scroll-margin-top:6rem}
 details.about{background:var(--panel);padding:.6rem .9rem;border-radius:6px;margin:.8rem 0}
 details.about p{margin:.5rem 0 0;font-size:.95rem}
 .toggles{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin:.8rem 0;font-size:.95rem}
 .scans{display:flex;gap:.6rem;overflow-x:auto;padding:.4rem 0 .8rem;border-bottom:1px solid var(--line)}
 .scans a{flex:0 0 auto;text-align:center;text-decoration:none;font-size:.8rem;color:var(--muted)}
 .scans img{display:block;width:80px;height:auto;border:1px solid var(--line);background:#fff}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:2rem;border-bottom:1px solid var(--line)}
-.cols-head{font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);padding:.6rem 0 .2rem}
-.cell p,.cell h3{margin:.7rem 0}
-.cell h3{font-size:1.05rem}
-.cell.de{color:var(--muted)}
-body:not(.show-de) .row{grid-template-columns:1fr;max-width:760px}
-body:not(.show-de) .cell.de{display:none}
-.row.note{font-size:.9rem}
+main.doc .row{display:grid;grid-template-columns:1fr 1fr;gap:2rem;border-bottom:1px solid var(--line)}
+main.doc .cols-head{font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);padding:.6rem 0 .2rem}
+main.doc .cell p,main.doc .cell h3{margin:.7rem 0}
+main.doc .cell h3{font-size:1.05rem}
+main.doc .cell.de{color:var(--muted)}
+body:not(.show-de) main.doc .row{grid-template-columns:1fr;max-width:760px}
+body:not(.show-de) main.doc .cell.de{display:none}
+main.doc .row.note{font-size:.9rem}
 h2#notes{margin-top:2rem}
 bdi.heb{font-family:"Noto Serif Hebrew",serif;font-size:1.08em}
 bdi.syc{font-family:"Noto Sans Syriac",sans-serif;font-size:1.08em}
@@ -416,16 +867,16 @@ table.abbr{width:100%;border-collapse:collapse;font-size:.92rem}
 table.abbr th,table.abbr td{text-align:left;vertical-align:top;padding:.35rem .5rem;border-bottom:1px solid var(--line)}
 table.abbr td:first-child{white-space:nowrap;font-weight:600}
 footer{max-width:1200px;margin:2rem auto;padding:1rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
-@media (max-width:760px){body{font-size:16px}.row{grid-template-columns:1fr;gap:0}.cell.de{border-bottom:1px dashed var(--line)}table.abbr td:nth-child(3),table.abbr th:nth-child(3){display:none}}
+@media (max-width:760px){body{font-size:16px}main.doc .row{grid-template-columns:1fr;gap:0}main.doc .cell.de{border-bottom:1px dashed var(--line)}table.abbr td:nth-child(3),table.abbr th:nth-child(3){display:none}}
 """
 
 JS = """(function(){
   var store={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},
              set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
   document.querySelectorAll('[data-toggle]').forEach(function(box){
-    var cls=box.getAttribute('data-toggle'), saved=store.get('lf-'+cls);
+    var cls=box.getAttribute('data-toggle'), key='lf-v6-'+cls, saved=store.get(key);
     if(saved!==null) box.checked = saved==='1';
-    var apply=function(){document.body.classList.toggle(cls, box.checked); store.set('lf-'+cls, box.checked?'1':'0');};
+    var apply=function(){document.body.classList.toggle(cls, box.checked); store.set(key, box.checked?'1':'0');};
     box.addEventListener('change', apply); apply();
   });
   var f=document.getElementById('filter');
@@ -443,7 +894,7 @@ def main():
     (OUT / "app.js").write_text(JS, encoding="utf-8")
     (OUT / "index.html").write_text(index_html(), encoding="utf-8")
     (OUT / "abbreviations.html").write_text(abbreviations_html(), encoding="utf-8")
-    for d in DOCS + CONTENTS:
+    for d in DOCS + VOL1_DOCS + VOL4_DOCS + CONTENTS:
         if d["kind"] == "entry" and not (DATA / "entries" / d["entry"] / "en.json").exists():
             print(f"skip docs/{d['slug']}.html (no translation yet)")
             continue
