@@ -438,6 +438,8 @@ def doc_html(doc: dict) -> str:
         # Modern Open Seforim 50/50 prose reader layout (zunz-vortraege / arukh contract)
         claude = d["rules"] == "v7"  # built by scripts/segments.py
         aligned = doc["slug"] == "i-apocynaceae" or claude  # the shape of the model chapter, Apocynaceae
+        # these translations write abbreviations out; the expander would take "it." at a sentence end for "Italian"
+        expand = (lambda s: s) if claude else (lambda s: _loew_abbrevs.expand_html(s, seen_abbrevs))
         body_parts: list[str] = []
         last_page = None
         botlist_buf: list[str] = []
@@ -489,7 +491,7 @@ def doc_html(doc: dict) -> str:
                 ctx = {**ctx, "lang": "en"}
                 en_html, cur["en"] = render_en_cell(
                     b_en["text"], cur["en"], ctx,
-                    lambda s: _loew_abbrevs.expand_html(s, seen_abbrevs), _loew_cite.link)
+                    expand, _loew_cite.link)
                 if aligned:
                     # One marker per leaf keeps the scan viewer in print order.
                     en_html = re.sub(r'<a class="scanlink" [^>]*>[^<]*</a> *', '', en_html)
@@ -529,7 +531,7 @@ def doc_html(doc: dict) -> str:
                        "_seen_tn": seen_tn_doc, "_seen_wr": seen_wr_doc}
                 ntext = inline(b["text"], b["page"], ctx)
                 if lang == "en":
-                    ntext = _loew_abbrevs.expand_html(ntext, seen_abbrevs)
+                    ntext = expand(ntext)
                     ntext = _loew_cite.link(ntext)
                 cls = "he src" if lang == "de" else "en"
                 dir_attr = ' lang="de" dir="ltr"' if lang == "de" else ' lang="en"'
