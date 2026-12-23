@@ -86,6 +86,19 @@ VOL4_DOCS = [
      "pages": list(range(40, 43)), "source": "itkin",
      "title": "4. Mišnische Einteilung der Pflanzen (Mishnaic Classification)",
      "short": "Ch. 4: Mišnische Einteilung", "sub": "Bd. IV pp. 40–42 · plant categories and terminology"},
+    {"slug": "iv-05-teile-der-pflanzen", "kind": "entry", "entry": "iv-05-teile-der-pflanzen", "vol": "IV",
+     "pages": list(range(43, 52)), "source": "itkin", "title": "5. Teile der Pflanzen (Parts of Plants)",
+     "short": "Vol. IV, ch. 5: Parts of plants", "sub": "Volume IV, pp. 43–51"},
+    {"slug": "iv-12-pflanzen-der-misna", "kind": "entry", "entry": "iv-12-pflanzen-der-misna", "vol": "IV",
+     "pages": list(range(69, 76)), "source": "itkin", "title": "12. Pflanzen der Mischna (Plants of the Mishnah)",
+     "short": "Vol. IV, ch. 12: Plants of the Mishnah", "sub": "Volume IV, pp. 69–75"},
+    {"slug": "iv-13-targume-talmud-midrasim", "kind": "entry", "entry": "iv-13-targume-talmud-midrasim", "vol": "IV",
+     "pages": list(range(76, 82)), "source": "itkin",
+     "title": "13. Targume. Talmud. Midraschim (Targums, Talmud, Midrashim)",
+     "short": "Vol. IV, ch. 13: Targums, Talmud, Midrashim", "sub": "Volume IV, pp. 76–81"},
+    {"slug": "iv-17-gaonen", "kind": "entry", "entry": "iv-17-gaonen", "vol": "IV",
+     "pages": list(range(148, 167)), "source": "itkin", "title": "17. Gaonen (The Geonim)",
+     "short": "Vol. IV, ch. 17: The Geonim", "sub": "Volume IV, pp. 148–166"},
 ]
 # tables of contents: page keys as in data/raw (Roman numerals, or scanNNNN for an unnumbered page)
 CONTENTS = [
@@ -423,7 +436,10 @@ def doc_html(doc: dict) -> str:
         import loew_abbrevs as _loew_abbrevs
         import loew_cite as _loew_cite
         # Modern Open Seforim 50/50 prose reader layout (zunz-vortraege / arukh contract)
-        oleander = doc["slug"] == "i-apocynaceae"
+        claude = d["rules"] == "v7"  # built by scripts/segments.py
+        aligned = doc["slug"] == "i-apocynaceae" or claude  # the shape of the model chapter, Apocynaceae
+        # these translations write abbreviations out; the expander would take "it." at a sentence end for "Italian"
+        expand = (lambda s: s) if claude else (lambda s: _loew_abbrevs.expand_html(s, seen_abbrevs))
         body_parts: list[str] = []
         last_page = None
         botlist_buf: list[str] = []
@@ -461,9 +477,9 @@ def doc_html(doc: dict) -> str:
                        "scanlink": True, "vol": doc["vol"],
                        "_seen_tn": seen_tn_doc, "_seen_wr": seen_wr_doc}
                 text = inline(b_de["text"], cur["de"], ctx)
-                # a scan badge on the German where a new leaf begins (once per leaf on the oleander page)
+                # a scan badge on the German where a new leaf begins (once per leaf in the aligned chapters)
                 if 'class="scanlink"' not in text and str(seg_pg) in ids and (
-                        (not oleander and i == grp[0]) or (oleander and str(seg_pg) != last_page)):
+                        (not aligned and i == grp[0]) or (aligned and str(seg_pg) != last_page)):
                     img = ids[str(seg_pg)]
                     scan_img = scan_img_url(doc["vol"], str(seg_pg), img)
                     slbl = html.escape(f'{doc["vol"]}, p. {seg_pg}', quote=True)
@@ -475,8 +491,8 @@ def doc_html(doc: dict) -> str:
                 ctx = {**ctx, "lang": "en"}
                 en_html, cur["en"] = render_en_cell(
                     b_en["text"], cur["en"], ctx,
-                    lambda s: _loew_abbrevs.expand_html(s, seen_abbrevs), _loew_cite.link)
-                if oleander:
+                    expand, _loew_cite.link)
+                if aligned:
                     # One marker per leaf keeps the scan viewer in print order.
                     en_html = re.sub(r'<a class="scanlink" [^>]*>[^<]*</a> *', '', en_html)
                 en_parts.append(en_html)
@@ -515,7 +531,7 @@ def doc_html(doc: dict) -> str:
                        "_seen_tn": seen_tn_doc, "_seen_wr": seen_wr_doc}
                 ntext = inline(b["text"], b["page"], ctx)
                 if lang == "en":
-                    ntext = _loew_abbrevs.expand_html(ntext, seen_abbrevs)
+                    ntext = expand(ntext)
                     ntext = _loew_cite.link(ntext)
                 cls = "he src" if lang == "de" else "en"
                 dir_attr = ' lang="de" dir="ltr"' if lang == "de" else ' lang="en"'
@@ -590,12 +606,20 @@ def doc_html(doc: dict) -> str:
             'expansion. Click any “p. N” badge or use the <b>Scan</b> button to view the cropped, deskewed Frankfurt page scan beside the text. '
             'Numbers link to Löw’s footnotes below; letters and ⚠ marks link to translator’s notes and textual queries.'
         )
-        if oleander:
+        if aligned:
             about_txt = (ITKIN_CREDIT.split("; all")[0] + ". "
                 "English draft by Gemini, revised by OpenAI Codex. "
                 "Each row pairs a German sentence, clause or catalogue entry with its English translation. Numbers link to Löw’s notes and later additions. "
                 "Letters identify translator’s notes. A warning mark indicates an uncertain reading. "
                 "On desktop, turn on Scan to see the Frankfurt pages alongside the text. On mobile, tap a page number.")
+            if claude:
+                about_txt = (ITKIN_CREDIT.split("; all")[0] + ". "
+                    "It has not been checked on the scans; <code>[?]</code> marks an uncertain reading of the transcription, and "
+                    f'<a href="{REPO}/blob/main/data/doubts-vol-4.md">a list of doubtful readings</a> is kept for that check. '
+                    "English translation by Claude (Anthropic); a second Claude instance compared it with the German. "
+                    "Each row pairs a German sentence, clause or catalogue entry with its English translation. "
+                    + ("Numbers link to Löw’s notes and later additions. " if d["de_notes"] else "") +
+                    "On desktop, turn on Scan to see the Frankfurt pages alongside the text. On mobile, tap a page number.")
             low_class = " flora-entry"
         else:
             low_class = ""
@@ -608,7 +632,7 @@ def doc_html(doc: dict) -> str:
             '<label><input type="checkbox" data-toggle="show-tr"> Transliterations inline</label>'
             '</div>'
         )
-        if oleander:
+        if aligned:
             low_toggles = low_toggles.replace(
                 '<label><input type="checkbox" data-toggle="mute-cit"> Mute citations</label>', '')
         body = (
@@ -616,8 +640,8 @@ def doc_html(doc: dict) -> str:
             f'<p class="title-he src" lang="de" dir="ltr">Immanuel Löw, Die Flora der Juden</p>'
             f'<h1>{html.escape(doc["title"])}</h1>'
             f'<p class="sub">{html.escape(doc["sub"])}</p>'
-            f'<details class="about"><summary>About this text</summary><p class="meta">{about_txt}</p>{low_toggles if oleander else ""}</details>'
-            f'{"" if oleander else low_toggles}'
+            f'<details class="about"><summary>About this text</summary><p class="meta">{about_txt}</p>{low_toggles if aligned else ""}</details>'
+            f'{"" if aligned else low_toggles}'
             f'</header>'
             f'<main class="prose{low_class}">'
             f'{ov_html}'
@@ -733,7 +757,8 @@ def index_html() -> str:
 Jewish literature, in German, with Hebrew, Aramaic, Syriac, Arabic and Greek on every page.</p>
 <h2>What this is, and what it is not</h2>
 <ul class="plain">
-<li><b>Volume IV sections:</b> {ITKIN_CREDIT} Translated with Gemini (Antigravity), directed and reviewed by Ezra Brand.</li>
+<li><b>Volume IV, chapters 5, 12, 13 and 17:</b> {ITKIN_CREDIT.split("; all")[0]}, not yet checked on the scans.
+Translated with Claude, aligned sentence by sentence; a second Claude instance compared the English with the German.</li>
 <li><b>Sample pages (Vols. I–III):</b> transcribed and translated with Claude Opus 5.5. One page (Bd. I p. 194)
 was checked by hand; its Syriac words are not yet verified.</li>
 <li>Abbreviations are expanded from Löw's own list in Bd. IV pp. 731–740 where possible

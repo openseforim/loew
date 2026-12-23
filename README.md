@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** Sample · selected pages; Vol. I: Apocynaceae
+- **Status:** Sample · selected pages; Vol. I: Apocynaceae; Vol. IV: chapters 5, 12, 13, 17
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -24,6 +24,24 @@ The text has two levels, as in the other Open Seforim prose readers: each row is
 switches between Paragraphs and Sentences. The data: [German](data/entries/i-apocynaceae/de.json) ·
 [English](data/entries/i-apocynaceae/en.json); each block is one sentence pair, and `"para"` is the number of the
 printed paragraph. The translation stays close to the German; citations are inline, smaller and lighter.
+
+## Volume IV: chapters 5, 12, 13 and 17
+
+| Chapter | Pages | Sentence pairs | Data |
+| --- | --- | --- | --- |
+| 5. *Teile der Pflanzen* (Parts of plants) | 43–51 | 334 | [folder](data/entries/iv-05-teile-der-pflanzen/) |
+| 12. *Pflanzen der Mišna* (Plants of the Mishnah) | 69–75 | 371 | [folder](data/entries/iv-12-pflanzen-der-misna/) |
+| 13. *Targume. Talmud. Midraschim* (Targums, Talmud, Midrashim) | 76–81 | 362 | [folder](data/entries/iv-13-targume-talmud-midrasim/) |
+| 17. *Gaonen* (The Geonim) | 148–166 | 630 | [folder](data/entries/iv-17-gaonen/) |
+
+The German is Itkin's transcription, unchanged, in the same shape as Apocynaceae. The English is by Claude
+(Anthropic); a second Claude instance compared each piece with the German. **These chapters have not been checked
+on the scans.** Every `[?]` of the transcription is kept in both languages, and
+[data/doubts-vol-4.md](data/doubts-vol-4.md) lists the readings to check, with their pages.
+
+`python3 scripts/check_segments.py` checks the chapters: the joined German equals the extracted German, and both
+languages have the same blocks, page marks, footnote marks and `[?]`. It needs Itkin's repository in
+`../corpora/loew-flora-itkin`. `scripts/segments.py` cuts a section into sentence rows and builds the two files.
 
 ## A full transcription by Igor Mendel Itkin (Dec 2026)
 

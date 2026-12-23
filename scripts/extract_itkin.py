@@ -48,6 +48,12 @@ EM_RE = re.compile(r"<(/?)em>")
 WHOLE_BOLD_RE = re.compile(r"^\s*<b>(.*?)</b>\s*(?:\[p\.\s*[^\]]+\])?\s*$", re.DOTALL)
 
 
+def corpus_path() -> Path:
+    """The repository keeps the text in flora/; some local copies have it at the top level."""
+    paths = [ITKIN_DIR / "flora" / "flora-der-juden.json", ITKIN_DIR / "flora-der-juden.json"]
+    return next((p for p in paths if p.exists()), paths[0])
+
+
 def _find_matching_close_i(s: str, start: int) -> int:
     """Given index `start` right after `<i class="footnote">`, return (inner_end, tag_end)
     for the matching closing `</i>`, handling nested `<i>...</i>` tags."""
@@ -382,7 +388,7 @@ def main():
     p.add_argument("--fetch-scans", action="store_true", help="download Frankfurt IIIF scans (1600px) for all flagged pages into data/preview/scans/<slug>/")
     a = p.parse_args()
 
-    corpus = json.loads((ITKIN_DIR / "flora-der-juden.json").read_text(encoding="utf-8"))
+    corpus = json.loads(corpus_path().read_text(encoding="utf-8"))
     by_sec = {s["section"]: s for s in corpus["sections"]}
 
     for spec in a.specs:
