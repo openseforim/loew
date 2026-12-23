@@ -83,7 +83,7 @@ def rows_of(data: dict) -> list[dict]:
 
 
 def piece_files(slug: str) -> list[Path]:
-    return sorted(PIECES.glob(f"{slug}.[0-9]*.json"), key=lambda p: int(p.name.split(".")[-2]))
+    return sorted((p for p in PIECES.glob(f"{slug}.*.json") if p.name.split(".")[-2].isdigit()), key=lambda p: int(p.name.split(".")[-2]))
 
 
 def dump(rows: list[dict], path: Path) -> None:
