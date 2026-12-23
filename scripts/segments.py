@@ -1,0 +1,154 @@
+"""Cut an extracted chapter into sentence pairs, and put the translated pieces together again.
+
+  python scripts/segments.py split 120:iv-05-teile-der-pflanzen [--cuts 60,115]   # extract -> data/pieces/<slug>.<n>.json
+  python scripts/segments.py build 120:iv-05-teile-der-pflanzen                    # pieces -> data/entries/<slug>/de.json, en.json
+
+A piece is a list of rows {"para": N, "type": ..., "de": segment, "en": ""} (footnotes: "note": N in place of
+"para"). A translator fills "en" and may move a cut (join two rows, or split one), but never changes the German;
+scripts/check_segments.py compares it with Itkin's text. `split` proposes the cuts: after " — " between catalogue
+entries, and after a sentence. --cuts gives the last paragraph of each piece but the last.
+"""
+
+import argparse
+import json
+import re
+from pathlib import Path
+
+import extract_itkin as X
+
+PIECES = X.ROOT / "data" / "pieces"
+PAGE = re.compile(r"\[p\.\s*([^\]\s]+)\]")
+# a full stop after one of these does not end a sentence
+ABBR = set("""a b c d e f g h i j k l m n o p q r s t u v w x y z z.B bzw usw vgl Vgl sv resp ed hebr aram arab syr gr lat
+pers ass akk targ Targ bibl mišn talm babyl jer nr Nr Bd pl sg vu Z S St Jh Jahrh Chr geb gest v.C n.C opp dgl sog
+Dr Prof Bt Anm Einl Komm Koh Šir Bem Deb Ber Dem Kil Švi Ter Maas Mš Ḥal Orla Bik Sabb Sab Er Erub Pes Šek Suk Beza
+Rh Taan Meg Mk Ḥag Jeb Kt Ket Ned Naz Sota Git Gitt Kid Kidd Bk Bm Bb Snh Sanh Mak Švu Az Ab Hor Zeb Men Ḥul Ḥull Bek
+Ar Arach Tem Ker Kel Ohol Neg Para Toh Mikw Nid Machš Zab Teb Jad Ukz Mech Tanḥ Jalk Midr Gen Gn Ex Lev Num Dt Jos
+Jud Sam Kön Jes Jer Ez Hos Mich Ps Prov Hiob Hl Koh Est Dan Neh Theod Romm Hild Ven Gaon Ohg Hg Arch BJ Abulw WB RDK
+Onk Maim Rabb Ps ap cod Cod LA Jew Enc lies Hark Cassel Hoffm Anf vorl TBk Bornm Forsk Fft LAA Nr Boiss Vaj Nm Eškol Eškōl""".split())
+
+
+def visible(s: str) -> str:
+    return re.sub(r"<[^>]+>", "", s)
+
+
+def balanced(s: str) -> bool:
+    return all(s.count(f"<{t}>") == s.count(f"</{t}>") for t in ("i", "b", "small", "sup", "sub", "span"))
+
+
+def propose(text: str) -> list[str]:
+    """Cut one paragraph into segments; a cut never falls inside a tag pair or a bracket."""
+    cuts = []
+    for m in re.finditer(r"(?<= —) | (?=— )|(?<=[.!?:“\])₀-₉0-9⁾}>]) ", text):
+        left, right = text[: m.start()], text[m.end():]
+        if text[m.start():m.end() + 2] == " — ":
+            continue  # the dash stays at the end of its entry
+        if not balanced(left):
+            continue
+        plain = visible(left)
+        if plain.count("(") > plain.count(")") and "—" not in plain[-2:]:
+            continue
+        if plain.endswith(" —"):  # a new catalogue entry, not a dash inside a sentence
+            if re.match(r"[„(\[*]?[א-תA-ZÄÖÜŠṢ0-9]", visible(right)) or right.startswith("<i>"):
+                cuts.append(m.start())
+            continue
+        if plain.endswith("[?]"):
+            continue
+        if not re.search(r"[.!?][“”)\]*]*(?:\^\{\d+\}\))?$", plain):
+            continue
+        word = re.search(r"([^\s(\[„]+?)\.$", plain)
+        if word and (word.group(1) in ABBR or re.fullmatch(r"[\d₀-₉ᵃᵇᶜᵈʿ]+|[IVXL]+|[A-ZÄÖÜ]", word.group(1))):
+            continue
+        if not re.match(r"[„(\[]?[A-ZÄÖÜŠṢ]", visible(right)):
+            continue
+        cuts.append(m.start())
+    out, pos = [], 0
+    for c in cuts + [len(text)]:
+        seg = text[pos:c].strip()
+        if seg:
+            out.append(seg)
+        pos = c
+    return out
+
+
+def rows_of(data: dict) -> list[dict]:
+    rows = []
+    for n, b in enumerate(data["main"], 1):
+        kind = b["type"]
+        if re.fullmatch(r"<b>.*?</b>(\s*\[p\. \d+\])?(\^\{\d+\}\))*", b["text"].strip()):
+            kind = "heading"  # a heading with a note mark, which the extractor takes for a paragraph
+        for seg in ([b["text"].strip()] if kind == "heading" else propose(b["text"])):
+            rows.append({"para": n, "type": kind, "de": seg, "en": ""})
+    return rows
+
+
+def piece_files(slug: str) -> list[Path]:
+    return sorted(PIECES.glob(f"{slug}.*.json"), key=lambda p: int(p.name.split(".")[-2]))
+
+
+def dump(rows: list[dict], path: Path) -> None:
+    path.write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n", encoding="utf-8")
+
+
+def corpus_section(num: int) -> dict:
+    corpus = json.loads(X.corpus_path().read_text(encoding="utf-8"))
+    return X.extract_section(next(s for s in corpus["sections"] if s["section"] == num))
+
+
+def split(num: int, slug: str, cuts: list[int]) -> None:
+    data = corpus_section(num)
+    PIECES.mkdir(parents=True, exist_ok=True)
+    rows = rows_of(data)
+    bounds = [0, *cuts, len(data["main"])]
+    for k, (lo, hi) in enumerate(zip(bounds, bounds[1:]), 1):
+        part = [r for r in rows if lo < r["para"] <= hi]
+        if k == len(bounds) - 1:
+            part += [{"note": n, "de": x["text"], "en": ""} for n, x in enumerate(data["notes"], 1)]
+        path = PIECES / f"{slug}.{k}.json"
+        dump(part, path)
+        print(path.relative_to(X.ROOT), len(part), "rows,", sum(len(r["de"]) for r in part), "characters")
+
+
+def build(num: int, slug: str) -> None:
+    data = corpus_section(num)
+    rows = [r for f in piece_files(slug) for r in json.loads(f.read_text(encoding="utf-8"))]
+    de_main, en_main = [], []
+    for n, b in enumerate(data["main"], 1):
+        page = b["page"]
+        for r in (r for r in rows if r.get("para") == n):
+            lead = re.match(r"\s*" + PAGE.pattern, r["de"])
+            if lead:
+                page = int(lead.group(1))
+            head = {"type": r["type"], "marker": "", "page": page, "para": n}
+            de_main.append({**head, "text": r["de"].strip()})
+            en_main.append({**head, "text": r["en"].strip()})
+            marks = PAGE.findall(r["de"])
+            page = int(marks[-1]) if marks else page
+    notes = {r["note"]: r["en"].strip() for r in rows if "note" in r}
+    out = X.ENTRIES_DIR / slug
+    out.mkdir(parents=True, exist_ok=True)
+    extra_path = PIECES / f"{slug}.notes.json"  # translator's notes and warnings of the whole chapter
+    old = json.loads((out / "en.json").read_text(encoding="utf-8")) if (out / "en.json").exists() else {}
+    extra = json.loads(extra_path.read_text(encoding="utf-8")) if extra_path.exists() else old
+    meta = {**data["meta"], "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); "
+                                      "segments = aligned sentence pairs"}
+    de = {"main": de_main, "notes": data["notes"], "abbrevs": data["abbrevs"], "meta": meta}
+    en = {"main": en_main, "notes": [{**x, "text": notes[i]} for i, x in enumerate(data["notes"], 1)],
+          "warnings": extra.get("warnings", []), "trans_notes": extra.get("trans_notes", []),
+          "meta": {**meta, "rules": "v7", "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"}}
+    for name, d in (("de.json", de), ("en.json", en)):
+        (out / name).write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{slug}: {len(de_main)} pairs, {len(data['notes'])} notes")
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("command", choices=["split", "build"])
+    ap.add_argument("spec", help="section:slug")
+    ap.add_argument("--cuts", default="", help="last paragraph of each piece but the last, e.g. 60,115")
+    a = ap.parse_args()
+    sec, name = a.spec.split(":", 1)
+    if a.command == "split":
+        split(int(sec), name, [int(c) for c in a.cuts.split(",") if c])
+    else:
+        build(int(sec), name)
