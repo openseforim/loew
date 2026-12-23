@@ -7,10 +7,10 @@
   "title": "Immanuel Löw, *Die Flora der Juden*",
   "short_title": "*Flora der Juden*",
   "author": "Immanuel Löw (1854–1944)",
-  "status_label": "Sample · selected pages; Vol. I: Apocynaceae; Vol. IV: chapters 5, 12, 13, 17",
+  "status_label": "Sample · selected pages; Vol. I: Apocynaceae; Vol. IV: chapters 5–17",
   "start": "i-apocynaceae.html",
   "start_label": "Vol. I: Apocynaceae",
-  "summary": "German text and English translation of Löw's study of the plants of Jewish sources: the chapter on the Apocynaceae (oleander) in Volume I and four chapters of Volume IV (parts of plants; plants of the Mishnah; Targums, Talmud and Midrashim; the Geonim), aligned sentence by sentence, with sample pages and the contents lists.",
+  "summary": "German text and English translation of Löw's study of the plants of Jewish sources: the chapter on the Apocynaceae (oleander) in Volume I and chapters 5–17 of Volume IV (parts of plants and verbs; the plants of the New Testament, Apocrypha, Josephus, Pseudepigrapha, Koran, Mishnah, Targums, Talmud and Midrashim; the plants grouped by use; the migration of plant names; errors and unsolved questions; the Geonim), aligned sentence by sentence, with sample pages and the contents lists.",
   "base_edition": {
     "label": "Vienna and Leipzig 1924–34 (scans: Frankfurt University Library, Freimann collection)",
     "scan_url": "https://sammlungen.ub.uni-frankfurt.de/freimann/",
@@ -19,7 +19,7 @@
       "url": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   },
-  "method": "Apocynaceae from Igor Mendel Itkin (ed.), Die Flora der Juden – digital edition, v1.0.0 (2026, DOI 10.5281/zenodo.24701838, CC BY 4.0), with doubtful readings checked on the Frankfurt UB scans; Vol. IV, chapters 5, 12, 13 and 17 from the same edition, not yet checked on the scans; sample pages OCR'd with a second model as checker; English translation with AI models.",
+  "method": "Apocynaceae from Igor Mendel Itkin (ed.), Die Flora der Juden – digital edition, v1.0.0 (2026, DOI 10.5281/zenodo.24701838, CC BY 4.0), with doubtful readings checked on the Frankfurt UB scans; Vol. IV, chapters 5–17 from the same edition, not yet checked on the scans; sample pages OCR'd with a second model as checker; English translation with AI models.",
   "cite": "Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim",
   "url": "https://openseforim.org/loew/",
   "repo": "https://github.com/openseforim/loew",

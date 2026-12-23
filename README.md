@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** Sample · selected pages; Vol. I: Apocynaceae; Vol. IV: chapters 5, 12, 13, 17
+- **Status:** Sample · selected pages; Vol. I: Apocynaceae; Vol. IV: chapters 5–17
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -25,13 +25,22 @@ switches between Paragraphs and Sentences. The data: [German](data/entries/i-apo
 [English](data/entries/i-apocynaceae/en.json); each block is one sentence pair, and `"para"` is the number of the
 printed paragraph. The translation stays close to the German; citations are inline, smaller and lighter.
 
-## Volume IV: chapters 5, 12, 13 and 17
+## Volume IV: chapters 5–17
 
 | Chapter | Pages | Sentence pairs | Data |
 | --- | --- | --- | --- |
 | 5. Parts of Plants (*Teile der Pflanzen*) | 43–51 | 334 | [folder](data/entries/iv-05-teile-der-pflanzen/) |
+| 6. Verbs (*Verba*) | 52–56 | 339 | [folder](data/entries/iv-06-verba/) |
+| 7. The New Testament (*Neues Testament*) | 57–58 | 22 | [folder](data/entries/iv-07-neues-testament/) |
+| 8. The Apocrypha (*Apokryphen*) | 59 | 9 | [folder](data/entries/iv-08-apokryphen/) |
+| 9. Josephus (*Josephus*) | 60–61 | 27 | [folder](data/entries/iv-09-josephus/) |
+| 10. The Pseudepigrapha (*Pseudepigraphen*) | 62–65 | 62 | [folder](data/entries/iv-10-pseudepigraphen/) |
+| 11. The Koran (*Koran*) | 66–68 | 34 | [folder](data/entries/iv-11-koran/) |
 | 12. Plants of the Mishnah (*Pflanzen der Mischna*) | 69–75 | 371 | [folder](data/entries/iv-12-pflanzen-der-misna/) |
 | 13. Targums, Talmud, Midrashim (*Targume. Talmud. Midraschim*) | 76–81 | 362 | [folder](data/entries/iv-13-targume-talmud-midrasim/) |
+| 14. Grouping of the Mishnaic-Talmudic Plants (*Gruppierung der mischnisch-talmudischen Pflanzen*) | 82–122 | 924 | [folder](data/entries/iv-14-gruppierung-der-pflanzen/) |
+| 15. Migration of Words (*Wortwanderung*) | 123–141 | 624 | [folder](data/entries/iv-15-wortwanderung/) |
+| 16. Errors and Unsolved Questions (*Irrtümliches und Ungelöstes*) | 142–147 | 159 | [folder](data/entries/iv-16-irrtuemliches-und-ungeloestes/) |
 | 17. The Geonim (*Gaonen*) | 148–166 | 630 | [folder](data/entries/iv-17-gaonen/) |
 
 The German is Itkin's transcription, unchanged, in the same shape as Apocynaceae. The English is by Claude
@@ -42,6 +51,10 @@ on the scans.** Every `[?]` of the transcription is kept in both languages, and
 `python3 scripts/check_segments.py` checks the chapters: the joined German equals the extracted German, and both
 languages have the same blocks, page marks, footnote marks and `[?]`. It needs Itkin's repository in
 `../corpora/loew-flora-itkin`. `scripts/segments.py` cuts a section into sentence rows and builds the two files.
+
+`python3 scripts/check_sefaria_links.py` tests, after a build, every Sefaria link of the Volume IV pages: does the
+place exist, and does a Hebrew word that Löw quotes stand there? What it could not confirm in chapters 6–11 and 14–16
+is at the end of the doubts file.
 
 ## A full transcription by Igor Mendel Itkin (Dec 2026)
 
