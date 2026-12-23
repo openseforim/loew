@@ -89,7 +89,7 @@
    "marker": "",
    "page": 53,
    "para": 7,
-   "text": "The aggadist R. Levi clothes the matter in the form of nouns: the Jews differ from all other peoples in their plowing, sowing, harvesting, sheaf-binding, threshing, in their threshing floor and winepress (Pesikta <span class=\"cit\">(ed. Buber, p. 46a)</span>, Pesikta Rabbati <span class=\"cit\">(ed. Friedmann, p. 69b)</span>, Numbers Rabbah 10:1 f. <span class=\"cit\">(ed. Romm, p. 34b)</span>, Song of Songs Rabbah 6:5 <span class=\"cit\">(ed. Romm, p. 64b)</span>)."
+   "text": "The aggadist R. Levi clothes the matter in the form of nouns: the Jews differ from all other peoples in their plowing, sowing, harvesting, sheaf-binding, threshing, in their threshing floor and winepress (Pesikta <span class=\"cit\">(ed. Buber, p. 46a)</span>, Pesikta Rabbati <span class=\"cit\">(ed. Friedmann, p. 69b)</span>, Numbers Rabbah 10:1 f. <span class=\"cit\">(ed. Romm, p. 34b)</span>, Song of Songs Rabbah 6:5 <span class=\"cit\">(ed. Romm, p. 64b)</span>{tn:a})."
   },
   {
    "type": "body",
@@ -2391,7 +2391,12 @@
   }
  ],
  "warnings": [],
- "trans_notes": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "In the text on Sefaria the saying stands in Song of Songs Rabbah 5:16."
+  }
+ ],
  "meta": {
   "source": "itkin",
   "itkin_editor": "Igor Mendel Itkin",
