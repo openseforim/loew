@@ -59,8 +59,11 @@ main.prose .row.fnrow p{font-size:.9rem!important;line-height:1.55!important}
 @media (min-width:721px){html.os-sent main.prose .row.segd{grid-auto-flow:row dense}
 html.os-sent main.prose .row.segd .os-pair>p.he.src{grid-column:2}
 html.os-sent main.prose .row.segd .os-pair>p.en{grid-column:3}}
-@media (max-width:720px){main.prose .row .os-pair>p.en{margin-top:.35em}
-html.os-sent main.prose .row.segd .os-pair+.os-pair{margin-top:.9em;padding-top:.8em}}
+/* Phone: a clear space between the German and its English, a larger one with a line before the next pair (as in
+   zunz-vortraege; the shared os.css sets the margin of every pair after the first to 0, hence !important) */
+@media (max-width:720px){main.prose .row>p.en,main.prose .row .os-pair>p.en{margin-top:.7em!important}
+main.prose .row>p.he.src,main.prose .row .os-pair>p.he.src{margin-bottom:0!important}
+html.os-sent main.prose .row.segd .os-pair+.os-pair{margin-top:1.15em!important;padding-top:1.05em!important}}
 main.flora-entry .row .cit{color:var(--os-muted,var(--muted,#706b62));font-size:.83em}
 main.flora-entry .row>*{min-width:0;overflow-wrap:anywhere}
 main.flora-entry .row{scroll-margin-top:6rem}
