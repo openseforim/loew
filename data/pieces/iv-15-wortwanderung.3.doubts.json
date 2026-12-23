@@ -1,0 +1,92 @@
+[
+ {
+  "page": "p. 135",
+  "para": "63",
+  "reading": "Quitte (melimela,) … strobilos ’[?]",
+  "reason": "The comma stands inside the bracket and a stray apostrophe follows strobilos. Both are kept as printed."
+ },
+ {
+  "page": "p. 136",
+  "para": "65",
+  "reading": "Socken aus Phenon",
+  "reason": "The place is spelled Phenan in the sentence before. Kept as printed."
+ },
+ {
+  "page": "p. 136",
+  "para": "65",
+  "reading": "mème drap",
+  "reason": "The French of Dozy should have même. Dozy’s book was not looked at; the quotation is kept as printed."
+ },
+ {
+  "page": "p. 138",
+  "para": "74",
+  "reading": "אשכרוע nicht <i>urkarīnu</i>",
+  "reason": "Printed without a dash after the entry אשוחא, although it is an entry of its own; the English gives it a row of its own."
+ },
+ {
+  "page": "p. 138",
+  "para": "75",
+  "reading": "בצל <i>bison</i>? 2, 216",
+  "reason": "Flora, vol. 2, p. 216 deals with flax and does not have the onion, which stands at pp. 125 ff.; perhaps 2, 126 is meant. “bison” does not look like the Assyrian word either. Kept as printed."
+ },
+ {
+  "page": "p. 138",
+  "para": "77",
+  "reading": "דשא <i>dišu</i> HB 68",
+  "reason": "HB is not in the key at the head of the list; probably KB 68 (Holma), as in the next entry. Kept as “HB 68”."
+ },
+ {
+  "page": "p. 138",
+  "para": "78",
+  "reading": "היגא <i>egu</i> … H 13 = <i>dadānu</i>",
+  "reason": "Flora, vol. 2, p. 418 gives, from the same page of Delitzsch, egu = ašagū. Kept as printed."
+ },
+ {
+  "page": "p. 138",
+  "para": "79",
+  "reading": "<i>zafra</i> Helichrysum Aucheri Boiss. bei H<small>ERZFELD</small> Nr. 78",
+  "reason": "Probably the plant list in Sarre-Herzfeld, Archäologische Reise, vol. IV (Löw’s abbreviation Sarre-Hzfld.), not L. Herzfeld, Handelsgeschichte. Rendered as “in Herzfeld (no. 78)”."
+ },
+ {
+  "page": "p. 139",
+  "para": "82",
+  "reading": "כפתר <i>kaptaru</i> 3, 229",
+  "reason": "kaptaru is discussed at Flora, vol. 3, p. 239, not p. 229 (which deals with the apple). Rendered as printed."
+ },
+ {
+  "page": "p. 139",
+  "para": "90",
+  "reading": "קנבום <i>ḳunubu</i>",
+  "reason": "The final letter should be samekh: קנבוס, hemp, as on p. 135 (para 64). The Hebrew is kept as printed."
+ },
+ {
+  "page": "p. 139",
+  "para": "90",
+  "reading": "קוטנין <i>kiṭṭnu</i>",
+  "reason": "Flora, vol. 2, p. 281 has kid-(ṭ)tnu, from Küchler. Kept as printed."
+ },
+ {
+  "page": "p. 140",
+  "para": "92",
+  "reading": "<i>ziimziimmu</i> M<small>EISZNER</small> 291",
+  "reason": "The entry has no Hebrew or Aramaic word at its head. Kept as printed."
+ },
+ {
+  "page": "p. 140",
+  "para": "93",
+  "reading": "תיאה <i>tijatu</i> 3, 14",
+  "reason": "Flora, vol. 3, p. 14 does not have the word; tijatu stands at vol. 3, p. 126. Rendered as printed."
+ },
+ {
+  "page": "p. 140",
+  "para": "97",
+  "reading": "[Zum <i>Dattelbaum:</i>",
+  "reason": "The square bracket is opened but never closed; it probably ends after <i>ḳureiṭā</i>. Kept as printed."
+ },
+ {
+  "page": "pp. 138–140",
+  "para": "74–93",
+  "reading": "citations of Flora, vol. 1",
+  "reason": "The text of vol. 1 is not in the corpus, so the page numbers of vol. 1 in this list could not be checked."
+ }
+]
