@@ -749,6 +749,33 @@ def doc_html(doc: dict) -> str:
     return page_html(f"{doc['title']} · Löw, Flora der Juden", body, doc["sub"])
 
 
+# Words of the German text (Itkin's edition, tags taken off), to say how much of the work is done. The whole work is
+# all four volumes without the indexes and the two lists of abbreviations. The number of a chapter is its section there.
+WORK_WORDS = 966846
+SECTION_WORDS = {7: 2898, 120: 4245, 121: 2924, 122: 372, 123: 261, 124: 458, 125: 1239, 126: 888, 127: 2453, 128: 2857,
+                 129: 14869, 130: 7143, 131: 2540, 132: 7281}
+
+
+def percent_done() -> int:
+    """The share of the words in the chapters that are whole and aligned (the sample pages are not counted)."""
+    done = 0
+    for d in VOL1_DOCS + VOL4_DOCS:
+        de = DATA / "entries" / d["entry"] / "de.json"
+        if (de.parent / "en.json").exists():
+            section = json.loads(de.read_text(encoding="utf-8"))["meta"]["section"]
+            if section not in SECTION_WORDS:
+                raise SystemExit(f"{d['entry']}: add the words of section {section} to SECTION_WORDS")
+            done += SECTION_WORDS[section]
+    return round(100 * done / WORK_WORDS)
+
+
+def check_status() -> None:
+    """The status in work.json (the home page shows it) must give the same percentage as the index page."""
+    label = json.loads((ROOT / "docs" / "work.json").read_text(encoding="utf-8"))["status_label"]
+    if f"about {percent_done()}%" not in label:
+        raise SystemExit(f"docs/work.json: status_label must say 'about {percent_done()}%' (it says: {label})")
+
+
 def index_html() -> str:
     """Home page: the contents in the shared Open Seforim layout (oskit.toc, the build kit): Vol. IV sections
     and the sample plant entries; the volumes' tables of contents and the abbreviations apart; the notes folded below."""
@@ -780,7 +807,8 @@ def index_html() -> str:
               [(f'{d["slug"]}.html', html.escape(d["title"])) for d in CONTENTS]
               + [("abbreviations.html", "Abbreviations and short references")])
     contents = toc.render(groups, extras=extras,
-                          note="In progress: sample entries, and the chapters with a sentence-aligned translation so far.")
+                          note="The other chapters: not yet translated. "
+                               f"About {percent_done()}% of the work is done, counted in words.")
     body = f"""{header("index.html")}
 <main class="index">
 <h1>Immanuel Löw, <i>Die Flora der Juden</i></h1>
@@ -957,6 +985,7 @@ def main():
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     (OUT / "style.css").write_text(CSS, encoding="utf-8")
     (OUT / "app.js").write_text(JS, encoding="utf-8")
+    check_status()
     (OUT / "index.html").write_text(index_html(), encoding="utf-8")
     (OUT / "abbreviations.html").write_text(abbreviations_html(), encoding="utf-8")
     for d in DOCS + VOL1_DOCS + VOL4_DOCS + CONTENTS:
