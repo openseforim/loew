@@ -7,6 +7,7 @@ Processing steps per page:
      (any dark component touching the outer edge, spanning >45% of height, or
      spanning >80% of width) without touching printed text or footnote rules.
   4. Deskew via horizontal projection-profile variance maximization.
+     Then blank narrow strips beside the text (gutter shadow, edge of the next page).
   5. Crop tightly to the printed text block with comfortable reading padding
      and minimum width floor so short chapter-ending pages stay at consistent scale.
   6. Gentle linear contrast/background normalization (keeps thin diacritics crisp).
@@ -16,6 +17,7 @@ Usage:
   py -3.13 scripts/make_scans.py --all-vol1
   py -3.13 scripts/make_scans.py --slug i-apocynaceae
   py -3.13 scripts/make_scans.py --vol I --pages 205-212
+  py -3.13 scripts/make_scans.py --contents        (the tables of contents: Roman and unnumbered pages)
 """
 
 from __future__ import annotations
@@ -33,6 +35,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 import fetch  # noqa: E402
+from build_site import scan_name  # noqa: E402
 
 OUT_SCANS = ROOT / "docs" / "scans"
 PREVIEW_SCANS = ROOT / "data" / "preview" / "scans"
@@ -84,7 +87,11 @@ def _remove_scanner_frame(gray: np.ndarray) -> np.ndarray:
         )
         tall_bar = comp_h > 0.45 * h
         wide_bar = comp_w > 0.80 * w
-        if touches_edge or tall_bar or wide_bar:
+        # A letter near the edge is not frame: Vol. III p. 287 prints 50 px from the edge of the scan.
+        letter = (0.004 * h < comp_h < 0.03 * h and comp_w < 0.05 * w
+                  and sy.start > 0.03 * h and sy.stop < 0.97 * h
+                  and sx.start > 0.012 * w and sx.stop < w - 0.012 * w)
+        if (touches_edge and not letter) or tall_bar or wide_bar:
             drop[idx] = True
 
     if drop.any():
@@ -102,15 +109,18 @@ def _estimate_skew(gray: np.ndarray) -> float:
     if roi.size == 0 or roi.shape[0] < 32 or roi.shape[1] < 32:
         return 0.0
 
-    # Downsample ~3x for speed while keeping line alignment accurate
-    step = max(1, round(w / 530))
-    small = (roi[::step, ::step] < 185).astype(np.float32)
-    if small.sum() < 40:
+    ys, xs = np.nonzero(roi < 185)
+    if len(ys) < 400:
         return 0.0
 
+    # Shear the ink points instead of rotating the image: a rotation blurs every angle except 0,
+    # so the old score preferred exactly 0.00 (23-Dec-2026).
+    line = 3.0 * w / 1600.0
+
     def score(angle: float) -> float:
-        rot = ndimage.rotate(small, angle, reshape=False, order=1, mode="constant", cval=0.0)
-        proj = rot.sum(axis=1)
+        t = np.tan(np.radians(angle))
+        rows = ((ys - xs * t) / line).astype(np.int64)
+        proj = np.bincount(rows - rows.min()).astype(np.float64)
         return float(np.dot(proj, proj))
 
     coarse = np.arange(-3.0, 3.01, 0.2)
@@ -118,6 +128,50 @@ def _estimate_skew(gray: np.ndarray) -> float:
     fine = np.arange(best_angle - 0.25, best_angle + 0.251, 0.05)
     best_angle = float(max(fine, key=score))
     return best_angle
+
+
+def _blank_gutter(gray: np.ndarray) -> np.ndarray:
+    """Blank narrow strips beside the text (the shadow of the gutter, the edge of the next page).
+
+    The text is the widest run of inked columns; an outer run that is narrower than 15% of the page
+    and stands apart from it (a gap of 2% or more) is not text; nor is a narrow full-height shadow close to it."""
+    h, w = gray.shape
+    ink = (gray[int(h * 0.03):int(h * 0.97)] < 185).sum(axis=0) >= max(4, int(round(8 * w / 1600.0)))
+    cols = np.where(ink)[0]
+    if len(cols) == 0:
+        return gray
+    cuts = np.where(np.diff(cols) > 0.007 * w)[0]
+    starts = [int(cols[0])] + [int(cols[i + 1]) for i in cuts]
+    ends = [int(cols[i]) + 1 for i in cuts] + [int(cols[-1]) + 1]
+    runs = list(zip(starts, ends))
+    if max(b - a for a, b in runs) < 0.3 * w:
+        return gray  # no clear text block: change nothing
+
+    def is_shadow(run: tuple[int, int]) -> bool:
+        a, b = run  # close to the text: only a narrow shadow over the full height
+        rows = np.where((gray[:, a:b] < 185).any(axis=1))[0]
+        return b - a < 0.06 * w and len(rows) > 0.5 * h and rows[-1] - rows[0] > 0.85 * h
+
+    # Go outwards from the widest run; what lies beyond a gap of 2% is judged together, since a
+    # torn page edge falls into several pieces.
+    main = max(range(len(runs)), key=lambda i: runs[i][1] - runs[i][0])
+    lo = hi = main
+    while lo > 0:
+        gap = runs[lo][0] - runs[lo - 1][1]
+        if is_shadow(runs[lo - 1]) or (gap > 0.02 * w and runs[lo - 1][1] - runs[0][0] < 0.15 * w):
+            break
+        lo -= 1
+    while hi < len(runs) - 1:
+        gap = runs[hi + 1][0] - runs[hi][1]
+        if is_shadow(runs[hi + 1]) or (gap > 0.02 * w and runs[-1][1] - runs[hi + 1][0] < 0.15 * w):
+            break
+        hi += 1
+    runs = runs[lo:hi + 1]
+    pad = int(0.003 * w)
+    out = gray.copy()
+    out[:, :max(0, runs[0][0] - pad)] = PAPER_BG
+    out[:, runs[-1][1] + pad:] = PAPER_BG
+    return out
 
 
 def _crop_to_text(gray: np.ndarray) -> np.ndarray:
@@ -201,7 +255,7 @@ def _normalize_contrast(gray: np.ndarray) -> np.ndarray:
     return np.clip(scaled, 0, 255).astype(np.uint8)
 
 
-def process_scan(img: Image.Image, target_width: int = TARGET_WIDTH) -> tuple[Image.Image, float]:
+def process_scan(img: Image.Image, target_width: int = TARGET_WIDTH, gutter: bool = True) -> tuple[Image.Image, float]:
     """Process a raw Frankfurt UB scan into a clean, deskewed, cropped grayscale image.
 
     Returns (processed_image, skew_angle_degrees).
@@ -224,7 +278,11 @@ def process_scan(img: Image.Image, target_width: int = TARGET_WIDTH) -> tuple[Im
         )
         gray = np.clip(gray, 0, 255).astype(np.uint8)
 
-    # 4. Crop tightly to printed text block with reading padding
+    # 4a. Blank the gutter strips (not on the contents pages: their page numbers are a narrow column)
+    if gutter:
+        gray = _blank_gutter(gray)
+
+    # 4b. Crop tightly to printed text block with reading padding
     gray = _crop_to_text(gray)
 
     # 5. Gentle contrast/background normalization
@@ -238,8 +296,8 @@ def process_scan(img: Image.Image, target_width: int = TARGET_WIDTH) -> tuple[Im
     return out, angle
 
 
-def _find_cached_raw(vol: str, page: int) -> Path | None:
-    name = f"{vol}_p{page:03d}.jpg"
+def _find_cached_raw(vol: str, page: int | str) -> Path | None:
+    name = scan_name(vol, page)
     direct = RAW_SCANS / name
     if direct.exists():
         return direct
@@ -249,7 +307,7 @@ def _find_cached_raw(vol: str, page: int) -> Path | None:
     return None
 
 
-def _ensure_raw(vol: str, page: int, ids: dict[str, str]) -> Path:
+def _ensure_raw(vol: str, page: int | str, ids: dict[str, str]) -> Path:
     cached = _find_cached_raw(vol, page)
     if cached is not None:
         return cached
@@ -258,7 +316,7 @@ def _ensure_raw(vol: str, page: int, ids: dict[str, str]) -> Path:
         raise KeyError(f"Page {vol} p. {page} not found in IIIF manifest")
     img_id = ids[key]
     url = f"{fetch.BASE}/i3f/v20/{img_id}/full/1600,/0/default.jpg"
-    dest = RAW_SCANS / f"{vol}_p{page:03d}.jpg"
+    dest = RAW_SCANS / scan_name(vol, page)
     fetch.download(url, dest)
     return dest
 
@@ -267,6 +325,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="Process Frankfurt UB scans into docs/scans/")
     ap.add_argument("--slug", action="append", default=[], help="Entry slug from VOL1_DOCS/VOL4_DOCS (repeatable)")
     ap.add_argument("--all-vol1", action="store_true", help="Process all built Volume I plant family pages")
+    ap.add_argument("--contents", action="store_true", help="Process the tables of contents")
     ap.add_argument("--vol", help="Volume (I, II, III, IV) when using --pages")
     ap.add_argument("--pages", help="Page range list, e.g. 205-212,45-47")
     ap.add_argument("--force", action="store_true", help="Overwrite existing docs/scans/ files")
@@ -274,7 +333,7 @@ def main() -> None:
 
     import build_site
 
-    targets: list[tuple[str, int]] = []
+    targets: list[tuple[str, int | str]] = []
     by_slug = {d["slug"]: d for d in build_site.VOL1_DOCS + build_site.VOL4_DOCS + build_site.DOCS}
 
     if args.all_vol1:
@@ -294,7 +353,9 @@ def main() -> None:
         for p in _parse_pages(args.pages):
             targets.append((args.vol, p))
 
-    targets = sorted(set(targets))
+    if args.contents:
+        targets += [(d["vol"], p) for d in build_site.CONTENTS for p in d["pages"]]
+    targets = sorted(set(targets), key=lambda t: (t[0], str(t[1])))
     if not targets:
         ap.error("Specify --all-vol1, --slug <slug>, or --vol <V> --pages <list>")
 
@@ -302,7 +363,7 @@ def main() -> None:
     ids_by_vol: dict[str, dict[str, str]] = {}
 
     for vol, page in targets:
-        out_path = OUT_SCANS / f"{vol}_p{page:03d}.jpg"
+        out_path = OUT_SCANS / scan_name(vol, page)
         if out_path.exists() and not args.force:
             print(f"skip {out_path.name} (exists)")
             continue
@@ -310,7 +371,7 @@ def main() -> None:
             ids_by_vol[vol] = build_site.scan_ids(vol)
         raw_path = _ensure_raw(vol, page, ids_by_vol[vol])
         with Image.open(raw_path) as im:
-            processed, angle = process_scan(im)
+            processed, angle = process_scan(im, gutter=str(page).isdigit())
         processed.save(out_path, "JPEG", quality=JPEG_QUALITY, optimize=True, progressive=True)
         kb = out_path.stat().st_size / 1024.0
         print(

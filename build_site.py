@@ -29,20 +29,20 @@ VIEWER = "https://sammlungen.ub.uni-frankfurt.de/freimann/content/pageview"
 
 DOCS = [
     {"slug": "pistacia", "kind": "entry", "entry": "pistacia", "vol": "I", "pages": list(range(191, 201)),
-     "title": "Pistacia", "sub": "Terebinth, mastic, pistachio · Bd. I pp. 191–200 · the whole entry"},
+     "title": "Pistacia", "sub": "Terebinth, mastic, pistachio · Vol. I pp. 191–200 · the whole entry"},
     {"slug": "olea-II-289", "kind": "page", "vol": "II", "pages": [289],
-     "title": "Olea", "sub": "Olive · Bd. II p. 289 · one page"},
+     "title": "Olea", "sub": "Olive · Vol. II p. 289 · one page"},
     {"slug": "citrus-III-287", "kind": "page", "vol": "III", "pages": [287],
-     "title": "Citrus", "sub": "The etrog · Bd. III p. 287 · one page"},
+     "title": "Citrus", "sub": "The etrog · Vol. III p. 287 · one page"},
 ]
 # Volume I plant families (from Itkin's CC BY 4.0 digital edition, v1.0.0, DOI 10.5281/zenodo.24701838)
 VOL1_DOCS = [
     {"slug": "i-acanthaceae", "kind": "entry", "entry": "i-acanthaceae", "vol": "I",
      "pages": [45, 46, 47], "source": "itkin", "title": "Acanthaceae (Acanthus family)",
-     "short": "Vol. I: Acanthaceae", "sub": "Bd. I pp. 45–47 · bear’s breeches, acanthus ornament"},
+     "short": "Vol. I: Acanthaceae", "sub": "Vol. I pp. 45–47 · bear’s breeches, acanthus ornament"},
     {"slug": "i-aceraceae", "kind": "entry", "entry": "i-aceraceae", "vol": "I",
      "pages": [], "source": "itkin", "title": "Aceraceae (Maple family)",
-     "short": "Vol. I: Aceraceae", "sub": "Bd. I p. 47 · maple and related genera"},
+     "short": "Vol. I: Aceraceae", "sub": "Vol. I p. 47 · maple and related genera"},
     {"slug": "i-apocynaceae", "kind": "entry", "entry": "i-apocynaceae", "vol": "I",
      "pages": [205, 206, 207, 208, 209, 210, 211, 212], "source": "itkin",
      "title": "Apocynaceae",
@@ -50,13 +50,13 @@ VOL1_DOCS = [
     {"slug": "i-araceae", "kind": "entry", "entry": "i-araceae", "vol": "I",
      "pages": [213, 214, 215, 216, 217, 218], "source": "itkin",
      "title": "Araceae (Arum family)",
-     "short": "Vol. I: Araceae", "sub": "Bd. I pp. 213–218 · arum, cuckoo-pint, dragon arum, taro"},
+     "short": "Vol. I: Araceae", "sub": "Vol. I pp. 213–218 · arum, cuckoo-pint, dragon arum, taro"},
     {"slug": "i-araliaceae", "kind": "entry", "entry": "i-araliaceae", "vol": "I",
      "pages": [219, 220, 221], "source": "itkin", "title": "Araliaceae (Ivy family)",
-     "short": "Vol. I: Araliaceae", "sub": "Bd. I pp. 219–221 · Hedera (ivy)"},
+     "short": "Vol. I: Araliaceae", "sub": "Vol. I pp. 219–221 · Hedera (ivy)"},
     {"slug": "i-aristolochiaceae", "kind": "entry", "entry": "i-aristolochiaceae", "vol": "I",
      "pages": [222, 223], "source": "itkin", "title": "Aristolochiaceae (Birthwort family)",
-     "short": "Vol. I: Aristolochiaceae", "sub": "Bd. I pp. 222–223 · birthwort, wild ginger (Asarum)"},
+     "short": "Vol. I: Aristolochiaceae", "sub": "Vol. I pp. 222–223 · birthwort, wild ginger (Asarum)"},
 ]
 # Volume IV sections (from Igor Mendel Itkin's CC BY 4.0 digital edition, v1.0.0, DOI 10.5281/zenodo.24701838)
 ITKIN_DOI = "https://doi.org/10.5281/zenodo.24701838"
@@ -70,49 +70,49 @@ ITKIN_CREDIT = (
 VOL4_DOCS = [
     {"slug": "iv-vorwort", "kind": "entry", "entry": "iv-vorwort", "vol": "IV", "pages": [],
      "source": "itkin", "title": "Preface (Alexander Kohut Memorial Foundations)",
-     "short": "Preface", "sub": "Bd. IV · English preface on the Alexander Kohut Memorial Foundations"},
+     "short": "Preface", "sub": "Vol. IV · English preface on the Alexander Kohut Memorial Foundations"},
     {"slug": "iv-01-einleitung", "kind": "entry", "entry": "iv-01-einleitung", "vol": "IV",
-     "pages": list(range(1, 10)), "source": "itkin", "title": "1. Einleitung (Introduction)",
-     "short": "Ch. 1: Einleitung", "sub": "Bd. IV pp. 1–9 · method, scope, and earlier literature"},
+     "pages": list(range(1, 10)), "source": "itkin", "title": "1. Introduction", "title_de": "Einleitung",
+     "short": "Vol. IV, ch. 1: Introduction", "sub": "Vol. IV pp. 1–9 · method, scope, and earlier literature"},
     {"slug": "iv-02-natursinn", "kind": "entry", "entry": "iv-02-natursinn", "vol": "IV",
-     "pages": list(range(10, 28)), "source": "itkin", "title": "2. Natursinn (Sense of Nature)",
-     "short": "Ch. 2: Natursinn", "sub": "Bd. IV pp. 10–27 · observation of nature and etymology"},
+     "pages": list(range(10, 28)), "source": "itkin", "title": "2. Sense of Nature", "title_de": "Natursinn",
+     "short": "Vol. IV, ch. 2: Sense of nature", "sub": "Vol. IV pp. 10–27 · observation of nature and etymology"},
     {"slug": "iv-03-pflanzen-der-bibel", "kind": "entry", "entry": "iv-03-pflanzen-der-bibel", "vol": "IV",
      "pages": list(range(28, 40)), "source": "itkin",
-     "title": "3. Pflanzen der Bibel (Plants of the Bible)",
-     "short": "Ch. 3: Pflanzen der Bibel",
-     "sub": "Bd. IV pp. 28–39 · Hebrew list, frequency, Luther, groupings, and count"},
+     "title": "3. Plants of the Bible", "title_de": "Pflanzen der Bibel",
+     "short": "Vol. IV, ch. 3: Plants of the Bible",
+     "sub": "Vol. IV pp. 28–39 · Hebrew list, frequency, Luther, groupings, and count"},
     {"slug": "iv-04-mischnische-einteilung", "kind": "entry", "entry": "iv-04-mischnische-einteilung", "vol": "IV",
      "pages": list(range(40, 43)), "source": "itkin",
-     "title": "4. Mišnische Einteilung der Pflanzen (Mishnaic Classification)",
-     "short": "Ch. 4: Mišnische Einteilung", "sub": "Bd. IV pp. 40–42 · plant categories and terminology"},
+     "title": "4. Mishnaic Classification", "title_de": "Mišnische Einteilung der Pflanzen",
+     "short": "Vol. IV, ch. 4: Mishnaic classification", "sub": "Vol. IV pp. 40–42 · plant categories and terminology"},
     {"slug": "iv-05-teile-der-pflanzen", "kind": "entry", "entry": "iv-05-teile-der-pflanzen", "vol": "IV",
-     "pages": list(range(43, 52)), "source": "itkin", "title": "5. Teile der Pflanzen (Parts of Plants)",
+     "pages": list(range(43, 52)), "source": "itkin", "title": "5. Parts of Plants", "title_de": "Teile der Pflanzen",
      "short": "Vol. IV, ch. 5: Parts of plants", "sub": "Volume IV, pp. 43–51"},
     {"slug": "iv-12-pflanzen-der-misna", "kind": "entry", "entry": "iv-12-pflanzen-der-misna", "vol": "IV",
-     "pages": list(range(69, 76)), "source": "itkin", "title": "12. Pflanzen der Mischna (Plants of the Mishnah)",
+     "pages": list(range(69, 76)), "source": "itkin", "title": "12. Plants of the Mishnah", "title_de": "Pflanzen der Mischna",
      "short": "Vol. IV, ch. 12: Plants of the Mishnah", "sub": "Volume IV, pp. 69–75"},
     {"slug": "iv-13-targume-talmud-midrasim", "kind": "entry", "entry": "iv-13-targume-talmud-midrasim", "vol": "IV",
      "pages": list(range(76, 82)), "source": "itkin",
-     "title": "13. Targume. Talmud. Midraschim (Targums, Talmud, Midrashim)",
+     "title": "13. Targums, Talmud, Midrashim", "title_de": "Targume. Talmud. Midraschim",
      "short": "Vol. IV, ch. 13: Targums, Talmud, Midrashim", "sub": "Volume IV, pp. 76–81"},
     {"slug": "iv-17-gaonen", "kind": "entry", "entry": "iv-17-gaonen", "vol": "IV",
-     "pages": list(range(148, 167)), "source": "itkin", "title": "17. Gaonen (The Geonim)",
+     "pages": list(range(148, 167)), "source": "itkin", "title": "17. The Geonim", "title_de": "Gaonen",
      "short": "Vol. IV, ch. 17: The Geonim", "sub": "Volume IV, pp. 148–166"},
 ]
 # tables of contents: page keys as in data/raw (Roman numerals, or scanNNNN for an unnumbered page)
 CONTENTS = [
     {"slug": "contents-I-1", "kind": "entry", "entry": "toc-I-1", "vol": "I", "pages": ["scan0017", "XII"],
-     "title": "Contents, Bd. I, first half", "sub": "Kryptogamae, Acanthaceae – Composaceae (1926)"},
+     "title": "Contents, Vol. I, first half", "sub": "Kryptogamae, Acanthaceae – Composaceae (1926)"},
     {"slug": "contents-I-2", "kind": "entry", "entry": "toc-I-2", "vol": "I", "pages": ["scan0019", "XIV"],
-     "title": "Contents, Bd. I, second half", "sub": "Kryptogamae, Acanthaceae – Composaceae (1926), second half"},
+     "title": "Contents, Vol. I, second half", "sub": "Kryptogamae, Acanthaceae – Composaceae (1926), second half"},
     {"slug": "contents-II", "kind": "entry", "entry": "toc-II", "vol": "II", "pages": ["scan0013", "XII"],
-     "title": "Contents, Bd. II", "sub": "Iridaceae – Papilionaceae (1924)"},
+     "title": "Contents, Vol. II", "sub": "Iridaceae – Papilionaceae (1924)"},
     {"slug": "contents-III", "kind": "entry", "entry": "toc-III", "vol": "III", "pages": ["scan0011", "X", "XI"],
-     "title": "Contents, Bd. III", "sub": "Pedaliaceae – Zygophyllaceae (1924)"},
+     "title": "Contents, Vol. III", "sub": "Pedaliaceae – Zygophyllaceae (1924)"},
     {"slug": "contents-IV", "kind": "entry", "entry": "toc-IV", "vol": "IV",
      "pages": ["scan0011", "XII", "XIII", "XIV", "XV"],
-     "title": "Contents, Bd. IV", "sub": "Summary, addenda, corrections, indexes, abbreviations (1934)"},
+     "title": "Contents, Vol. IV", "sub": "Summary, addenda, corrections, indexes, abbreviations (1934)"},
 ]
 for c in CONTENTS:
     c["contents"] = True
@@ -172,12 +172,17 @@ def script_class(run: str) -> str:
     return "heb"
 
 
+def scan_name(vol: str, page_key) -> str:
+    """File name of a cropped page: IV_p148.jpg; a Roman or unnumbered page: IV_XII.jpg, IV_scan0011.jpg."""
+    key = str(page_key)
+    return f"{vol}_p{int(key):03d}.jpg" if key.isdigit() else f"{vol}_{key}.jpg"
+
+
 def scan_img_url(vol: str, page_key: str, img_id: str) -> str:
     """Return local cropped/deskewed scan path if built in docs/scans/, else Frankfurt IIIF URL."""
-    if page_key.isdigit():
-        name = f"{vol}_p{int(page_key):03d}.jpg"
-        if (OUT / "scans" / name).exists():
-            return f"scans/{name}"
+    name = scan_name(vol, page_key)
+    if (OUT / "scans" / name).exists():
+        return f"scans/{name}"
     return f"{IIIF}/{img_id}/full/1000,/0/default.jpg"
 
 
@@ -637,8 +642,8 @@ def doc_html(doc: dict) -> str:
                 '<label><input type="checkbox" data-toggle="mute-cit"> Mute citations</label>', '')
         body = (
             f'<header class="chapter">{crumb}'
-            f'<p class="title-he src" lang="de" dir="ltr">Immanuel Löw, Die Flora der Juden</p>'
             f'<h1>{html.escape(doc["title"])}</h1>'
+            + (f'<p class="title-he src" lang="de" dir="ltr">{html.escape(doc["title_de"])}</p>' if doc.get("title_de") else "") +
             f'<p class="sub">{html.escape(doc["sub"])}</p>'
             f'<details class="about"><summary>About this text</summary><p class="meta">{about_txt}</p>{low_toggles if aligned else ""}</details>'
             f'{"" if aligned else low_toggles}'
@@ -656,7 +661,7 @@ def doc_html(doc: dict) -> str:
         row_pg = de.get("page") or cur["de"]
         cells = []
         for lang, b in (("de", de), ("en", en)):
-            ctx = {"ids": ids, "notes": keymap, "lang": lang, "lines": lines}
+            ctx = {"ids": ids, "vol": doc["vol"], "notes": keymap, "lang": lang, "lines": lines}
             raw, spans = b["text"], {}
             if lang == "en" and names:
                 out_lines = []
@@ -680,7 +685,7 @@ def doc_html(doc: dict) -> str:
     for i, (de, en) in enumerate(zip(d["de_notes"], d["en_notes"]), 1):
         cells = []
         for lang, b in (("de", de), ("en", en)):
-            ctx = {"ids": ids, "notes": {}, "lang": lang}
+            ctx = {"ids": ids, "vol": doc["vol"], "notes": {}, "lang": lang}
             ntext = inline(b["text"], b["page"], ctx)
             cells.append(f'<div class="cell {lang}" id="{lang}-n{i}"><p><a class="fnback" href="#{lang}-r{i}">{i}</a> '
                          f'<span class="pgref">{page_label(b["page"])}</span> {ntext}</p></div>')
@@ -688,11 +693,11 @@ def doc_html(doc: dict) -> str:
         notes.append(f'<div class="row note fnrow" id="fn-{i}" data-label="{nlbl}">{"".join(cells)}</div>')
     thumbs = "".join(
         f'<a href="{VIEWER}/{ids[p]}" target="_blank" rel="noopener" title="Scan of this page">'
-        f'<img loading="lazy" src="{IIIF}/{ids[p]}/full/160,/0/default.jpg" alt="Scan" width="160">'
+        f'<img loading="lazy" src="{scan_img_url(doc["vol"], p, ids[p])}" alt="Scan" width="160">'
         f'<span>{page_label(p)}</span></a>' for p in pages if p in ids)
     notes_html = f'<h2 id="notes">Notes</h2>\n{"".join(notes)}' if notes else ""
     about_txt = (
-        "Left: Löw's German text as transcribed by Claude Opus 5.5 (Bd. I p. 194 checked by hand, the rest "
+        "Left: Löw's German text as transcribed by Claude Opus 5.5 (Vol. I p. 194 checked by hand, the rest "
         f'not). Right: an English translation by Claude Opus 5.5 (rules {d["rules"]}; v3 writes Eretz Yisrael for Palestine). '
         'Hebrew-script words are not transliterated; Syriac, Arabic and Greek words show a transliteration when you point at them '
         '(Syriac in Hebrew letters). Dotted words are abbreviations: point at them for the expansion '
@@ -740,7 +745,7 @@ def index_html() -> str:
     groups.append({"title": None, "sections": [{"label": "Sample plant entries (Volumes I–III)",
                                                 "items": [item(d) for d in DOCS]}]})
     if v4_built:
-        groups.append({"title": None, "sections": [{"label": "Volume IV — Summary (Zusammenfassung)",
+        groups.append({"title": None, "sections": [{"label": "Volume IV — Summary",
                                                     "items": [v4_item(d) for d in v4_built]}]})
     extras = ("Löw's tables of contents of the four volumes, and the abbreviations",
               [(f'{d["slug"]}.html', html.escape(d["title"])) for d in CONTENTS]
@@ -759,9 +764,9 @@ Jewish literature, in German, with Hebrew, Aramaic, Syriac, Arabic and Greek on 
 <ul class="plain">
 <li><b>Volume IV, chapters 5, 12, 13 and 17:</b> {ITKIN_CREDIT.split("; all")[0]}, not yet checked on the scans.
 Translated with Claude, aligned sentence by sentence; a second Claude instance compared the English with the German.</li>
-<li><b>Sample pages (Vols. I–III):</b> transcribed and translated with Claude Opus 5.5. One page (Bd. I p. 194)
+<li><b>Sample pages (Vols. I–III):</b> transcribed and translated with Claude Opus 5.5. One page (Vol. I p. 194)
 was checked by hand; its Syriac words are not yet verified.</li>
-<li>Abbreviations are expanded from Löw's own list in Bd. IV pp. 731–740 where possible
+<li>Abbreviations are expanded from Löw's own list in Vol. IV pp. 731–740 where possible
 (<a href="abbreviations.html">table</a>).</li>
 <li>Code, data, method and costs: <a href="{REPO}">{REPO.split("//")[1]}</a>.</li>
 </ul>
@@ -783,7 +788,7 @@ def abbreviations_html() -> str:
     body = f"""{header("abbreviations.html")}
 <main class="index">
 <h1>Abbreviations and short references</h1>
-<p class="lede">Every abbreviation on the pages done so far. <b>Löw</b> = expanded from his own list (Bd. IV
+<p class="lede">Every abbreviation on the pages done so far. <b>Löw</b> = expanded from his own list (Vol. IV
 pp. 731–740); <b>general</b> = from general knowledge, not in his list; <b>?</b> = not known.</p>
 <input id="filter" type="search" placeholder="Filter, e.g. BB. or Payne" aria-label="Filter">
 <table class="abbr"><thead><tr><th>Abbreviation</th><th>Expansion</th><th>Kind</th><th>Basis</th><th>Pages</th></tr></thead>

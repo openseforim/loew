@@ -29,10 +29,10 @@ printed paragraph. The translation stays close to the German; citations are inli
 
 | Chapter | Pages | Sentence pairs | Data |
 | --- | --- | --- | --- |
-| 5. *Teile der Pflanzen* (Parts of plants) | 43–51 | 334 | [folder](data/entries/iv-05-teile-der-pflanzen/) |
-| 12. *Pflanzen der Mišna* (Plants of the Mishnah) | 69–75 | 371 | [folder](data/entries/iv-12-pflanzen-der-misna/) |
-| 13. *Targume. Talmud. Midraschim* (Targums, Talmud, Midrashim) | 76–81 | 362 | [folder](data/entries/iv-13-targume-talmud-midrasim/) |
-| 17. *Gaonen* (The Geonim) | 148–166 | 630 | [folder](data/entries/iv-17-gaonen/) |
+| 5. Parts of Plants (*Teile der Pflanzen*) | 43–51 | 334 | [folder](data/entries/iv-05-teile-der-pflanzen/) |
+| 12. Plants of the Mishnah (*Pflanzen der Mischna*) | 69–75 | 371 | [folder](data/entries/iv-12-pflanzen-der-misna/) |
+| 13. Targums, Talmud, Midrashim (*Targume. Talmud. Midraschim*) | 76–81 | 362 | [folder](data/entries/iv-13-targume-talmud-midrasim/) |
+| 17. The Geonim (*Gaonen*) | 148–166 | 630 | [folder](data/entries/iv-17-gaonen/) |
 
 The German is Itkin's transcription, unchanged, in the same shape as Apocynaceae. The English is by Claude
 (Anthropic); a second Claude instance compared each piece with the German. **These chapters have not been checked
