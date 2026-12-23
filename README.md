@@ -236,6 +236,12 @@ exists, else the OCR (default `or-claude-opus-5.5@low+ital`). Rules (v3, 31-Oct-
 
 - Translate German and French. Keep Latin, English, references and the author's own
   romanizations (with italics).
+- **Romanizations in the chapters of Vol. IV and the Apocynaceae** (23-Dec-2026): the German keeps Löw's
+  spelling; the English is modern, always in italics. Hebrew, Aramaic and Syriac: š → sh, j → y, ṣ → tz,
+  ḳ → k, ṭ → t, ch → kh, w → v, ḥ stays, no long or short marks, ʾ and ʿ only inside a word as `'`
+  (*shiḥlayim*, *etrog*, *ḥavatzelet*). Arabic and Persian: ǵ → j, j → y, š → sh, ḳ → q, ch → kh, ġ → gh,
+  ṯ → th, ḏ → dh, long vowels stay (*bādhinjān*). Akkadian: š → sh, j → y, ḳ → q, ch → kh, long vowels stay.
+  Greek: as Löw has it (*baïa tōn phoinikōn*). Where Löw compares two spellings, keep them apart (*ksht*, *qsht*).
 - **Hebrew script** (Hebrew, Aramaic, Samaritan, Yiddish, Judeo-Arabic): kept as is, **no
   transliteration**.
 - **Syriac**: kept, followed by a letter-for-letter rendering in Hebrew characters in square

@@ -794,7 +794,8 @@ Jewish literature, in German, with Hebrew, Aramaic, Syriac, Arabic and Greek on 
 <li><b>Volume IV, chapters 5–17:</b> {ITKIN_CREDIT.split("; all")[0]}, not yet checked on the scans:
 <code>[?]</code> marks an uncertain reading of the transcription, and there is
 <a href="{REPO}/blob/main/data/doubts-vol-4.md">a list of the doubtful readings</a>.
-Translated with Claude, aligned sentence by sentence; a second Claude instance compared the English with the German.</li>
+Translated with Claude, aligned sentence by sentence; a second Claude instance compared the English with the German.
+The German keeps Löw's spelling of Hebrew, Arabic and other words (<i>šīḥlajīm</i>); the English has a modern one (<i>shiḥlayim</i>).</li>
 <li><b>Volume I, Apocynaceae:</b> the German text is from the same digital edition; English draft by Gemini, revised by OpenAI Codex.
 A warning mark shows an uncertain reading, and letters lead to the translator's notes.</li>
 <li><b>Sample pages (Vols. I–III):</b> transcribed and translated with Claude Opus 5.5. One page (Vol. I p. 194)
