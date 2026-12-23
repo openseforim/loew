@@ -174,11 +174,17 @@ def scan_ids(vol: str) -> dict[str, str]:
             ids[c["printed_page"]] = c["image_id"]
         else:
             ids[f"scan{c['scan_index']:04d}"] = c["image_id"]
-            prev_p = cs[i - 1]["printed_page"] if i > 0 else None
-            next_p = cs[i + 1]["printed_page"] if i + 1 < len(cs) else None
-            if prev_p and next_p and prev_p.isdigit() and next_p.isdigit() and int(next_p) - int(prev_p) == 2:
-                ids.setdefault(str(int(prev_p) + 1), c["image_id"])
-            elif next_p == "2" and (not prev_p or not prev_p.isdigit()):
+            # the numbered pages before and after the run of unnumbered ones (two in a row: Vol. IV, pp. 59-60)
+            lo, hi = i - 1, i + 1
+            while lo >= 0 and not cs[lo]["printed_page"]:
+                lo -= 1
+            while hi < len(cs) and not cs[hi]["printed_page"]:
+                hi += 1
+            prev_p = cs[lo]["printed_page"] if lo >= 0 else None
+            next_p = cs[hi]["printed_page"] if hi < len(cs) else None
+            if prev_p and next_p and prev_p.isdigit() and next_p.isdigit() and int(next_p) - int(prev_p) == hi - lo:
+                ids.setdefault(str(int(prev_p) + i - lo), c["image_id"])
+            elif next_p == "2" and hi == i + 1 and (not prev_p or not prev_p.isdigit()):
                 ids.setdefault("1", c["image_id"])
     return ids
 
