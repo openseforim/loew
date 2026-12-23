@@ -3,7 +3,7 @@
   "page": "p. 82",
   "para": "6",
   "reading": "ייעא j GZBG., אפרח Samar.), aber Sabbion. Lesarten ינע, Ms יעא",
-  "reason": "“Sabbion.” is taken as the Sabbioneta edition of Onkelos, whose variants are meant; “Massor.” in the next sentence is taken as Berliner's Massorah on Onkelos. Neither is in Löw's list of abbreviations."
+  "reason": "“Sabbion.” is not in Löw’s list of abbreviations; it is taken as the Sabbioneta edition of Onkelos, whose variants are meant."
  },
  {
   "page": "p. 82",
@@ -12,28 +12,22 @@
   "reason": "The reading of Onkelos Numbers 17:20 on Sefaria is ינעי; the form here may lack its first letter. Rendered as printed."
  },
  {
+  "page": "p. 83",
+  "para": "9",
+  "reading": "Flieder 1, 332",
+  "reason": "At this page the Flora speaks of the elder (Hollunder), which is often confused with Flieder; the other pages have Syringa. Rendered “Lilac”."
+ },
+ {
   "page": "p. 84",
   "para": "9",
   "reading": "Türkenbund 1, 544",
-  "reason": "The page treats Cucurbita melopepo L. (a gourd, turban squash), not a lily; rendered “Turk’s cap”, which is a name of both."
+  "reason": "The page treats Cucurbita melopepo L. (turban squash), not a flower, though the word stands here in the list of garden plants and flowers; rendered “Turk’s cap”, which is a name of the squash and of the lily."
  },
  {
   "page": "p. 84",
   "para": "9",
   "reading": "Nelke 1, 220. 336. 2, 80. 118. 275 f.",
-  "reason": "The word stands for the flower (pink, carnation) and for the clove; vol. 2, pp. 275 f., is in the Myrtaceae, so cloves may be meant there. Rendered “Pink”."
- },
- {
-  "page": "p. 83",
-  "para": "9",
-  "reading": "Gilgen 2, 205",
-  "reason": "At this page the Flora treats Pancratium maritimum under the heading Gilgen; rendered “Sea daffodil”, as Strandlilie in ¶7."
- },
- {
-  "page": "p. 83",
-  "para": "9",
-  "reading": "Heideröschen 1, 361",
-  "reason": "Vol. 1 gives this name to Fumana laevipes and F. viscida; rendered “Fumana”."
+  "reason": "Vol. 1, p. 336, treats the flower; vol. 2, pp. 118 and 275 f., are mostly about the clove (Gewürznelke), which German calls by the same word. Rendered “Carnation”."
  },
  {
   "page": "p. 84",
@@ -51,19 +45,19 @@
   "page": "p. 85",
   "para": "13",
   "reading": "Kalla II 4ᵃ CORONEL",
-  "reason": "Rendered “Kallah 2”; it may be Kallah Rabbati, which Coronel published. The passage was not found."
+  "reason": "Löw prints only “Kalla”, but Kallah Rabbati is meant: Kallah Rabbati 2 (2:3 on Sefaria) has the righteous sitting with their crowns on their heads. Rendered “Kallah Rabbati 2”; the leaf in Coronel’s edition was not checked."
  },
  {
   "page": "p. 85",
   "para": "14",
   "reading": "קויטני ויציץ, ויניץ קביטני",
-  "reason": "The Bohemian given beside it (kwetny wenec) needs ויניץ, and the correction in vol. 4, p. 591 (line 14: ויניץ) seems to concern the first word; ויציץ is kept as printed."
+  "reason": "The Bohemian given beside it (kwetny wenec) needs ויניץ, and the correction in vol. 4, p. 591 (line 14: ויניץ), may concern the first word. But the Or Zarua on Sefaria (vol. 2, no. 42) also has ויצ״ץ. Kept as printed."
  },
  {
   "page": "p. 85",
   "para": "14",
   "reading": "Or zarua II 18. Sefer Chaßidim 128 WIST",
-  "reason": "It is not clear whether the numbers are pages or paragraphs; given as bare numbers."
+  "reason": "On Sefaria the story stands in Or Zarua, vol. 2, no. 42, not no. 18; so 18 is perhaps a page. For the Sefer Ḥasidim it is not clear whether 128 is a page or a paragraph. Given as bare numbers."
  },
  {
   "page": "p. 86",
