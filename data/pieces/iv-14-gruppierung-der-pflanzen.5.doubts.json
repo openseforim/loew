@@ -1,0 +1,68 @@
+[
+ {
+  "page": "p. 109",
+  "para": "178",
+  "reading": "durchschnittlich 5 mm. groß",
+  "reason": "Yeast cells cannot be 5 mm in size; micrometers (µ) must be meant. The English keeps “5 mm.” as printed."
+ },
+ {
+  "page": "p. 110",
+  "para": "180",
+  "reading": "ein Stückhen der Spelzenoberhaut",
+  "reason": "Misprint or misreading for “Stückchen”; rendered “a small piece”."
+ },
+ {
+  "page": "p. 110",
+  "para": "185, 187",
+  "reading": "Lactantius, Symposium p. 431 nr. LXXX … in uno",
+  "reason": "The riddle on conditum is usually cited as no. 82 of Symphosius (from memory, not checked); here LXXX. Line 2 has no full stop at the end. The Latin and the number are kept as printed."
+ },
+ {
+  "page": "p. 110",
+  "para": "185",
+  "reading": "Syr. כונדיקון",
+  "reason": "Volume 1, p. 60 has the Syriac word for conditum with ṭ (קונדיטון in Hebrew letters); the ק in the middle here looks like a slip for ט. Copied as printed."
+ },
+ {
+  "page": "p. 110",
+  "para": "189",
+  "reading": "Nordamerikanischen Prohibition (F 1, 114)",
+  "reason": "In vol. 1 Prohibition is treated on pp. 86–87; p. 114 is about the ban on the wine of non-Jews. The reference is kept as printed."
+ },
+ {
+  "page": "pp. 110–111",
+  "para": "189",
+  "reading": "Titel dcs Buches",
+  "reason": "Misreading for “des Buches”; translated accordingly."
+ },
+ {
+  "page": "p. 111",
+  "para": "190",
+  "reading": "The Levitical impurity of the Gentiles Wine",
+  "reason": "The English title is irregular (“Gentiles Wine”), and as far as is known Büchler’s article in JQR 17 is called “The Levitical Impurity of the Gentile in Palestine before the Year 70” (not checked). Kept as printed."
+ },
+ {
+  "page": "p. 111",
+  "para": "191",
+  "reading": "יינות הכשרות והפסולות[?] למצוה",
+  "reason": "As far as is known the title of Ginzberg’s responsum has the masculine forms הכשרים והפסולים (not checked). Copied as printed."
+ },
+ {
+  "page": "p. 112",
+  "para": "198",
+  "reading": "Oi, oi, oi, Schicker (betrunken) is der Goi …",
+  "reason": "The Yiddish saying is translated; “shicker” stays because Schuster explains it in brackets."
+ },
+ {
+  "page": "p. 112",
+  "para": "201",
+  "reading": "Questio alcoholica",
+  "reason": "“Quaestio” would be expected in the Latin title; kept as printed."
+ },
+ {
+  "page": "p. 113",
+  "para": "202",
+  "reading": "Zu F 1, 73",
+  "reason": "The correction in vol. 4, p. 591 (p. 113, line 17: 173) belongs here: the poems of dispute are in vol. 1, pp. 173–175. The text keeps “p. 73” as printed; the correction stands in note 1 of the page."
+ }
+]
