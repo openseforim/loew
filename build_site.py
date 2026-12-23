@@ -645,19 +645,6 @@ def doc_html(doc: dict) -> str:
             'Numbers link to Löw’s footnotes below; letters and ⚠ marks link to translator’s notes and textual queries.'
         )
         if aligned:
-            about_txt = (ITKIN_CREDIT.split("; all")[0] + ". "
-                "English draft by Gemini, revised by OpenAI Codex. "
-                "Each row pairs a German sentence, clause or catalogue entry with its English translation. Numbers link to Löw’s notes and later additions. "
-                "Letters identify translator’s notes. A warning mark indicates an uncertain reading. "
-                "On desktop, turn on Scan to see the Frankfurt pages alongside the text. On mobile, tap a page number.")
-            if claude:
-                about_txt = (ITKIN_CREDIT.split("; all")[0] + ". "
-                    "It has not been checked on the scans; <code>[?]</code> marks an uncertain reading of the transcription, and "
-                    f'<a href="{REPO}/blob/main/data/doubts-vol-4.md">a list of doubtful readings</a> is kept for that check. '
-                    "English translation by Claude (Anthropic); a second Claude instance compared it with the German. "
-                    "Each row pairs a German sentence, clause or catalogue entry with its English translation. "
-                    + ("Numbers link to Löw’s notes and later additions. " if d["de_notes"] else "") +
-                    "On desktop, turn on Scan to see the Frankfurt pages alongside the text. On mobile, tap a page number.")
             low_class = " flora-entry"
         else:
             low_class = ""
@@ -670,16 +657,14 @@ def doc_html(doc: dict) -> str:
             '<label><input type="checkbox" data-toggle="show-tr"> Transliterations inline</label>'
             '</div>'
         )
-        if aligned:
-            low_toggles = low_toggles.replace(
-                '<label><input type="checkbox" data-toggle="mute-cit"> Mute citations</label>', '')
         body = (
             f'<header class="chapter">{crumb}'
             f'<h1>{html.escape(doc["title"])}</h1>'
             + (f'<p class="title-he src" lang="de" dir="ltr">{html.escape(doc["title_de"])}</p>' if doc.get("title_de") else "") +
             f'<p class="sub">{html.escape(doc["sub"])}</p>'
-            f'<details class="about"><summary>About this text</summary><p class="meta">{about_txt}</p>{low_toggles if aligned else ""}</details>'
-            f'{"" if aligned else low_toggles}'
+            # an aligned chapter has no box and no switches here: its sources stand on the first page (index_html)
+            + ("" if aligned else
+               f'<details class="about"><summary>About this text</summary><p class="meta">{about_txt}</p></details>{low_toggles}') +
             f'</header>'
             f'<main class="prose{low_class}">'
             f'{ov_html}'
@@ -739,12 +724,19 @@ def doc_html(doc: dict) -> str:
     )
     doc_head = f'<h1>{html.escape(doc["title"])}</h1>\n<p class="sub">{html.escape(doc["sub"])}</p>'
     scans_html = f'<div class="scans" aria-label="Scans">{thumbs}</div>'
+    toggles = TOGGLES.format(cn=CN_TOGGLE if names else "")
+    # a switch stands only on a page that has something for it to switch
+    text = "".join(rows) + notes_html
+    if 'class="exp"' not in text:
+        toggles = toggles.replace('<label><input type="checkbox" data-toggle="show-exp"> Abbreviations inline</label>\n', "")
+    if 'class="tr"' not in text:
+        toggles = toggles.replace('<label><input type="checkbox" data-toggle="show-tr"> Transliterations inline</label>\n', "")
     body = f"""{header("")}
 <main class="doc">
 {doc_head}
 <details class="about"><summary>How to read this page</summary>
 <p>{about_txt}</p></details>
-{TOGGLES.format(cn=CN_TOGGLE if names else "")}
+{toggles}
 {scans_html}
 <div class="cols-head row"><div class="cell de">German (Löw)</div><div class="cell en">English</div></div>
 {"".join(rows)}
@@ -795,8 +787,12 @@ def index_html() -> str:
 Jewish literature, in German, with Hebrew, Aramaic, Syriac, Arabic and Greek on every page.</p>
 <h2>What this is, and what it is not</h2>
 <ul class="plain">
-<li><b>Volume IV, chapters 5–17:</b> {ITKIN_CREDIT.split("; all")[0]}, not yet checked on the scans.
+<li><b>Volume IV, chapters 5–17:</b> {ITKIN_CREDIT.split("; all")[0]}, not yet checked on the scans:
+<code>[?]</code> marks an uncertain reading of the transcription, and there is
+<a href="{REPO}/blob/main/data/doubts-vol-4.md">a list of the doubtful readings</a>.
 Translated with Claude, aligned sentence by sentence; a second Claude instance compared the English with the German.</li>
+<li><b>Volume I, Apocynaceae:</b> the German text is from the same digital edition; English draft by Gemini, revised by OpenAI Codex.
+A warning mark shows an uncertain reading, and letters lead to the translator's notes.</li>
 <li><b>Sample pages (Vols. I–III):</b> transcribed and translated with Claude Opus 5.5. One page (Vol. I p. 194)
 was checked by hand; its Syriac words are not yet verified.</li>
 <li>Abbreviations are expanded from Löw's own list in Vol. IV pp. 731–740 where possible
