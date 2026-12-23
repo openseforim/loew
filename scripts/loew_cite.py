@@ -228,6 +228,7 @@ def link(html_text: str) -> str:
     res = "".join(out)
     # Second pass: oskit.cite for any full-name citations not yet linked
     res = os_cite.link(res)
+    res = res.replace("/Tosefta_Oktzin.", "/Tosefta_Oktsin.")  # Sefaria's spelling (the Mishnah there is Oktzin)
     # "4 Ezra 9:21", "3 Ezra 6:30" are apocryphal books, not the biblical Ezra
     return re.sub(r'(?<![\d:.])([1-4]|I{1,3}|IV) <a class="ref" href="[^"]*/Ezra\.[^"]*">(.*?)</a>', r"\1 \2", res)
 

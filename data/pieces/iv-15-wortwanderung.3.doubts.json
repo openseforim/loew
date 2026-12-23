@@ -27,7 +27,7 @@
   "page": "p. 138",
   "para": "75",
   "reading": "בצל <i>bison</i>? 2, 216",
-  "reason": "Flora, vol. 2, p. 216 deals with flax and does not have the onion, which stands at pp. 125 ff.; perhaps 2, 126 is meant. “bison” does not look like the Assyrian word either. Kept as printed."
+  "reason": "Wrong page and probably a wrong word: Flora, vol. 2, p. 216 deals with flax; the onion stands at vol. 2, p. 126, where Löw gives the Assyrian word as biṣru, from the same page of Holma (66). So “bison” is probably a misprint or misreading of biṣru, and 216 of 126. Kept as printed."
  },
  {
   "page": "p. 138",
@@ -45,7 +45,7 @@
   "page": "p. 138",
   "para": "79",
   "reading": "<i>zafra</i> Helichrysum Aucheri Boiss. bei H<small>ERZFELD</small> Nr. 78",
-  "reason": "Probably the plant list in Sarre-Herzfeld, Archäologische Reise, vol. IV (Löw’s abbreviation Sarre-Hzfld.), not L. Herzfeld, Handelsgeschichte. Rendered as “in Herzfeld (no. 78)”."
+  "reason": "This is the plant list in Sarre-Herzfeld, not L. Herzfeld, Handelsgeschichte: Flora, vol. 1, p. 444 cites the same plant and name as “SARRE-HZFLD. 84 zafra”. The number differs (84 there, 78 here). Rendered as “in Herzfeld (no. 78)”."
  },
  {
   "page": "p. 139",
@@ -55,9 +55,9 @@
  },
  {
   "page": "p. 139",
-  "para": "89",
-  "reading": "צולבנא <i>ṣilbanu</i> 2, 436",
-  "reason": "The Assyrian word stands at Flora, vol. 2, p. 440 (also vol. 3, p. 274), not p. 436. Rendered as printed."
+  "para": "87",
+  "reading": "ערמון <i>irmānu</i> 3, 81",
+  "reason": "Flora, vol. 3, p. 81 deals with the pomegranate and has neither ערמון (plane tree) nor irmānu; the same page is rightly cited for רומנא armannu on p. 140 (para 91). The plane tree stands at vol. 3, pp. 65 ff. Rendered as printed."
  },
  {
   "page": "p. 139",
@@ -88,11 +88,5 @@
   "para": "97",
   "reading": "[Zum <i>Dattelbaum:</i>",
   "reason": "The square bracket is opened but never closed; it probably ends after <i>ḳureiṭā</i>. Kept as printed."
- },
- {
-  "page": "pp. 138–140",
-  "para": "74–93",
-  "reading": "citations of Flora, vol. 1",
-  "reason": "The text of vol. 1 is not in the corpus, so the page numbers of vol. 1 in this list could not be checked."
  }
 ]

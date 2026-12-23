@@ -1,0 +1,4452 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 123,
+   "para": 1,
+   "text": "15 Wortwanderung. [p. 123]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 2,
+   "text": "Die Wanderung der Kulturwörter ist ein fesselnder Vorwurf."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 2,
+   "text": "Neben Ausdrücken aus dem Kreise der Technik und der menschlichen Tracht sind es vorzüglich Pflanzennamen, an welche sich kulturgeschichtliche Interessen knüpfen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 2,
+   "text": "Bei der folgenreichen Einwirkung des Hellenismus auf den vordern Orient haben für uns die gegenseitigen Entlehnungen von Namen der Kulturpflanzen besondere Wichtigkeit."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 2,
+   "text": "Die Gewürze Indiens erscheinen im hebr.-aramäischen Sprachkreise ebenso als Lehnwörter, wie im Griechischen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 2,
+   "text": "Das älteste Lehnwort aus dem Griechischen dürfte im Hebräischen <i>jāvān</i>, der biblische Name der Jonier sein."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 123,
+   "para": 3,
+   "text": "a Verfehlte Angaben über orientalische Lehnwörter im Griechischen und griechische bei Juden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 4,
+   "text": "Was an Pflanzennamen des Orients in Griechenland einheimisch wurde, ist von H. L<small>EWY</small> (Die semitischen Fremdwörter im Griechischen 1895) gesammelt, aber leider vielfach volkommen verfehlt behandelt worden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 4,
+   "text": "Da L<small>EWYS</small> Buch noch immer häufig angeführt wird, halte ich es für angezeigt, seine die Pflanzennamen betreffenden Irrtümer hier kurz abzufertigen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "S. 50: agnos hat mit <i>ʿagūnā</i> durchaus nichts zu tun, —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "32: agrostis stammt trotz L<small>AGARDE</small> nicht von syr. <i>garṣītā</i>. — akalēphē und <i>ḥlf</i> dürfen nicht kombiniert werden. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "36: aloe stammt nicht von hebr. <i>ʿahālōt</i>; letzteres, sowie xylaloe und agallochon ist indischen Ursprungs. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "43: amarakon gehört nicht zu <i>√mrḳ</i>, wie 24 ampelos trotz L<small>AGARDE</small> nicht zu hebr. <i>ʿēnab</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "25: die Kombination <i>meged-ʾel</i> für amygdale ist grotesk, ebenso 28: פרח für apharkē Arbutus Andrachne L. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "Ebenso 47 זרר für asaron und 31 אשך „Hode“ für aschion, Trüffel. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "47: askyron darf nicht zu <i>šāḥōr</i> schwarz gestellt werden. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "Falsche Ableitungen: 51 aspalathos von <i>šāfāl</i>, 39 bakcharis [p. 124] von בכא (!), 24 botrys von <i>bōser</i> (L<small>AGARDE</small>), 20 daktylos von <i>diḳlā</i> (L<small>AGARDE</small>), 32 dassa und dayta (Hesych.) von <i>deše</i> und <i>ditʾā</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "51 wilde Kombination ist hebr. <i>ḥōăḥ</i> für kaktos. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "34 kedros stammt nicht von <i>ḳiṭṭēr</i>, räuchern, sondern von קדרא, das sich in Syrien in אדרא abschliff (F 3, 21). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "46 kisthos gehört nicht zu <i>kšt</i> sondern zu <i>ḳšt</i>, Bogen (F 1, 363). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "27 komaros ist aus <i>ḥmr</i>, rot sein, nicht zu erklären. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "22 kapos kann mit כף und <i>kippā</i> zusammenhängen, aber <i>kappā</i> ist übersehen. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "48 krokos geht auf <i>karkōm</i> zurück; man darf aber kankamon und <i>karkōm</i>, zwei ganz verschiedene Drogen, nicht in einen Topf werfen, muß überhaupt wissen, daß auch die <i>Sachen</i> ein Wort mitzureden haben! —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "Darum darf auch 38 kyminon, das richtig von <i>kammōn</i> abgeleitet wird, nicht mit skammonia durcheinandergeworfen werden. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "33 kyparissos und <i>gōfer</i> gehören zusammen, aber die Digression auf <i>gofrīt</i> = <i>kebrītā</i>, Schwefel ist verunglückt. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "29 lapsa ist nicht aram. <i>lifta</i> (L<small>AGARDE</small>). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "29 führt lepidin des Diosk., ein syr. Gemüse und Heilmittel irrigerweise auf <i>lefet</i> zurück."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "Diosk. I 281 Spr. I 209 W. kennt lepidion als Synonym von gingidion und läßt es von Syrern <i>adoriū</i> nennen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "Es ist sehr fraglich, ob man 46 <i>lōtos</i> mit M<small>USS</small>-A<small>RNOLT</small> zu <i>lōṭ</i> stellen darf. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "39 magydaris ist nicht מקטרת sondern מחרות. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "31 malachē und malva — das haben B<small>OCHART</small> und F<small>ICK</small> festgestellt — stammen nicht von <i>mallūăḥ</i>, wofür ja auch die Sachen nicht stimmen. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "21 maschalē ist nicht das freierfundene משיכלא sondern מתחלא (F 1, 93. 2, 334). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "52 mespilē ist falsch zu dem erfundenen משפל angeblich „niedriges Gewächs“ gestellt, 26 mimaikylon zu dem unmöglichen ממאכל, angeblich „Speise“. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "44 myrikē gehört nicht zu מרר, bitter und <i>mōrīḳā</i> Saflor (nicht Krokus!) ist davon himmelweit verschieden. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "39 Bittermandelöl, metōpion, hat mit <i>nāṭaf</i>, tropfen, nichts gemein: es tropft ja nicht, sondern es wird gepreßt. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "28 phakos und aphakē dürfen nicht mit פח „Platte“, טלפחא Linse kombiniert werden, auch mit dem übersehenen טופח nicht. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "32 prason stammt trotz L<small>AGARDE</small> nicht von <i>kurrāt̠</i>, ebenso 32 sikyē Kürbis, sikyos Gurke nicht von <i>ḳiššūʾā</i>, lies <i>ḳiššūt</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "51 sonchos zu <i>sikkīm</i> zu stellen ist ein grober Mißgriff. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "21 spadix ist nicht gr. Ursprungs; es stammt von <i>šĕbāṭā</i> (F 2, 333. zu spadix H<small>EHN</small> 606). 122 spathē ist nicht zu שבט gehörig. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "30 zakeltis Kürbis darf nicht zu <i>zōḥelet</i> gestellt werden und 33 zerna Cyperus nicht zu זרען, das es als Singular gar nicht gibt (F 3, 30)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 6,
+   "text": "Aus dem Orient stammen nach L<small>EWY</small>: argemōnē nach L<small>AGARDE</small> [p. 125] aus ארגמן (L<small>EWY</small> 49). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "balaustion aus בלצא (F 3, 93. L<small>EWY</small> 25). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "balsamon aus בשם, auch nach Syrien zurückgewandert als בלסמון. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "bambax aus pers. פנבה (F 2, 241). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "barakinēsin des Hesych. ist ברקנים Ri. 8, 16 wie L<small>EWY</small> 51 richtig gesehen hat. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "bardanē, mpardanē ורתן dunkler Herkunft (F 1, 378). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "bdellion aus בדלח beide aus dem skr. (F 1, 304). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "brathy, boraton (aber nicht pros des Hesych.) ברתא (L<small>EWY</small> 34). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "chalbanē חלבנה (F 3, 456). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "chydaios aus חצר verschrieben? (F 2, 321). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "gigarton, gigartis <i>gīgartā</i> (L<small>EWY</small> 23. F 1, 80. 90). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "gelgithes pl. Hesych., Kern im Knoblauchkopfe, Knoblauchkopf zu gulgaltā, golgota Schädel (L<small>EWY</small> 32). Vgl. קפלוט! —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "ebenos הבנים [Lies <i>hŏbnīm</i>, Haṣōfe, Budapest 6, 24. M<small>ARTI</small> zu Amos 3, 15 schlägt nach der Septuaginta בת־הבנים vor.] beides aus unbekannter Quelle (L<small>EWY</small> 35). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "ēryngion?? הרגנין —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "hyssōpos aus אזוב. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "hysōpis Hesych. = sampsychos d. i. שומשוק wie ēzōb (F 2, 95). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kankamon, <i>kamkām</i> aus Indien. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kannabis und קנפא beide fremden Ursprungs. Ersteres ins Mišnische und Arabische entlehnt (F 1, 262). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kardamomon, karphea arab. קרפה, karyophyllon קרונפל, kassia, kinnamon, kitto (<i>ḳiddā</i>) stammen aus Indien. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kasytas, kadytas ist כשות (F 1, 453). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kommi ist LW aus dem Ägyptischen, daraus <i>ḳōmos</i> (F 2, 389). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "konaros aus כנרא (F 3, 135). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kostos קושתא aus Indien. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kottana קטן (F 1, 240). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kypros כופר (F 2, 218). Irrtümlich stellt L<small>EWY</small> 41 <i>kōfer</i> auch zu kypeiros. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "lēdanon von aram. <i>lādnā</i> (ungenau L<small>EWY</small> 46 von arab. <i>lādan</i> F 1, 363). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "libanos, libanōtos <i>lĕbōnā</i> (F 1, 312). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "myrrha <i>mōr</i> (F 1, 306). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "nardos, nardostachys <i>nērd</i> aus Indien (F 3, 482 ff). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "ōkimon stammt vom aram. חוכא (F 2, 79). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "apobalsamon siehe balsamon. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "oryza אורז aus Indien (F 1, 732). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "papyros פפיר wohl ägypt. LW (F 1, 563 f). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "peperi פלפלין usw. stammt aus Indien (F 3, 49). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "phykos stammt von פוך (F 1, 19). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "pistakia פסתקא sind pers. Ursprungs (F 1, 198). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "rhimbai Pf 363. Hesych. führt man auf <i>rimmōn</i> zurück. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "rhodon und <i>wered</i> sind Lehnwörter. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "santalon und seine aramäischen und arab. Formen stammen aus Indien (F 3, 345). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "sēsamon stammt von שומשמא (F 3, 1). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "sisōn ist nach שנניתא in sinōn zu ändern, ebenso der systematische Name Sison (F 3, 472). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "sizypha, zizuphon stammt von שיזפין auch ngr. tzitzyphia. Es ist als זוזפא[?] nach dem Orient zurückgewandert (F 3, 252). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "souson und שושן sind ägypt. Ursprungs (ZDMG 46, 117). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "styrax nach L<small>AGARDE</small> צרי (F 3, 394). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "sykaminos aus שקמה (F 1, 274). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "tarchon aus arab. <i>tarchūn</i> (Pf 77. F 1, 386). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 6,
+   "text": "[p. 126] taraxacum wird nicht mit L<small>EUNIS</small> 736 aus taraxis — Augenentzündung, oder taraxis, Unruhe + akeomai, heilen, stammen, sondern LW aus dem pers.-arab. sein. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 6,
+   "text": "zizanion זונין (L<small>EWY</small> 52. F 1, 728)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 7,
+   "text": "Bevor ich die griechischen Lehnwörter im Mišnischen zusammenstelle, muß ich eine Reihe verfehlter Kombinationen zurückweisen, welche mišnische oder talmudische Wörter auf griechische Entlehnungen zurückführen wollen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "aira LW 415 für das gutsemitische עירית, Affodill F 2, 152. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "apion LW 105 für חפירה, אפייה. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "akylas LW 44 für כליסין, אכלסין F 2, 391, Früchte von Prosopis Stephaniana Spreng. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "aron LW 234 für הרני Malve F 2, 228. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "bēchion LW 154 für בכיים F 3, 235. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "botrys LW 147 für בותרא. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "galion LW 176 für גלי. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "ēryngion LW 234 für הרנוגא F 2, 217. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "iton und hydnon LW 33 und 597. איטן F 1, 570. 572. 579 f. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "hēpatorion LW 229. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "kalykosis חליקוסתא. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "kerinthon LW 540 für קירינטון F 2, 165. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "kolytron LW 543 für קלוסטה. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "kontarion LW 553 קטרונים. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "kromyon LW 184. 565 für גרזימי. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "melissophyllon LW 347 für מסרולה. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "xiphion LW 391 für סיפנים F 1, 388. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "phragellion LW 489 für פרכיל. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "rhamnos LW 27 für אורנס F 3, 362. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "sambūkos LW 385 für סימלק F 1, 332. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "satyrion LW 498 für צתרי!"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 126,
+   "para": 9,
+   "text": "b Griechische Fremd- und Lehnwörter der Juden und Aramäer."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 10,
+   "text": "Als Fremdwörter aus dem Griechischen sind die dem Stile des Midraš eigentümlichen, als Verschönerung des Stils empfundenen fremden Wörter (LW 2, 619), die allerdings manchmal bloß ein Überrest der griechischen Vortragssprache der Midrašlehrer sein dürften."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 10,
+   "text": "Solche Fremdwörter sind: baïon LW 136. F 2, 328. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 10,
+   "text": "elation oder elatinos LW 53. F 3, 16. 39. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 10,
+   "text": "sphendamnos LW 91. F 1, 47. 3, 21. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 10,
+   "text": "Als Fremdwörter kommen vor j krinon LW 540, karya + persika LW 493. 539. F 2, 32 und chrysolachanon LW 300. F 1, 344. 353, petroselinon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 11,
+   "text": "Als Lehnwörter erscheinen meist schon im ersten nachchristlichen Jahrhundert (F 3, 1 f) d. h. in mišnischer Zeit: akakia LW 125. F 1, 649. 2. 387; apsinthion; asparagos LW 93. F 1, 483 Kohlkeim. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 11,
+   "text": "bakcharis LW 139. F 1, 370. 444. בורכייר T Kil. III. 77₂₄."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 11,
+   "text": "Das dazu gestellte בוכריא Švi. 7, 2 ist weder rote Rübe [p. 127] (D<small>ALMAN</small> 2, 55), noch Kaper F 1, 330. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "bikion LW 151, auch pal.-aram., syr. und daher arab."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "Es ist nach Sophokles 309 bei Galen VI 332 aus dem lat. vicia entlehnt und kommt auch im edictum Diocletianum vor. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "chartes F 1, 561 ff. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "dadion, dadinon LW 186. F 3, 45. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "damaskēna LW 218. F 3, 167 דורמסקין. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "daphnē LW 215. F 2, 119 f. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "fucus siehe unten. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "gingidion LW 179. F 1, 430. 651. 3, 449. Bedeutung zweifelhaft. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "bolbos LW 139 Muscari comosum Mill., Schopfhyazinthe F 2, 184. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "gongylidion LW 183, kein Pflanzenname, sondern (wie gr. Pille) der runde Kopf der Rübe (Raši Ber. 39ᵃ) oder Rübenscheiben (Raši Kt. 61ᵃ), da es immer in Verbindung mit לפתא steht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "So auch Hg. 59₂₆, wo es am Rande ungenau, durch ʿ<i>asālīǵ</i> wiedergegeben wird. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "iris LW 42 nach dem Gen. ireos אריום F 1, 2. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "isatis LW 36. 379. Isatis, Waid F 1, 494. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kannabis. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kapparis LW 561. Blütenknospen der Kaper F 1, 325. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "karyotis LW 520. F 1, 59. 2, 31. 321 f. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kaulos LW 507 Kohlstengel F 1, 483. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kedros. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kephalōton LW 560 Porree mit großgezüchteter Bolle. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kinara LW 534 Artischocke F 1, 407. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kissos LW 535 Epheu F 1. 219. Epheu in der Nähe Palästinas nur in Petra wildwachsend."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "In Syrien scheint es häufiger zu sein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "Gepflanzt bildet es dicke Stämme."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "D<small>ALMAN</small> AS 1, 82. 260 <i>meddāde</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kolymbas LW 294. 544 Speiseoliven קלופסין. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "ḳommi. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "ḳonditon LW 512 Würzwein F 1, 60. 99. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "krambē LW 49. 295 Kohl F 1, 482. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "krustuminum. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "lapsanē LW 318. F 1, 520. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "mastichē LW 346 Mastix F 1, 190. 362. 3, 391. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "melia LW 335. F 1, 465. 2, 286. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "melimēla LW 336. F 3, 2. 215. 247. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "mēlopepōn LW 336. F 1, 531. 535. 551. 3, 2. 215. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "minthē LW 337 Minze F 3, 318. 358. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "myxa LW 324. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "napus LW 365 נפוץ, נפום F 1, 515. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "narkissos LW 367 Narzisse F 1, 220. 2, 161 f. 207. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "[narthex LW 367. Pf 339. F 3, 420. 458.] —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "Nikolaos LW 366. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "opora genauer opōriaia LW 102. 433. B. r. 72, 2. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "persika LW 475. 493 Pfirsich F 2, 31. 3, 160. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "petroselinon LW 443. F 3, 426. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "pēganon LW 439. F 3, 317. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "phasiolos LW 462. 469 פסיליא, פלסלום."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "Aber irrtümlich 111 zu אפסיות F 2, 508. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "phibaleōs LW 139. F 1, 240. 2, 184. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "pholiāton LW 458 foliatum unguentum. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "phyllon LW 445. F 2, 117. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "pison LW 452. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "polytrichon LW 425. F 1, 11. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "pontika (karya) LW 427. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "pyxinon LW 473. F 1, 316. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "rhododaphnē LW 233. F 1, 205. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "<i>sagalina</i> 3, 16. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "sphēkōma LW 112. F 2, 304. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "spongos LW 89. 91. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "staktē LW 80. 379 f. F 3, 82. 393. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 11,
+   "text": "[p. 128] staphylinos LW 82. F 3, 420. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 11,
+   "text": "strobilos LW 121. F 3, 15 f. 40. 42. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 11,
+   "text": "struthion LW 122. F 1, 639. 641 f. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 11,
+   "text": "tēganon siehe pēganon. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 11,
+   "text": "thermos LW 585. F 2, 453 Lupine. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 11,
+   "text": "trōximon LW 271."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 12,
+   "text": "Gruppieren lassen sich die 61 Entlehnungen wie folgt:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 13,
+   "text": "<i>Gartengewächse</i>: daphne, iris, kissos, minthē, pēganon, rododaphnē, phyllon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 14,
+   "text": "<i>Nutzpflanzen</i>: balsamon, bikion, thermos, fasēlos, fasiolos, isatis, kannabis, kapparis, kaulos, kephalōton, krambē, kynara, lapsanē, mēlopepōn, staphylinos, trōximon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 15,
+   "text": "<i>Obstarten</i>: damaskēna, kolymbas, fibaleōs, krustumina, melimēla, Nikolaos, persika."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 16,
+   "text": "<i>Bäume</i>: akakia, kedros, melia, strobilos."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 17,
+   "text": "<i>Verschiedenes</i>: akylos? bakcharis? kommi, mastichē."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 18,
+   "text": "Syrische Lehnwörter aus dem Griechischen habe ich, soweit das Geoponikon in Betracht kommt, Pf 23 nachgewiesen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 18,
+   "text": "Sie sind in die folgende Liste mit aufgenommen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 19,
+   "text": "akakia als Heilmittel (F 2, 388.), agarikon, anison, apsinthion, asparagos, berikokka, bikion, bolbos, dadion, daphne, dorakina, entybia, euphorbium, gingidion, heleïos, īris, isatis, kapparis, karon, karyon pontikon, kardamon, karyotis, kastanea, kephalotos, kerasia, kolymbas, krambidion, kyamos, kynaras, mastiche, mēkōn, mēlopopōn, molochē, paiōnia, pēganon, persikon, pyxinon, rhododaphne, sagalinon, sasamina, seseleōs, sikala, sisymbrion, skilla, spongos, staphylinos, stoichas, strobilos, thermos, troximon, bakcharis, chartēs, damaskēna, fucus, glaukion, kalamos, kannabis, kassia, kaulos, kedros, kissos, kommi, krustuminum, lafsan, melia, melimēla, minthē, myxa, napus, narkissos, nikolaos, opōriaia, petroselinon, phasiolos, phibaleōs, pholiaton, phykos, phyllon, polytrichon, staktē, struthion, tēganon."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 128,
+   "para": 20,
+   "text": "c Orientalische Lehnwörter im Griechischen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 21,
+   "text": "Den Lehnwörtern aus dem Griechischen stehen die aus dem Orient stammenden im Griechischen eingebürgerten Lehnwörter gegenüber."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 21,
+   "text": "Als solche sind anzusehen:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "agallochon F 3, 412. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "aloē LW 51. F 2, 149. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "ammi 3, 420. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "amōmon 2, 108. 3, 498. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "anemōne 3, 118. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "angūria 1, 534. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "anison 3, 468. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "argemōnē? 2, 36 f. 3, 117-119. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "[p. 129] balaustion 3, 93. 96. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "balsamon LW 116 f. 159 entlehnt und nach dem Orient zurückgewandert. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "bdellion F 1, 304 f. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "brathy 3, 33. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "canna 1, 665. 686. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "chalbanē 3, 420. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "chitōn 2, 210. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "chydaei FW! 2, 230. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "curcuma 1, 401. 547. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "diaxylon FW! 2, 426. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "ebenos, ebelinos LW 6 und 280. F 1, 589. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "entybion LW 66 nach dem Orient zurückgewandert F 1, 419. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "fucus 1, 22 nach dem Orient zurückgewandert. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "gabalium FW 2, 115. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "gāfet ngr. 2, 290. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "gandomen 1, 774. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "gizir FW 2, 113. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "gorphion 1, 277. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "hērōneon FW 2, 153. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "hyssōpos 2, 87. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kadytos 1, 453. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kakūle 1, 490. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kallaïnos 1, 500. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kankamon 3, 32. 395. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kannabis LW 551. F 1, 256. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "karnabadion 3, 440. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "karpasos 1, 567. 2, 235. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "karpēsion 3, 62."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "karyophyllon 1, 334. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kassia 2, 113. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kasytas 1, 453. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kedros, kedrinon LW 500. F 3, 42 nach dem Orient zurückgewandert. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kibōrion, kibōtion 2, 282. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kiki, kikinon FW 1, 608. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kinnamon 2, 113. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kisthos 1, 362. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kitto FW 2, 115. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kommi LW 508. F 2, 388 nach dem Orient zurückgewandert. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "korsipion 2, 236. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kostos 1, 372. 391. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "krokos 2, 15. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kūrmi FW 1, 719. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kyminon. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kypros 2, 220. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "ladanon LW 309 nach dem Orient zurückgewandert. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "libanos F 1, 312 f. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "madelkon FW 1, 304 f. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "magydaris 3, 455. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "maker 2, 60. 3, 135. 395. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "marulion 1, 425. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "maschale 2, 334. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "melintzanion 3, 378. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "mota? amota? 1, 613. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "myrrha 1, 689. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "nardos, nardinon nach dem Orient zurückgewandert. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "nuphar 2, 280. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "occhi FW 2, 418. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "ōkimon 2, 78. K<small>EIMER</small> 1, 24. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "olibanum F 1, 312. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "oryza LW 26. F 1, 730. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "othonna 2, 374. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "papyros LW 450 nach dem Orient zurückgewandert F 1, 317. 562 f. 568. 572. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "peperi 3, 54. 61. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "persea 1, 240 f. 3, 347. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "phukas 1, 719. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "phykos s. fucus. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "phuntukia 1, 612. 617. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "pistakia LW 111. 474. F 1, 191. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "rha F 1, 344. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "rhasdon 1, 9. 515. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "rhodon LW 237. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "saccharum F 1, 759. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sagalina LW 47 nach dem Orient zurückgewandert F 3, 490. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sagapēnon 3, 420. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "salgamarios 1, 489. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sampsucum 2, 96. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "saphrani 2, 25. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sari 1, 572. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sasamina סיסם, echte Diospyros-Arten LW 46. F 2, 434. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "satureia 2, 103. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "scammonium 1, 451 f. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sebennion 2, 331. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "serichatum FW 2, 114. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sesamon F 3, 1. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "seseli? 3, 420. 470. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sikera, sikarikon? 1, 753. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sinōn (sisōn) 3, 420. 472. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "siphōn 1, 686 ff. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sūson, sūsinon 2, 174. 3, 487. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "spadix 2, 333. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "spinachia 1, 351. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "styrax LW 522. F 3, 338. [p. 130] 391. 394. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "thymbra 2, 105. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "toxicum: Übersetzung 1, 363. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "usnea 1, 24. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "xylaloē LW 124. F 3, 413. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "zapharas 2, 25. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "zizanion 1, 724 f. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "zizyphon, sizyphon LW 580. F 3, 140. 252. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "zythos 1, 718."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 130,
+   "para": 23,
+   "text": "d Syrische Pflanzennamen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 24,
+   "text": "<b>A Wiedergabe griechischer Pflanzennamen.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 24,
+   "text": "Wie übersetzen die syrischen Gelehrten, Sergius aus Rīšʿaina und Ḫonein b. Isḫāḳ, die griechischen Pflanzennamen des Dioskurides, Galenus, Paulos von Ägina und des Geoponikon?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 24,
+   "text": "Ich gebe die griechischen Wörter und die syrischen Wiedergaben, zur Vereinfachung jene in lateinischer, diese in hebräischer Schrift."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 24,
+   "text": "[Die mit * bezeichneten werden auch transkribiert und nicht übersetzt.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 25,
+   "text": "Abrotonon ברכתא, achras כמתרא בריא, adianton סער גנברא, aeizoon חי לעלם, agnos שוניא, agria astaphis אפשתא דטורא, agriomyrikē ערא, agrostis יבלא, גרציתא, *aigeiros חורא, חורניתא, aegilops דושרא, aigokeras שבלילתא, aira זונין, akalēphē קרצביתא, akantha כובא, akoron ויץ[?], akrochordones לגנא, alisma אבוב רעיא, althaia נטפתא, ambrosia שוצרא, amarakon קובלא, ampelos כרמא, גפתא, amyron טרשקוק, *anagallis אדני עוקברא דארמיא, anakardion בלתור, anchusa חלמתא, חס חמר, andrachne פרפחינא, anemōnē כלוניתא, anēthon שבתא, anthemis קובלא, *aparīnē עכובא, קורטבת חקלא, aphakē ביקא, apios <i>a)</i> כמתרא, <i>b)</i> פוגלא, *arisaron נובא, לופא עקסקסא, aristolochia ספלולא, arkeuthos ארזא (ערקא), *armeniakon mēlon ברקוקיא, arnoglosson לשן אמרא, לחכא, aron לופא, artemisia שוצרא, צוצרא, asklepias קונברא, aspalathos קינדול, קיסא דנרדין, asparagos בסר עבא, ערבתא, asphodelos עירונא, asplēnon דנדלא, aster attikos ארבוביא, astragalus רגלונא, atraktylis כשובא, atraphaxis קטפא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 26,
+   "text": "Balanos בטמתא, bambax עמר גופנא, batos סניא, batrachion נורתא, bdellion מוקלא, רומא דארעא, beleninon לוגבד[?], bliton קטפא, זרבוזא, bolbos בולבס, bolbos agrios בצלא בריא, bromos פושרא, bryon לועא (קטתא, חזיתא[?]), bryon thalassion שנתא, לועא דימא, bubonion ארבוביא, bunias לפתא דברא, buphthalmum ורדא דחמרא (übers. עין תורא)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 27,
+   "text": "Chalbanē חלבניתא, chamaeleon דרישתא, chamaimēlon קובלא, *chamaepitys מררת כאפא, chamelaia זיתא דברא, מזריון, *chelidonion עקר כורכמא, *chondros כונתא, חלטיתא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 28,
+   "text": "Damaskēna חחוניתא, דאמסקנא, damasōnion אבוב רעיא, daukos גזר, daukos agrios חורבסא דדברא, dendritis סתא הלכתא[?], *diktamnos קרנא, *doryknion אוחלא, drakontia לופא, dryopteris נשרא, חלפא, drys בלוטא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 131,
+   "para": 29,
+   "text": "[p. 131] Elaia זיתא, *elelisphakos טלפחונא דדברא, elymos דוחנא, *epimēdion כפא דדברא, epithymon כשותא, erebinthos חמצא, ereikē אברשא, ערא זעורא, ērigerōn אדריון, erineos תובא, eryngion שנת דאבא, הרגנין ? erysimon חלינא, חליתא, erythrodanon פותא, eupatorion אבגר, euphorbion אכל יתה, יתועא, euzōmon גרגירא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 131,
+   "para": 30,
+   "text": "Galiopsis קטפא סומקא ? gentianē סמא דהויא, glēchōn קורניתא דנהרא, glaukion ממיתא, glykyrrhiza שושא, gnaphalion בוצינא, gongylē לפתא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 131,
+   "para": 31,
+   "text": "Halikakabon חומרי מרגא, hēdyosmos ננעא, *helenion עגרשא, helleboros חורבכנא, helxinē כשותא, hermodactylos חמצליתא, herpyllos, syn. sisymbrion סיסנבר, עגרשא, hibiskos נטפתא, hipposelinon כרפסא רבא דיעא במרגא, *holoschoinos קניא, hydnon ערדא, hyoskyamos שכרונא, *hyperikon פרעא, hyssōpos זופא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 131,
+   "para": 32,
+   "text": "Ion מנישכא, isatis קנעא, אסטים, ischas תאנא יבישתא, itea ערבתא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 131,
+   "para": 33,
+   "text": "Kachryon קקולא, kalamintha סחי בארעא, kalamon קניא, kannabis קנפא, קנבום, kapnos כמונתא דדברא, מרמורינא דדברא, kardamomon קרדמנא, kardamon תחלא, karyon basilikon גוזא, karyon pontikon אלסרא, בונדוק, kassia קסיא, משלחתא דבסמא, kedromēla = kitria אטרוגא, חזורא מדיא, kedros ארזא, שרוינא, kēkis עפצא, אפצא, kenchros פרגא, kentaurion ערבוז, keratia, keratōnia חרובא, kichōrion חדבא[?], kissos חבלבלא רבא, klēthrē חורא, knidē חככא, זאטאיי, קרצבתא, קנידתא, knikos כשובא, kokkymēlea אילנא דחחא, kolchikon חמצליתא, kolokasia לופא, kolokynthe פקועא, בנת מריר, קטות חויא, קראא, kolophonia דועתא דארזא, komaros קטל אבוהי, גרגנסא, kōneion צהרוא, ביש מושך, (שכרונא ?), kōnos ארזא, korchoros מלוכיא, korianon, korion כוסברתא, krambē כרבא, krambidion (arab. קרנביט) תרובתר, krania אילנא דמוראן, ניקא ? krinon שושנתא, krios חמצא אוכמא, גיזבריא ? krithē סערתא, krommyon בצלא, kydonia אספרגלא, kyklaminos רקפתא, kyminon כמונא, kynokephalon לשן כלבא ? kynomoron שושם דאבא, שושן דאבא, kyparissos שרוינא (אילנא דמשחא), kypeiros סעדא, kypros כופרא, kytinos כופתא דרומנא, kytisos הבבא דרומנא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 131,
+   "para": 34,
+   "text": "Lampsanē חרדלא דדברא, lapsan לפסן, lapathon חמועיתא, lathyris ברת מרתא, lathyros חורלא, leontopetalon עקרא דערטניתא, leontos botanon געקילא ? lepidion ארדלא, leukē חורא, leukoïon כיריג[?], ligystikon תבלא פתיא, linon כתנא, *linozostis חבלבלא, lithospermum קולת ? lobia לוביא, lōtos <i>a)</i> בנרא, <i>b)</i> גרגורינא, הנדקוקא, lygos = agnos שוניא, lykion מררת פילא, *lysimachion שרגא דקנטרופוס."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 131,
+   "para": 35,
+   "text": "Maker צרוא, malachē רוענא, mandragoras יברוחא, marathron שומרא, mēdikē אספסתא, melampyron חטתא, melanthion שבבונא, mēlea חזורא, mēlea persikē דורקינא, (חזורי פרסיא, פרסיקא), mēla armeniaka ברקוקיא (חזורא ארמניא), melia מילה, עזרריתא, melilotos כליל מלכא, melimēlon אספרגלא, melinē דוחנא, melissophyllon אטרוגיא, גגנא, mespilon זעררא, minthē ננעא, [p. 132] mōly בששא, פיגנא דדברא, myakanthos כובא דגמלא, היזמא, mykē, mykētēs פטוריתא, myrikē ערא, אתלא, myrobalanos פסתקא דשיול, myrrha מורא, myrsine אסא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 36,
+   "text": "Napy = sinēpi חרדלא, nardoš, nardostachys נרדין, שבלתא, narthēx קלהלהא, nērion רודדפנא, הרדוף, nymphaia כרבא דמיא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 37,
+   "text": "Ochros חמצא, oinanthē כרמא, ōkimon חוכא, olyra כוסמת, opobalsamum פורסמא, origanon זופא רבא, קורניתא דהקלא, ornithogalum הלביצא, orobos כושנא, oua זוזפא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 38,
+   "text": "*Paliouros דרדרא, *papyros ארבנא, pēganon פיגנא, p. agrion בשושא, peplis, *peplion פרפחינא דדברא, pepōn פטיחא, *persea חלופא, חולפא, peukē ארזא, שרוינא, *phakos טלפחא, phillyrea אשכרעא, *phlomos בוצינא, phlomos idaios עגרשא, *phyllon פלא, *physalis חומרי מרגא, pisos מגא, pitys ארזא ועורא (ערפתא חורא[?] ?), platanos דולבא, *polion אספרוא דרעותא, הרבג, *polygonon שבטבטא, polyphoros קדתא, prason כרתא, prinos בלוטא, טרשא, סנדינא, prosopitis ורתן, psilōthron = ampelos leukē סלתא lies כתא ? (פסלותרא BB 1587 keine Pflanze, sondern eine Salbe), ptelea דדרא, pteris חלפא, נשרא, pyrethron עקר קרחא, pyros חטתא, pyxos אשכרעא (ערקא)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 39,
+   "text": "Rhamnos הטטא, rhaphanis פוגלא, rhoia רומנא, rhus אוגא, rhus syriakos סומקא סורייא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 40,
+   "text": "Sagapēnon ירורא, sampsychon מרדגוש, satyrion אשכי תעלא, schinos לטמא, אילנא דכיא, *schoinanthos יבלא דימא, יבלא, חלפא, selinon כרפסא, seriphon סיחא, seris הרבא, sesamon שושמא, seseli צורבא, sētanion חזורא דדברא, seutlon סלקא, sideritis סם תרין, sidion רומנא, sikys קטותא, silphion אגדנא, silybon עכובא, sinapis בר גנתא, sion סחיא בארעא, צוצרא, כרפסא דעל מיא, siphōn שובלי תעלא, skolopendrion דנדלא, skolymos עכובא, skorodon תומא, smilax לוביא הנדויא (קששתא), smyrna מורא, smyrnion כרפסא דברא, כ׳ דחמרי, staktē שומנא דמורא, עצרא דאסטורכא רטיבא, staphis אפשתא, staphylinos גזר, auch LW., stoibē חלפא (קישרא ?), strobilos ארזא רבא (אצטרובילין <i>ṣnaubar</i> ob auch „Zirbel“ ? Zirbelnuß bezeichnet manchmal auch die Piniennüsse), struthia אספרגלא, *struthion עדריא, strychnos ענבי תעלא, styrax אסטורכא, sykaminos שקמא, sykomoraia תאתא פכידהתא, sykē תאנתא, *symphyton קויא (קונא) ?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 41,
+   "text": "Tēlis פלילתא, תלתן, terebinthos בטמתא, teutlon סלקא, teuthrion פותא, thlaspi תחלא בבליתא, thridax חסא, thymbra צתרא (זנבורא), thymos זנבורא, חשא, tithymalon יתועא, חלב דבא, tragakantha אנקת אילא, tragion כביא דטורא (תישנא), tribolon קורטבא (קמוש, ברקנים), triphyllon אספסתא, גרגורינא, trychnos ענבי תעלא, ענבי חויא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 42,
+   "text": "Zeia כוסמין."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 43,
+   "text": "Über die zusammengesetzten Namen ist folgende wichtige Bemerkung [p. 133] N<small>ÖLDEKES</small> anzuführen (LCbl. 1881 Nr. 22): Die echt arabischen, die hebräischen und die sicher alt-aramäischen Namen zeigen uns, wie die Semiten auf diesem Gebiete von Haus aus verfahren."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 43,
+   "text": "Da scheinen z. B. Zusammensetzungen nach Art von buglosson oder kynosbatos ganz zu fehlen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 43,
+   "text": "Wir dürfen daher mit Gewißheit schließen, daß auch <i>leššān ʾemrā,</i> Widderzunge nur eine Übersetzung von arnoglōsson (ahd. scafes zunga, G<small>RAFF</small> 3, 871) ist, mag auch der Vergleich des Plantago-Blattes mit einer Zunge noch so nahe liegen, zumal diese Pflanze noch den einfachen aramäischen Namen <i>lāḥkā</i> (Lecker) hat, der als ursprünglicher anzusehen ist."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 44,
+   "text": "<b>B Wörtliche Übersetzung griechischer Pflanzennamen.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 44,
+   "text": "Wörtlich übersetzt werden die folgenden, meist zusammengesetzten Pflanzennamen sein:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 45,
+   "text": "Agrion lachanon ירקא דבריא, akoniton lykoktonon חנק דאבא, ampelos leukē גופנא חורא, -melaina אוכמא, ampeloprason כרתי כרמא, androsaimon דמא דגברא, apokynon קטל כלבא, arnoglosson לשן אמרא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 46,
+   "text": "Balanos myrepsikē בלוט בסמא, phoinikobalanos בלוט תמרא, buglosson לשן תורא, buphthalmon עין תורא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 47,
+   "text": "Chamaidaphnē דפנידין דשפפתא, chamaidrys בלוט ארעא, prasion סדן ארעא F 2, 74, chamaileon אריא דארעא, chamitis, chamaizēlos שפפא (כרמא), chrysolachanon קטפא דדהבא, ירקא דדהבא, glykysidē רומנא חליא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 48,
+   "text": "Dios balanos בלוטי זוס, dipsakos צהונא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 49,
+   "text": "Elaphoboskon רעיא דאילא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 50,
+   "text": "Heleioselinon כרפסא דמיא, heptaphyllon שבעא טרפוהי, heptapleuron שבעא אלעין, heliotropion צמר יומא, hedysaron pelekinos ברבורא ? hippomarathron שומרא דסוסיא, hiera botanē עסבא כהניא, hippuris דונב סוסיא, hydropeperi פלפלא דמיא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 51,
+   "text": "Klinopodion כרע ערסא, kokkos knideios פרדתא דקנידתא, koronopus כרע קרונא, kynoglosson לשן כלבא, kynosbatos סניא דכלבא, kynosorchis אשכי כלבא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 52,
+   "text": "Lagopus כרעי ארנבא, leontos botanon עסבא דאריא, leukakantha כובא חורא, linospermon זרעא דכתנא, lithospermon זרע כיפא, lykoktonon קטל דאבא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 53,
+   "text": "Melamphyllon אוכם טרפא, mēlea persikē חזורי פרסיא, myosōta אדני עוקברא, myosuros דונבת עוקברא, myriophyllon דרבו טרפוהי, בר עסר אלפיא טרפא, myrobalanos בלוט בסמא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 54,
+   "text": "Opos kyrenaikos דועתא דקורינא, oxyakantha כובא חריפא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 55,
+   "text": "Pardalianches חנק נמרא, pēganon oreinon פיגנא דטורא, pentorobon [p. 134] חמש פרדוהי, peristereōn רעיא דיונא, petroselinon כרפסא דשועא, phakoeides איך דטלפחא, phakos hos epi tōn telmatōn טלפחון מיא, phoinikobalanos בלוט דקלא, ב׳ תמרא, polygonaton גונותא עקרא דסגי, *polyknēmōn סגי קוצתא, polypodion סגי רגלא, polyspermum סגי זרעא, potamogeiton לועא דעל מיא, שבב נהרא, potērion כסא, pseudokassia דגלא, pseudōnymos דגל בכוניה, psyllion זרע קטונא, זרע פורתענא, pyknokomon סבים קוצתא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 56,
+   "text": "Skorpiouron עוקץ עקרב, stachys שבלתא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 57,
+   "text": "Tragopogon דקנא דתישא, tragion תישנא, trichomanes סער גנברא, triphyllon תליתי טרפא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 58,
+   "text": "Virga pastoris מטה הרועים (im hebr. Kanon)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 59,
+   "text": "*Xiphion = iris agria שושנתא דדברא, xylaloë קיסא דבסמא, xylobalsamon קיסא דפורסמא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 60,
+   "text": "<b>C Bloße Transkribierung griechischer Pflanzennamen.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 60,
+   "text": "Für eine lange Reihe von Pflanzen reichte der syrische Sprachschatz der Übersetzer nicht aus."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 60,
+   "text": "Diese Pflanzennamen werden einfach transskribiert, wobei aber einzelne derselben (*) ab und zu doch auch syrisch wiedergegeben werden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Achilleios, adipson, agēraton, *agrostis, *aigeios, akinos, aktē, alkea, alsinē, alypon, alysson, amarantos, *anagallis, androsakes, anōnis, anthyllis, antirrhinon, *aphakē, aparinē, arachos, archezōstis, *arisaron, arktion, *armeniakon mēlon, arōnia, askyron, *asphodelos, asyria."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Bakcharis, bēchion, betonikē, botrys = ambrosia, bretannike, bryonia, bunion."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Chamaikissos, chamaileukē, chamaisykē, chondrilē, chrysitis = chrysokomē, chytropus. *Damaskēna, *daphnē, daphnē alexandreia, dēlia, *diktamnos, *doryknion, drabē."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Ebeninos, echīnos to phyton, echion, elatinē, elelisphakos, elichryson (Diosk. I 546 Spr. BB 633 f.), elleboros, empetron, enulion, *epimedion, epimēlis, epipaktis, ēranthemon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Galion, geranion."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Hēdysaron, *helenion, helxinē, hēmerokallis, hēmionitis, hērakleia, herpyllos, *hibiskos, hippophaës, hippophaiston, *holoschoinos, horminon, hyakinthos, hypēkoon, hypoglosson."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Idaia rhizē, isopyron."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Kachrys, kakalia, kalakanthē, *kalamagrostis, kardaminē, karpēsion, kaukalis, kēmos, kēpaia, kerasos, kestron, kirkaia, kistharos, klēmatis, klymenon, knēoros, kondrillē, konyza, koris, kotylēdōn, krataiogonon, krimnon, krission, kirsion, krokodeilion, krithmon, kyparissias, *kytisos."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Latopis, leimōnion, libanotis, *linozostis, lonchitis, lōtaria, lychnis, lychnitis, *lysimachion. *Maker, marmarītis, mēdion, mendēsion, mēon, metōpion, mimaikylon, moly, myagros, mylē, myrrhis, myrsinoidēs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Narkissos, naskaphthon, neuras."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Onagron, onobrychis, onocheiles (V<small>ULLERS</small> הוקילום), [p. 135] onōnis, onosma, onothēra, *opopanax, oreoselinon, osyris, othonna, oxyphyllon. *Paliuros, pankration, *paralios, parōnychia, parthenion, pentadaktylon, *pentaphyllon, peplis, perdikias, perdikion, periklymenon, *persea, petasitēs, petroselinon, *peukē, phalangion, phalaris, phasganon, phasiolos, phēgos, philetairion, philyra, phlonitis, phorbion, phormion, phykos, phyllitis, phyteuma, pissarion, *pissos, pityusa, platokyminon, polemōnion, *polion, *polygalon, *polygonon, *polyknēmōn, polytrichon, ptarmikē, pseudobunion, pseudodiktamnon, psychrotrophon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 61,
+   "text": "Rhodia rhizē."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 61,
+   "text": "Sabinos, sēsamoidēs, sisaron, skandix, *skorpiuron, skorpioeides, smilax, sonchos, sparganion, spartion, sphendamnos, sphondylion, stratiōtes, syagros."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 61,
+   "text": "Taxos, tēlephion, tēlinos, teukrion, thaliktron, thapsia, thēlypteris, thymalon, thymelaia, tragoriganon, trikokkon, tripolion, typhē."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 61,
+   "text": "Xanthion, *xiphion, *xyris."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 135,
+   "para": 62,
+   "text": "e Wandernde Wörter."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Wandernde Wörter begleiten die Kulturgeschichte."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Europa hat die meisten seiner Kulturgewächse aus dem Orient erhalten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Mit den Sachen wanderten vielfach die Namen ein, fanden aber manchmal wieder den Weg nach ihrer Heimat."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Balsam z. B. ist wieder nach dem Orient gelangt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Die überwiegende Kultur der Griechen, der Handel und Luxus der Römer hat manches Neue nach Palästina und Syrien gebracht, manches Einheimische in den Hintergrund gedrängt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Griechischer Vermittlung verdankte der Osten Hülsenfrüchte: bikia (vicia), thermos, lobia, fasēlos, pison."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Manche Obstsorte ging unter dem Namen, den ihr der römische Handel aufprägte: Damaszenerpflaumen, die Dattelsorten Nikolaos und Karyōtos, die berühmte Feigensorte fibaleōs und die feine Speiseolive kolymbas."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Pfirsich, Quitte (melimela,) die crustuminum-Birne, die Zirbelnuß strobilos ’[?] und die Frucht der Cordia myxa L. erzählen vom Einflusse der Griechen und Römer auf den syrischen Obstmarkt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Seine Einwirkung bezeugen Kraut, Kohl, die Senfart lapsanē, die Rübensorte gongylidion, der Pastinak, staphylinos, die Porree-Sorte kephalōton, sowie Petersilie, Endivie, Artischocke und Zuckermelone."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Ihren griechischen Namen behielt die Esche, melia, die einheimische Zeder nimmt den Namen kedros an und das verarbeitete Holz des einheimischen Buchsbaums nennt sich pyxinon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 64,
+   "text": "Der Hanf kam, wie seine Benennung קנבוס zeigt, aus Europa [p. 136]^{1}) nach Syrien."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 64,
+   "text": "Man wußte dort, das gewisse Kleidungsstücke — nach Maimūnī Socken und Strümpfe — in den westlichen Ländern der Mittelmeerküste mit Hanf bereitet wurden und nicht mit Leinen oder Wollfaser."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "Die Kil. 9, 7. T Kel. Bb. V 595₂₅. VII 597. T Neg. V 624₃₄. Semach. IX p. 95ᵇ Romm. Sifre II 234 genannten Kleidungsstücke sind trotz B<small>RÜLL</small>, Trachten 37. 47. K<small>RAUSS</small> LW2, 144, Haṣōfe mēereṣ hāgār 2, 114 noch nicht enträtselt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "Ganz verunglückt ist A<small>LBRECHTS</small> Versuch Bera, Bered und Phenan in der Kil.-Stelle zu finden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "מנעלות הפינון sind nicht Socken aus Phenon, sondern aus dem Byssus der Steckmuschel, <i>pinna</i> hergestellte Socken, wie ich bei K<small>RAUSS</small> LW angegeben habe."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "Über den Byssus der Pinnamuschel hat B<small>OCHART</small> Hieroz. 1, 488 gehandelt, wo er das mišnische כלך darin finden wollte, was auch Guisius zu Kil. 9, 2, R<small>EYNIER</small>, l’écon. des Juifs 364 vertritt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "D<small>OZY</small> 1, 853: On en fait un tricot des bas et des gants qui sont très chers; on en fabrique mème un drap estimé, en combinant cette substance <i>avec la laine</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "Arab. <i>ʾabu ḳalmūn,</i> hypokalamon, davon <i>ṣūf ul-bachr</i> Meerwolle, pinne marine, jambonneau (D<small>OZY</small> 1, 7)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "Man hatte nicht zu besorgen, daß dem mit Wolle gemischten Stoffe auch noch Leinen beigemengt wurde, denn in den fraglichen Gegenden wird nur Hanf verwendet: dies der Standpunkt der Mišna."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "Siehe noch Ahrens Physiologus deutsch p. 75: עמרא דדהבא pinikon erion, lana penna; eiria tēs thalattēs. הצמר הירוק Šaar hašamajim 44ᵃ₆."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 136,
+   "para": 66,
+   "text": "f Ursemitisches und Urindogermanisches."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 67,
+   "text": "G<small>UIDI</small> (Della sede primitiva) hat versucht, die ursemitischen Kulturpflanzen aus dem verglichenen Sprachstoffe herauszuschälen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 67,
+   "text": "Bei der unkontrollierbaren und uralten gegenseitigen Einwirkung der getrennten semitischen Völker aufeinander ist es sehr mißlich bei Kulturwörtern entscheiden zu wollen, wo Urverwandtschaft und wo Lehngut vorliegt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 67,
+   "text": "Auch beim Indogermanischen ist ja die Frage nicht endgültig gelöst worden, obwohl der ungeheuere Raum, auf dem die Indogermanen sich ausgebreitet haben, die späteren Wechselwirkungen erschwert und das Herausschälen des Urtümlichen erleichtert hat."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 68,
+   "text": "Ich stehe vom Versuche der Feststellung des ursemitisch gemeinsamen Bestandes an Pflanzennamen ab, will aber gerne zugeben, [p. 137] daß ich trotz meiner Bedenken einen gut vorbereiteten Versuch nicht für hoffnungslos halten würde."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 68,
+   "text": "Ob man allerdings dabei über „schwankende Vermutungen“ (H<small>EHN</small> 555) hinauskommt, ist fraglich."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 69,
+   "text": "F<small>ICK</small>*) führt in seinem 1873 erschienenen, ziemlich veralteten Buche „Die ehemalige Spracheinheit der Indogermanen Europas“ als gemeinsamen indogermanischen Besitz aus der Pflanzenwelt auf (p. 281): andhas Kraut, aira Grasart, Lolch? kaka Kraut, Grünes, nadhra Schilf."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 69,
+   "text": "Nahrungsmittel: karambha wahrscheinlich Kohl, karbhat Kürbis oder Gurke."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 69,
+   "text": "Bäume: pitu Fichte, bharga Birke, viti Weide, tamara, tamarika? papara populus?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 69,
+   "text": "Für Beeren und Baumfrüchte läßt sich keine ursprüngliche Bezeichnung nachweisen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 70,
+   "text": "Europäern gemeinsam sind (p. 287): alma Ulme, alsna Erle, kasla Hasel, knadia Nessel, galandi Eiche, pauka Fichte, vitia, vaitua Weide, salaka Salweide, bhaga Buche (p. 289)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 70,
+   "text": "Getreide (bharas): malna Hirsen, pura Weizen, ghardha Gerste, avina Hafer, also außer Roggen [und Emmer] die noch heute in Mitteleuropa gebauten Arten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 70,
+   "text": "Dazu: arva, arvinda Erbse, bhabha Bohne, makan Mohn, rapa Rübe, karmusa Lauch, kanapi Hanf."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 71,
+   "text": "Zehn Jahre später lehrt O. S<small>CHRADER</small> (Sprachvergleichung und Urgeschichte p. 356), die Gleichung karbata = cucurbita sei nach dem, was H<small>EHN</small> über die Herkunft der Cucurbitaceen aus Indien mitteilt, zu Schlüssen auf die Urzeit ungeeignet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 71,
+   "text": "Er bevorzugt die Gleichungen: skr. <i>yava</i> gr. zea; pehlevi <i>jurd-ak,</i> gr. krithē[?], hordeum."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 71,
+   "text": "Der europäischen Vorgeschichte schreibt er (p. 360) Gerste, Weizen, Spelt, Hirse, Flachs, Erbse, Bohne und Zwiebel zu, während Roggen und Hafer noch mangelten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 71,
+   "text": "Zu späterer Entlehnung gehören Hanf, Linse und Rübe."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 71,
+   "text": "Zahllose wertvolle Kulturgeschenke weisen in die syrisch-semitische Welt, so z. B. der Kümmel, der vom semit. <i>kammōn</i> über gr., lat., ahd. ins Slawische und Magyarische gelangt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 71,
+   "text": "Die Anfänge der Bodenkultur liegen jenseits der Grenzen der Geschichte selbst der ältesten Kulturvölker (H<small>OOPS</small>, Waldbäume 282)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 71,
+   "text": "Über den Stand der Frage in bezug auf die Getreidearten informiert P<small>AX</small> bei H<small>EHN</small> 559."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 137,
+   "para": 72,
+   "text": "g Gemeinsame nordsemitische Pflanzennamen. [p. 138]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 73,
+   "text": "J<small>ASTROW</small> = J<small>ASTROW</small>, Relig. Bab. 2. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 73,
+   "text": "H = D<small>ELITZSCH</small>, Assyr. Handwörterbuch. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 73,
+   "text": "KB = H<small>OLMA</small>, Kleine Beitr. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 73,
+   "text": "M<small>EISZNER</small> ZA 6."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אהל <i>uchulu</i> F 1, 645 J<small>ASTROW</small> 1051. H 43. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אורבן <i>urbatu, urbanu</i> F 3, 336. J<small>ASTROW</small> 128. H 128. KB 88. 92. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אזוב <i>zubu</i> H 251, <i>zūpu</i> M<small>EISZNER</small> 294. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אטד <i>eṭidu, iṭittu</i> F 3, 362. H 45. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אלון <i>allānu</i>? F 1, 622. 3, 14. H 71. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אלמגים?? <i>elammaku</i> F 3, 342. H 74. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אמלג <i>ammaluga</i> KB 60. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אסא <i>asu</i> F 2, 258. KB 60. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אספסתא <i>aspastu</i> 2, 463. H 110. M<small>EISZNER</small> 296. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אפר <i>apparu</i> 1, 580. H 115 Schilfdickicht. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "ארן? <i>erinu</i> 2, 120. 3, 14. J<small>ASTROW</small> 1009. H 135. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אשוחא <i>ašuchu</i> 3, 14. 39, <i>ušu</i> J<small>ASTROW</small> 1002. H 144. 380."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אשכרוע nicht <i>urkarīnu</i> 1, 316. 3, 14. H 134. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אשל <i>ašlu</i> 3, 400."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 75,
+   "text": "בדלה <i>budulchu</i> 1, 304. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 75,
+   "text": "בוצינא 3, 352 <i>būṣinnu</i> H 181? KB 64. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 75,
+   "text": "בטנה <i>buṭnu</i> 1, 193. 198. H 171. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 75,
+   "text": "בינא <i>bīnu</i> KB. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 75,
+   "text": "בצל <i>bison</i>? 2, 216. KB 66. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 75,
+   "text": "ברוש <i>burāšu</i> 3, 14. 33. H 188. KB 60. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 75,
+   "text": "בששא <i>biššu</i>?? 3, 508. M<small>EISZNER</small> 294."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 76,
+   "text": "גופר <i>giparu</i>? 2, 336. 3, 29. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 76,
+   "text": "גפן <i>gupnu</i> 1, 67. H 202. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 76,
+   "text": "גרגיר <i>gingiru</i>? 1, 491. KB 67. M<small>EISZNER</small> 291. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 76,
+   "text": "גרגנסא <i>girgiššu</i> 1, 592. KB 67. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 76,
+   "text": "גרגרנית <i>gurgurru</i> H 204."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 77,
+   "text": "דוחן <i>duchnu</i> 1, 739. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 77,
+   "text": "דולבא <i>dulbu</i> 3, 66. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 77,
+   "text": "דפרנא <i>daprānu</i> 3, 29. H 226. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 77,
+   "text": "דשא <i>dišu</i> HB 68. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 77,
+   "text": "דשרא <i>dišarru</i>? 1, 689. KB 68."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 78,
+   "text": "היגא <i>egu</i> 2, 418. 3, 362. H 13 = <i>dadānu.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 78,
+   "text": "הנדקוקא <i>ildaḳḳu</i>? 2, 474. KB 59. 72. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 78,
+   "text": "הרדופנא 1, 207, 209 ist trotz KB 80 und K<small>ÜCHLER</small> nicht <i>haldappānu,</i> Oleander, sondern eine als Salat verwendbare Komposite 1, 209."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 79,
+   "text": "זופרא 1, 509 <i>zapru, zapratu</i>?? KB 70 vgl. arab. <i>zafra</i> Helichrysum Aucheri Boiss. bei H<small>ERZFELD</small> Nr. 78. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 79,
+   "text": "זמבורא <i>zamburu</i> F 2, 105. H 257. M<small>EISZNER</small> 294. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 79,
+   "text": "זרירא Pf 321 <i>zuriratu</i> KB 71."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חבצלת <i>chabaṣillatu</i> 2, 156. KB 66. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "<i>Habaḳuḳ</i> n. pr. <i>chambaḳūḳu</i> H 281. KB 72. M<small>EISZNER</small> 296. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חוח <i>chachin</i> 3, 165. H 272. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חומעא <i>umṣatu</i>? KB 62. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חזור <i>chašchuru</i>?? 3, 235. KB 74. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חטה <i>ḥinṭa</i>? 1, 781. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חלביץ <i>chambaṣūṣu</i> 1, 600. KB 72. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חלמות <i>chillamūtū</i> n. pr.?? 1, 292. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חלף <i>alapū, elapū, elpitu, chuluppu</i> 1, 700 f. H 279. KB 92. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חמם nicht <i>amāmū,</i> denn Amomum ist kein Schminkmittel 3, 498. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חסא <i>chassu</i> 1, 425. KB 84, <i>chis</i> M<small>EISZNER</small> 293. M<small>EISZNER</small> 296 trennt davon <i>chassuchaltu, chassuchastu.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חרדל <i>chardinun</i>?? 1, 518. KB 65. 79. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חרוב <i>charrūbu</i> 2, 394. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חרול <i>challūru</i> 2, 437. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חשא <i>chašū</i> 2, 104; <i>chāšē</i> H 294. M<small>EISZNER</small> 294 syn. von <i>zambūru.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 81,
+   "text": "[p. 139] ירקונא <i>jarḳānu,</i> Küchenkräuter M<small>EISZNER</small> 295."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כונתא <i>kunāšu</i> 1, 774. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כוסבר <i>kusibirru</i> 3, 441. M<small>EISZNER</small> 294. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כופר <i>kupuru</i>? 2, 220. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כמהה <i>kamtu</i> 1, 31. KB 74. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כמון <i>kamūnu</i> 3, 435. H 336. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כמתרא <i>kameššaru</i>? 3, 239. KB 73. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כסייא דטורא falsch <i>kasū.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כסמת <i>kusum midillum</i> 1, 774. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כפתר <i>kaptaru</i> 3, 229. KB 73. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כרישה <i>karašu, karšu</i> 2, 133. H 356. M<small>EISZNER</small> 292. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כרכום <i>kurkānu</i> 2, 9. KB 60. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כרם <i>karumu</i> 1, 64. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כרשא <i>karšu</i>?? 3, 472. H 356. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כתנא <i>kitinnu</i> 2, 210."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 83,
+   "text": "לטם <i>luṭṭu, ladunu</i> 1, 362. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 83,
+   "text": "לענה <i>lāni</i>? 1, 387. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 83,
+   "text": "לפת <i>laptu</i> 1, 488. H 384. M<small>EISZNER</small> 295. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 83,
+   "text": "לשן כלבתא <i>lišān kalbi</i> 3, 64. H 386. M<small>EISZNER</small> 296."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 84,
+   "text": "מנא <i>mangu</i> H 416. M<small>EISZNER</small> 293. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 84,
+   "text": "מייש <i>mēsu</i>? 3, 417. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 84,
+   "text": "מסכן keine Pflanze! <i>miskannu, musukannu</i> 2, 317. 381. H 420. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 84,
+   "text": "מר <i>murru</i>? 1, 306. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 84,
+   "text": "מרור <i>murāru</i> 1, 425. H 427."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 85,
+   "text": "ניניא <i>nīnū, nanachu</i> 3, 422. H 470. KB 76. Verschieden davon ist ננעא, Minze, trotz M<small>EISZNER</small> 293. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 85,
+   "text": "נצבתא <i>nanṣabu</i>? M<small>EISZNER</small> 295. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 85,
+   "text": "נרד <i>lardu</i>? 3, 484. KB 75."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "סגלתא 1, 559. <i>sagilatu,</i> Cyperuswurzel H 490. KB 77. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "סדן <i>sindū</i> 1, 625. H 504. KB 78. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "סונגירתא <i>sungirtū</i> KB 90. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "סוף <i>sīpi</i>? Schilf, J<small>ASTROW</small> 1039. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "סלקא <i>silḳa</i> 1, 347. M<small>EISZNER</small> 295. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "סניא, סנה <i>sinie</i> M<small>EISZNER</small> 293. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "סעד <i>suadu</i>? 1, 559. KB 78. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "ספיד <i>sappandu</i> 1, 526. KB 78. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "ספלגינא <i>sapalgīnu</i>? H 508. KB 63."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "עבא <i>abu</i>? Schilf 1, 565. H 3. J<small>ASTROW</small> 999. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "עגרשא <i>ingirašu</i>?? 1, 422. KB 62. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "עוצפור <i>azupiru</i> 1, 403. 2, 18? M<small>EISZNER</small> 294. KB 71 n. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "עלף? <i>alapū</i> 1, 700. H 75, <i>elapū</i> Wasserpflanze 76. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "ערא <i>iru</i>? 2, 122. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "ערבה <i>urbatu</i> (nicht <i>alabāti</i> 1, 701) KB 89. 92. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "ערמון <i>irmānu</i> 3, 81. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "ערפתא Ulme? <i>sarbatu</i>? KB 80. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "עשבא <i>išbu</i>? H 142."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 88,
+   "text": "פוגלא <i>puglu</i> 1, 512. H 515. M<small>EISZNER</small> 295. Verschieden davon <i>puḳlu</i> Gerstengraupe ZA 29, 196. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 88,
+   "text": "פול <i>buglu</i>?? 2, 492. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 88,
+   "text": "פטריה <i>piṭru</i> KB 74. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 88,
+   "text": "פקועה <i>piḳḳuti</i>? 1, 538. H 536. M<small>EISZNER</small> 297. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 88,
+   "text": "פרפחינא <i>puchpuchu</i>?? H 520."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 89,
+   "text": "צברא <i>sibaru.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 89,
+   "text": "צולבנא <i>ṣilbanu</i> 2, 436. KB 80. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 89,
+   "text": "צורבא <i>ṣurbi</i> 3, 471 (H 573 <i>ṣarbatu</i>?) M<small>EISZNER</small> 296. KB 81. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 89,
+   "text": "ציפתא <i>ṣippatu</i> 1, 575. H 571. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 89,
+   "text": "צתרא <i>zassari</i>? H 260."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קוטנין <i>kiṭṭnu</i>?? 2, 281. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קנבום <i>ḳunubu</i>? 1, 256. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קוץ <i>ḳuṣṣu</i> KB 92. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קטף <i>ḳutuppānu</i>?? KB 83. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קיקיון <i>kukkānītu</i>? 1, 608. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קלחלחא <i>kulalachu</i>? n. pr. 3, 458. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קנה <i>ḳanu, khinu</i>? 1, 664. J<small>ASTROW</small> 1021. 1023. H 588. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קנה הטוב <i>ḳanu ṭabu</i> 1, 693. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קקולא [p. 140] <i>ḳaḳullu</i> 1, 489. 3, 500. H 593. <i>ḳaḳūlu</i> M<small>EISZNER</small> 293, irrig Amomum Cardamomum KB 83 n. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 90,
+   "text": "קרצבתא <i>ḳurṣibtu</i> 3, 480. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 90,
+   "text": "קרצענא <i>achartinnu</i>?? 1, 439. 3, 451. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 90,
+   "text": "קשות <i>ḳiššu</i> 1, 531. H 598. M<small>EISZNER</small> 296."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 91,
+   "text": "רומנא <i>armannu</i>? 3, 81."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שבלילתא <i>šam-baliltu</i> 2, 479. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שבת <i>šibittu</i> 3, 466. M<small>EISZNER</small> 293. KB 84. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שום <i>šūmu</i> 2, 139. H 647. M<small>EISZNER</small> 292. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שומר <i>šamrānu, šimrānu, šimru</i> 3, 460. H 672. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שומשוק <i>sassaḳu</i>? KB 76. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שומשם <i>šamaššamu</i> 3, 3. H 673. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "<i>ziimziimmu</i> M<small>EISZNER</small> 291. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שוניא <i>šunū</i> 3, 492. KB 87 n. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שורבינא <i>šurmānu</i> 3, 14. H 691. <i>šú-úr-man</i> KB 60. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שוש <i>šūšu</i> 2, 435. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שושן <i>šēšanu</i> 2, 166. KB 94. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שחלים <i>šuchullatu</i> H 493. J<small>ASTROW</small> 1039. KB 84. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שישנא <i>šišnu, šišānu</i> 2, 166. H 694. KB 87. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שמשרא <i>šimeššalū</i> KB 85."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 93,
+   "text": "תאלא <i>tālu</i> 2, 317. KB 67 n. 1 <i>tialu.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 93,
+   "text": "תאנה <i>tittu</i> 1, 224. 234. J<small>ASTROW</small> 968. H 716. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 93,
+   "text": "תאשור <i>chašūru, hašurru</i> 3, 14. 28. H 295. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 93,
+   "text": "תדהר <i>tiāru</i>?? 3, 14. H 704. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 93,
+   "text": "תיאה <i>tijatu</i> 3, 14."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 140,
+   "para": 94,
+   "text": "h Nordsemitisches im Arabischen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 95,
+   "text": "Mit dem Namen des Gartens, <i>ganna,</i> wandern die Namen vieler Kulturgewächse von den Aramäern zu den Arabern."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 95,
+   "text": "So Eppich, Flaschenkürbis, Gewürznelke, Hanf, Honigklee, Kichererbse, Melone, Lathyrus, Lattich, Lauch, Lilie, Mastix, Myrte, Portulak, rote Rübe, Saflor, Saturei, Saubohne, Senf und Wicke."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 95,
+   "text": "Bäume: Apfel, Aprikose, Birne, Eiche, Feige, Granatapfel, Haselnuß, Karobe, Mandel, Maulbeere, Oleander, Ölbaum, Pfirsich, Pflaume, Pinie, Pistazie, Sorbus, Sykomore, Terebinthe, Weide (S. F<small>RAENKEL</small> 139 f)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 96,
+   "text": "Arabische Lehnwörter aus dem Nordsemitischen (S. F<small>RAENKEL</small> 139—151):"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>ʾabaṭṭiaḥ</i>: biṭṭīch.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>ʾaggās</i>: ʾinǵās.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>ʾāsā</i>: ʾās.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>etrog</i>: ʾutruǵǵ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>būṣīnā</i>: būṣīr.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>beṭmetā</i>: buṭm.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>bīḳjā</i>: biḳijja.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>ballūṭā</i>: ballūṭ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>bāḳillā</i>: bāḳillā.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>barḳūḳjā</i>: barḳūḳ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>gamzūz, gamzijjōt</i>: ǵummeiz.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>dōraḳīnā</i>: durāḳīn.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>dĕlāʿat</i>: dalaʿa.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>diḳlā</i>: diḳla.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "[Zum <i>Dattelbaum:</i> כרבא <i>karab,</i> הוצא <i>chūṣ,</i> שיצין <i>šīṣ,</i> קורא <i>ḳuwwārā</i>? <i>ǵummār</i>? —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "כבסא <i>kabāsa.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "קשבא <i>ḳasb.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "צר <i>ḍūra[?].</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "קורייטי <i>ḳureiṭā.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>harduf</i>: diflā,</i> n. pr. <i>ḥardafna.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>zajit</i>: zēt, zētūn.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i><i>zallā</i>,</i> Rohr."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "S. F<small>RAENKEL</small> (Deutsche Literaturzeitung 1881. Nr. 38): Ich möchte gr. sōlēn „Kanal“ zu <i>zallā</i> Rohr stellen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "[p. 141] Das gr. Wort wäre dann wieder zu den Semiten gewandert: סילון, syr. <i>sīlōnā.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "חגא <i><i>ḥāgā</i>: ḥāǵ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ḥōḥā</i>: chauch.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ḥēlef</i>: ḥālfā.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ḥiltīt</i>: ḥiltīṯ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ḥāmīṣ</i>: ḥummuṣ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>handăkūkā</i>: ḥandaḳūḳ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ḥassā</i>: chass.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ḥardal</i>: ḥardal.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ḥarrāb</i>: charnūb.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ḥārūl</i>: ḥullaru.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>jarbūz</i>: jarbūz.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>kĕmēhā</i>: kimʾā.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>kĕmātrā</i>: kummaṯrā.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>kusbar</i>: kusbar.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>kĕrafsā</i>: karafs.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>karrātē</i>: kurrāṯ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>lubja</i>: lubjā.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>lūz</i>: lauz.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>mōrīḳā</i>: mirrīḳ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>majis</i>: mēs.</i> <i><i>masṭakī</i>: masṭakā.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>summāḳ</i>: summāḳ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>silḳā</i>: silḳ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ʿazrār</i>: zuʿrūr.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ʿiṭrān, ḳeṭrānā</i>: ḳiṭrān.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ʿaḳrĕbān</i>: ʿuḳrubān.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ʿakkābīt</i>: ʿakkūb.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>fūʾā</i>: fuwwa.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>fuglā</i>: fiǵl.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>pōl</i>: fūl.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>pundaḳrīn</i>: bunduḳ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>pīgam</i>: faiǵān.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>pistak</i>: fustūḳ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>parsaḳ</i>: farsak.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>parpaḥīnā</i>: farfach.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ṣafṣāfā</i>: ṣafṣāf.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ṣātrā</i>: ṣaʿtar.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ḳōṣā</i>: ḳuṣ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ḳiṭnīt</i>: ḳiṭnijja.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ḳanbus</i>: ḳinnab.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>ḳarʾā</i>: ḳarʿ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>rimmōn</i>: rummān.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>šōšannā</i>: sausan.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>šiṭṭā</i>: sonṭ.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>tĕʾēnā</i>: tīn.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>tūt</i>: tūt.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i><i>tappūăḥ</i>: tuffāḥ.</i>"
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 591): <b>136</b> Z. 18: <i>baḥr</i>.",
+   "page": 136
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Vergleiche F<small>ICK</small>, Vergl. WB. d. indog. Spr. Göttingen 1871.",
+   "page": 137
+  }
+ ],
+ "abbrevs": {
+  "hebr.": "hebräisch",
+  "LAGARDE": "P. de Lagarde (gA. = Gesammelte Abhandlungen)",
+  "syr.": "syrisch",
+  "Diosk.": "Dioskurides, De materia medica",
+  "BOCHART": "S. Bochart, Hierozoicon",
+  "HEHN": "V. Hehn, Kulturpflanzen und Haustiere in ihrem Übergang aus Asien nach Griechenland und Italien",
+  "arab.": "arabisch",
+  "LEUNIS": "J. Leunis, Synopsis der Pflanzenkunde",
+  "pal.-aram.": "palästinisch-aramäisch",
+  "Hg.": "Halachot gedolot",
+  "KEIMER": "L. Keimer, Die Gartenpflanzen im alten Ägypten",
+  "LW.": "S. Krauss, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum",
+  "NÖLDEKES": "Th. Nöldeke",
+  "VULLERS": "J. A. Vullers, Lexicon Persico-Latinum etymologicum",
+  "KRAUSS": "S. Krauss (LW. = Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum; Arch. = Talmudische Archäologie)",
+  "Guisius": "Anmerkungen in der Mischna ed. Surenhusius. Amsterdam I-VI. 1698-1703",
+  "DOZY": "R. Dozy, Supplément aux dictionnaires arabes",
+  "Ahrens Physiologus": "Buch der Naturgegenstände. Kiel 1892",
+  "HOOPS": "Johannes Hoops, Waldbäume und Kulturpflanzen im germanischen Altertum. Straßburg 1905",
+  "JASTROW": "M. Jastrow, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature",
+  "HOLMA": "H. Holma, Kleine Beiträge zum assyrischen Lexikon (Helsinki 1912)",
+  "KÜCHLER": "Küchler, Assyrisch-babylonische Medizin 1904",
+  "HERZFELD": "L. Herzfeld, Handelsgeschichte der Juden des Altertums. 1879",
+  "FRAENKEL": "S. Fraenkel, Die aramäischen Fremdwörter im Arabischen"
+ },
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "IV",
+  "section": 130,
+  "title": "Wortwanderung",
+  "pages": [
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141
+  ],
+  "itkin_srefs_count": 157,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+ }
+}

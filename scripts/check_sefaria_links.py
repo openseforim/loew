@@ -109,7 +109,7 @@ def main() -> int:
         r["found"] = [w for w in words if key(w) in have or (len(key(w)) > 3 and key(w)[1:] in have)]
         r["result"] = state if state != "ok" else "no word to test" if not words else "word found" if r["found"] else "word not found"
         if r["result"] in ("none", "untested", "word not found"):
-            print(f'{r["result"]}: {r["slug"]} pair {r["pair"]}: {r["label"]} -> {unquote(r["ref"])} | '
+            print(f'{r["result"]}: {r["slug"]} sentence {r["pair"]} of its paragraph: {r["label"]} -> {unquote(r["ref"])} | '
                   + r["segment"][:160])
     kinds = ("word found", "word not found", "no word to test", "none", "untested")
     print(f"{len(rows)} links, {len(refs)} places: " + ", ".join(f"{k} {sum(r['result'] == k for r in rows)}" for k in kinds))

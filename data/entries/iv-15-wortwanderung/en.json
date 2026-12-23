@@ -1,0 +1,4430 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 123,
+   "para": 1,
+   "text": "15. Migration of words. [p. 123]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 2,
+   "text": "The migration of culture words is a fascinating subject."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 2,
+   "text": "Beside expressions from the sphere of technology and of human dress, it is above all plant names to which interests of cultural history attach."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 2,
+   "text": "Given the momentous influence of Hellenism on the Near East, the reciprocal borrowings of names of cultivated plants are of particular importance for us."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 2,
+   "text": "The spices of India appear as loanwords in the Hebrew-Aramaic language area just as they do in Greek."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 2,
+   "text": "The oldest loanword from Greek in Hebrew is probably <i>jāvān</i>, the Biblical name of the Ionians."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 123,
+   "para": 3,
+   "text": "a. Mistaken statements about Oriental loanwords in Greek and Greek ones among Jews."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 4,
+   "text": "Those plant names of the Orient that became naturalized in Greece have been collected by H. Lewy <span class=\"cit\">(<i>Die semitischen Fremdwörter im Griechischen</i>, 1895)</span>, but unfortunately treated in many cases in a completely mistaken way."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 4,
+   "text": "Since Lewy’s book is still frequently cited, I consider it appropriate to dispose briefly here of his errors concerning plant names."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "P. 50: agnos has nothing whatever to do with <i>ʿagūnā</i>, —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "32: agrostis, despite Lagarde, does not come from Syriac <i>garṣītā</i>. — akalēphē and <i>ḥlf</i> must not be combined. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "36: aloe does not come from Hebrew <i>ʿahālōt</i>; the latter, as well as xylaloe and agallochon, is of Indian origin. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "43: amarakon does not belong to <i>√mrḳ</i>, just as (24) ampelos, despite Lagarde, does not belong to Hebrew <i>ʿēnab</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "25: the combination <i>meged-ʾel</i> for amygdale is grotesque, likewise 28: פרח for apharkē, <i>Arbutus andrachne</i> <span class=\"cit\">L.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "Likewise 47, זרר for asaron, and 31, אשך, “testicle,” for aschion, truffle. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "47: askyron must not be placed with <i>šāḥōr</i>, black. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 123,
+   "para": 5,
+   "text": "False derivations: 51, aspalathos from <i>šāfāl</i>; 39, bakcharis [p. 124] from בכא (!); 24, botrys from <i>bōser</i> (Lagarde); 20, daktylos from <i>diḳlā</i> (Lagarde); 32, dassa and dayta (Hesychius) from <i>deše</i> and <i>ditʾā</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "51: Hebrew <i>ḥōăḥ</i> for kaktos is a wild combination. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "34: kedros does not come from <i>ḳiṭṭēr</i>, to burn incense, but from קדרא, which in Syria was worn down to אדרא <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 21)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "46: kisthos does not belong to <i>kšt</i> but to <i>ḳšt</i>, bow <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 363)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "27: komaros is not to be explained from <i>ḥmr</i>, to be red. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "22: kapos may be connected with כף and <i>kippā</i>, but <i>kappā</i> has been overlooked. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "48: krokos goes back to <i>karkōm</i>; but one must not throw kankamon and <i>karkōm</i>, two entirely different drugs, into one pot; one must know in general that the <i>things</i>, too, have a say in the matter! —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "For that reason, too, 38, kyminon, which is correctly derived from <i>kammōn</i>, must not be jumbled together with skammonia. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "33: kyparissos and <i>gōfer</i> belong together, but the digression on <i>gofrīt</i> = <i>kebrītā</i>, sulfur, is a failure. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "29: lapsa is not Aramaic <i>lifta</i> (Lagarde). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "29: he wrongly traces lepidin in Dioscorides, a Syrian vegetable and remedy, back to <i>lefet</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "Dioscorides <span class=\"cit\">(vol. 1, p. 281, ed. Sprengel; vol. 1, p. 209, ed. Wellmann)</span> knows lepidion as a synonym of gingidion and has it called <i>adoriū</i> by Syrians."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "It is very questionable whether one may, with Muss-Arnolt, place (46) <i>lōtos</i> with <i>lōṭ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "39: magydaris is not מקטרת but מחרות. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "31: malachē and malva — Bochart and Fick have established this — do not come from <i>mallūăḥ</i>, for which, after all, the things do not agree either. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "21: maschalē is not the freely invented משיכלא but מתחלא <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 93; vol. 2, p. 334)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "52: mespilē is wrongly placed with the invented משפל, allegedly “low plant”; 26, mimaikylon, with the impossible ממאכל, allegedly “food.” —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "44: myrikē does not belong to מרר, bitter, and <i>mōrīḳā</i>, safflower (not crocus!), is worlds apart from it. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "39: oil of bitter almonds, metōpion, has nothing in common with <i>nāṭaf</i>, to drip: it does not drip, after all, but is pressed. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "28: phakos and aphakē must not be combined with פח, “plate,” טלפחא, lentil, nor with the overlooked טופח. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "32: prason, despite Lagarde, does not come from <i>kurrāt̠</i>; likewise 32, sikyē, gourd, sikyos, cucumber, not from <i>ḳiššūʾā</i>, read <i>ḳiššūt</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "51: to place sonchos with <i>sikkīm</i> is a gross blunder. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "21: spadix is not of Greek origin; it comes from <i>šĕbāṭā</i> <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 333; on spadix, Hehn, p. 606)</span>. 122: spathē does not belong to שבט. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 5,
+   "text": "30: zakeltis, gourd, must not be placed with <i>zōḥelet</i>, and 33, zerna, <i>Cyperus</i>, not with זרען, which does not exist at all as a singular <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 30)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 124,
+   "para": 6,
+   "text": "From the Orient come, according to Lewy: argemōnē, according to Lagarde [p. 125] from ארגמן <span class=\"cit\">(Lewy, p. 49)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "balaustion from בלצא <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 93; Lewy, p. 25)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "balsamon from בשם, also migrated back to Syria as בלסמון. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "bambax from Persian פנבה <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 241)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "barakinēsin in Hesychius is ברקנים, Judges 8:16, as Lewy <span class=\"cit\">(p. 51)</span> rightly saw. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "bardanē, mpardanē: ורתן, of obscure origin <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 378)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "bdellion from בדלח, both from Sanskrit <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 304)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "brathy, boraton (but not pros in Hesychius): ברתא <span class=\"cit\">(Lewy, p. 34)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "chalbanē: חלבנה <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 456)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "chydaios miswritten from חצר? <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 321)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "gigarton, gigartis: <i>gīgartā</i> <span class=\"cit\">(Lewy, p. 23; <i>Flora</i>, vol. 1, pp. 80, 90)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "gelgithes (plural) in Hesychius, clove in the head of garlic, head of garlic: to gulgaltā, golgota, skull <span class=\"cit\">(Lewy, p. 32)</span>. Compare קפלוט! —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "ebenos: הבנים [read <i>hŏbnīm</i>, <span class=\"cit\"><i>Haṣōfe</i>, Budapest, 6, p. 24</span>. Marti on Amos 3:15 proposes, following the Septuagint, בת־הבנים.], both from an unknown source <span class=\"cit\">(Lewy, p. 35)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "ēryngion?? הרגנין —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "hyssōpos from אזוב. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "hysōpis in Hesychius = sampsychos, i.e. שומשוק, like ēzōb <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 95)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kankamon, <i>kamkām</i>, from India. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kannabis and קנפא, both of foreign origin. The former borrowed into Mishnaic Hebrew and Arabic <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 262)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kardamomon, karphea, Arabic קרפה, karyophyllon קרונפל, kassia, kinnamon, kitto (<i>ḳiddā</i>) come from India. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kasytas, kadytas is כשות <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 453)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kommi is a loanword from Egyptian; from it <i>ḳōmos</i> <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 389)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "konaros from כנרא <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 135)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kostos, קושתא, from India. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kottana: קטן <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 240)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "kypros: כופר <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 218)</span>. Lewy <span class=\"cit\">(p. 41)</span> erroneously places <i>kōfer</i> also with kypeiros. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "lēdanon from Aramaic <i>lādnā</i> (inaccurately Lewy <span class=\"cit\">(p. 46)</span>: from Arabic <i>lādan</i>; <span class=\"cit\"><i>Flora</i>, vol. 1, p. 363</span>). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "libanos, libanōtos: <i>lĕbōnā</i> <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 312)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "myrrha: <i>mōr</i> <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 306)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "nardos, nardostachys: <i>nērd</i>, from India <span class=\"cit\">(<i>Flora</i>, vol. 3, pp. 482 ff.)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "ōkimon comes from Aramaic חוכא <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 79)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "apobalsamon, see balsamon. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "oryza: אורז, from India <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 732)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "papyros: פפיר, probably an Egyptian loanword <span class=\"cit\">(<i>Flora</i>, vol. 1, pp. 563 f.)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "peperi: פלפלין etc. comes from India <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 49)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "phykos comes from פוך <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 19)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "pistakia, פסתקא, are of Persian origin <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 198)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "rhimbai <span class=\"cit\">(<i>Aramäische Pflanzennamen</i>, p. 363)</span>, in Hesychius, is traced back to <i>rimmōn</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "rhodon and <i>wered</i> are loanwords. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "santalon and its Aramaic and Arabic forms come from India <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 345)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "sēsamon comes from שומשמא <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 1)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "sisōn is, in accordance with שנניתא, to be changed to sinōn, as is the systematic name <i>Sison</i> <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 472)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "sizypha, zizuphon comes from שיזפין, also modern Greek tzitzyphia. As זוזפא[?] it migrated back to the Orient <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 252)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "souson and שושן are of Egyptian origin <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 46, p. 117)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "styrax, according to Lagarde: צרי <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 394)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "sykaminos from שקמה <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 274)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 125,
+   "para": 6,
+   "text": "tarchon from Arabic <i>tarchūn</i> <span class=\"cit\">(<i>Aramäische Pflanzennamen</i>, p. 77; <i>Flora</i>, vol. 1, p. 386)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 6,
+   "text": "[p. 126] taraxacum probably does not, with Leunis <span class=\"cit\">(p. 736)</span>, come from taraxis — inflammation of the eye, or taraxis, disturbance, + akeomai, to heal, but is probably a loanword from Persian-Arabic. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 6,
+   "text": "zizanion: זונין <span class=\"cit\">(Lewy, p. 52; <i>Flora</i>, vol. 1, p. 728)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 7,
+   "text": "Before I compile the Greek loanwords in Mishnaic Hebrew, I must reject a series of mistaken combinations that seek to trace Mishnaic or Talmudic words back to Greek borrowings."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "aira <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 415)</span> for the good Semitic עירית, asphodel <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 152)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "apion <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 105)</span> for חפירה, אפייה. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "akylas <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 44)</span> for כליסין, אכלסין <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 391)</span>, fruits of <i>Prosopis stephaniana</i> <span class=\"cit\">Spreng.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "aron <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 234)</span> for הרני, mallow <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 228)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "bēchion <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 154)</span> for בכיים <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 235)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "botrys <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 147)</span> for בותרא. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "galion <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 176)</span> for גלי. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "ēryngion <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 234)</span> for הרנוגא <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 217)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "iton and hydnon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, pp. 33, 597)</span>: איטן <span class=\"cit\">(<i>Flora</i>, vol. 1, pp. 570, 572, 579 f.)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "hēpatorion <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 229)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "kalykosis: חליקוסתא. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "kerinthon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 540)</span> for קירינטון <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 165)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "kolytron <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 543)</span> for קלוסטה. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "kontarion <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 553)</span>: קטרונים. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "kromyon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, pp. 184, 565)</span> for גרזימי. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "melissophyllon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 347)</span> for מסרולה. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "xiphion <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 391)</span> for סיפנים <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 388)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "phragellion <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 489)</span> for פרכיל. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "rhamnos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 27)</span> for אורנס <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 362)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "sambūkos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 385)</span> for סימלק <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 332)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 8,
+   "text": "satyrion <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 498)</span> for צתרי!"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 126,
+   "para": 9,
+   "text": "b. Greek foreign words and loanwords of the Jews and Arameans."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 10,
+   "text": "Foreign words from Greek are the foreign words peculiar to the style of the Midrash and felt to be an embellishment of the style <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, vol. 2, p. 619)</span>, which, however, may sometimes be merely a remnant of the Greek lecture language of the teachers of the Midrash."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 10,
+   "text": "Such foreign words are: baïon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 136; <i>Flora</i>, vol. 2, p. 328)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 10,
+   "text": "elation or elatinos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 53; <i>Flora</i>, vol. 3, pp. 16, 39)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 10,
+   "text": "sphendamnos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 91; <i>Flora</i>, vol. 1, p. 47; vol. 3, p. 21)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 10,
+   "text": "As foreign words there occur, in the Yerushalmi: krinon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 540)</span>, karya + persika <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, pp. 493, 539; <i>Flora</i>, vol. 2, p. 32)</span> and chrysolachanon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 300; <i>Flora</i>, vol. 1, pp. 344, 353)</span>, petroselinon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 11,
+   "text": "As loanwords there appear, mostly already in the first century CE <span class=\"cit\">(<i>Flora</i>, vol. 3, pp. 1 f.)</span>, i.e. in Mishnaic times: akakia <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 125; <i>Flora</i>, vol. 1, p. 649; vol. 2, p. 387)</span>; apsinthion; asparagos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 93; <i>Flora</i>, vol. 1, p. 483)</span>, cabbage sprout. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 11,
+   "text": "bakcharis <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 139; <i>Flora</i>, vol. 1, pp. 370, 444)</span>. בורכייר, Tosefta Kilayim 3 <span class=\"cit\">(p. 77, line 24)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 126,
+   "para": 11,
+   "text": "The word placed with it, בוכריא, Mishnah Sheviit 7:2, is neither beetroot [p. 127] <span class=\"cit\">(Dalman, 2nd ed., p. 55)</span> nor caper <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 330)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "bikion <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 151)</span>, also Palestinian Aramaic, Syriac, and hence Arabic."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "According to Sophocles <span class=\"cit\">(p. 309)</span>, it is borrowed in Galen <span class=\"cit\">(vol. 6, p. 332)</span> from Latin vicia, and it also occurs in the edictum Diocletianum. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "chartes <span class=\"cit\">(<i>Flora</i>, vol. 1, pp. 561 ff.)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "dadion, dadinon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 186; <i>Flora</i>, vol. 3, p. 45)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "damaskēna <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 218; <i>Flora</i>, vol. 3, p. 167)</span>: דורמסקין. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "daphnē <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 215; <i>Flora</i>, vol. 2, pp. 119 f.)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "fucus, see below. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "gingidion <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 179; <i>Flora</i>, vol. 1, pp. 430, 651; vol. 3, p. 449)</span>. Meaning doubtful. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "bolbos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 139)</span>, <i>Muscari comosum</i> <span class=\"cit\">Mill.</span>, tassel hyacinth <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 184)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "gongylidion <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 183)</span>, not a plant name, but (as in Greek, pill) the round head of the turnip (Rashi on Berakhot 39a) or turnip slices (Rashi on Ketubot 61a), since it always stands in combination with לפתא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "So also in <i>Halakhot Gedolot</i> <span class=\"cit\">(p. 59, line 26)</span>, where it is inaccurately rendered in the margin by ʿ<i>asālīǵ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "iris <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 42)</span>, from the genitive ireos: אריום <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 2)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "isatis <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, pp. 36, 379)</span>. <i>Isatis</i>, woad <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 494)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kannabis. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kapparis <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 561)</span>. Flower buds of the caper <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 325)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "karyotis <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 520; <i>Flora</i>, vol. 1, p. 59; vol. 2, pp. 31, 321 f.)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kaulos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 507)</span>, cabbage stalk <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 483)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kedros. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kephalōton <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 560)</span>, leek with a bulb bred to large size. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kinara <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 534)</span>, artichoke <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 407)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kissos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 535)</span>, ivy <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 219)</span>. In the vicinity of Palestine, ivy grows wild only in Petra."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "In Syria it seems to be more frequent."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "When planted, it forms thick trunks."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "<span class=\"cit\">Dalman, <i>Arbeit und Sitte</i>, vol. 1, pp. 82, 260</span>: <i>meddāde</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "kolymbas <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, pp. 294, 544)</span>, table olives: קלופסין. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "ḳommi. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "ḳonditon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 512)</span>, spiced wine <span class=\"cit\">(<i>Flora</i>, vol. 1, pp. 60, 99)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "krambē <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, pp. 49, 295)</span>, cabbage <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 482)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "krustuminum. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "lapsanē <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 318; <i>Flora</i>, vol. 1, p. 520)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "mastichē <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 346)</span>, mastic <span class=\"cit\">(<i>Flora</i>, vol. 1, pp. 190, 362; vol. 3, p. 391)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "melia <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 335; <i>Flora</i>, vol. 1, p. 465; vol. 2, p. 286)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "melimēla <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 336; <i>Flora</i>, vol. 3, pp. 2, 215, 247)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "mēlopepōn <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 336; <i>Flora</i>, vol. 1, pp. 531, 535, 551; vol. 3, pp. 2, 215)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "minthē <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 337)</span>, mint <span class=\"cit\">(<i>Flora</i>, vol. 3, pp. 318, 358)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "myxa <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 324)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "napus <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 365)</span>: נפוץ, נפום <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 515)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "narkissos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 367)</span>, narcissus <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 220; vol. 2, pp. 161 f., 207)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "[narthex <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 367; <i>Aramäische Pflanzennamen</i>, p. 339; <i>Flora</i>, vol. 3, pp. 420, 458)</span>.] —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "Nikolaos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 366)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "opora, more precisely opōriaia <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, pp. 102, 433)</span>. Genesis Rabbah 72:2. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "persika <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, pp. 475, 493)</span>, peach <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 31; vol. 3, p. 160)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "petroselinon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 443; <i>Flora</i>, vol. 3, p. 426)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "pēganon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 439; <i>Flora</i>, vol. 3, p. 317)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "phasiolos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, pp. 462, 469)</span>: פסיליא, פלסלום."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "But erroneously <span class=\"cit\">(p. 111)</span> with אפסיות <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 508)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "phibaleōs <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 139; <i>Flora</i>, vol. 1, p. 240; vol. 2, p. 184)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "pholiāton <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 458)</span>, foliatum unguentum. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "phyllon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 445; <i>Flora</i>, vol. 2, p. 117)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "pison <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 452)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "polytrichon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 425; <i>Flora</i>, vol. 1, p. 11)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "pontika (karya) <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 427)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "pyxinon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 473; <i>Flora</i>, vol. 1, p. 316)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "rhododaphnē <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 233; <i>Flora</i>, vol. 1, p. 205)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "<i>sagalina</i> <span class=\"cit\">(vol. 3, p. 16)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "sphēkōma <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 112; <i>Flora</i>, vol. 2, p. 304)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "spongos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, pp. 89, 91)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 127,
+   "para": 11,
+   "text": "staktē <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, pp. 80, 379 f.; <i>Flora</i>, vol. 3, pp. 82, 393)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 11,
+   "text": "[p. 128] staphylinos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 82; <i>Flora</i>, vol. 3, p. 420)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 11,
+   "text": "strobilos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 121; <i>Flora</i>, vol. 3, pp. 15 f., 40, 42)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 11,
+   "text": "struthion <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 122; <i>Flora</i>, vol. 1, pp. 639, 641 f.)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 11,
+   "text": "tēganon, see pēganon. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 11,
+   "text": "thermos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 585; <i>Flora</i>, vol. 2, p. 453)</span>, lupine. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 11,
+   "text": "trōximon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 271)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 12,
+   "text": "The 61 borrowings can be grouped as follows:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 13,
+   "text": "<i>Garden plants</i>: daphne, iris, kissos, minthē, pēganon, rododaphnē, phyllon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 14,
+   "text": "<i>Useful plants</i>: balsamon, bikion, thermos, fasēlos, fasiolos, isatis, kannabis, kapparis, kaulos, kephalōton, krambē, kynara, lapsanē, mēlopepōn, staphylinos, trōximon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 15,
+   "text": "<i>Kinds of fruit</i>: damaskēna, kolymbas, fibaleōs, krustumina, melimēla, Nikolaos, persika."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 16,
+   "text": "<i>Trees</i>: akakia, kedros, melia, strobilos."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 17,
+   "text": "<i>Miscellaneous</i>: akylos? bakcharis? kommi, mastichē."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 18,
+   "text": "Syriac loanwords from Greek I have demonstrated, as far as the <i>Geoponica</i> comes into consideration, in <i>Aramäische Pflanzennamen</i> <span class=\"cit\">(p. 23)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 18,
+   "text": "They have been included in the following list."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 19,
+   "text": "akakia as a remedy <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 388)</span>, agarikon, anison, apsinthion, asparagos, berikokka, bikion, bolbos, dadion, daphne, dorakina, entybia, euphorbium, gingidion, heleïos, īris, isatis, kapparis, karon, karyon pontikon, kardamon, karyotis, kastanea, kephalotos, kerasia, kolymbas, krambidion, kyamos, kynaras, mastiche, mēkōn, mēlopopōn, molochē, paiōnia, pēganon, persikon, pyxinon, rhododaphne, sagalinon, sasamina, seseleōs, sikala, sisymbrion, skilla, spongos, staphylinos, stoichas, strobilos, thermos, troximon, bakcharis, chartēs, damaskēna, fucus, glaukion, kalamos, kannabis, kassia, kaulos, kedros, kissos, kommi, krustuminum, lafsan, melia, melimēla, minthē, myxa, napus, narkissos, nikolaos, opōriaia, petroselinon, phasiolos, phibaleōs, pholiaton, phykos, phyllon, polytrichon, staktē, struthion, tēganon."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 128,
+   "para": 20,
+   "text": "c. Oriental loanwords in Greek."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 21,
+   "text": "The loanwords from Greek have their counterpart in the loanwords that come from the Orient and became naturalized in Greek."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 21,
+   "text": "The following are to be regarded as such:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "agallochon <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 412)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "aloē <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 51; <i>Flora</i>, vol. 2, p. 149)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "ammi <span class=\"cit\">(vol. 3, p. 420)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "amōmon <span class=\"cit\">(vol. 2, p. 108; vol. 3, p. 498)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "anemōne <span class=\"cit\">(vol. 3, p. 118)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "angūria <span class=\"cit\">(vol. 1, p. 534)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "anison <span class=\"cit\">(vol. 3, p. 468)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 128,
+   "para": 22,
+   "text": "argemōnē? <span class=\"cit\">(vol. 2, pp. 36 f.; vol. 3, pp. 117–119)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "[p. 129] balaustion <span class=\"cit\">(vol. 3, pp. 93, 96)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "balsamon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, pp. 116 f., 159)</span>, borrowed and migrated back to the Orient. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "bdellion <span class=\"cit\">(<i>Flora</i>, vol. 1, pp. 304 f.)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "brathy <span class=\"cit\">(vol. 3, p. 33)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "canna <span class=\"cit\">(vol. 1, pp. 665, 686)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "chalbanē <span class=\"cit\">(vol. 3, p. 420)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "chitōn <span class=\"cit\">(vol. 2, p. 210)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "chydaei, foreign word! <span class=\"cit\">(vol. 2, p. 230)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "curcuma <span class=\"cit\">(vol. 1, pp. 401, 547)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "diaxylon, foreign word! <span class=\"cit\">(vol. 2, p. 426)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "ebenos, ebelinos <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, pp. 6, 280; <i>Flora</i>, vol. 1, p. 589)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "entybion <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 66)</span>, migrated back to the Orient <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 419)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "fucus <span class=\"cit\">(vol. 1, p. 22)</span>, migrated back to the Orient. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "gabalium, foreign word <span class=\"cit\">(vol. 2, p. 115)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "gāfet, modern Greek <span class=\"cit\">(vol. 2, p. 290)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "gandomen <span class=\"cit\">(vol. 1, p. 774)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "gizir, foreign word <span class=\"cit\">(vol. 2, p. 113)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "gorphion <span class=\"cit\">(vol. 1, p. 277)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "hērōneon, foreign word <span class=\"cit\">(vol. 2, p. 153)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "hyssōpos <span class=\"cit\">(vol. 2, p. 87)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kadytos <span class=\"cit\">(vol. 1, p. 453)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kakūle <span class=\"cit\">(vol. 1, p. 490)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kallaïnos <span class=\"cit\">(vol. 1, p. 500)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kankamon <span class=\"cit\">(vol. 3, pp. 32, 395)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kannabis <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 551; <i>Flora</i>, vol. 1, p. 256)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "karnabadion <span class=\"cit\">(vol. 3, p. 440)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "karpasos <span class=\"cit\">(vol. 1, p. 567; vol. 2, p. 235)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "karpēsion <span class=\"cit\">(vol. 3, p. 62)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "karyophyllon <span class=\"cit\">(vol. 1, p. 334)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kassia <span class=\"cit\">(vol. 2, p. 113)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kasytas <span class=\"cit\">(vol. 1, p. 453)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kedros, kedrinon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 500; <i>Flora</i>, vol. 3, p. 42)</span>, migrated back to the Orient. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kibōrion, kibōtion <span class=\"cit\">(vol. 2, p. 282)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kiki, kikinon, foreign word <span class=\"cit\">(vol. 1, p. 608)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kinnamon <span class=\"cit\">(vol. 2, p. 113)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kisthos <span class=\"cit\">(vol. 1, p. 362)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kitto, foreign word <span class=\"cit\">(vol. 2, p. 115)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kommi <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 508; <i>Flora</i>, vol. 2, p. 388)</span>, migrated back to the Orient. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "korsipion <span class=\"cit\">(vol. 2, p. 236)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kostos <span class=\"cit\">(vol. 1, pp. 372, 391)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "krokos <span class=\"cit\">(vol. 2, p. 15)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kūrmi, foreign word <span class=\"cit\">(vol. 1, p. 719)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kyminon. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "kypros <span class=\"cit\">(vol. 2, p. 220)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "ladanon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 309)</span>, migrated back to the Orient. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "libanos <span class=\"cit\">(<i>Flora</i>, vol. 1, pp. 312 f.)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "madelkon, foreign word <span class=\"cit\">(vol. 1, pp. 304 f.)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "magydaris <span class=\"cit\">(vol. 3, p. 455)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "maker <span class=\"cit\">(vol. 2, p. 60; vol. 3, pp. 135, 395)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "marulion <span class=\"cit\">(vol. 1, p. 425)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "maschale <span class=\"cit\">(vol. 2, p. 334)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "melintzanion <span class=\"cit\">(vol. 3, p. 378)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "mota? amota? <span class=\"cit\">(vol. 1, p. 613)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "myrrha <span class=\"cit\">(vol. 1, p. 689)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "nardos, nardinon, migrated back to the Orient. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "nuphar <span class=\"cit\">(vol. 2, p. 280)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "occhi, foreign word <span class=\"cit\">(vol. 2, p. 418)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "ōkimon <span class=\"cit\">(vol. 2, p. 78; Keimer, vol. 1, p. 24)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "olibanum <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 312)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "oryza <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 26; <i>Flora</i>, vol. 1, p. 730)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "othonna <span class=\"cit\">(vol. 2, p. 374)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "papyros <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 450)</span>, migrated back to the Orient <span class=\"cit\">(<i>Flora</i>, vol. 1, pp. 317, 562 f., 568, 572)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "peperi <span class=\"cit\">(vol. 3, pp. 54, 61)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "persea <span class=\"cit\">(vol. 1, pp. 240 f.; vol. 3, p. 347)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "phukas <span class=\"cit\">(vol. 1, p. 719)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "phykos, see fucus. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "phuntukia <span class=\"cit\">(vol. 1, pp. 612, 617)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "pistakia <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, pp. 111, 474; <i>Flora</i>, vol. 1, p. 191)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "rha <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 344)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "rhasdon <span class=\"cit\">(vol. 1, pp. 9, 515)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "rhodon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 237)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "saccharum <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 759)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sagalina <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 47)</span>, migrated back to the Orient <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 490)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sagapēnon <span class=\"cit\">(vol. 3, p. 420)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "salgamarios <span class=\"cit\">(vol. 1, p. 489)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sampsucum <span class=\"cit\">(vol. 2, p. 96)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "saphrani <span class=\"cit\">(vol. 2, p. 25)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sari <span class=\"cit\">(vol. 1, p. 572)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sasamina סיסם, true <i>Diospyros</i> species <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 46; <i>Flora</i>, vol. 2, p. 434)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "satureia <span class=\"cit\">(vol. 2, p. 103)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "scammonium <span class=\"cit\">(vol. 1, pp. 451 f.)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sebennion <span class=\"cit\">(vol. 2, p. 331)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "serichatum, foreign word <span class=\"cit\">(vol. 2, p. 114)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sesamon <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 1)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "seseli? <span class=\"cit\">(vol. 3, pp. 420, 470)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sikera, sikarikon? <span class=\"cit\">(vol. 1, p. 753)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sinōn (sisōn) <span class=\"cit\">(vol. 3, pp. 420, 472)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "siphōn <span class=\"cit\">(vol. 1, pp. 686 ff.)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "sūson, sūsinon <span class=\"cit\">(vol. 2, p. 174; vol. 3, p. 487)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "spadix <span class=\"cit\">(vol. 2, p. 333)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "spinachia <span class=\"cit\">(vol. 1, p. 351)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 129,
+   "para": 22,
+   "text": "styrax <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 522; <i>Flora</i>, vol. 3, pp. 338, [p. 130] 391, 394)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "thymbra <span class=\"cit\">(vol. 2, p. 105)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "toxicum: translation <span class=\"cit\">(vol. 1, p. 363)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "usnea <span class=\"cit\">(vol. 1, p. 24)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "xylaloē <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 124; <i>Flora</i>, vol. 3, p. 413)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "zapharas <span class=\"cit\">(vol. 2, p. 25)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "zizanion <span class=\"cit\">(vol. 1, pp. 724 f.)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "zizyphon, sizyphon <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 580; <i>Flora</i>, vol. 3, pp. 140, 252)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 22,
+   "text": "zythos <span class=\"cit\">(vol. 1, p. 718)</span>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 130,
+   "para": 23,
+   "text": "d. Syriac plant names."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 24,
+   "text": "<b>A. Rendering of Greek plant names.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 24,
+   "text": "How do the Syriac scholars, Sergius of Rīšʿaina and Ḥunayn b. Isḥāq, translate the Greek plant names of Dioscorides, Galen, Paul of Aegina and the <i>Geoponica</i>?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 24,
+   "text": "I give the Greek words and the Syriac renderings, for the sake of simplicity the former in Latin script, the latter in Hebrew script."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 24,
+   "text": "[Those marked with * are also transcribed and not translated.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 25,
+   "text": "Abrotonon ברכתא, achras כמתרא בריא, adianton סער גנברא, aeizoon חי לעלם, agnos שוניא, agria astaphis אפשתא דטורא, agriomyrikē ערא, agrostis יבלא, גרציתא, *aigeiros חורא, חורניתא, aegilops דושרא, aigokeras שבלילתא, aira זונין, akalēphē קרצביתא, akantha כובא, akoron ויץ[?], akrochordones לגנא, alisma אבוב רעיא, althaia נטפתא, ambrosia שוצרא, amarakon קובלא, ampelos כרמא, גפתא, amyron טרשקוק, *anagallis אדני עוקברא דארמיא, anakardion בלתור, anchusa חלמתא, חס חמר, andrachne פרפחינא, anemōnē כלוניתא, anēthon שבתא, anthemis קובלא, *aparīnē עכובא, קורטבת חקלא, aphakē ביקא, apios <i>a)</i> כמתרא, <i>b)</i> פוגלא, *arisaron נובא, לופא עקסקסא, aristolochia ספלולא, arkeuthos ארזא (ערקא), *armeniakon mēlon ברקוקיא, arnoglosson לשן אמרא, לחכא, aron לופא, artemisia שוצרא, צוצרא, asklepias קונברא, aspalathos קינדול, קיסא דנרדין, asparagos בסר עבא, ערבתא, asphodelos עירונא, asplēnon דנדלא, aster attikos ארבוביא, astragalus רגלונא, atraktylis כשובא, atraphaxis קטפא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 26,
+   "text": "Balanos בטמתא, bambax עמר גופנא, batos סניא, batrachion נורתא, bdellion מוקלא, רומא דארעא, beleninon לוגבד[?], bliton קטפא, זרבוזא, bolbos בולבס, bolbos agrios בצלא בריא, bromos פושרא, bryon לועא (קטתא, חזיתא[?]), bryon thalassion שנתא, לועא דימא, bubonion ארבוביא, bunias לפתא דברא, buphthalmum ורדא דחמרא (translated עין תורא)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 27,
+   "text": "Chalbanē חלבניתא, chamaeleon דרישתא, chamaimēlon קובלא, *chamaepitys מררת כאפא, chamelaia זיתא דברא, מזריון, *chelidonion עקר כורכמא, *chondros כונתא, חלטיתא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 130,
+   "para": 28,
+   "text": "Damaskēna חחוניתא, דאמסקנא, damasōnion אבוב רעיא, daukos גזר, daukos agrios חורבסא דדברא, dendritis סתא הלכתא[?], *diktamnos קרנא, *doryknion אוחלא, drakontia לופא, dryopteris נשרא, חלפא, drys בלוטא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 131,
+   "para": 29,
+   "text": "[p. 131] Elaia זיתא, *elelisphakos טלפחונא דדברא, elymos דוחנא, *epimēdion כפא דדברא, epithymon כשותא, erebinthos חמצא, ereikē אברשא, ערא זעורא, ērigerōn אדריון, erineos תובא, eryngion שנת דאבא, הרגנין? erysimon חלינא, חליתא, erythrodanon פותא, eupatorion אבגר, euphorbion אכל יתה, יתועא, euzōmon גרגירא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 131,
+   "para": 30,
+   "text": "Galiopsis קטפא סומקא? gentianē סמא דהויא, glēchōn קורניתא דנהרא, glaukion ממיתא, glykyrrhiza שושא, gnaphalion בוצינא, gongylē לפתא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 131,
+   "para": 31,
+   "text": "Halikakabon חומרי מרגא, hēdyosmos ננעא, *helenion עגרשא, helleboros חורבכנא, helxinē כשותא, hermodactylos חמצליתא, herpyllos, synonym sisymbrion סיסנבר, עגרשא, hibiskos נטפתא, hipposelinon כרפסא רבא דיעא במרגא, *holoschoinos קניא, hydnon ערדא, hyoskyamos שכרונא, *hyperikon פרעא, hyssōpos זופא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 131,
+   "para": 32,
+   "text": "Ion מנישכא, isatis קנעא, אסטים, ischas תאנא יבישתא, itea ערבתא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 131,
+   "para": 33,
+   "text": "Kachryon קקולא, kalamintha סחי בארעא, kalamon קניא, kannabis קנפא, קנבום, kapnos כמונתא דדברא, מרמורינא דדברא, kardamomon קרדמנא, kardamon תחלא, karyon basilikon גוזא, karyon pontikon אלסרא, בונדוק, kassia קסיא, משלחתא דבסמא, kedromēla = kitria אטרוגא, חזורא מדיא, kedros ארזא, שרוינא, kēkis עפצא, אפצא, kenchros פרגא, kentaurion ערבוז, keratia, keratōnia חרובא, kichōrion חדבא[?], kissos חבלבלא רבא, klēthrē חורא, knidē חככא, זאטאיי, קרצבתא, קנידתא, knikos כשובא, kokkymēlea אילנא דחחא, kolchikon חמצליתא, kolokasia לופא, kolokynthe פקועא, בנת מריר, קטות חויא, קראא, kolophonia דועתא דארזא, komaros קטל אבוהי, גרגנסא, kōneion צהרוא, ביש מושך, (שכרונא?), kōnos ארזא, korchoros מלוכיא, korianon, korion כוסברתא, krambē כרבא, krambidion (Arabic קרנביט) תרובתר, krania אילנא דמוראן, ניקא? krinon שושנתא, krios חמצא אוכמא, גיזבריא? krithē סערתא, krommyon בצלא, kydonia אספרגלא, kyklaminos רקפתא, kyminon כמונא, kynokephalon לשן כלבא? kynomoron שושם דאבא, שושן דאבא, kyparissos שרוינא (אילנא דמשחא), kypeiros סעדא, kypros כופרא, kytinos כופתא דרומנא, kytisos הבבא דרומנא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 131,
+   "para": 34,
+   "text": "Lampsanē חרדלא דדברא, lapsan לפסן, lapathon חמועיתא, lathyris ברת מרתא, lathyros חורלא, leontopetalon עקרא דערטניתא, leontos botanon געקילא? lepidion ארדלא, leukē חורא, leukoïon כיריג[?], ligystikon תבלא פתיא, linon כתנא, *linozostis חבלבלא, lithospermum קולת? lobia לוביא, lōtos <i>a)</i> בנרא, <i>b)</i> גרגורינא, הנדקוקא, lygos = agnos שוניא, lykion מררת פילא, *lysimachion שרגא דקנטרופוס."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 131,
+   "para": 35,
+   "text": "Maker צרוא, malachē רוענא, mandragoras יברוחא, marathron שומרא, mēdikē אספסתא, melampyron חטתא, melanthion שבבונא, mēlea חזורא, mēlea persikē דורקינא, (חזורי פרסיא, פרסיקא), mēla armeniaka ברקוקיא (חזורא ארמניא), melia מילה, עזרריתא, melilotos כליל מלכא, melimēlon אספרגלא, melinē דוחנא, melissophyllon אטרוגיא, גגנא, mespilon זעררא, minthē ננעא, [p. 132] mōly בששא, פיגנא דדברא, myakanthos כובא דגמלא, היזמא, mykē, mykētēs פטוריתא, myrikē ערא, אתלא, myrobalanos פסתקא דשיול, myrrha מורא, myrsine אסא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 36,
+   "text": "Napy = sinēpi חרדלא, nardoš, nardostachys נרדין, שבלתא, narthēx קלהלהא, nērion רודדפנא, הרדוף, nymphaia כרבא דמיא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 37,
+   "text": "Ochros חמצא, oinanthē כרמא, ōkimon חוכא, olyra כוסמת, opobalsamum פורסמא, origanon זופא רבא, קורניתא דהקלא, ornithogalum הלביצא, orobos כושנא, oua זוזפא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 38,
+   "text": "*Paliouros דרדרא, *papyros ארבנא, pēganon פיגנא, p. agrion בשושא, peplis, *peplion פרפחינא דדברא, pepōn פטיחא, *persea חלופא, חולפא, peukē ארזא, שרוינא, *phakos טלפחא, phillyrea אשכרעא, *phlomos בוצינא, phlomos idaios עגרשא, *phyllon פלא, *physalis חומרי מרגא, pisos מגא, pitys ארזא ועורא (ערפתא חורא[?]?), platanos דולבא, *polion אספרוא דרעותא, הרבג, *polygonon שבטבטא, polyphoros קדתא, prason כרתא, prinos בלוטא, טרשא, סנדינא, prosopitis ורתן, psilōthron = ampelos leukē סלתא read כתא? (פסלותרא, <span class=\"cit\">Bar Bahlul, p. 1587</span>, not a plant but an ointment), ptelea דדרא, pteris חלפא, נשרא, pyrethron עקר קרחא, pyros חטתא, pyxos אשכרעא (ערקא)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 39,
+   "text": "Rhamnos הטטא, rhaphanis פוגלא, rhoia רומנא, rhus אוגא, rhus syriakos סומקא סורייא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 40,
+   "text": "Sagapēnon ירורא, sampsychon מרדגוש, satyrion אשכי תעלא, schinos לטמא, אילנא דכיא, *schoinanthos יבלא דימא, יבלא, חלפא, selinon כרפסא, seriphon סיחא, seris הרבא, sesamon שושמא, seseli צורבא, sētanion חזורא דדברא, seutlon סלקא, sideritis סם תרין, sidion רומנא, sikys קטותא, silphion אגדנא, silybon עכובא, sinapis בר גנתא, sion סחיא בארעא, צוצרא, כרפסא דעל מיא, siphōn שובלי תעלא, skolopendrion דנדלא, skolymos עכובא, skorodon תומא, smilax לוביא הנדויא (קששתא), smyrna מורא, smyrnion כרפסא דברא, כ׳ דחמרי, staktē שומנא דמורא, עצרא דאסטורכא רטיבא, staphis אפשתא, staphylinos גזר, also a loanword, stoibē חלפא (קישרא?), strobilos ארזא רבא (אצטרובילין <i>ṣnaubar</i>, whether also “Swiss stone pine”? “Swiss stone pine nut” sometimes also denotes the nuts of the stone pine), struthia אספרגלא, *struthion עדריא, strychnos ענבי תעלא, styrax אסטורכא, sykaminos שקמא, sykomoraia תאתא פכידהתא, sykē תאנתא, *symphyton קויא (קונא)?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 41,
+   "text": "Tēlis פלילתא, תלתן, terebinthos בטמתא, teutlon סלקא, teuthrion פותא, thlaspi תחלא בבליתא, thridax חסא, thymbra צתרא (זנבורא), thymos זנבורא, חשא, tithymalon יתועא, חלב דבא, tragakantha אנקת אילא, tragion כביא דטורא (תישנא), tribolon קורטבא (קמוש, ברקנים), triphyllon אספסתא, גרגורינא, trychnos ענבי תעלא, ענבי חויא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 42,
+   "text": "Zeia כוסמין."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 132,
+   "para": 43,
+   "text": "On the compound names, the following important remark [p. 133] by Nöldeke should be quoted <span class=\"cit\">(<i>Literarisches Centralblatt</i>, 1881, no. 22)</span>: The genuinely Arabic, the Hebrew and the certainly Old Aramaic names show us how the Semites proceed in this field from the outset."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 43,
+   "text": "There, for example, compounds of the type of buglosson or kynosbatos seem to be entirely absent."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 43,
+   "text": "We may therefore conclude with certainty that <i>leššān ʾemrā,</i> ram’s tongue, too, is only a translation of arnoglōsson (Old High German scafes zunga, <span class=\"cit\">Graff, vol. 3, p. 871</span>), however obvious the comparison of the <i>Plantago</i> leaf with a tongue may be, especially since this plant also has the simple Aramaic name <i>lāḥkā</i> (licker), which is to be regarded as the more original one."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 44,
+   "text": "<b>B. Literal translation of Greek plant names.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 44,
+   "text": "The following plant names, mostly compounds, are probably translated literally:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 45,
+   "text": "Agrion lachanon ירקא דבריא, akoniton lykoktonon חנק דאבא, ampelos leukē גופנא חורא, -melaina אוכמא, ampeloprason כרתי כרמא, androsaimon דמא דגברא, apokynon קטל כלבא, arnoglosson לשן אמרא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 46,
+   "text": "Balanos myrepsikē בלוט בסמא, phoinikobalanos בלוט תמרא, buglosson לשן תורא, buphthalmon עין תורא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 47,
+   "text": "Chamaidaphnē דפנידין דשפפתא, chamaidrys בלוט ארעא, prasion סדן ארעא <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 74)</span>, chamaileon אריא דארעא, chamitis, chamaizēlos שפפא (כרמא), chrysolachanon קטפא דדהבא, ירקא דדהבא, glykysidē רומנא חליא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 48,
+   "text": "Dios balanos בלוטי זוס, dipsakos צהונא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 49,
+   "text": "Elaphoboskon רעיא דאילא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 50,
+   "text": "Heleioselinon כרפסא דמיא, heptaphyllon שבעא טרפוהי, heptapleuron שבעא אלעין, heliotropion צמר יומא, hedysaron pelekinos ברבורא? hippomarathron שומרא דסוסיא, hiera botanē עסבא כהניא, hippuris דונב סוסיא, hydropeperi פלפלא דמיא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 51,
+   "text": "Klinopodion כרע ערסא, kokkos knideios פרדתא דקנידתא, koronopus כרע קרונא, kynoglosson לשן כלבא, kynosbatos סניא דכלבא, kynosorchis אשכי כלבא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 52,
+   "text": "Lagopus כרעי ארנבא, leontos botanon עסבא דאריא, leukakantha כובא חורא, linospermon זרעא דכתנא, lithospermon זרע כיפא, lykoktonon קטל דאבא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 53,
+   "text": "Melamphyllon אוכם טרפא, mēlea persikē חזורי פרסיא, myosōta אדני עוקברא, myosuros דונבת עוקברא, myriophyllon דרבו טרפוהי, בר עסר אלפיא טרפא, myrobalanos בלוט בסמא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 54,
+   "text": "Opos kyrenaikos דועתא דקורינא, oxyakantha כובא חריפא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 133,
+   "para": 55,
+   "text": "Pardalianches חנק נמרא, pēganon oreinon פיגנא דטורא, pentorobon [p. 134] חמש פרדוהי, peristereōn רעיא דיונא, petroselinon כרפסא דשועא, phakoeides איך דטלפחא, phakos hos epi tōn telmatōn טלפחון מיא, phoinikobalanos בלוט דקלא, ב׳ תמרא, polygonaton גונותא עקרא דסגי, *polyknēmōn סגי קוצתא, polypodion סגי רגלא, polyspermum סגי זרעא, potamogeiton לועא דעל מיא, שבב נהרא, potērion כסא, pseudokassia דגלא, pseudōnymos דגל בכוניה, psyllion זרע קטונא, זרע פורתענא, pyknokomon סבים קוצתא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 56,
+   "text": "Skorpiouron עוקץ עקרב, stachys שבלתא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 57,
+   "text": "Tragopogon דקנא דתישא, tragion תישנא, trichomanes סער גנברא, triphyllon תליתי טרפא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 58,
+   "text": "Virga pastoris מטה הרועים (in the Hebrew <i>Canon</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 59,
+   "text": "*Xiphion = iris agria שושנתא דדברא, xylaloë קיסא דבסמא, xylobalsamon קיסא דפורסמא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 60,
+   "text": "<b>C. Mere transcription of Greek plant names.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 60,
+   "text": "For a long series of plants, the Syriac vocabulary of the translators was not sufficient."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 60,
+   "text": "These plant names are simply transcribed, although some of them (*) are now and then rendered in Syriac after all."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Achilleios, adipson, agēraton, *agrostis, *aigeios, akinos, aktē, alkea, alsinē, alypon, alysson, amarantos, *anagallis, androsakes, anōnis, anthyllis, antirrhinon, *aphakē, aparinē, arachos, archezōstis, *arisaron, arktion, *armeniakon mēlon, arōnia, askyron, *asphodelos, asyria."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Bakcharis, bēchion, betonikē, botrys = ambrosia, bretannike, bryonia, bunion."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Chamaikissos, chamaileukē, chamaisykē, chondrilē, chrysitis = chrysokomē, chytropus. *Damaskēna, *daphnē, daphnē alexandreia, dēlia, *diktamnos, *doryknion, drabē."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Ebeninos, echīnos to phyton, echion, elatinē, elelisphakos, elichryson <span class=\"cit\">(Dioscorides, ed. Sprengel, vol. 1, p. 546; Bar Bahlul, pp. 633 f.)</span>, elleboros, empetron, enulion, *epimedion, epimēlis, epipaktis, ēranthemon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Galion, geranion."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Hēdysaron, *helenion, helxinē, hēmerokallis, hēmionitis, hērakleia, herpyllos, *hibiskos, hippophaës, hippophaiston, *holoschoinos, horminon, hyakinthos, hypēkoon, hypoglosson."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Idaia rhizē, isopyron."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Kachrys, kakalia, kalakanthē, *kalamagrostis, kardaminē, karpēsion, kaukalis, kēmos, kēpaia, kerasos, kestron, kirkaia, kistharos, klēmatis, klymenon, knēoros, kondrillē, konyza, koris, kotylēdōn, krataiogonon, krimnon, krission, kirsion, krokodeilion, krithmon, kyparissias, *kytisos."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Latopis, leimōnion, libanotis, *linozostis, lonchitis, lōtaria, lychnis, lychnitis, *lysimachion. *Maker, marmarītis, mēdion, mendēsion, mēon, metōpion, mimaikylon, moly, myagros, mylē, myrrhis, myrsinoidēs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Narkissos, naskaphthon, neuras."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 134,
+   "para": 61,
+   "text": "Onagron, onobrychis, onocheiles (Vullers הוקילום), [p. 135] onōnis, onosma, onothēra, *opopanax, oreoselinon, osyris, othonna, oxyphyllon. *Paliuros, pankration, *paralios, parōnychia, parthenion, pentadaktylon, *pentaphyllon, peplis, perdikias, perdikion, periklymenon, *persea, petasitēs, petroselinon, *peukē, phalangion, phalaris, phasganon, phasiolos, phēgos, philetairion, philyra, phlonitis, phorbion, phormion, phykos, phyllitis, phyteuma, pissarion, *pissos, pityusa, platokyminon, polemōnion, *polion, *polygalon, *polygonon, *polyknēmōn, polytrichon, ptarmikē, pseudobunion, pseudodiktamnon, psychrotrophon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 61,
+   "text": "Rhodia rhizē."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 61,
+   "text": "Sabinos, sēsamoidēs, sisaron, skandix, *skorpiuron, skorpioeides, smilax, sonchos, sparganion, spartion, sphendamnos, sphondylion, stratiōtes, syagros."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 61,
+   "text": "Taxos, tēlephion, tēlinos, teukrion, thaliktron, thapsia, thēlypteris, thymalon, thymelaia, tragoriganon, trikokkon, tripolion, typhē."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 61,
+   "text": "Xanthion, *xiphion, *xyris."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 135,
+   "para": 62,
+   "text": "e. Wandering words."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Wandering words accompany the history of culture."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Europe received most of its cultivated plants from the Orient."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "With the things, the names often migrated in as well, but sometimes found their way back to their homeland."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Balsam, for example, made its way back to the Orient."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "The predominant culture of the Greeks, the trade and luxury of the Romans, brought many new things to Palestine and Syria and pushed many native things into the background."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "To Greek mediation the East owed pulses: bikia (vicia), thermos, lobia, fasēlos, pison."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Many a kind of fruit went by the name that Roman trade stamped on it: Damascene plums, the date varieties Nikolaos and Karyōtos, the famous fig variety fibaleōs and the fine table olive kolymbas."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Peach, quince (melimela,) the crustuminum pear, the stone-pine nut strobilos ’[?] and the fruit of <i>Cordia myxa</i> <span class=\"cit\">L.</span> tell of the influence of the Greeks and Romans on the Syrian fruit market."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "Its effect is attested by cabbage, kale, the mustard species lapsanē, the turnip variety gongylidion, the parsnip, staphylinos, the leek variety kephalōton, as well as parsley, endive, artichoke and sugar melon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 63,
+   "text": "The ash, melia, kept its Greek name; the native cedar takes on the name kedros; and the worked wood of the native box tree is called pyxinon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 135,
+   "para": 64,
+   "text": "Hemp, as its name קנבוס shows, came from Europe [p. 136]^{1}) to Syria."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 64,
+   "text": "It was known there that certain garments — according to Maimonides, socks and stockings — were made in the western countries of the Mediterranean coast with hemp and not with linen or wool fiber."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "The garments named in Mishnah Kilayim 9:7, Tosefta Kelim Bava Batra 5 <span class=\"cit\">(p. 595, line 25)</span>, Tosefta Kelim Bava Batra 7 <span class=\"cit\">(p. 597)</span>, Tosefta Negaim 5 <span class=\"cit\">(p. 624, line 34)</span>, Semachot 9 <span class=\"cit\">(ed. Romm, p. 95b)</span>, Sifre Deuteronomy 234, have, despite Brüll <span class=\"cit\">(<i>Trachten</i>, pp. 37, 47)</span>, Krauss <span class=\"cit\">(<i>Lehnwörter</i>, vol. 2, p. 144)</span> and <span class=\"cit\"><i>Haṣōfe mēereṣ hāgār</i> 2, p. 114</span>, not yet been deciphered."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "Albrecht’s attempt to find Bera, Bered and Phenan in the Kilayim passage is a complete failure."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "מנעלות הפינון are not socks from Phenon, but socks made from the byssus of the pen shell, <i>pinna</i>, as I have stated in Krauss <span class=\"cit\">(<i>Lehnwörter</i>)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "The byssus of the pinna shell was treated by Bochart <span class=\"cit\">(<i>Hierozoicon</i>, vol. 1, p. 488)</span>, where he wanted to find in it the Mishnaic כלך, a view also held by Guisius on Mishnah Kilayim 9:2 and Reynier <span class=\"cit\">(<i>L’économie des Juifs</i>, p. 364)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "Dozy <span class=\"cit\">(vol. 1, p. 853)</span>: On en fait un tricot des bas et des gants qui sont très chers; on en fabrique mème un drap estimé, en combinant cette substance <i>avec la laine</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "Arabic <i>ʾabu ḳalmūn</i>, hypokalamon, from it <i>ṣūf ul-bachr</i>, sea wool, pinne marine, jambonneau <span class=\"cit\">(Dozy, vol. 1, p. 7)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "There was no need to fear that linen, too, had been mixed into the fabric mixed with wool, for in the regions in question only hemp is used: this is the standpoint of the Mishnah."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 65,
+   "text": "See also Ahrens, <i>Physiologus</i>, German <span class=\"cit\">(p. 75)</span>: עמרא דדהבא, pinikon erion, lana penna; eiria tēs thalattēs. הצמר הירוק, <i>Šaar hašamajim</i> <span class=\"cit\">(44a, line 6)</span>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 136,
+   "para": 66,
+   "text": "f. Proto-Semitic and Proto-Indo-European."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 67,
+   "text": "Guidi <span class=\"cit\">(<i>Della sede primitiva</i>)</span> attempted to extract the Proto-Semitic cultivated plants from the compared linguistic material."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 67,
+   "text": "Given the uncontrollable and age-old mutual influence of the separated Semitic peoples on one another, it is very awkward to try to decide, in the case of culture words, where there is original kinship and where there is borrowed material."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 67,
+   "text": "For Indo-European, too, the question has of course not been definitively solved, although the immense area over which the Indo-Europeans spread made the later interactions more difficult and made it easier to extract what is original."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 136,
+   "para": 68,
+   "text": "I refrain from the attempt to establish the common Proto-Semitic stock of plant names, but will gladly concede [p. 137] that, despite my misgivings, I would not consider a well-prepared attempt hopeless."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 68,
+   "text": "Whether one would thereby get beyond “wavering conjectures” <span class=\"cit\">(Hehn, p. 555)</span> is, to be sure, questionable."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 69,
+   "text": "Fick*), in his book “Die ehemalige Spracheinheit der Indogermanen Europas,” which appeared in 1873 and is rather outdated, lists as common Indo-European property from the plant world <span class=\"cit\">(p. 281)</span>: andhas, herb; aira, a kind of grass, darnel? kaka, herb, greenery; nadhra, reed."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 69,
+   "text": "Foodstuffs: karambha, probably cabbage; karbhat, gourd or cucumber."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 69,
+   "text": "Trees: pitu, spruce; bharga, birch; viti, willow; tamara, tamarika? papara, populus?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 69,
+   "text": "For berries and tree fruits no original designation can be demonstrated."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 70,
+   "text": "Common to Europeans are <span class=\"cit\">(p. 287)</span>: alma, elm; alsna, alder; kasla, hazel; knadia, nettle; galandi, oak; pauka, spruce; vitia, vaitua, willow; salaka, sallow; bhaga, beech <span class=\"cit\">(p. 289)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 70,
+   "text": "Cereals (bharas): malna, millet; pura, wheat; ghardha, barley; avina, oats; that is, apart from rye [and emmer], the species still grown in Central Europe today."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 70,
+   "text": "In addition: arva, arvinda, pea; bhabha, bean; makan, poppy; rapa, turnip; karmusa, leek; kanapi, hemp."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 71,
+   "text": "Ten years later O. Schrader <span class=\"cit\">(<i>Sprachvergleichung und Urgeschichte</i>, p. 356)</span> teaches that the equation karbata = cucurbita is, according to what Hehn reports about the origin of the Cucurbitaceae from India, unsuitable for conclusions about primeval times."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 71,
+   "text": "He prefers the equations: Sanskrit <i>yava</i>, Greek zea; Pahlavi <i>jurd-ak</i>, Greek krithē[?], hordeum."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 71,
+   "text": "To European prehistory he ascribes <span class=\"cit\">(p. 360)</span> barley, wheat, spelt, millet, flax, pea, bean and onion, while rye and oats were still lacking."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 71,
+   "text": "Hemp, lentil and turnip belong to later borrowing."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 71,
+   "text": "Countless valuable gifts of culture point to the Syrian-Semitic world, for example cumin, which passes from Semitic <i>kammōn</i> by way of Greek, Latin and Old High German into Slavic and Magyar."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 71,
+   "text": "The beginnings of agriculture lie beyond the limits of the history of even the oldest civilized peoples <span class=\"cit\">(Hoops, <i>Waldbäume</i>, p. 282)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 137,
+   "para": 71,
+   "text": "On the state of the question with regard to the cereal species, Pax gives information in Hehn <span class=\"cit\">(p. 559)</span>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 137,
+   "para": 72,
+   "text": "g. Common North Semitic plant names. [p. 138]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 73,
+   "text": "Jastrow = Jastrow, <i>Religion Babyloniens und Assyriens</i>, vol. 2. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 73,
+   "text": "H = Delitzsch, <i>Assyrisches Handwörterbuch</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 73,
+   "text": "KB = Holma, <i>Kleine Beiträge</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 73,
+   "text": "Meissner, <i>Zeitschrift für Assyriologie</i> 6."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אהל: <i>uchulu</i> <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 645; Jastrow, p. 1051; Delitzsch, p. 43)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אורבן: <i>urbatu, urbanu</i> <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 336; Jastrow, p. 128; Delitzsch, p. 128; Holma, pp. 88, 92)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אזוב: <i>zubu</i> <span class=\"cit\">(Delitzsch, p. 251)</span>, <i>zūpu</i> <span class=\"cit\">(Meissner, p. 294)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אטד: <i>eṭidu, iṭittu</i> <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 362; Delitzsch, p. 45)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אלון: <i>allānu</i>? <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 622; vol. 3, p. 14; Delitzsch, p. 71)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אלמגים??: <i>elammaku</i> <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 342; Delitzsch, p. 74)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אמלג: <i>ammaluga</i> <span class=\"cit\">(Holma, p. 60)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אסא: <i>asu</i> <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 258; Holma, p. 60)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אספסתא: <i>aspastu</i> <span class=\"cit\">(vol. 2, p. 463; Delitzsch, p. 110; Meissner, p. 296)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אפר: <i>apparu</i> <span class=\"cit\">(vol. 1, p. 580; Delitzsch, p. 115)</span>, reed thicket. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "ארן?: <i>erinu</i> <span class=\"cit\">(vol. 2, p. 120; vol. 3, p. 14; Jastrow, p. 1009; Delitzsch, p. 135)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אשוחא: <i>ašuchu</i> <span class=\"cit\">(vol. 3, pp. 14, 39)</span>, <i>ušu</i> <span class=\"cit\">(Jastrow, p. 1002; Delitzsch, pp. 144, 380)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אשכרוע: not <i>urkarīnu</i> <span class=\"cit\">(vol. 1, p. 316; vol. 3, p. 14; Delitzsch, p. 134)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 74,
+   "text": "אשל: <i>ašlu</i> <span class=\"cit\">(vol. 3, p. 400)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 75,
+   "text": "בדלה: <i>budulchu</i> <span class=\"cit\">(vol. 1, p. 304)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 75,
+   "text": "בוצינא <span class=\"cit\">(vol. 3, p. 352)</span>: <i>būṣinnu</i> <span class=\"cit\">(Delitzsch, p. 181?; Holma, p. 64)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 75,
+   "text": "בטנה: <i>buṭnu</i> <span class=\"cit\">(vol. 1, pp. 193, 198; Delitzsch, p. 171)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 75,
+   "text": "בינא: <i>bīnu</i> <span class=\"cit\">(Holma)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 75,
+   "text": "בצל: <i>bison</i>? <span class=\"cit\">(vol. 2, p. 216; Holma, p. 66)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 75,
+   "text": "ברוש: <i>burāšu</i> <span class=\"cit\">(vol. 3, pp. 14, 33; Delitzsch, p. 188; Holma, p. 60)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 75,
+   "text": "בששא: <i>biššu</i>?? <span class=\"cit\">(vol. 3, p. 508; Meissner, p. 294)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 76,
+   "text": "גופר: <i>giparu</i>? <span class=\"cit\">(vol. 2, p. 336; vol. 3, p. 29)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 76,
+   "text": "גפן: <i>gupnu</i> <span class=\"cit\">(vol. 1, p. 67; Delitzsch, p. 202)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 76,
+   "text": "גרגיר: <i>gingiru</i>? <span class=\"cit\">(vol. 1, p. 491; Holma, p. 67; Meissner, p. 291)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 76,
+   "text": "גרגנסא: <i>girgiššu</i> <span class=\"cit\">(vol. 1, p. 592; Holma, p. 67)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 76,
+   "text": "גרגרנית: <i>gurgurru</i> <span class=\"cit\">(Delitzsch, p. 204)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 77,
+   "text": "דוחן: <i>duchnu</i> <span class=\"cit\">(vol. 1, p. 739)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 77,
+   "text": "דולבא: <i>dulbu</i> <span class=\"cit\">(vol. 3, p. 66)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 77,
+   "text": "דפרנא: <i>daprānu</i> <span class=\"cit\">(vol. 3, p. 29; Delitzsch, p. 226)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 77,
+   "text": "דשא: <i>dišu</i> <span class=\"cit\">(HB 68)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 77,
+   "text": "דשרא: <i>dišarru</i>? <span class=\"cit\">(vol. 1, p. 689; Holma, p. 68)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 78,
+   "text": "היגא: <i>egu</i> <span class=\"cit\">(vol. 2, p. 418; vol. 3, p. 362; Delitzsch, p. 13)</span> = <i>dadānu</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 78,
+   "text": "הנדקוקא: <i>ildaḳḳu</i>? <span class=\"cit\">(vol. 2, p. 474; Holma, pp. 59, 72)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 78,
+   "text": "הרדופנא <span class=\"cit\">(vol. 1, pp. 207, 209)</span> is, despite Holma <span class=\"cit\">(p. 80)</span> and Küchler, not <i>haldappānu</i>, oleander, but a composite plant usable as salad <span class=\"cit\">(vol. 1, p. 209)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 79,
+   "text": "זופרא <span class=\"cit\">(vol. 1, p. 509)</span>: <i>zapru, zapratu</i>?? <span class=\"cit\">(Holma, p. 70)</span>; cf. Arabic <i>zafra</i>, <i>Helichrysum aucheri</i> <span class=\"cit\">Boiss.</span>, in Herzfeld <span class=\"cit\">(no. 78)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 79,
+   "text": "זמבורא: <i>zamburu</i> <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 105; Delitzsch, p. 257; Meissner, p. 294)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 79,
+   "text": "זרירא <span class=\"cit\">(<i>Aramäische Pflanzennamen</i>, p. 321)</span>: <i>zuriratu</i> <span class=\"cit\">(Holma, p. 71)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חבצלת: <i>chabaṣillatu</i> <span class=\"cit\">(vol. 2, p. 156; Holma, p. 66)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "<i>Habaḳuḳ</i>, proper name: <i>chambaḳūḳu</i> <span class=\"cit\">(Delitzsch, p. 281; Holma, p. 72; Meissner, p. 296)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חוח: <i>chachin</i> <span class=\"cit\">(vol. 3, p. 165; Delitzsch, p. 272)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חומעא: <i>umṣatu</i>? <span class=\"cit\">(Holma, p. 62)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חזור: <i>chašchuru</i>?? <span class=\"cit\">(vol. 3, p. 235; Holma, p. 74)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חטה: <i>ḥinṭa</i>? <span class=\"cit\">(vol. 1, p. 781)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חלביץ: <i>chambaṣūṣu</i> <span class=\"cit\">(vol. 1, p. 600; Holma, p. 72)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חלמות: <i>chillamūtū</i>, proper name?? <span class=\"cit\">(vol. 1, p. 292)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חלף: <i>alapū, elapū, elpitu, chuluppu</i> <span class=\"cit\">(vol. 1, pp. 700 f.; Delitzsch, p. 279; Holma, p. 92)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חמם: not <i>amāmū</i>, for <i>Amomum</i> is not a cosmetic <span class=\"cit\">(vol. 3, p. 498)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חסא: <i>chassu</i> <span class=\"cit\">(vol. 1, p. 425; Holma, p. 84)</span>, <i>chis</i> <span class=\"cit\">(Meissner, p. 293)</span>. Meissner <span class=\"cit\">(p. 296)</span> separates from it <i>chassuchaltu, chassuchastu</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חרדל: <i>chardinun</i>?? <span class=\"cit\">(vol. 1, p. 518; Holma, pp. 65, 79)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חרוב: <i>charrūbu</i> <span class=\"cit\">(vol. 2, p. 394)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חרול: <i>challūru</i> <span class=\"cit\">(vol. 2, p. 437)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 138,
+   "para": 80,
+   "text": "חשא: <i>chašū</i> <span class=\"cit\">(vol. 2, p. 104)</span>; <i>chāšē</i> <span class=\"cit\">(Delitzsch, p. 294; Meissner, p. 294)</span>, synonym of <i>zambūru</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 81,
+   "text": "[p. 139] ירקונא: <i>jarḳānu</i>, kitchen herbs <span class=\"cit\">(Meissner, p. 295)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כונתא: <i>kunāšu</i> <span class=\"cit\">(vol. 1, p. 774)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כוסבר: <i>kusibirru</i> <span class=\"cit\">(vol. 3, p. 441; Meissner, p. 294)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כופר: <i>kupuru</i>? <span class=\"cit\">(vol. 2, p. 220)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כמהה: <i>kamtu</i> <span class=\"cit\">(vol. 1, p. 31; Holma, p. 74)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כמון: <i>kamūnu</i> <span class=\"cit\">(vol. 3, p. 435; Delitzsch, p. 336)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כמתרא: <i>kameššaru</i>? <span class=\"cit\">(vol. 3, p. 239; Holma, p. 73)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כסייא דטורא: wrongly <i>kasū</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כסמת: <i>kusum midillum</i> <span class=\"cit\">(vol. 1, p. 774)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כפתר: <i>kaptaru</i> <span class=\"cit\">(vol. 3, p. 229; Holma, p. 73)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כרישה: <i>karašu, karšu</i> <span class=\"cit\">(vol. 2, p. 133; Delitzsch, p. 356; Meissner, p. 292)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כרכום: <i>kurkānu</i> <span class=\"cit\">(vol. 2, p. 9; Holma, p. 60)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כרם: <i>karumu</i> <span class=\"cit\">(vol. 1, p. 64)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כרשא: <i>karšu</i>?? <span class=\"cit\">(vol. 3, p. 472; Delitzsch, p. 356)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 82,
+   "text": "כתנא: <i>kitinnu</i> <span class=\"cit\">(vol. 2, p. 210)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 83,
+   "text": "לטם: <i>luṭṭu, ladunu</i> <span class=\"cit\">(vol. 1, p. 362)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 83,
+   "text": "לענה: <i>lāni</i>? <span class=\"cit\">(vol. 1, p. 387)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 83,
+   "text": "לפת: <i>laptu</i> <span class=\"cit\">(vol. 1, p. 488; Delitzsch, p. 384; Meissner, p. 295)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 83,
+   "text": "לשן כלבתא: <i>lišān kalbi</i> <span class=\"cit\">(vol. 3, p. 64; Delitzsch, p. 386; Meissner, p. 296)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 84,
+   "text": "מנא: <i>mangu</i> <span class=\"cit\">(Delitzsch, p. 416; Meissner, p. 293)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 84,
+   "text": "מייש: <i>mēsu</i>? <span class=\"cit\">(vol. 3, p. 417)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 84,
+   "text": "מסכן: not a plant! <i>miskannu, musukannu</i> <span class=\"cit\">(vol. 2, pp. 317, 381; Delitzsch, p. 420)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 84,
+   "text": "מר: <i>murru</i>? <span class=\"cit\">(vol. 1, p. 306)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 84,
+   "text": "מרור: <i>murāru</i> <span class=\"cit\">(vol. 1, p. 425; Delitzsch, p. 427)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 85,
+   "text": "ניניא: <i>nīnū, nanachu</i> <span class=\"cit\">(vol. 3, p. 422; Delitzsch, p. 470; Holma, p. 76)</span>. Different from it is ננעא, mint, despite Meissner <span class=\"cit\">(p. 293)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 85,
+   "text": "נצבתא: <i>nanṣabu</i>? <span class=\"cit\">(Meissner, p. 295)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 85,
+   "text": "נרד: <i>lardu</i>? <span class=\"cit\">(vol. 3, p. 484; Holma, p. 75)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "סגלתא <span class=\"cit\">(vol. 1, p. 559)</span>: <i>sagilatu</i>, cyperus root <span class=\"cit\">(Delitzsch, p. 490; Holma, p. 77)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "סדן: <i>sindū</i> <span class=\"cit\">(vol. 1, p. 625; Delitzsch, p. 504; Holma, p. 78)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "סונגירתא: <i>sungirtū</i> <span class=\"cit\">(Holma, p. 90)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "סוף: <i>sīpi</i>? Reed <span class=\"cit\">(Jastrow, p. 1039)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "סלקא: <i>silḳa</i> <span class=\"cit\">(vol. 1, p. 347; Meissner, p. 295)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "סניא, סנה: <i>sinie</i> <span class=\"cit\">(Meissner, p. 293)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "סעד: <i>suadu</i>? <span class=\"cit\">(vol. 1, p. 559; Holma, p. 78)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "ספיד: <i>sappandu</i> <span class=\"cit\">(vol. 1, p. 526; Holma, p. 78)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 86,
+   "text": "ספלגינא: <i>sapalgīnu</i>? <span class=\"cit\">(Delitzsch, p. 508; Holma, p. 63)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "עבא: <i>abu</i>? Reed <span class=\"cit\">(vol. 1, p. 565; Delitzsch, p. 3; Jastrow, p. 999)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "עגרשא: <i>ingirašu</i>?? <span class=\"cit\">(vol. 1, p. 422; Holma, p. 62)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "עוצפור: <i>azupiru</i> <span class=\"cit\">(vol. 1, p. 403; vol. 2, p. 18?; Meissner, p. 294; Holma, p. 71 note)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "עלף?: <i>alapū</i> <span class=\"cit\">(vol. 1, p. 700; Delitzsch, p. 75)</span>, <i>elapū</i>, water plant <span class=\"cit\">(Delitzsch, p. 76)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "ערא: <i>iru</i>? <span class=\"cit\">(vol. 2, p. 122)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "ערבה: <i>urbatu</i> (not <i>alabāti</i> <span class=\"cit\">(vol. 1, p. 701)</span>) <span class=\"cit\">(Holma, pp. 89, 92)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "ערמון: <i>irmānu</i> <span class=\"cit\">(vol. 3, p. 81)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "ערפתא, elm? <i>sarbatu</i>? <span class=\"cit\">(Holma, p. 80)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 87,
+   "text": "עשבא: <i>išbu</i>? <span class=\"cit\">(Delitzsch, p. 142)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 88,
+   "text": "פוגלא: <i>puglu</i> <span class=\"cit\">(vol. 1, p. 512; Delitzsch, p. 515; Meissner, p. 295)</span>. Different from it is <i>puḳlu</i>, barley groats <span class=\"cit\">(<i>Zeitschrift für Assyriologie</i> 29, p. 196)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 88,
+   "text": "פול: <i>buglu</i>?? <span class=\"cit\">(vol. 2, p. 492)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 88,
+   "text": "פטריה: <i>piṭru</i> <span class=\"cit\">(Holma, p. 74)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 88,
+   "text": "פקועה: <i>piḳḳuti</i>? <span class=\"cit\">(vol. 1, p. 538; Delitzsch, p. 536; Meissner, p. 297)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 88,
+   "text": "פרפחינא: <i>puchpuchu</i>?? <span class=\"cit\">(Delitzsch, p. 520)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 89,
+   "text": "צברא: <i>sibaru</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 89,
+   "text": "צולבנא: <i>ṣilbanu</i> <span class=\"cit\">(vol. 2, p. 436; Holma, p. 80)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 89,
+   "text": "צורבא: <i>ṣurbi</i> <span class=\"cit\">(vol. 3, p. 471)</span> (<i>ṣarbatu</i>? <span class=\"cit\">(Delitzsch, p. 573)</span>) <span class=\"cit\">(Meissner, p. 296; Holma, p. 81)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 89,
+   "text": "ציפתא: <i>ṣippatu</i> <span class=\"cit\">(vol. 1, p. 575; Delitzsch, p. 571)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 89,
+   "text": "צתרא: <i>zassari</i>? <span class=\"cit\">(Delitzsch, p. 260)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קוטנין: <i>kiṭṭnu</i>?? <span class=\"cit\">(vol. 2, p. 281)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קנבום: <i>ḳunubu</i>? <span class=\"cit\">(vol. 1, p. 256)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קוץ: <i>ḳuṣṣu</i> <span class=\"cit\">(Holma, p. 92)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קטף: <i>ḳutuppānu</i>?? <span class=\"cit\">(Holma, p. 83)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קיקיון: <i>kukkānītu</i>? <span class=\"cit\">(vol. 1, p. 608)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קלחלחא: <i>kulalachu</i>? Proper name <span class=\"cit\">(vol. 3, p. 458)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קנה: <i>ḳanu, khinu</i>? <span class=\"cit\">(vol. 1, p. 664; Jastrow, pp. 1021, 1023; Delitzsch, p. 588)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קנה הטוב: <i>ḳanu ṭabu</i> <span class=\"cit\">(vol. 1, p. 693)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 139,
+   "para": 90,
+   "text": "קקולא: [p. 140] <i>ḳaḳullu</i> <span class=\"cit\">(vol. 1, p. 489; vol. 3, p. 500; Delitzsch, p. 593)</span>. <i>ḳaḳūlu</i> <span class=\"cit\">(Meissner, p. 293)</span>, mistakenly <i>Amomum cardamomum</i> <span class=\"cit\">(Holma, p. 83 note)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 90,
+   "text": "קרצבתא: <i>ḳurṣibtu</i> <span class=\"cit\">(vol. 3, p. 480)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 90,
+   "text": "קרצענא: <i>achartinnu</i>?? <span class=\"cit\">(vol. 1, p. 439; vol. 3, p. 451)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 90,
+   "text": "קשות: <i>ḳiššu</i> <span class=\"cit\">(vol. 1, p. 531; Delitzsch, p. 598; Meissner, p. 296)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 91,
+   "text": "רומנא: <i>armannu</i>? <span class=\"cit\">(vol. 3, p. 81)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שבלילתא: <i>šam-baliltu</i> <span class=\"cit\">(vol. 2, p. 479)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שבת: <i>šibittu</i> <span class=\"cit\">(vol. 3, p. 466; Meissner, p. 293; Holma, p. 84)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שום: <i>šūmu</i> <span class=\"cit\">(vol. 2, p. 139; Delitzsch, p. 647; Meissner, p. 292)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שומר: <i>šamrānu, šimrānu, šimru</i> <span class=\"cit\">(vol. 3, p. 460; Delitzsch, p. 672)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שומשוק: <i>sassaḳu</i>? <span class=\"cit\">(Holma, p. 76)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שומשם: <i>šamaššamu</i> <span class=\"cit\">(vol. 3, p. 3; Delitzsch, p. 673)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "<i>ziimziimmu</i> <span class=\"cit\">(Meissner, p. 291)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שוניא: <i>šunū</i> <span class=\"cit\">(vol. 3, p. 492; Holma, p. 87 note)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שורבינא: <i>šurmānu</i> <span class=\"cit\">(vol. 3, p. 14; Delitzsch, p. 691)</span>, <i>šú-úr-man</i> <span class=\"cit\">(Holma, p. 60)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שוש: <i>šūšu</i> <span class=\"cit\">(vol. 2, p. 435)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שושן: <i>šēšanu</i> <span class=\"cit\">(vol. 2, p. 166; Holma, p. 94)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שחלים: <i>šuchullatu</i> <span class=\"cit\">(Delitzsch, p. 493; Jastrow, p. 1039; Holma, p. 84)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שישנא: <i>šišnu, šišānu</i> <span class=\"cit\">(vol. 2, p. 166; Delitzsch, p. 694; Holma, p. 87)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 92,
+   "text": "שמשרא: <i>šimeššalū</i> <span class=\"cit\">(Holma, p. 85)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 93,
+   "text": "תאלא: <i>tālu</i> <span class=\"cit\">(vol. 2, p. 317)</span>; <span class=\"cit\">(Holma, p. 67, note 1)</span>: <i>tialu</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 93,
+   "text": "תאנה: <i>tittu</i> <span class=\"cit\">(vol. 1, pp. 224, 234; Jastrow, p. 968; Delitzsch, p. 716)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 93,
+   "text": "תאשור: <i>chašūru, hašurru</i> <span class=\"cit\">(vol. 3, pp. 14, 28; Delitzsch, p. 295)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 93,
+   "text": "תדהר: <i>tiāru</i>?? <span class=\"cit\">(vol. 3, p. 14; Delitzsch, p. 704)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 93,
+   "text": "תיאה: <i>tijatu</i> <span class=\"cit\">(vol. 3, p. 14)</span>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 140,
+   "para": 94,
+   "text": "h. North Semitic words in Arabic."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 95,
+   "text": "With the name of the garden, <i>ganna</i>, the names of many cultivated plants migrate from the Arameans to the Arabs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 95,
+   "text": "Thus smallage, bottle gourd, clove, hemp, melilot, chickpea, melon, <i>Lathyrus</i>, lettuce, leek, lily, mastic, myrtle, purslane, beetroot, safflower, savory, broad bean, mustard and vetch."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 95,
+   "text": "Trees: apple, apricot, pear, oak, fig, pomegranate, hazelnut, carob, almond, mulberry, oleander, olive tree, peach, plum, stone pine, pistachio, <i>Sorbus</i>, sycamore fig, terebinth, willow <span class=\"cit\">(S. Fraenkel, pp. 139 f.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 96,
+   "text": "Arabic loanwords from North Semitic <span class=\"cit\">(S. Fraenkel, pp. 139–151)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>ʾabaṭṭiaḥ</i>: <i>biṭṭīch</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>ʾaggās</i>: <i>ʾinǵās</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>ʾāsā</i>: <i>ʾās</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>etrog</i>: <i>ʾutruǵǵ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>būṣīnā</i>: <i>būṣīr</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>beṭmetā</i>: <i>buṭm</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>bīḳjā</i>: <i>biḳijja</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>ballūṭā</i>: <i>ballūṭ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>bāḳillā</i>: <i>bāḳillā</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>barḳūḳjā</i>: <i>barḳūḳ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>gamzūz, gamzijjōt</i>: <i>ǵummeiz</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>dōraḳīnā</i>: <i>durāḳīn</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>dĕlāʿat</i>: <i>dalaʿa</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>diḳlā</i>: <i>diḳla</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "[On the <i>date palm</i>: כרבא <i>karab</i>, הוצא <i>chūṣ</i>, שיצין <i>šīṣ</i>, קורא <i>ḳuwwārā</i>? <i>ǵummār</i>? —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "כבסא <i>kabāsa</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "קשבא <i>ḳasb</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "צר <i>ḍūra[?]</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "קורייטי <i>ḳureiṭā</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>harduf</i>: <i>diflā</i>, proper name <i>ḥardafna</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>zajit</i>: <i>zēt, zētūn</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "<i>zallā</i>, reed."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 140,
+   "para": 97,
+   "text": "S. Fraenkel <span class=\"cit\">(<i>Deutsche Literaturzeitung</i>, 1881, no. 38)</span>: I should like to place Greek sōlēn, “channel,” with <i>zallā</i>, reed."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "[p. 141] The Greek word would then have migrated back to the Semites: סילון, Syriac <i>sīlōnā</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "חגא <i>ḥāgā</i>: <i>ḥāǵ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ḥōḥā</i>: <i>chauch</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ḥēlef</i>: <i>ḥālfā</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ḥiltīt</i>: <i>ḥiltīṯ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ḥāmīṣ</i>: <i>ḥummuṣ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>handăkūkā</i>: <i>ḥandaḳūḳ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ḥassā</i>: <i>chass</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ḥardal</i>: <i>ḥardal</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ḥarrāb</i>: <i>charnūb</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ḥārūl</i>: <i>ḥullaru</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>jarbūz</i>: <i>jarbūz</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>kĕmēhā</i>: <i>kimʾā</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>kĕmātrā</i>: <i>kummaṯrā</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>kusbar</i>: <i>kusbar</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>kĕrafsā</i>: <i>karafs</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>karrātē</i>: <i>kurrāṯ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>lubja</i>: <i>lubjā</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>lūz</i>: <i>lauz</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>mōrīḳā</i>: <i>mirrīḳ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>majis</i>: <i>mēs</i>. <i>masṭakī</i>: <i>masṭakā</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>summāḳ</i>: <i>summāḳ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>silḳā</i>: <i>silḳ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ʿazrār</i>: <i>zuʿrūr</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ʿiṭrān, ḳeṭrānā</i>: <i>ḳiṭrān</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ʿaḳrĕbān</i>: <i>ʿuḳrubān</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ʿakkābīt</i>: <i>ʿakkūb</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>fūʾā</i>: <i>fuwwa</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>fuglā</i>: <i>fiǵl</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>pōl</i>: <i>fūl</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>pundaḳrīn</i>: <i>bunduḳ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>pīgam</i>: <i>faiǵān</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>pistak</i>: <i>fustūḳ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>parsaḳ</i>: <i>farsak</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>parpaḥīnā</i>: <i>farfach</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ṣafṣāfā</i>: <i>ṣafṣāf</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ṣātrā</i>: <i>ṣaʿtar</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ḳōṣā</i>: <i>ḳuṣ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ḳiṭnīt</i>: <i>ḳiṭnijja</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ḳanbus</i>: <i>ḳinnab</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>ḳarʾā</i>: <i>ḳarʿ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>rimmōn</i>: <i>rummān</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>šōšannā</i>: <i>sausan</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>šiṭṭā</i>: <i>sonṭ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>tĕʾēnā</i>: <i>tīn</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>tūt</i>: <i>tūt</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 141,
+   "para": 98,
+   "text": "<i>tappūăḥ</i>: <i>tuffāḥ</i>."
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 591)</span>: <b>136</b>, line 18: <i>baḥr</i>.",
+   "page": 136
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Compare Fick, <i>Vergleichendes Wörterbuch der indogermanischen Sprachen</i>, Göttingen, 1871.",
+   "page": 137
+  }
+ ],
+ "warnings": [],
+ "trans_notes": [],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "IV",
+  "section": 130,
+  "title": "Wortwanderung",
+  "pages": [
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141
+  ],
+  "itkin_srefs_count": 157,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}
