@@ -7,12 +7,6 @@
  },
  {
   "page": "p. 115",
-  "para": "230",
-  "reading": "Frfter Jahrbuch 19, 81",
-  "reason": "Read as the Frankfurt yearbook (vol. 1 of the Flora prints “Frankfurter Jahrbuch 18, 197”); rendered Frankfurter Jahrbuch. Also in para 233."
- },
- {
-  "page": "p. 115",
   "para": "234",
   "reading": "Z<small>IMMELS</small>, MhrM b. Baruch 109 n. 327",
   "reason": "“Beiträge” is missing here: Flora 1 cites the same place as Zimmels, Beitr. Mhrm. b. Baruch. The English writes Beiträge and Meir of Rothenburg for MhrM b. Baruch."
@@ -33,31 +27,37 @@
   "page": "p. 118",
   "para": "252",
   "reading": "Kohl (in the list of dyestuffs)",
-  "reason": "The word can be cabbage or kohl (eye paint). Rendered “kohl”, because the list is of coloring matters; Löw elsewhere writes koḥl."
+  "reason": "The word can be cabbage or kohl (eye paint). Rendered “kohl”: the list is of coloring matters and also has pūkh and stibnite, and the plant index does not give this page under Kohl (cabbage). But Löw usually writes koḥl, so it is not certain."
  },
  {
   "page": "p. 118",
   "para": "252",
   "reading": "Gilbholz, Gilbwurz",
-  "reason": "Löw uses both elsewhere for Curcuma, which stands in the same list with Turmeric; rendered literally yellowwood, yellowroot."
+  "reason": "Löw uses both elsewhere for Curcuma (Gilbwurz is “turmeric” in the incense list of this chapter), but Curcuma and Turmeric stand separately in this list; rendered literally yellowwood, yellowroot."
  },
  {
   "page": "p. 118",
   "para": "255",
-  "reading": "קונאא, שעותניא",
-  "reason": "Löw prints the Syriac color names in Hebrew letters without a gloss; the spellings could not be checked."
+  "reading": "כבליא",
+  "reason": "The index of the Flora has ככליא for this page; one of the two is a misprint or a misreading. Kept as printed."
  },
  {
   "page": "p. 118",
   "para": "256",
   "reading": "צחור (צה)",
-  "reason": "Perhaps צח is meant; kept as printed."
+  "reason": "Probably צח is meant: the index of the Flora has צח for this page. Kept as printed."
+ },
+ {
+  "page": "p. 119",
+  "para": "268",
+  "reading": "Baumvolle 2, 240",
+  "reason": "Misprint for Baumwolle; translated “cotton”."
  },
  {
   "page": "p. 120",
   "para": "271",
   "reading": "פתילת הארן",
-  "reason": "Mishnah Shabbat 2:1 has פתילת האידן, and Löw himself prints פתילת האדן in Flora 3, p. 332; but Chapter 12 also has הארן. ר is probably a misprint for ד. Kept as printed."
+  "reason": "Mishnah Shabbat 2:1 has פתילת האידן, and Löw prints פתילת האדן in Flora 3, p. 332; but Chapter 12 and the index also have הארן. ר is probably a misprint for ד. Kept as printed."
  },
  {
   "page": "p. 120",

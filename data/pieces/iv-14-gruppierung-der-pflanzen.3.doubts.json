@@ -2,20 +2,14 @@
  {
   "page": "p. 96",
   "para": "80",
-  "reading": "H. F<small>ISCHER</small> 269",
-  "reason": "The abbreviation of the title is not resolved; the English keeps the name and the page only."
- },
- {
-  "page": "p. 96",
-  "para": "80",
   "reading": "Ferula Scuntziana",
-  "reason": "Looks like a slip for Ferula Szowitsiana DC., the usual source given for sagapenum; kept as printed."
+  "reason": "Probably a slip for Ferula Szowitziana D.C., which Löw names beside F. persica in vol. 3, p. 459. Kept as printed."
  },
  {
   "page": "p. 96",
   "para": "83",
   "reading": "(Sabb. 23ᵈ)",
-  "reason": "The leaf cannot be right as it stands: the Bavli has no side d, and the Yerushalmi Shabbat ends before leaf 23. Kept as printed, without a work name."
+  "reason": "The leaf cannot be right: the Bavli has no side d, and the Yerushalmi Shabbat ends before leaf 23. Probably Bavli Shabbat 23a, where the plural השרפין stands (Löw cites 23ᵃ for this saying in vol. 3, p. 167). Kept as printed, without a work name."
  },
  {
   "page": "p. 96",
@@ -64,12 +58,6 @@
   "para": "102, 107",
   "reading": "B<small>ACHER</small> 122",
   "reason": "The title is missing, and it is not one of the two books of Bacher in Löw’s list (Tannaiten, Amoräer); the English has only “Bacher, p. 122”."
- },
- {
-  "page": "p. 99",
-  "para": "103",
-  "reading": "MV 46, 3",
-  "reason": "Not in the abbreviation list; taken as Maḥzor Vitry. Whether 46, 3 is page and line or another division is not certain, so the numbers stay as printed."
  },
  {
   "page": "p. 100",

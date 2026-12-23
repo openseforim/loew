@@ -14,26 +14,20 @@
  {
   "page": "p. 91",
   "para": "46",
-  "reading": "Elefantnuß",
-  "reason": "Occurs only in this list and has no entry in the index; perhaps the marking nut (“Elefantenlaus”, vol. 4, p. 493), but “Malakanuß” stands separately in the same list. Rendered literally: elephant nut."
+  "reading": "Acajounuß … Elefantnuß … Malakanuß",
+  "reason": "Three separate items in this list, but in vol. 1, p. 202 Löw gives all three as names of one fruit, the marking nut (Semecarpus anacardium). “Acajounuß” can also mean the cashew nut; it is rendered “acajou nut” to leave this open. The spellings “Elefantnuß” and “Malakanuß” differ from vol. 1 and the index (Elefantennuß, Malakkanuß)."
  },
  {
   "page": "pp. 91–92",
   "para": "46",
   "reading": "Limone … Zitrone; Quetsche … Zwetsche; Aprikose … Marille; Heidelbeere … Schwarzbeere",
-  "reason": "The list gives German synonyms as separate items. The English keeps them apart: lemon / citron, quetsch / zwetschge, apricot / marille, bilberry / whortleberry. Whether Zitrone means the citron or the lemon here is not certain."
+  "reason": "The list gives German synonyms as separate items. The English keeps apart what it can: quetsch / zwetschge, apricot / marille, bilberry / whortleberry. Limone and Zitrone are both the lemon in the Flora (vol. 3, p. 281), and the etrog has its own item, so “lemon” stands twice in the English list."
  },
  {
   "page": "p. 93",
   "para": "59",
   "reading": "Feldkümmel … Kümmel … Pfefferkümmel; Rauke, Raukensenf",
-  "reason": "Three cumin or caraway names in one list. Feldkümmel is caraway and Pfefferkümmel is Cuminum elsewhere in the Flora; plain Kümmel is not defined here. Rendered caraway / cumin / pepper cumin. Rauke and Raukensenf, both used for Eruca, are rendered garden rocket / rocket."
- },
- {
-  "page": "p. 92",
-  "para": "53",
-  "reading": "Rübe 1, 349",
-  "reason": "Rübe is the turnip elsewhere (Brassica rapa), but the page cited belongs to the section on Beta; rendered beet."
+  "reason": "Feldkümmel is caraway (Carum carvi) and Pfefferkümmel is cumin (Cuminum cyminum) in the published chapters. Plain Kümmel, a third item here, mostly means cumin in the Flora, so the list seems to name cumin twice. Rendered caraway / cumin / pepper cumin. Rauke and Raukensenf, both used for Eruca sativa, are rendered garden rocket / rocket."
  },
  {
   "page": "p. 94",
