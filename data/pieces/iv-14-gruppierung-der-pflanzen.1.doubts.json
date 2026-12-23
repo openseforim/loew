@@ -1,0 +1,122 @@
+[
+ {
+  "page": "p. 82",
+  "para": "6",
+  "reading": "ייעא j GZBG., אפרח Samar.), aber Sabbion. Lesarten ינע, Ms יעא",
+  "reason": "“Sabbion.” is taken as the Sabbioneta edition of Onkelos, whose variants are meant; “Massor.” in the next sentence is taken as Berliner's Massorah on Onkelos. Neither is in Löw's list of abbreviations."
+ },
+ {
+  "page": "p. 82",
+  "para": "6",
+  "reading": "Vers 20 נעי",
+  "reason": "The reading of Onkelos Numbers 17:20 on Sefaria is ינעי; the form here may lack its first letter. Rendered as printed."
+ },
+ {
+  "page": "p. 84",
+  "para": "9",
+  "reading": "Türkenbund 1, 544",
+  "reason": "The page treats Cucurbita melopepo L. (a gourd, turban squash), not a lily; rendered “Turk’s cap”, which is a name of both."
+ },
+ {
+  "page": "p. 84",
+  "para": "9",
+  "reading": "Nelke 1, 220. 336. 2, 80. 118. 275 f.",
+  "reason": "The word stands for the flower (pink, carnation) and for the clove; vol. 2, pp. 275 f., is in the Myrtaceae, so cloves may be meant there. Rendered “Pink”."
+ },
+ {
+  "page": "p. 83",
+  "para": "9",
+  "reading": "Gilgen 2, 205",
+  "reason": "At this page the Flora treats Pancratium maritimum under the heading Gilgen; rendered “Sea daffodil”, as Strandlilie in ¶7."
+ },
+ {
+  "page": "p. 83",
+  "para": "9",
+  "reading": "Heideröschen 1, 361",
+  "reason": "Vol. 1 gives this name to Fumana laevipes and F. viscida; rendered “Fumana”."
+ },
+ {
+  "page": "p. 84",
+  "para": "12",
+  "reading": "Testament Benjamin 16, 30",
+  "reason": "The Testament of Benjamin has only 12 chapters; the numbers repeat those of Jubilees 16:30 just before. Probably Testament of Benjamin 4:1 (crowns of glory). Rendered as printed."
+ },
+ {
+  "page": "p. 84",
+  "para": "13",
+  "reading": "Hamachkim p. 12",
+  "reason": "Not in Löw’s list; probably the Sefer ha-Maḥkim of Nathan ben Judah. Title kept as printed."
+ },
+ {
+  "page": "p. 85",
+  "para": "13",
+  "reading": "Kalla II 4ᵃ CORONEL",
+  "reason": "Rendered “Kallah 2”; it may be Kallah Rabbati, which Coronel published. The passage was not found."
+ },
+ {
+  "page": "p. 85",
+  "para": "14",
+  "reading": "קויטני ויציץ, ויניץ קביטני",
+  "reason": "The Bohemian given beside it (kwetny wenec) needs ויניץ, and the correction in vol. 4, p. 591 (line 14: ויניץ) seems to concern the first word; ויציץ is kept as printed."
+ },
+ {
+  "page": "p. 85",
+  "para": "14",
+  "reading": "Or zarua II 18. Sefer Chaßidim 128 WIST",
+  "reason": "It is not clear whether the numbers are pages or paragraphs; given as bare numbers."
+ },
+ {
+  "page": "p. 86",
+  "para": "26",
+  "reading": "egu, (hēgā, ḥag)",
+  "reason": "The comma before the bracket looks misplaced: the bracket explains egu, as the brackets after eṭidu and ašagu do."
+ },
+ {
+  "page": "p. 86",
+  "para": "28",
+  "reading": "באראורד syr.",
+  "reason": "Löw's own index (vol. IV) has באדאורד, 4, 86; so ר is probably a misreading of ד."
+ },
+ {
+  "page": "p. 86",
+  "para": "28",
+  "reading": "assyr. apuu",
+  "reason": "In ¶26 the same Assyrian word is written apū; kept as printed."
+ },
+ {
+  "page": "p. 87",
+  "para": "28",
+  "reading": "צבות Aßaf ?",
+  "reason": "Taken as the medical book of Asaph (Venetianer's edition), as in Löw's treatment of קרצבות, not as S. Assaf; the English has “Asaph”."
+ },
+ {
+  "page": "p. 87",
+  "para": "28",
+  "reading": "צנגים bh.",
+  "reason": "The Bible has צנינים (Numbers 33:55, Joshua 23:13), so ג is probably a misreading of ינ. Copied as printed."
+ },
+ {
+  "page": "p. 87",
+  "para": "30",
+  "reading": "Dactylocnemium aegyptiacum",
+  "reason": "The genus is Dactyloctenium, as Löw writes it in his chapter on grasses. Rendered as printed."
+ },
+ {
+  "page": "p. 87",
+  "para": "30",
+  "reading": "Hyoscyamus reticulatus L., —",
+  "reason": "A comma before the dash: a second species may be missing, or the comma is superfluous. Kept."
+ },
+ {
+  "page": "p. 88",
+  "para": "30",
+  "reading": "Lathyrus … -garganius.",
+  "reason": "No such species is known to the translator and no author is given; perhaps gorgonii (Parl.). Rendered as printed."
+ },
+ {
+  "page": "p. 88",
+  "para": "30",
+  "reading": "Warburgiana Faktorovskyi Eig",
+  "reason": "The genus is Warburgina, as in Löw's list in vol. IV. Rendered as printed."
+ }
+]

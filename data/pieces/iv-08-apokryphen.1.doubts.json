@@ -1,0 +1,26 @@
+[
+ {
+  "page": "p. 59",
+  "para": "2",
+  "reading": "Schwadengras (1, 706, Aspalathus",
+  "reason": "The closing bracket after 706 is missing. The English closes it."
+ },
+ {
+  "page": "p. 59",
+  "para": "2",
+  "reading": "Epheu (2 M 6, 7. 107. 3 M 2, 29)",
+  "reason": "2 Maccabees 6 has no verse 107; probably 10, 7 (a comma lost). The English keeps 107 as printed."
+ },
+ {
+  "page": "p. 59",
+  "para": "3",
+  "reading": "Sap. Sal. 2, 78",
+  "reason": "Wisdom 2 has no verse 78; the quotation is 2, 7. 8 (a dot lost). The English keeps 2:78 as printed."
+ },
+ {
+  "page": "p. 59",
+  "para": "4",
+  "reading": "Weinstock und Weinberg: II Esra 4, 16; Wein: 6, 30",
+  "reason": "The vineyards of 4, 16 and the wine of 6, 30 stand in III Esra (1 Esdras), which Löw cites for oil and wheat at 6, 30; II is probably a slip for III. The English keeps 2 Ezra. “3 Ezra” in the English is the book usually called 1 Esdras."
+ }
+]

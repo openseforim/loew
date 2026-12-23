@@ -1,0 +1,128 @@
+[
+ {
+  "page": "p. 103",
+  "para": "133",
+  "reading": "Sie hieß šaḳja, Getränk, ṣaḳjānē ist Plural",
+  "reason": "šaḳja with š but the plural ṣaḳjānē with ṣ; probably a mistake for šaḳjānē. Kept as printed."
+ },
+ {
+  "page": "p. 104",
+  "para": "138",
+  "reading": "Brustbeere 198",
+  "reason": "Rendered jujube (vol. 3, p. 134, Zizyphus); in a published chapter the same word (there Cordia myxa) is rendered sebesten. Preuss was not seen."
+ },
+ {
+  "page": "p. 104",
+  "para": "140",
+  "reading": "Eppich 304",
+  "reason": "Rendered celery; German Eppich can also mean parsley or ivy. Preuss was not seen."
+ },
+ {
+  "page": "p. 104",
+  "para": "143",
+  "reading": "Himmelsschwaden 220. 349",
+  "reason": "Not found elsewhere in the Flora; taken as the old German name of Digitaria (finger grass), not manna grass."
+ },
+ {
+  "page": "p. 104",
+  "para": "146",
+  "reading": "Kraut 194. 668",
+  "reason": "Can be herb or cabbage; rendered herb, because Kohl has its own entry. Preuss was not seen."
+ },
+ {
+  "page": "p. 105",
+  "para": "151",
+  "reading": "Nikolaoskern 196",
+  "reason": "Taken as the stone of a Nicolaus date; not found elsewhere in the Flora."
+ },
+ {
+  "page": "p. 105",
+  "para": "151",
+  "reading": "Palmenginster 229",
+  "reason": "Unknown plant name, rendered literally: palm broom."
+ },
+ {
+  "page": "p. 105",
+  "para": "154",
+  "reading": "Schwamm 277",
+  "reason": "Can be sponge or fungus; rendered sponge. Preuss was not seen."
+ },
+ {
+  "page": "p. 105",
+  "para": "157",
+  "reading": "Weintraube 227. 331. 513. 469. 672",
+  "reason": "469 stands out of order after 513; perhaps a wrong number."
+ },
+ {
+  "page": "p. 106",
+  "para": "160, 161",
+  "reading": "עקץ עקרב / עוקץ עקרב",
+  "reason": "The same plant in two spellings in neighbouring paragraphs; both kept."
+ },
+ {
+  "page": "p. 106",
+  "para": "161",
+  "reading": "אלווא b Aßaf 2, 150",
+  "reason": "A full stop is probably missing: Aloe is at Flora vol. 2, p. 150, where Asaf is cited (p. 31). The English separates Asaf from vol. 2, p. 150."
+ },
+ {
+  "page": "p. 106",
+  "para": "161",
+  "reading": "פשיטנא L A פשישנא Sabb. 110ᵃ",
+  "reason": "Page 146 and the index have פשטינא; neither form was found in Sefaria’s text of Shabbat 109b–110b."
+ },
+ {
+  "page": "p. 106",
+  "para": "161",
+  "reading": "צידרא Kid. 48ᵇ",
+  "reason": "Page 80 has ציהרא for the same passage, and so does Sefaria’s text of Kiddushin 48b; צידרא is a slip. Kept as printed."
+ },
+ {
+  "page": "p. 106",
+  "para": "161",
+  "reading": "Rizinus b 1 609 f.",
+  "reason": "Comma missing after 1; read as vol. 1, pp. 609 f."
+ },
+ {
+  "page": "p. 106",
+  "para": "163",
+  "reading": "Citrullus Colcynthis Schrad.",
+  "reason": "Misprint for Colocynthis; kept."
+ },
+ {
+  "page": "p. 106",
+  "para": "164",
+  "reading": "Eupatorium cannabium L.",
+  "reason": "Misprint for cannabinum; kept."
+ },
+ {
+  "page": "p. 107",
+  "para": "165",
+  "reading": "Übers. 937, 4",
+  "reason": "The 4 can be a note or a section; rendered p. 937, 4."
+ },
+ {
+  "page": "p. 107",
+  "para": "167",
+  "reading": "Bilsenkraut F 2, 361. 365.",
+  "reason": "Vol. 2, p. 361 is about the date palm, with no henbane; henbane is on vol. 3, p. 361. Kept as printed."
+ },
+ {
+  "page": "p. 107",
+  "para": "167",
+  "reading": "Tollkirsche 3, 356. 366.",
+  "reason": "Vol. 3, p. 356 treats Solanum species; no Tollkirsche or Atropa was found there in the transcription. Kept as printed."
+ },
+ {
+  "page": "p. 103",
+  "para": "note 6",
+  "reading": "„Wir müssen Euch sagen … unsere Vorfahren und Alten (Mann",
+  "reason": "The opening quotation mark is never closed; the English leaves it open too."
+ },
+ {
+  "page": "p. 105",
+  "para": "note 7",
+  "reading": "American Orientalist Society",
+  "reason": "Probably the American Oriental Society; kept as printed."
+ }
+]

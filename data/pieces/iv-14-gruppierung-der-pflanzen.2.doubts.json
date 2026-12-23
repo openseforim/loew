@@ -1,0 +1,62 @@
+[
+ {
+  "page": "p. 88",
+  "para": "32",
+  "reading": "Kreuzdorn, (Rh. Pal. und Rh. alat.)",
+  "reason": "Abbreviated plant names, not in the list of abbreviations (where Rh. is the tractate Rosh Hashanah); written out from the context as Rhamnus palaestina and Rhamnus alaternus."
+ },
+ {
+  "page": "p. 89",
+  "para": "38",
+  "reading": "ʾarābā … Salix, Weide",
+  "reason": "The word is Hebrew ערבה, so one expects ʿ (ʿarābā), not ʾ; kept as printed."
+ },
+ {
+  "page": "p. 91",
+  "para": "46",
+  "reading": "Elefantnuß",
+  "reason": "Occurs only in this list and has no entry in the index; perhaps the marking nut (“Elefantenlaus”, vol. 4, p. 493), but “Malakanuß” stands separately in the same list. Rendered literally: elephant nut."
+ },
+ {
+  "page": "pp. 91–92",
+  "para": "46",
+  "reading": "Limone … Zitrone; Quetsche … Zwetsche; Aprikose … Marille; Heidelbeere … Schwarzbeere",
+  "reason": "The list gives German synonyms as separate items. The English keeps them apart: lemon / citron, quetsch / zwetschge, apricot / marille, bilberry / whortleberry. Whether Zitrone means the citron or the lemon here is not certain."
+ },
+ {
+  "page": "p. 93",
+  "para": "59",
+  "reading": "Feldkümmel … Kümmel … Pfefferkümmel; Rauke, Raukensenf",
+  "reason": "Three cumin or caraway names in one list. Feldkümmel is caraway and Pfefferkümmel is Cuminum elsewhere in the Flora; plain Kümmel is not defined here. Rendered caraway / cumin / pepper cumin. Rauke and Raukensenf, both used for Eruca, are rendered garden rocket / rocket."
+ },
+ {
+  "page": "p. 92",
+  "para": "53",
+  "reading": "Rübe 1, 349",
+  "reason": "Rübe is the turnip elsewhere (Brassica rapa), but the page cited belongs to the section on Beta; rendered beet."
+ },
+ {
+  "page": "p. 94",
+  "para": "66",
+  "reading": "124. f.",
+  "reason": "A stray dot in the German; rendered 124 f."
+ },
+ {
+  "page": "p. 94",
+  "para": "69",
+  "reading": "Ruta bracteosa L.",
+  "reason": "The usual author of this name is De Candolle (DC.), not Linnaeus; kept as printed."
+ },
+ {
+  "page": "p. 93",
+  "para": "note 1",
+  "reading": "Oben 427. 502",
+  "reason": "Page 427 of vol. 4 has the name Zangwill, but p. 502 of vol. 4 has neither the name nor ginger; p. 502 of vol. 3 treats of ginger and is probably meant. Kept as printed."
+ },
+ {
+  "page": "p. 93",
+  "para": "note 1",
+  "reading": "American Hebrew (New-York) Vol. 66 p. 511 (1900)",
+  "reason": "Vol. 4, p. 427 gives p. 577 for the same article; one of the two numbers must be wrong. Kept as printed."
+ }
+]
