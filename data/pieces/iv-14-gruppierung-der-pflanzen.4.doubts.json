@@ -9,49 +9,25 @@
   "page": "p. 104",
   "para": "138",
   "reading": "Brustbeere 198",
-  "reason": "Rendered jujube (vol. 3, p. 134, Zizyphus); in a published chapter the same word (there Cordia myxa) is rendered sebesten. Preuss was not seen."
- },
- {
-  "page": "p. 104",
-  "para": "140",
-  "reading": "Eppich 304",
-  "reason": "Rendered celery; German Eppich can also mean parsley or ivy. Preuss was not seen."
+  "reason": "Preuss, p. 198, uses this word for פרידא in Gittin 69a, a plant that Löw himself counts as unsolved. Rendered jujube (vol. 3, p. 134, Zizyphus); in a published chapter the same German word (there Cordia myxa) is rendered sebesten."
  },
  {
   "page": "p. 104",
   "para": "143",
   "reading": "Himmelsschwaden 220. 349",
-  "reason": "Not found elsewhere in the Flora; taken as the old German name of Digitaria (finger grass), not manna grass."
+  "reason": "Preuss, p. 349, uses this word for יבלא in Gittin 68b. It is an old German name of finger grass (Digitaria) and is rendered so; Löw himself identifies יבלא as Cynodon dactylon (vol. 1, p. 698)."
  },
  {
   "page": "p. 104",
   "para": "146",
   "reading": "Kraut 194. 668",
-  "reason": "Can be herb or cabbage; rendered herb, because Kohl has its own entry. Preuss was not seen."
- },
- {
-  "page": "p. 105",
-  "para": "151",
-  "reading": "Nikolaoskern 196",
-  "reason": "Taken as the stone of a Nicolaus date; not found elsewhere in the Flora."
+  "reason": "Can be herb or cabbage. Preuss has “rohes Kraut” on p. 194, and on p. 668 explains it as ירק חי, raw green vegetables; rendered greens."
  },
  {
   "page": "p. 105",
   "para": "151",
   "reading": "Palmenginster 229",
-  "reason": "Unknown plant name, rendered literally: palm broom."
- },
- {
-  "page": "p. 105",
-  "para": "154",
-  "reading": "Schwamm 277",
-  "reason": "Can be sponge or fungus; rendered sponge. Preuss was not seen."
- },
- {
-  "page": "p. 105",
-  "para": "157",
-  "reading": "Weintraube 227. 331. 513. 469. 672",
-  "reason": "469 stands out of order after 513; perhaps a wrong number."
+  "reason": "Preuss, p. 229, uses this word for the remedy against a bee sting, which is אצותא דדיקלא in Ketubot 50a (palm fiber in Sefaria’s translation). Rendered literally: palm broom."
  },
  {
   "page": "p. 106",
@@ -69,7 +45,7 @@
   "page": "p. 106",
   "para": "161",
   "reading": "פשיטנא L A פשישנא Sabb. 110ᵃ",
-  "reason": "Page 146 and the index have פשטינא; neither form was found in Sefaria’s text of Shabbat 109b–110b."
+  "reason": "Page 146 and the index have פשטינא. In Sefaria’s text the word stands in Shabbat 110b, as פשיטנא, not in 110a."
  },
  {
   "page": "p. 106",
@@ -105,13 +81,13 @@
   "page": "p. 107",
   "para": "167",
   "reading": "Bilsenkraut F 2, 361. 365.",
-  "reason": "Vol. 2, p. 361 is about the date palm, with no henbane; henbane is on vol. 3, p. 361. Kept as printed."
+  "reason": "Vol. 2, p. 361 is about the date palm, with no henbane found in the transcription; henbane is on vol. 3, p. 361. The index also has 2, 361. Kept as printed."
  },
  {
   "page": "p. 107",
   "para": "167",
   "reading": "Tollkirsche 3, 356. 366.",
-  "reason": "Vol. 3, p. 356 treats Solanum species; no Tollkirsche or Atropa was found there in the transcription. Kept as printed."
+  "reason": "Probably a misprint for 3, 358: Atropa is treated there, and the index (vol. 4) has 3, 358. 366. Kept as printed."
  },
  {
   "page": "p. 103",
