@@ -1,0 +1,32 @@
+[
+ {
+  "page": "pp. 66–67",
+  "para": "2–8",
+  "reading": "Sure 4, 52. 56. 79. 123 etc.",
+  "reason": "The verse numbers often differ from the Cairo edition used today by one to four (e.g. 2, 58 = 2:61; 2, 268 = 2:266; 37, 60 = 37:62; 56, 27. 28 = 56:28, 29), as in the older European (Flügel) count. They are Löw’s numbers, not errors; the English keeps them."
+ },
+ {
+  "page": "p. 67",
+  "para": "6",
+  "reading": "צריע daria-Strauch (88, 6)",
+  "reason": "The Arabic word of 88:6 is ḍarīʿ; “daria” is probably a misprint or misreading (dots, length mark and ʿ lost). The English keeps the form."
+ },
+ {
+  "page": "p. 67",
+  "para": "5, 8",
+  "reading": "talḥ",
+  "reason": "The Arabic word has ṭ; the Flora elsewhere prints ṭalḥ (1, 678; 2, 255). The dot is missing in both places. Kept as printed."
+ },
+ {
+  "page": "p. 68",
+  "para": "8",
+  "reading": "nach arabischen Dichtern … [8. V. 1923.]",
+  "reason": "A date in square brackets, probably of a letter from Horovitz to Löw; the text does not say so. Rendered as a plain date."
+ },
+ {
+  "page": "p. 68",
+  "para": "8",
+  "reading": "RENÉ BASSÉ, 1001 Contes",
+  "reason": "The author is René Basset (Mille et un contes, récits et légendes arabes). The English keeps the spelling of the print."
+ }
+]
