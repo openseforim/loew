@@ -657,6 +657,9 @@ def doc_html(doc: dict) -> str:
             '<label><input type="checkbox" data-toggle="show-tr"> Transliterations inline</label>'
             '</div>'
         )
+        # the licence of the German text (CC BY) asks for the credit: one small line at the foot of the page
+        credit = (f'<p class="credit">{ITKIN_CREDIT.split("; all")[0]}. English translation: '
+                  f'{"Claude (Anthropic)" if claude else "Gemini, revised by OpenAI Codex"}.</p>' if aligned else "")
         body = (
             f'<header class="chapter">{crumb}'
             f'<h1>{html.escape(doc["title"])}</h1>'
@@ -671,6 +674,7 @@ def doc_html(doc: dict) -> str:
             f'<div class="blk prose">{"".join(body_parts)}</div>'
             f'{notes_html}'
             f'{tn_html}'
+            f'{credit}'
             f'</main>'
         )
         return reader_page_html(f"{doc['title']} — Löw, Flora der Juden", body, doc["sub"])
@@ -892,6 +896,7 @@ html.os-sent main.prose .row.segd .os-pair+.os-pair{margin-top:.9em;padding-top:
 main.flora-entry .row .cit{color:var(--os-muted,var(--muted,#706b62));font-size:.83em}
 main.flora-entry .row>*{min-width:0;overflow-wrap:anywhere}
 main.flora-entry .row{scroll-margin-top:6rem}
+.credit{margin:2.5rem 0 0;padding-top:.6rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
 details.about{background:var(--panel);padding:.6rem .9rem;border-radius:6px;margin:.8rem 0}
 details.about p{margin:.5rem 0 0;font-size:.95rem}
 .toggles{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin:.8rem 0;font-size:.95rem}
