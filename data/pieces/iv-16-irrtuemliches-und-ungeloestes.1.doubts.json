@@ -1,0 +1,110 @@
+[
+ {
+  "page": "p. 143",
+  "para": "3",
+  "reading": "דין ובצר T Švi V 68₇ דן וצר j V 37ᵇ₁₈",
+  "reason": "Folio 37b of the Yerushalmi belongs to Sheviit chapter 7, where Sefaria has דן וצד; “V” is probably a slip for VII. The English keeps “Yerushalmi 5”, so a link on it goes to the wrong chapter."
+ },
+ {
+  "page": "p. 146",
+  "para": "5",
+  "reading": "פרחלבן T Kil. V 68₆. j VII 37ᵇ₂₈",
+  "reason": "Page 68 of the Tosefta is Sheviit 5 and folio 37b is Yerushalmi Sheviit 7, and both have the word there on Sefaria; “Kil.” is a slip for “Švi.”. The English keeps Kilayim as printed, so links on both citations go to the wrong tractate."
+ },
+ {
+  "page": "p. 143",
+  "para": "3",
+  "reading": "nach Tūb hāāreṣ des Nathan Spira, sv. 1662",
+  "reason": "“sv.” (s.v.) gives no sense before a year; probably “st.” (died) 1662. The English has “s.v.” as printed."
+ },
+ {
+  "page": "p. 143",
+  "para": "3",
+  "reading": "Bedeutungen, die zur Gemüseflanze nicht passen",
+  "reason": "Misprint for “Gemüsepflanze”; translated “vegetable plant”."
+ },
+ {
+  "page": "p. 143",
+  "para": "3",
+  "reading": "(Cast. st. שכמיתא pulchritudo?)",
+  "reason": "“st.” is read as “statt” (instead); it is not clear which of the two forms Castellus has."
+ },
+ {
+  "page": "p. 144",
+  "para": "4",
+  "reading": "Maim. H. Tum. M. 8, 5",
+  "reason": "Read as Maimonides, Hilkhot Tumat Met 8:5. On Sefaria the law that matches this Tosefta (what may be sown and planted in a field with a grave) is 8:3; 8:5 is about moving a grave. Perhaps another numbering. Kept 8:5."
+ },
+ {
+  "page": "p. 144",
+  "para": "4",
+  "reading": "יהנונא F 2, 224",
+  "reason": "The place cited treats יחנון / יחנונא with ח; the ה is probably a misreading. Kept as printed."
+ },
+ {
+  "page": "p. 144",
+  "para": "4",
+  "reading": "ירוקה PdRE 20. — כמין כברה ist nicht „sponge“",
+  "reason": "The two entries seem to belong together: Pirkei de-Rabbi Eliezer 20 reads כמין כברה, and Löw names כברה ירוקה as a variant. The dash between them may be a mistake. Kept as two entries."
+ },
+ {
+  "page": "p. 144",
+  "para": "4",
+  "reading": "Loppo, loppio Maßeller, Maßholderbaum",
+  "reason": "Both German names mean the field maple (Acer campestre); the English has “field maple, maple tree”."
+ },
+ {
+  "page": "p. 144",
+  "para": "4",
+  "reading": "bishopbreed, the name of a flower",
+  "reason": "The usual English plant name is “bishop’s weed”; perhaps a misprint in Maclean, in Löw or in the transcription. Kept as printed."
+ },
+ {
+  "page": "p. 145",
+  "para": "4",
+  "reading": "denn I bedeutet im Phl. sowohl n als v",
+  "reason": "“I” probably stands for the upright stroke that is the Pahlavi letter for n and v, not for a Latin letter. Kept as “I”."
+ },
+ {
+  "page": "p. 145",
+  "para": "4",
+  "reading": "vergl. arab. siḏr.!",
+  "reason": "Full stop before the exclamation mark; one of the two is probably superfluous. Kept."
+ },
+ {
+  "page": "p. 145",
+  "para": "4",
+  "reading": "סבגול ns sōgūl",
+  "reason": "The transliteration has no b; perhaps סוגול is meant. Kept as printed."
+ },
+ {
+  "page": "p. 145",
+  "para": "4",
+  "reading": "S. KLEIN טבריה Ha-ṣōfe SA 12",
+  "reason": "“SA” is read as “Sonderabdruck” (offprint), p. 12."
+ },
+ {
+  "page": "p. 146",
+  "para": "5",
+  "reading": "Zitat wie zu לופון S. 18 NEUBAUER 471ᵃ vorl. (EISENSTEIN 66 nur עשב אחד)",
+  "reason": "By the citation at לופון, p. 18 is Neubauer's and 471a is a page of Eisenstein's Ozar Midrashim, so a word or sign seems to be missing. The English follows the printed order."
+ },
+ {
+  "page": "p. 146",
+  "para": "5",
+  "reading": "j Gn. 30, 37 GZBGR.",
+  "reason": "Read as Ginsburger, the editor of the Palestinian Targum (vol. 1, p. 580 has “Gzbgr., Fragmententargum”); elsewhere the same letters mean Ginzberg."
+ },
+ {
+  "page": "p. 146",
+  "para": "5",
+  "reading": "קדתא syr. Pf 327. … nomen plantae. — PSm 3062. 3484 nur Geop.",
+  "reason": "The dash before “PSm” cuts one entry in two; “PSm 3062 …” still belongs to קדתא. Dash kept."
+ },
+ {
+  "page": "p. 146",
+  "para": "5",
+  "reading": "Šaʿarē tĕsūbā n. 233",
+  "reason": "Elsewhere in the Flora the title is Šaʿarē tĕšūbā; the háček is missing. Kept as printed."
+ }
+]
