@@ -89,6 +89,24 @@ VOL4_DOCS = [
     {"slug": "iv-05-teile-der-pflanzen", "kind": "entry", "entry": "iv-05-teile-der-pflanzen", "vol": "IV",
      "pages": list(range(43, 52)), "source": "itkin", "title": "5. Parts of Plants", "title_de": "Teile der Pflanzen",
      "short": "Vol. IV, ch. 5: Parts of plants", "sub": "Volume IV, pp. 43–51"},
+    {"slug": "iv-06-verba", "kind": "entry", "entry": "iv-06-verba", "vol": "IV",
+     "pages": list(range(52, 57)), "source": "itkin", "title": "6. Verbs", "title_de": "Verba",
+     "short": "Vol. IV, ch. 6: Verbs", "sub": "Volume IV, pp. 52–56"},
+    {"slug": "iv-07-neues-testament", "kind": "entry", "entry": "iv-07-neues-testament", "vol": "IV",
+     "pages": list(range(57, 59)), "source": "itkin", "title": "7. The New Testament", "title_de": "Neues Testament",
+     "short": "Vol. IV, ch. 7: New Testament", "sub": "Volume IV, pp. 57–58"},
+    {"slug": "iv-08-apokryphen", "kind": "entry", "entry": "iv-08-apokryphen", "vol": "IV",
+     "pages": list(range(59, 60)), "source": "itkin", "title": "8. The Apocrypha", "title_de": "Apokryphen",
+     "short": "Vol. IV, ch. 8: Apocrypha", "sub": "Volume IV, p. 59"},
+    {"slug": "iv-09-josephus", "kind": "entry", "entry": "iv-09-josephus", "vol": "IV",
+     "pages": list(range(60, 62)), "source": "itkin", "title": "9. Josephus", "title_de": "Josephus",
+     "short": "Vol. IV, ch. 9: Josephus", "sub": "Volume IV, pp. 60–61"},
+    {"slug": "iv-10-pseudepigraphen", "kind": "entry", "entry": "iv-10-pseudepigraphen", "vol": "IV",
+     "pages": list(range(62, 66)), "source": "itkin", "title": "10. The Pseudepigrapha", "title_de": "Pseudepigraphen",
+     "short": "Vol. IV, ch. 10: Pseudepigrapha", "sub": "Volume IV, pp. 62–65"},
+    {"slug": "iv-11-koran", "kind": "entry", "entry": "iv-11-koran", "vol": "IV",
+     "pages": list(range(66, 69)), "source": "itkin", "title": "11. The Koran", "title_de": "Koran",
+     "short": "Vol. IV, ch. 11: Koran", "sub": "Volume IV, pp. 66–68"},
     {"slug": "iv-12-pflanzen-der-misna", "kind": "entry", "entry": "iv-12-pflanzen-der-misna", "vol": "IV",
      "pages": list(range(69, 76)), "source": "itkin", "title": "12. Plants of the Mishnah", "title_de": "Pflanzen der Mischna",
      "short": "Vol. IV, ch. 12: Plants of the Mishnah", "sub": "Volume IV, pp. 69–75"},
@@ -96,6 +114,15 @@ VOL4_DOCS = [
      "pages": list(range(76, 82)), "source": "itkin",
      "title": "13. Targums, Talmud, Midrashim", "title_de": "Targume. Talmud. Midraschim",
      "short": "Vol. IV, ch. 13: Targums, Talmud, Midrashim", "sub": "Volume IV, pp. 76–81"},
+    {"slug": "iv-14-gruppierung-der-pflanzen", "kind": "entry", "entry": "iv-14-gruppierung-der-pflanzen", "vol": "IV",
+     "pages": list(range(82, 123)), "source": "itkin", "title": "14. Grouping of the Mishnaic-Talmudic Plants", "title_de": "Gruppierung der mischnisch-talmudischen Pflanzen",
+     "short": "Vol. IV, ch. 14: Grouping of the plants", "sub": "Volume IV, pp. 82–122"},
+    {"slug": "iv-15-wortwanderung", "kind": "entry", "entry": "iv-15-wortwanderung", "vol": "IV",
+     "pages": list(range(123, 142)), "source": "itkin", "title": "15. Migration of Words", "title_de": "Wortwanderung",
+     "short": "Vol. IV, ch. 15: Migration of words", "sub": "Volume IV, pp. 123–141"},
+    {"slug": "iv-16-irrtuemliches-und-ungeloestes", "kind": "entry", "entry": "iv-16-irrtuemliches-und-ungeloestes", "vol": "IV",
+     "pages": list(range(142, 148)), "source": "itkin", "title": "16. Errors and Unsolved Questions", "title_de": "Irrtümliches und Ungelöstes",
+     "short": "Vol. IV, ch. 16: Errors and unsolved questions", "sub": "Volume IV, pp. 142–147"},
     {"slug": "iv-17-gaonen", "kind": "entry", "entry": "iv-17-gaonen", "vol": "IV",
      "pages": list(range(148, 167)), "source": "itkin", "title": "17. The Geonim", "title_de": "Gaonen",
      "short": "Vol. IV, ch. 17: The Geonim", "sub": "Volume IV, pp. 148–166"},
@@ -762,7 +789,7 @@ def index_html() -> str:
 Jewish literature, in German, with Hebrew, Aramaic, Syriac, Arabic and Greek on every page.</p>
 <h2>What this is, and what it is not</h2>
 <ul class="plain">
-<li><b>Volume IV, chapters 5, 12, 13 and 17:</b> {ITKIN_CREDIT.split("; all")[0]}, not yet checked on the scans.
+<li><b>Volume IV, chapters 5–17:</b> {ITKIN_CREDIT.split("; all")[0]}, not yet checked on the scans.
 Translated with Claude, aligned sentence by sentence; a second Claude instance compared the English with the German.</li>
 <li><b>Sample pages (Vols. I–III):</b> transcribed and translated with Claude Opus 5.5. One page (Vol. I p. 194)
 was checked by hand; its Syriac words are not yet verified.</li>
