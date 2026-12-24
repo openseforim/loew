@@ -126,6 +126,75 @@ VOL4_DOCS = [
     {"slug": "iv-17-gaonen", "kind": "entry", "entry": "iv-17-gaonen", "vol": "IV",
      "pages": list(range(148, 167)), "source": "itkin", "title": "17. The Geonim", "title_de": "Gaonen",
      "short": "Vol. IV, ch. 17: The Geonim", "sub": "Volume IV, pp. 148–166"},
+    {"slug": "iv-18-medizinische-schriftsteller", "kind": "entry", "entry": "iv-18-medizinische-schriftsteller", "vol": "IV",
+     "pages": list(range(167, 178)), "source": "itkin", "title": "18. Medical Writers", "title_de": "Medizinische Schriftsteller",
+     "short": "Vol. IV, ch. 18: Medical Writers", "sub": "Volume IV, pp. 167–177"},
+    {"slug": "iv-19-nachgaonaeische-zeit-1", "kind": "entry", "entry": "iv-19-nachgaonaeische-zeit-1", "vol": "IV",
+     "pages": list(range(178, 201)), "source": "itkin", "title": "19. The Post-Geonic Period, I", "title_de": "Nachgaonäische Zeit I",
+     "short": "Vol. IV, ch. 19: The Post-Geonic Period, I", "sub": "Volume IV, pp. 178–200"},
+    {"slug": "iv-20-nachgaonaeische-zeit-2", "kind": "entry", "entry": "iv-20-nachgaonaeische-zeit-2", "vol": "IV",
+     "pages": list(range(201, 223)), "source": "itkin", "title": "20. The Post-Geonic Period, II", "title_de": "Nachgaonäische Zeit II",
+     "short": "Vol. IV, ch. 20: The Post-Geonic Period, II", "sub": "Volume IV, pp. 201–222"},
+    {"slug": "iv-21-karaeer", "kind": "entry", "entry": "iv-21-karaeer", "vol": "IV",
+     "pages": list(range(223, 232)), "source": "itkin", "title": "21. The Karaites", "title_de": "Karäer",
+     "short": "Vol. IV, ch. 21: The Karaites", "sub": "Volume IV, pp. 223–231"},
+    {"slug": "iv-22-palaestina-hebraeisch", "kind": "entry", "entry": "iv-22-palaestina-hebraeisch", "vol": "IV",
+     "pages": list(range(232, 241)), "source": "itkin", "title": "22. Palestinian Hebrew", "title_de": "Palästina-Hebräisch",
+     "short": "Vol. IV, ch. 22: Palestinian Hebrew", "sub": "Volume IV, pp. 232–240"},
+    {"slug": "iv-23-jargon", "kind": "entry", "entry": "iv-23-jargon", "vol": "IV",
+     "pages": list(range(241, 253)), "source": "itkin", "title": "23. Yiddish", "title_de": "Jargon",
+     "short": "Vol. IV, ch. 23: Yiddish", "sub": "Volume IV, pp. 241–252"},
+    {"slug": "iv-24-garten-und-park", "kind": "entry", "entry": "iv-24-garten-und-park", "vol": "IV",
+     "pages": list(range(253, 287)), "source": "itkin", "title": "24. Garden and Park", "title_de": "Garten und Park",
+     "short": "Vol. IV, ch. 24: Garden and Park", "sub": "Volume IV, pp. 253–286"},
+    {"slug": "iv-25-halacha", "kind": "entry", "entry": "iv-25-halacha", "vol": "IV",
+     "pages": list(range(287, 302)), "source": "itkin", "title": "25. Halakhah", "title_de": "Halacha",
+     "short": "Vol. IV, ch. 25: Halakhah", "sub": "Volume IV, pp. 287–301"},
+    {"slug": "iv-26-ritus", "kind": "entry", "entry": "iv-26-ritus", "vol": "IV",
+     "pages": list(range(302, 314)), "source": "itkin", "title": "26. Ritual", "title_de": "Ritus",
+     "short": "Vol. IV, ch. 26: Ritual", "sub": "Volume IV, pp. 302–313"},
+    {"slug": "iv-27-juedische-kueche", "kind": "entry", "entry": "iv-27-juedische-kueche", "vol": "IV",
+     "pages": list(range(314, 317)), "source": "itkin", "title": "27. The Plants of the Jewish Kitchen", "title_de": "Die Pflanzen der jüdischen Küche",
+     "short": "Vol. IV, ch. 27: The Plants of the Jewish Kitchen", "sub": "Volume IV, pp. 314–316"},
+    {"slug": "iv-28-masse", "kind": "entry", "entry": "iv-28-masse", "vol": "IV",
+     "pages": list(range(317, 319)), "source": "itkin", "title": "28. Measures", "title_de": "Maße",
+     "short": "Vol. IV, ch. 28: Measures", "sub": "Volume IV, pp. 317–318"},
+    {"slug": "iv-29-handel-und-anbau", "kind": "entry", "entry": "iv-29-handel-und-anbau", "vol": "IV",
+     "pages": list(range(319, 332)), "source": "itkin", "title": "29. Trade and Cultivation", "title_de": "Handel und Anbau",
+     "short": "Vol. IV, ch. 29: Trade and Cultivation", "sub": "Volume IV, pp. 319–331"},
+    {"slug": "iv-30-folklore", "kind": "entry", "entry": "iv-30-folklore", "vol": "IV",
+     "pages": list(range(332, 341)), "source": "itkin", "title": "30. Folklore", "title_de": "Folklore",
+     "short": "Vol. IV, ch. 30: Folklore", "sub": "Volume IV, pp. 332–340"},
+    {"slug": "iv-31-aberglaube", "kind": "entry", "entry": "iv-31-aberglaube", "vol": "IV",
+     "pages": list(range(341, 350)), "source": "itkin", "title": "31. Superstition", "title_de": "Aberglaube",
+     "short": "Vol. IV, ch. 31: Superstition", "sub": "Volume IV, pp. 341–349"},
+    {"slug": "iv-32-agada-und-dichtung", "kind": "entry", "entry": "iv-32-agada-und-dichtung", "vol": "IV",
+     "pages": list(range(350, 365)), "source": "itkin", "title": "32. Aggadah and Poetry", "title_de": "Agada und Dichtung",
+     "short": "Vol. IV, ch. 32: Aggadah and Poetry", "sub": "Volume IV, pp. 350–364"},
+    {"slug": "iv-33-symbolik", "kind": "entry", "entry": "iv-33-symbolik", "vol": "IV",
+     "pages": list(range(365, 379)), "source": "itkin", "title": "33. Symbolism", "title_de": "Symbolik",
+     "short": "Vol. IV, ch. 33: Symbolism", "sub": "Volume IV, pp. 365–378"},
+    {"slug": "iv-34-kunst", "kind": "entry", "entry": "iv-34-kunst", "vol": "IV",
+     "pages": list(range(379, 396)), "source": "itkin", "title": "34. Art", "title_de": "Kunst",
+     "short": "Vol. IV, ch. 34: Art", "sub": "Volume IV, pp. 379–395"},
+    {"slug": "iv-35-jede-pflanze-hat-ihren-stern", "kind": "entry", "entry": "iv-35-jede-pflanze-hat-ihren-stern", "vol": "IV",
+     "pages": list(range(396, 400)), "source": "itkin", "title": "35. Every Plant Has Its Star", "title_de": "Jede Pflanze hat ihren Stern",
+     "short": "Vol. IV, ch. 35: Every Plant Has Its Star", "sub": "Volume IV, pp. 396–399"},
+    {"slug": "iv-36-kabbala-und-alchemie", "kind": "entry", "entry": "iv-36-kabbala-und-alchemie", "vol": "IV",
+     "pages": list(range(400, 403)), "source": "itkin", "title": "36. Kabbalah and Alchemy", "title_de": "Kabbala und Alchemie",
+     "short": "Vol. IV, ch. 36: Kabbalah and Alchemy", "sub": "Volume IV, pp. 400–402"},
+    {"slug": "iv-37-juedische-beziehungen", "kind": "entry", "entry": "iv-37-juedische-beziehungen", "vol": "IV",
+     "pages": list(range(403, 416)), "source": "itkin", "title": "37. Jewish Connections", "title_de": "Jüdische Beziehungen",
+     "short": "Vol. IV, ch. 37: Jewish Connections", "sub": "Volume IV, pp. 403–415"},
+    {"slug": "iv-38-pflanzen-als-namen", "kind": "entry", "entry": "iv-38-pflanzen-als-namen", "vol": "IV",
+     "pages": list(range(416, 431)), "source": "itkin", "title": "38. Plants as Names", "title_de": "Pflanzen als Namen",
+     "short": "Vol. IV, ch. 38: Plants as Names", "sub": "Volume IV, pp. 416–430"},
+    {"slug": "iv-39-philosophie-und-wissenschaft", "kind": "entry", "entry": "iv-39-philosophie-und-wissenschaft", "vol": "IV",
+     "pages": list(range(431, 468)), "source": "itkin", "title": "39. Philosophy and Science", "title_de": "Philosophie und Wissenschaft",
+     "short": "Vol. IV, ch. 39: Philosophy and Science", "sub": "Volume IV, pp. 431–467"},
+    {"slug": "iv-40-anhang", "kind": "entry", "entry": "iv-40-anhang", "vol": "IV",
+     "pages": list(range(468, 483)), "source": "itkin", "title": "40. Appendix", "title_de": "Anhang",
+     "short": "Vol. IV, ch. 40: Appendix", "sub": "Volume IV, pp. 468–482"},
 ]
 # tables of contents: page keys as in data/raw (Roman numerals, or scanNNNN for an unnumbered page)
 CONTENTS = [
@@ -753,7 +822,9 @@ def doc_html(doc: dict) -> str:
 # all four volumes without the indexes and the two lists of abbreviations. The number of a chapter is its section there.
 WORK_WORDS = 966846
 SECTION_WORDS = {7: 2898, 120: 4245, 121: 2924, 122: 372, 123: 261, 124: 458, 125: 1239, 126: 888, 127: 2453, 128: 2857,
-                 129: 14869, 130: 7143, 131: 2540, 132: 7281}
+                 129: 14869, 130: 7143, 131: 2540, 132: 7281, 133: 4407, 134: 9690, 135: 9175, 136: 3706, 137: 2355,
+                 138: 3407, 139: 13162, 140: 5027, 141: 4341, 142: 940, 143: 484, 144: 4986, 145: 3144, 146: 3453,
+                 147: 5174, 148: 5444, 149: 5660, 150: 1187, 151: 1076, 152: 4472, 153: 5713, 154: 13321, 155: 6002}
 
 
 def percent_done() -> int:
@@ -819,7 +890,7 @@ def index_html() -> str:
 Jewish literature, in German, with Hebrew, Aramaic, Syriac, Arabic and Greek on every page.</p>
 <h2>What this is, and what it is not</h2>
 <ul class="plain">
-<li><b>Volume IV, chapters 5–17:</b> {ITKIN_CREDIT.split("; all")[0]}, not yet checked on the scans:
+<li><b>Volume IV, chapters 5–31, 35, 36:</b> {ITKIN_CREDIT.split("; all")[0]}; from chapter 18 on, the doubtful readings were checked on the scans:
 <code>[?]</code> marks an uncertain reading of the transcription, and there is
 <a href="{REPO}/blob/main/data/doubts-vol-4.md">a list of the doubtful readings</a>.
 Translated with Claude, aligned sentence by sentence; a second Claude instance compared the English with the German.

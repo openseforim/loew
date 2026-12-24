@@ -90,9 +90,26 @@ def dump(rows: list[dict], path: Path) -> None:
     path.write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n", encoding="utf-8")
 
 
-def corpus_section(num: int) -> dict:
+CORRECTIONS = X.ROOT / "data" / "german-corrections.json"
+
+
+def corpus_section(num: int, corrected: bool = True) -> dict:
+    """One section of Itkin's text, with our letter corrections (data/german-corrections.json: section number ->
+    [{"para" or "note", "from", "to", "why"}]; "from" must stand exactly once in the paragraph, or "all": true; {"drop_notes": [3, 4]} takes out
+    footnotes that are none)."""
     corpus = json.loads(X.corpus_path().read_text(encoding="utf-8"))
-    return X.extract_section(next(s for s in corpus["sections"] if s["section"] == num))
+    data = X.extract_section(next(s for s in corpus["sections"] if s["section"] == num))
+    if corrected and CORRECTIONS.exists():
+        for c in json.loads(CORRECTIONS.read_text(encoding="utf-8")).get(str(num), []):
+            if "drop_notes" in c:  # raised numbers of Löw that Itkin's text took for footnotes; always the last line
+                data["notes"] = [x for i, x in enumerate(data["notes"], 1) if i not in c["drop_notes"]]
+                continue
+            block = data["main"][c["para"] - 1] if "para" in c else data["notes"][c["note"] - 1]
+            if block["text"].count(c["from"]) != 1 and not (c.get("all") and c["from"] in block["text"]):
+                raise SystemExit(f"german-corrections.json, section {num}: {c['from']!r} stands "
+                                 f"{block['text'].count(c['from'])} times in {'para' if 'para' in c else 'note'} {c.get('para', c.get('note'))}")
+            block["text"] = block["text"].replace(c["from"], c["to"])
+    return data
 
 
 def split(num: int, slug: str, cuts: list[int]) -> None:

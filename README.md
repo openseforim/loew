@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 5%: Vol. IV, chapters 5–17; Vol. I, Apocynaceae
+- **Status:** In progress · about 13%: Vol. IV, chapters 5–31, 35, 36; Vol. I, Apocynaceae
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -25,7 +25,7 @@ switches between Paragraphs and Sentences. The data: [German](data/entries/i-apo
 [English](data/entries/i-apocynaceae/en.json); each block is one sentence pair, and `"para"` is the number of the
 printed paragraph. The translation stays close to the German; citations are inline, smaller and lighter.
 
-## Volume IV: chapters 5–17
+## Volume IV: chapters 5–31, 35, 36
 
 | Chapter | Pages | Sentence pairs | Data |
 | --- | --- | --- | --- |
@@ -42,15 +42,34 @@ printed paragraph. The translation stays close to the German; citations are inli
 | 15. Migration of Words (*Wortwanderung*) | 123–141 | 624 | [folder](data/entries/iv-15-wortwanderung/) |
 | 16. Errors and Unsolved Questions (*Irrtümliches und Ungelöstes*) | 142–147 | 159 | [folder](data/entries/iv-16-irrtuemliches-und-ungeloestes/) |
 | 17. The Geonim (*Gaonen*) | 148–166 | 630 | [folder](data/entries/iv-17-gaonen/) |
+| 18. Medical Writers (*Medizinische Schriftsteller*) | 167–177 | 457 | [folder](data/entries/iv-18-medizinische-schriftsteller/) |
+| 19. The Post-Geonic Period, I (*Nachgaonäische Zeit I*) | 178–200 | 729 | [folder](data/entries/iv-19-nachgaonaeische-zeit-1/) |
+| 20. The Post-Geonic Period, II (*Nachgaonäische Zeit II*) | 201–222 | 640 | [folder](data/entries/iv-20-nachgaonaeische-zeit-2/) |
+| 21. The Karaites (*Karäer*) | 223–231 | 208 | [folder](data/entries/iv-21-karaeer/) |
+| 22. Palestinian Hebrew (*Palästina-Hebräisch*) | 232–240 | 99 | [folder](data/entries/iv-22-palaestina-hebraeisch/) |
+| 23. Yiddish (*Jargon*) | 241–252 | 260 | [folder](data/entries/iv-23-jargon/) |
+| 24. Garden and Park (*Garten und Park*) | 253–286 | 579 | [folder](data/entries/iv-24-garten-und-park/) |
+| 25. Halakhah (*Halacha*) | 287–301 | 259 | [folder](data/entries/iv-25-halacha/) |
+| 26. Ritual (*Ritus*) | 302–313 | 291 | [folder](data/entries/iv-26-ritus/) |
+| 27. The Plants of the Jewish Kitchen (*Die Pflanzen der jüdischen Küche*) | 314–316 | 43 | [folder](data/entries/iv-27-juedische-kueche/) |
+| 28. Measures (*Maße*) | 317–318 | 36 | [folder](data/entries/iv-28-masse/) |
+| 29. Trade and Cultivation (*Handel und Anbau*) | 319–331 | 212 | [folder](data/entries/iv-29-handel-und-anbau/) |
+| 30. Folklore (*Folklore*) | 332–340 | 151 | [folder](data/entries/iv-30-folklore/) |
+| 31. Superstition (*Aberglaube*) | 341–349 | 163 | [folder](data/entries/iv-31-aberglaube/) |
+| 35. Every Plant Has Its Star (*Jede Pflanze hat ihren Stern*) | 396–399 | 44 | [folder](data/entries/iv-35-jede-pflanze-hat-ihren-stern/) |
+| 36. Kabbalah and Alchemy (*Kabbala und Alchemie*) | 400–402 | 53 | [folder](data/entries/iv-36-kabbala-und-alchemie/) |
 
-The German is Itkin's transcription, unchanged, in the same shape as Apocynaceae. The English is by Claude
-(Anthropic); a second Claude instance compared each piece with the German. **These chapters have not been checked
-on the scans.** Every `[?]` of the transcription is kept in both languages, and
-[data/doubts-vol-4.md](data/doubts-vol-4.md) lists the readings to check, with their pages.
+The German is Itkin's transcription, in the same shape as Apocynaceae, with our corrections of single letters and
+marks, all of them listed in [data/german-corrections.json](data/german-corrections.json) (the build of a chapter applies
+them). The English is by Claude (Anthropic); a second Claude instance compared each piece with the German. From chapter 18
+on, the reviewer looked at every doubtful place, every `[?]` and every footnote mark on the page scans. **Chapters 5–17
+have not been compared with the scans** in this way. A `[?]` that is not settled is kept in both languages, and
+[data/doubts-vol-4.md](data/doubts-vol-4.md) lists the readings that were corrected and those that stay open, with their pages.
 
 `python3 scripts/check_segments.py` checks the chapters: the joined German equals the extracted German, and both
 languages have the same blocks, page marks, footnote marks and `[?]`. It needs Itkin's repository in
-`../corpora/loew-flora-itkin`. `scripts/segments.py` cuts a section into sentence rows and builds the two files.
+`../corpora/loew-flora-itkin`. `scripts/segments.py` cuts a section into sentence rows and builds the two files;
+`scripts/merge_pieces.py` joins the reviewed pieces of a chapter, applies their corrections and builds it.
 
 `python3 scripts/check_sefaria_links.py` tests, after a build, every Sefaria link of the Volume IV pages: does the
 place exist, and does a Hebrew word that Löw quotes stand there? What it could not confirm in chapters 6–11 and 14–16
