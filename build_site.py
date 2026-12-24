@@ -720,7 +720,7 @@ def doc_html(doc: dict) -> str:
     notes_html = f'<h2 id="notes">Notes</h2>\n{"".join(notes)}' if notes else ""
     about_txt = (
         "Left: Löw's German text as transcribed by Claude Opus 5.5 (Vol. I p. 194 checked by hand, the rest "
-        f'not). Right: an English translation by Claude Opus 5.5 (rules {d["rules"]}; v3 writes Eretz Yisrael for Palestine). '
+        f'not). Right: an English translation by Claude Opus 5.5 (rules {d["rules"]}). '
         'Hebrew-script words are not transliterated; Syriac, Arabic and Greek words show a transliteration when you point at them '
         '(Syriac in Hebrew letters). Dotted words are abbreviations: point at them for the expansion '
         '(from Löw\'s own list where possible; “?” = not known). “p. 194” links to the scan of that page. '

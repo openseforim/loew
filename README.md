@@ -251,7 +251,6 @@ exists, else the OCR (default `or-claude-opus-5.5@low+ital`). Rules (v3, 31-Oct-
 - **Abbreviations**: at the first use on a page, the expansion from `abbreviations.json` follows
   in brackets, e.g. `BB. [=Bar Bahlūl, Lexicon syriacum]`; unknown ones get `[=?]`. This is done
   by the model, guided by the table (see Notes).
-- **Eretz Yisrael** for "Palästina" / "Palestine" (and "Eretz-Yisrael" for the adjective, e.g. `Ph. [=Eretz-Yisrael Hebrew]`); titles of works, journals and societies, and English quotations, stay as printed. New in v3.
 - **Roman numerals** become Arabic numerals: `p. XXXIX` → `p. 39`, `Robinson I 346` → `Robinson 1, 346`.
 - Lines are joined and end-of-line hyphenation is undone.
 
@@ -275,7 +274,7 @@ Output: `data/translation/{model}@{effort}-{rules version}/{vol}/{page}.json` an
 (footnotes at the end). Every rendered paragraph starts with an invisible left-to-right mark
 (U+200E): GitHub sets `dir="auto"` on paragraphs, so a paragraph that starts with a Hebrew word
 would otherwise be laid out right to left. The rules version is `RULES_VERSION` in `translate.py`; change it when
-the rules change, so that older outputs are kept. Current: `claude-opus-5.5@medium-v3`; `-v2` is the same without the Eretz Yisrael rule.
+the rules change, so that older outputs are kept. Current: `claude-opus-5.5@medium-v3`; `-v2` has "Palestine", `-v3` "Eretz Yisrael". That rule was removed on 25-Dec-2026: the English says "Palestine", as Löw does, and a new run writes `-v4`.
 `claude-opus-5.5@medium-v1` holds the first version (every non-Latin word transliterated,
 no abbreviation expansion), kept for comparison.
 

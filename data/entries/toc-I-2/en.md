@@ -15,7 +15,7 @@ Cornaceae … 464
 Crassulaceae … 466
 Cruciferae … 468—527
 Region … 468
-Eretz-Yisrael Hebrew … 468
+Palestinian Hebrew … 468
 Arabic Cruciferae … 469
 Greek Cruciferae … 473
 Anastatica … 475

@@ -29,12 +29,12 @@ AMBIGUOUS_BLOCKLIST = {
     "Bd.", "S.", "Z.", "vgl.", "Vgl.", "bzw.", "etc.", "ca.", "Kap.", "Syn.", "TW.", "Targ.",
 }
 
-# Curated unambiguous core abbreviations (Eretz Yisrael rule applied).
+# Curated unambiguous core abbreviations.
 SAFE_ABBREVS: dict[str, str] = {
     "bh.": "Biblical Hebrew",
     "mh.": "Mishnaic Hebrew",
-    "ph.": "Eretz-Yisrael Hebrew (modern)",
-    "Ph.": "Eretz-Yisrael Hebrew (modern)",
+    "ph.": "Palestinian Hebrew (modern)",
+    "Ph.": "Palestinian Hebrew (modern)",
     "syr.": "Syriac",
     "arab.": "Arabic",
     "aram.": "Aramaic",
@@ -104,7 +104,7 @@ def _load_safe_table() -> dict[str, str]:
             # Only auto-add dotted/multi-letter abbreviations from abbreviations.json
             if len(k) >= 3 and (k.endswith(".") or " " in k):
                 if v.get("kind") == "general":
-                    table[k] = exp.replace("Palestine", "Eretz Yisrael").replace("Palestinian", "Eretz-Yisrael")
+                    table[k] = exp
     return table
 
 

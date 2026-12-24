@@ -8,7 +8,7 @@ Preface … IX
 Iridaceae … 1—28
 Iris … 1
 I. pseudacorus … 5
-I. species in Syria and Eretz Yisrael 6
+I. species in Syria and Palestine 6
 Arab. Iridaceae … 6
 Romulea species … 6
 Gladiolus species … 6
@@ -88,7 +88,7 @@ L. Acaciae Zucc. … 217
 Lythrariaceae … 218—225
 Lawsonia … 218
 Malvaceae … 226—250
-M. in Syria and Eretz Yisrael … 226
+M. in Syria and Palestine … 226
 Malva … 227
 Gossypium … 235
 Other Malvaceae … 242
@@ -102,7 +102,7 @@ Menispermaceae … 252
 Musaceae … 253—256
 Musa … 253
 Myrtaceae … 257—279
-M. in Syria and Eretz Yisrael … 257
+M. in Syria and Palestine … 257
 Myrtus communis L. … 257
 Nyctaginaceae … 280
 Nymphaeaceae … 280—283

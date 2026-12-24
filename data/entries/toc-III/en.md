@@ -35,7 +35,7 @@ Portulacaceae … 70—75
 Portulaca … 70
 Primulaceae … 76—79
 Arabic names … 76
-Eretz Yisrael and Syria … 76
+Palestine and Syria … 76
 Anagallis … 76
 Cyclamen … 77
 Lysimachia … 79
@@ -46,7 +46,7 @@ Punicaceae … 80—113
 Punica granatum … 80
 Ranunculaceae … 114—126
 Arabic names … 114
-Eretz Yisrael and Syria … 116
+Palestine and Syria … 116
 Aconitum … 116
 Adonis … 117
 Anemone … 118
@@ -92,7 +92,7 @@ Mespilus … 244
 Sorbus … 252
 Arabic names … 256
 Rubiaceae … 260—277
-Eretz Yisrael and Syria … 260
+Palestine and Syria … 260
 Arabic names … 260
 Cinchona … 260
 Coffea … 261
@@ -103,22 +103,22 @@ Rutaceae … 278—321
 Citrus … 279
 Ruta … 317
 Salicaceae … 322—340
-Eretz Yisrael and Syria … 322
+Palestine and Syria … 322
 Salix … 322
 Populus … 338
 Santalaceae … 341—346
-Eretz Yisrael and Syria … 341
+Palestine and Syria … 341
 Santalum … 341
 Sapotaceae … 347—349
 Arabic names … 347
 Mimusops … 347
 Scrophulariaceae … 350—352
 Arabic names … 350
-Eretz Yisrael and Syria … 351
+Palestine and Syria … 351
 Verbascum … 352
 Solanaceae … 353—384
 Arabic names … 353
-Eretz Yisrael and Syria … 358
+Palestine and Syria … 358
 Atropa … 358
 Capsicum … 358
 Datura … 359
@@ -141,13 +141,13 @@ Appendix: Jasmineae … 396—397
 Jasminum … 396
 Tamaricaceae … 398—404
 Arabic names … 398
-Eretz Yisrael and Syria … 399
+Palestine and Syria … 399
 Tamarix … 399
 Ternströmiaceae … 405—407
 Tea … 405
 Thymelaeaceae … 408—414
 Arabic names … 408
-Eretz Yisrael and Syria … 408
+Palestine and Syria … 408
 Mezereum … 409
 Aquilaria … 411
 Appendix: Penaeaceae … 415
@@ -157,7 +157,7 @@ Arabic names … 416
 Celtis … 416
 Ulmus … 417
 Umbellaceae … 420—477
-Eretz Yisrael and Syria … 420
+Palestine and Syria … 420
 Greek-Syriac … 420
 1. Ammi … 420
 Appendix: Salvadora … 423

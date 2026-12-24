@@ -84,7 +84,7 @@ Arabic Caprifoliaceae … 333
 Caryophyllaceae … 334
 
 ‎[p. XII] Page
-Arabic and Eretz-Yisrael Hebrew 334
+Arabic and Palestinian Hebrew 334
 Dianthus … 336
 Casuarinaceae … 337
 Celastraceae … 337
@@ -117,7 +117,7 @@ Greek Composaceae … 367
 Aster … 368
 Achillea … 368
 Chrysanthemum … 370
-Eretz-Yisrael Hebr. Composaceae … 373
+Palestinian Hebr. Composaceae … 373
 Anacylus … 374
 Anthemis. Matricaria … 375
 Arctium … 378

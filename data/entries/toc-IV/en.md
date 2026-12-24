@@ -5,7 +5,7 @@
 ‎Page
 1. Introduction … 1
 
-‎<i>a</i>) Introduction 1. — <i>b</i>) Flora of Eretz Yisrael 3. — <i>c</i>) Literature
+‎<i>a</i>) Introduction 1. — <i>b</i>) Flora of Palestine 3. — <i>c</i>) Literature
 7.
 
 ‎2. Feeling for nature … 9
@@ -99,7 +99,7 @@ Etudes Juives 199. — <i>m</i>) Miscellanea 200.
 
 ### ‎21. Karaites … 223
 
-### ‎22. Eretz-Yisrael Hebrew … 232
+### ‎22. Palestinian Hebrew … 232
 
 ‎<i>a</i>) Earlier attempts 232. — <i>b</i>) The Magdīr 233.
 
@@ -113,7 +113,7 @@ L. Strack: Jüdisches Wörterbuch 247. — <i>e</i>) Yiddish in France
 
 ### ‎24. Garden and park … 253
 
-‎<i>a</i>) Gardens in Eretz Yisrael 253. — <i>b</i>) Terminology 255. —
+‎<i>a</i>) Gardens in Palestine 253. — <i>b</i>) Terminology 255. —
 <i>c</i>) Flower garden and orchard. Royal garden 260. — <i>d</i>) Old
 Testament. New Testament. Apocrypha 261. — <i>e</i>) Mishna
 and Talmud 263. — <i>f</i>) Legal matters 264. — <i>g</i>) Garden bed
@@ -200,7 +200,7 @@ century 446. — <i>i</i>) Judah ha-Levi 447. — <i>j</i>) Meir Aldabi
 448. — <i>k</i>) Simon Duran 449. — <i>l</i>) Joseph Albo 454. — <i>m</i>) To-
 bia Kohen 454. — <i>n</i>) 18th century 455. — <i>o</i>) 19th cen-
 tury 459. — <i>p</i>) Most recent times 460. — <i>q</i>) Botanical lite-
-rature. Eretz Yisrael 462. — <i>r</i>) Plant collection 464. — <i>s</i>) Me-
+rature. Palestine 462. — <i>r</i>) Plant collection 464. — <i>s</i>) Me-
 dical glossaries 465.
 
 ### ‎40. Appendix … 468
