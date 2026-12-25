@@ -93,16 +93,28 @@ def dump(rows: list[dict], path: Path) -> None:
 CORRECTIONS = X.ROOT / "data" / "german-corrections.json"
 
 
+def plain_pe(text: str) -> str:
+    """Itkin's text has a dot in some letters pe of words without vowels (\u05e6\u05dc\u05e3\u05bc); the print has none (seen on pp. 73, 158, 159, 341, 398)."""
+    return re.sub(r"[\u05d0-\u05ea\u05bc]*[\u05e3\u05e4]\u05bc[\u05d0-\u05ea\u05bc]*(?![\u05b0-\u05c7])",
+                  lambda m: m.group(0) if m.start() and "\u05b0" <= text[m.start() - 1] <= "\u05c7"
+                  else re.sub("([\u05e3\u05e4])\u05bc", r"\1", m.group(0)), text)
+
+
 def corpus_section(num: int, corrected: bool = True) -> dict:
     """One section of Itkin's text, with our letter corrections (data/german-corrections.json: section number ->
     [{"para" or "note", "from", "to", "why"}]; "from" must stand exactly once in the paragraph, or "all": true; {"drop_notes": [3, 4]} takes out
-    footnotes that are none)."""
+    footnotes that are none; {"drop_paras": [157]} takes out the last paragraphs, when they belong to the next part)."""
     corpus = json.loads(X.corpus_path().read_text(encoding="utf-8"))
     data = X.extract_section(next(s for s in corpus["sections"] if s["section"] == num))
+    for b in data["main"] + data["notes"]:
+        b["text"] = plain_pe(b["text"])
     if corrected and CORRECTIONS.exists():
         for c in json.loads(CORRECTIONS.read_text(encoding="utf-8")).get(str(num), []):
             if "drop_notes" in c:  # raised numbers of Löw that Itkin's text took for footnotes; always the last line
                 data["notes"] = [x for i, x in enumerate(data["notes"], 1) if i not in c["drop_notes"]]
+                continue
+            if "drop_paras" in c:  # the heading of the next part of the book, at the end of a section
+                data["main"] = [x for i, x in enumerate(data["main"], 1) if i not in c["drop_paras"]]
                 continue
             block = data["main"][c["para"] - 1] if "para" in c else data["notes"][c["note"] - 1]
             if block["text"].count(c["from"]) != 1 and not (c.get("all") and c["from"] in block["text"]):

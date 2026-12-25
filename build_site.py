@@ -890,7 +890,7 @@ def index_html() -> str:
 Jewish literature, in German, with Hebrew, Aramaic, Syriac, Arabic and Greek on every page.</p>
 <h2>What this is, and what it is not</h2>
 <ul class="plain">
-<li><b>Volume IV, chapters 5–31, 35, 36:</b> {ITKIN_CREDIT.split("; all")[0]}; from chapter 18 on, the doubtful readings were checked on the scans:
+<li><b>Volume IV, chapters 5–40:</b> {ITKIN_CREDIT.split("; all")[0]}; from chapter 18 on, the doubtful readings were checked on the scans:
 <code>[?]</code> marks an uncertain reading of the transcription, and there is
 <a href="{REPO}/blob/main/data/doubts-vol-4.md">a list of the doubtful readings</a>.
 Translated with Claude, aligned sentence by sentence; a second Claude instance compared the English with the German.

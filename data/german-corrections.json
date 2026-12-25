@@ -233,8 +233,8 @@
 ],
 "139": [
  {"para": 20, "from": "פרדם", "to": "פרדס", "why": "by the sense"},
- {"para": 32, "from": "immer מוקףּ", "to": "immer מוקף", "why": "read on the scan"},
- {"para": 32, "from": "אינו מוקףּ", "to": "אינו מוקף", "why": "read on the scan"},
+ {"para": 32, "from": "immer מוקף", "to": "immer מוקף", "why": "read on the scan"},
+ {"para": 32, "from": "אינו מוקף", "to": "אינו מוקף", "why": "read on the scan"},
  {"para": 32, "from": "²⁶⁶, ^{1}) wird", "to": "²⁶⁶, ²⁷⁶ wird", "why": "read on the scan"},
  {"para": 34, "from": "LUGE</small>^{2}) sv.", "to": "LUGE</small>⁹ sv.", "why": "read on the scan"},
  {"para": 63, "from": "לפנים[?]", "to": "לפנים", "why": "read on the scan"},
@@ -246,8 +246,6 @@
  {"para": 158, "from": "ופרדם", "to": "ופרדס", "why": "read on the scan"},
  {"para": 166, "from": "פרדם", "to": "פרדס", "why": "read on the scan"},
  {"para": 221, "from": "156²", "to": "1562", "why": "read on the scan"},
- {"note": 11, "from": "S<small>CRIFF</small>", "to": "S<small>CHIFF</small>", "why": "read on the scan"},
- {"note": 12, "from": "ישלי", "to": "יש לי", "why": "read on the scan"},
  {"para": 219, "from": "Ed.[?]", "to": "Ed.", "why": "read on the scan"},
  {"para": 220, "from": "ʾĕgōz</i>[?]", "to": "ʾĕgōz</i>", "why": "read on the scan"},
  {"note": 9, "from": "⁶⁷ᵇ[?]", "to": "⁶⁷ᵇ", "why": "read on the scan"},
@@ -255,18 +253,18 @@
 ],
 "140": [
  {"para": 56, "from": "C<small>ḤAJES</small>[?]", "to": "C<small>HAJES</small>", "why": "read on the scan"},
- {"para": 57, "from": "פּ״ 1127", "to": "פ״ 1127", "why": "read on the scan"},
- {"para": 60, "from": "פּירא שיניאור", "to": "פירא שיניאור", "why": "read on the scan"},
- {"para": 60, "from": "קאניל פּיהיר", "to": "קאניל פיהיר", "why": "read on the scan"},
- {"para": 60, "from": "שאפּראן פּיהיר", "to": "שאפראן פיהיר", "why": "read on the scan"},
- {"para": 60, "from": "פּיהיר wird 99ᵃ פּיהר", "to": "פיהיר wird 99ᵃ פיהר", "why": "read on the scan"},
+ {"para": 57, "from": "פ״ 1127", "to": "פ״ 1127", "why": "read on the scan"},
+ {"para": 60, "from": "פירא שיניאור", "to": "פירא שיניאור", "why": "read on the scan"},
+ {"para": 60, "from": "קאניל פיהיר", "to": "קאניל פיהיר", "why": "read on the scan"},
+ {"para": 60, "from": "שאפראן פיהיר", "to": "שאפראן פיהיר", "why": "read on the scan"},
+ {"para": 60, "from": "פיהיר wird 99ᵃ פיהר", "to": "פיהיר wird 99ᵃ פיהר", "why": "read on the scan"},
  {"para": 60, "from": "<i>peru</i>", "to": "<i>pera</i>", "why": "read on the scan"},
- {"para": 60, "from": "das die Antwort פּירא", "to": "das die Antwort פירא", "why": "read on the scan"},
- {"para": 60, "from": "Pl. פּירש", "to": "Pl. פירש", "why": "read on the scan"},
- {"para": 60, "from": "פּיראש 97ᵈ", "to": "פיראש 97ᵈ", "why": "read on the scan"},
- {"para": 60, "from": "פּיהיר holländisch", "to": "פיהיר holländisch", "why": "read on the scan"},
+ {"para": 60, "from": "das die Antwort פירא", "to": "das die Antwort פירא", "why": "read on the scan"},
+ {"para": 60, "from": "Pl. פירש", "to": "Pl. פירש", "why": "read on the scan"},
+ {"para": 60, "from": "פיראש 97ᵈ", "to": "פיראש 97ᵈ", "why": "read on the scan"},
+ {"para": 60, "from": "פיהיר holländisch", "to": "פיהיר holländisch", "why": "read on the scan"},
  {"para": 68, "from": "ʾbĕēr[?]", "to": "bĕēr", "why": "read on the scan"},
- {"para": 68, "from": "שאףּ", "to": "שאף", "why": "read on the scan"}
+ {"para": 68, "from": "שאף", "to": "שאף", "why": "read on the scan"}
 ],
 "141": [
  {"para": 6, "from": "Erbsen zum <i>ză̄chōr", "to": "Erbsen zum <i>zāchōr", "why": "read on the scan"},
@@ -278,10 +276,7 @@
 "144": [
  {"para": 15, "from": "מאום, מגיין[?] מעירז, מאין[?]", "to": "מאוס, מגיין מעירז, מאין", "why": "read on the scan"},
  {"para": 59, "from": "gesuuken", "to": "gesunken", "why": "read on the scan"},
- {"para": 67, "from": "ענים", "to": "עניס", "why": "read on the scan"},
- {"note": 1, "from": "den Staates", "to": "des Staates", "why": "by the sense"},
- {"note": 3, "from": "Continho", "to": "Coutinho", "why": "by the sense"},
- {"note": 5, "from": "T<small>ONES</small>", "to": "J<small>ONES</small>", "why": "by the sense"}
+ {"para": 67, "from": "ענים", "to": "עניס", "why": "read on the scan"}
 ],
 "146": [
  {"para": 15, "from": "le-dereḳh", "to": "le-derekh", "why": "read on the scan"},
@@ -297,11 +292,117 @@
  {"para": 34, "from": "הסא גילאה", "to": "חסא גילאה", "why": "read on the scan"},
  {"para": 34, "from": "oben zu יד־ [?]", "to": "oben zu יד־", "why": "read on the scan"}
 ],
+"147": [
+ {"para": 2, "from": "Perek Šīrā", "to": "Pereḳ Šīrā", "why": "read on the scan"},
+ {"para": 17, "from": "כארז בלבנן", "to": "כארז בלבנון", "why": "read on the scan"},
+ {"para": 23, "from": "Abī Tālib", "to": "Abī Tālīb", "why": "read on the scan"},
+ {"para": 123, "from": "בכי הושקים", "to": "בכי חושקים", "why": "read on the scan"},
+ {"para": 166, "from": "erṣte Hälfte", "to": "erste Hälfte", "why": "read on the scan"},
+ {"para": 174, "from": "בשושני להייך", "to": "בשושני לחייך", "why": "read on the scan"},
+ {"para": 187, "from": "ירק יגוז", "to": "ירק יגזז", "why": "read on the scan"}
+],
+"148": [
+ {"para": 77, "from": "אלמכרוט", "to": "אלמכׄרוט", "why": "read on the scan"},
+ {"para": 77, "from": "347). [?]", "to": "347).", "why": "read on the scan"},
+ {"para": 96, "from": "יכק", "to": "יסק", "why": "read on the scan"},
+ {"para": 98, "from": "Paʿaneaḫ[?]", "to": "Paʿaneaḥ", "why": "read on the scan"}
+],
+"149": [
+ {"para": 86, "from": "הרותא[?]", "to": "חרותא", "why": "read on the scan"}
+],
 "150": [
  {"para": 5, "from": "gehört zu מזר von", "to": "gehört zu מד̇ר von", "why": "read on the scan"},
  {"para": 5, "from": "ממדרא[?]", "to": "ממדרא", "why": "read on the scan"}
 ],
 "151": [
  {"para": 5, "from": "רזין כתומים. [?]", "to": "רזין סתומים.", "why": "read on the scan"}
+],
+"152": [
+ {"para": 10, "from": "Mosesbráten [?]", "to": "Mosesbraten", "why": "read on the scan"}
+],
+"153": [
+ {"para": 5, "from": "כשק[?]", "to": "כשף", "why": "read on the scan"},
+ {"para": 10, "from": "הציר = הארא", "to": "חציר = חארא", "why": "read on the scan"},
+ {"para": 15, "from": "bōr ha-sīrā", "to": "bör ha-sīrā", "why": "read on the scan"},
+ {"para": 20, "from": "šūšan</i>[?]", "to": "šušan</i>", "why": "read on the scan"},
+ {"para": 21, "from": "tappūah, bēt", "to": "tappūaḥ, bēt", "why": "read on the scan"},
+ {"para": 25, "from": "נחלא דורד", "to": "נחלא דזרד", "why": "read on the scan"},
+ {"para": 28, "from": "צֹנבריי[?]", "to": "צֹנבריי", "why": "read on the scan"},
+ {"para": 31, "from": "ḥōmṣ", "to": "ḥömṣ", "why": "read on the scan"},
+ {"para": 31, "from": "rebăʿ", "to": "rebäʿ", "why": "read on the scan"},
+ {"para": 43, "from": "kimhān</i>[?]", "to": "kimhān</i>", "why": "read on the scan"},
+ {"para": 51, "from": "für קרה und", "to": "für קרח und", "why": "read on the scan"},
+ {"para": 51, "from": "ḳoreăh", "to": "ḳorēăh", "why": "read on the scan"},
+ {"para": 51, "from": "באבונג von", "to": "באבונגֹ von", "why": "read on the scan"},
+ {"para": 57, "from": "הונדקס [?]", "to": "הונדקס", "why": "by the sense"},
+ {"para": 57, "from": "הדקה", "to": "חדקה", "why": "read on the scan"},
+ {"para": 57, "from": "חדקא [?]", "to": "חדקא", "why": "read on the scan"},
+ {"para": 57, "from": "בר היטייא [?]", "to": "בר חיטייא", "why": "read on the scan"},
+ {"para": 57, "from": "עליש", "to": "עלש", "why": "read on the scan"},
+ {"para": 57, "from": "ערמוּניאל [?]", "to": "ערמוניאל", "why": "read on the scan"},
+ {"para": 57, "from": "ballūṭ</i> bei", "to": "balluṭ</i> bei", "why": "read on the scan"},
+ {"para": 61, "from": "סיפינה [?]", "to": "סיסיניה", "why": "read on the scan"},
+ {"para": 62, "from": "benefseğ", "to": "benefseĝ", "why": "read on the scan"},
+ {"para": 86, "from": "šōšannā</i> sehr", "to": "šöšannā</i> sehr", "why": "read on the scan"}
+],
+"154": [
+ {"para": 62, "from": "Phiole פֿיאו״ל", "to": "Phiole פייאו״ל", "why": "read on the scan"},
+ {"para": 65, "from": "גֿירופלי", "to": "גירופלי", "why": "read on the scan"},
+ {"para": 95, "from": "zu קומום", "to": "zu קומוס", "why": "by the sense"},
+ {"para": 95, "from": "ed-ḏarīra", "to": "eḏ-ḏarīra", "why": "read on the scan"},
+ {"para": 95, "from": "Spargel usw. [?]", "to": "Spargel usw.", "why": "read on the scan"},
+ {"para": 97, "from": "Māgēn ăbōt", "to": "Māgēn ābōt", "why": "read on the scan"},
+ {"para": 134, "from": "man אלכקימא so", "to": "man אלסקימא so", "why": "read on the scan"},
+ {"para": 135, "from": "כגולות צמחים", "to": "סגולות צמחים", "why": "read on the scan"},
+ {"para": 145, "from": "K<small>OHÚT</small>", "to": "K<small>OHUT</small>", "why": "read on the scan"},
+ {"para": 192, "from": "אניעדרוש", "to": "אניעדוש", "why": "read on the scan"},
+ {"para": 193, "from": "אליעוריום", "to": "איליעוריום", "why": "read on the scan"},
+ {"para": 194, "from": "הטנדו[?] (?)", "to": "הטנדו (?)", "why": "read on the scan"},
+ {"para": 195, "from": "K<small>ÓHUT</small>[?]", "to": "K<small>OHUT</small>", "why": "read on the scan"},
+ {"note": 1, "from": "Palqẹra [?] 1250", "to": "Palquera 1250", "why": "read on the scan"},
+ {"note": 1, "from": "באוֹר [?] ן' רשד", "to": "באור ן' רשד", "why": "read on the scan"},
+ {"note": 2, "from": "כרסיאה", "to": "סרסיאה", "why": "read on the scan"}
+],
+"155": [
+ {"para": 104, "from": "<i>giuzā</i>[?]", "to": "<i>gauzā</i>", "why": "read on the scan"},
+ {"para": 141, "from": "היה תדוני", "to": "חיה תדוני", "why": "read on the scan"},
+ {"para": 143, "from": "בדלה", "to": "בדלח", "why": "read on the scan"},
+ {"para": 145, "from": "פענטום", "to": "פענטוס", "why": "read on the scan"},
+ {"para": 145, "from": "פרדם", "to": "פרדס", "why": "read on the scan"},
+ {"para": 148, "from": "אבסופעלם[?]", "to": "אבסופעלס", "why": "read on the scan"},
+ {"para": 148, "from": "ארלא", "to": "אדלא", "why": "read on the scan"},
+ {"para": 148, "from": "אנאכירא[?]", "to": "אנאכירא", "why": "read on the scan"},
+ {"para": 149, "from": "תלתאן", "to": "תׄלתׄאן", "why": "read on the scan"},
+ {"para": 149, "from": "למאתא", "to": "למאתׄא", "why": "read on the scan"},
+ {"para": 149, "from": "ג̇נבד V", "to": "ג̇נבד̇ V", "why": "read on the scan"},
+ {"para": 149, "from": "זרירא = כסיה", "to": "זרירא = כסיח", "why": "read on the scan"},
+ {"para": 149, "from": "Für כסיה", "to": "Für כסיח", "why": "read on the scan"},
+ {"para": 149, "from": "הלברבא [?]", "to": "חלבדבא", "why": "read on the scan"},
+ {"para": 149, "from": "הזאר גשאן", "to": "הזאר ג̇שאן", "why": "read on the scan"},
+ {"para": 149, "from": "אללתה", "to": "אללתׄה", "why": "read on the scan"},
+ {"para": 149, "from": "כשנג̇ [?]", "to": "כשנג̇", "why": "read on the scan"},
+ {"para": 149, "from": "חנא occhi", "to": "חגא occhi", "why": "read on the scan"},
+ {"para": 149, "from": "כאלומא", "to": "כ̇אלומא", "why": "read on the scan"},
+ {"para": 149, "from": "כנתי", "to": "כ̇נתי", "why": "read on the scan"},
+ {"para": 149, "from": "ט̇פר קטור", "to": "טפר קטור", "why": "read on the scan"},
+ {"para": 149, "from": "ט̇פר וטורא", "to": "טפר וטורא", "why": "read on the scan"},
+ {"para": 149, "from": "כסמותא", "to": "כסמותׄא", "why": "read on the scan"},
+ {"para": 149, "from": "גופנן [?]", "to": "גופנן", "why": "read on the scan"},
+ {"para": 149, "from": "לאדריה", "to": "לאדיה", "why": "read on the scan"},
+ {"para": 149, "from": "לאדרנא", "to": "לאדנא", "why": "read on the scan"},
+ {"para": 149, "from": "מאמיתא", "to": "מאמיתׄא", "why": "read on the scan"},
+ {"para": 149, "from": "מקליאתא", "to": "מקליאתׄא", "why": "read on the scan"},
+ {"para": 149, "from": "משג̇ותא", "to": "משג̇ותׄא", "why": "read on the scan"},
+ {"para": 149, "from": "מתנאן", "to": "מתׄנאן", "why": "read on the scan"},
+ {"para": 149, "from": "סכ̇ינוס [?]", "to": "סכ̇ינוס", "why": "read on the scan"},
+ {"para": 149, "from": "סאסאליום", "to": "סאסאליוס", "why": "read on the scan"},
+ {"para": 149, "from": "ראקותא", "to": "ראקותׄא", "why": "read on the scan"},
+ {"para": 151, "from": "בונג̇", "to": "בונג", "why": "read on the scan"},
+ {"para": 151, "from": "ג̇לוג̇ין", "to": "גלוגין", "why": "read on the scan"},
+ {"para": 151, "from": "השתרהן", "to": "השתדהן", "why": "read on the scan"},
+ {"para": 155, "from": "mišnisch ארן", "to": "mišnisch אדן", "why": "read on the scan"},
+ {"para": 155, "from": "F[?] 2, 200", "to": "F 2, 200", "why": "read on the scan"},
+ {"note": 1, "from": "ארוני", "to": "אדוני", "why": "read on the scan"},
+ {"drop_paras": [157], "why": "the heading of the next part of the book"}
 ]
 }

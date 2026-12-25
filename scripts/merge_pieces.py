@@ -4,7 +4,8 @@
 
 Reads data/pieces/<slug>.<k>.json with .doubts.json and .tn.json, and leaves them as they are. Each "fix" of a doubt
 ("old -> new; old -> new") goes into data/german-corrections.json (the section's list is written anew) and into the
-German rows ("all": true = at every place of the paragraph); "fix_en" goes into the English rows of the same paragraph; "drop_note": 3 takes out a false footnote.
+German rows ("all": true = at every place of the paragraph); "fix_en" goes into the English rows of the same paragraph; "drop_note": 3 takes out a false footnote,
+"drop_para": 157 the last paragraph.
 The joined piece is written to data/pieces/m/, and scripts/segments.py builds the entry from there.
 Prints every correction that does not fit exactly once; nothing is written until all of them fit.
 """
@@ -28,7 +29,7 @@ def pairs(fix):
     if not fix:
         return []
     parts = [fix] if fix.count(" -> ") == 1 else re.split(r";\s+(?=[^;]* -> )", fix)
-    return [tuple(x.strip() for x in part.split(" -> ")) for part in parts]
+    return [tuple(x.strip() for x in part.split(" -> ")) for part in map(S.plain_pe, parts)]
 
 
 def place(doubt):
@@ -47,7 +48,7 @@ def main():
     files = S.piece_files(slug)
     raw = S.corpus_section(int(num), corrected=False)
     text = {("para", i): b["text"] for i, b in enumerate(raw["main"], 1)} | {("note", i): b["text"] for i, b in enumerate(raw["notes"], 1)}
-    rows, notes, fixes, problems, drop = [], [], [], [], []
+    rows, notes, fixes, problems, drop, last = [], [], [], [], [], []
     for f in files:
         part = load(f, [])
         base = f.name[: -len(".json")]
@@ -62,11 +63,12 @@ def main():
             return "{tn:%s}" % notes[-1]["id"]
 
         for r in part:
-            r["en"] = re.sub(r"\{tn:(\w+)\}", renumber, r["en"])
+            r["de"], r["en"] = S.plain_pe(r["de"]), S.plain_pe(re.sub(r"\{tn:(\w+)\}", renumber, r["en"]))
         problems += [f"{base}: note {i} has no call" for i in new]
         rows += part
         for d in load(SRC / f"{base}.doubts.json", []):
             drop += [d["drop_note"]] if "drop_note" in d else []
+            last += [d["drop_para"]] if "drop_para" in d else []
             for lang, key in (("de", "fix"), ("en", "fix_en")):
                 for p in pairs(d.get(key)):
                     if len(p) != 2:
@@ -92,6 +94,11 @@ def main():
     for r in rows:  # a [?] that a correction settled goes from the English too
         if "[?]" not in r["de"]:
             r["en"] = re.sub(r"\s?\[\?\]", "", r["en"])
+    if last:
+        if sorted(last) != list(range(len(raw["main"]) - len(last) + 1, len(raw["main"]) + 1)):
+            problems.append(f"drop_para {last}: not the last paragraphs")
+        out.append({"drop_paras": sorted(last), "why": "the heading of the next part of the book"})
+        rows = [r for r in rows if r.get("para") not in last]
     if drop:
         out.append({"drop_notes": sorted(drop), "why": "raised numbers of Löw's own lists, taken for footnotes; read on the scan"})
         rows = [r for r in rows if r.get("note") not in drop]

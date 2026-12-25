@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 13%: Vol. IV, chapters 5–31, 35, 36; Vol. I, Apocynaceae
+- **Status:** In progress · about 17%: Vol. IV, chapters 5–40; Vol. I, Apocynaceae
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -25,7 +25,7 @@ switches between Paragraphs and Sentences. The data: [German](data/entries/i-apo
 [English](data/entries/i-apocynaceae/en.json); each block is one sentence pair, and `"para"` is the number of the
 printed paragraph. The translation stays close to the German; citations are inline, smaller and lighter.
 
-## Volume IV: chapters 5–31, 35, 36
+## Volume IV: chapters 5–40
 
 | Chapter | Pages | Sentence pairs | Data |
 | --- | --- | --- | --- |
@@ -56,8 +56,15 @@ printed paragraph. The translation stays close to the German; citations are inli
 | 29. Trade and Cultivation (*Handel und Anbau*) | 319–331 | 212 | [folder](data/entries/iv-29-handel-und-anbau/) |
 | 30. Folklore (*Folklore*) | 332–340 | 151 | [folder](data/entries/iv-30-folklore/) |
 | 31. Superstition (*Aberglaube*) | 341–349 | 163 | [folder](data/entries/iv-31-aberglaube/) |
+| 32. Aggadah and Poetry (*Agada und Dichtung*) | 350–364 | 315 | [folder](data/entries/iv-32-agada-und-dichtung/) |
+| 33. Symbolism (*Symbolik*) | 365–378 | 281 | [folder](data/entries/iv-33-symbolik/) |
+| 34. Art (*Kunst*) | 379–395 | 340 | [folder](data/entries/iv-34-kunst/) |
 | 35. Every Plant Has Its Star (*Jede Pflanze hat ihren Stern*) | 396–399 | 44 | [folder](data/entries/iv-35-jede-pflanze-hat-ihren-stern/) |
 | 36. Kabbalah and Alchemy (*Kabbala und Alchemie*) | 400–402 | 53 | [folder](data/entries/iv-36-kabbala-und-alchemie/) |
+| 37. Jewish Connections (*Jüdische Beziehungen*) | 403–415 | 316 | [folder](data/entries/iv-37-juedische-beziehungen/) |
+| 38. Plants as Names (*Pflanzen als Namen*) | 416–430 | 516 | [folder](data/entries/iv-38-pflanzen-als-namen/) |
+| 39. Philosophy and Science (*Philosophie und Wissenschaft*) | 431–467 | 709 | [folder](data/entries/iv-39-philosophie-und-wissenschaft/) |
+| 40. Appendix (*Anhang*) | 468–482 | 408 | [folder](data/entries/iv-40-anhang/) |
 
 The German is Itkin's transcription, in the same shape as Apocynaceae, with our corrections of single letters and
 marks, all of them listed in [data/german-corrections.json](data/german-corrections.json) (the build of a chapter applies
