@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 17%: Vol. IV, chapters 5–40; Vol. I, Apocynaceae
+- **Status:** In progress · about 19%: Vol. IV, chapters 1–40; Vol. I, Apocynaceae
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -25,10 +25,15 @@ switches between Paragraphs and Sentences. The data: [German](data/entries/i-apo
 [English](data/entries/i-apocynaceae/en.json); each block is one sentence pair, and `"para"` is the number of the
 printed paragraph. The translation stays close to the German; citations are inline, smaller and lighter.
 
-## Volume IV: chapters 5–40
+## Volume IV: preface and chapters 1–40
 
 | Chapter | Pages | Sentence pairs | Data |
 | --- | --- | --- | --- |
+| Preface (*Vorwort*) | VII–X | 36 | [folder](data/entries/iv-vorwort/) |
+| 1. Introduction (*Einleitung*) | 1–9 | 146 | [folder](data/entries/iv-01-einleitung/) |
+| 2. Sense of Nature (*Natursinn*) | 9–27 | 302 | [folder](data/entries/iv-02-natursinn/) |
+| 3. Plants of the Bible (*Pflanzen der Bibel*) | 28–39 | 256 | [folder](data/entries/iv-03-pflanzen-der-bibel/) |
+| 4. Mishnaic Classification (*Mišnische Einteilung der Pflanzen*) | 40–42 | 53 | [folder](data/entries/iv-04-mischnische-einteilung/) |
 | 5. Parts of Plants (*Teile der Pflanzen*) | 43–51 | 334 | [folder](data/entries/iv-05-teile-der-pflanzen/) |
 | 6. Verbs (*Verba*) | 52–56 | 339 | [folder](data/entries/iv-06-verba/) |
 | 7. The New Testament (*Neues Testament*) | 57–58 | 22 | [folder](data/entries/iv-07-neues-testament/) |
@@ -68,15 +73,16 @@ printed paragraph. The translation stays close to the German; citations are inli
 
 The German is Itkin's transcription, in the same shape as Apocynaceae, with our corrections of single letters and
 marks, all of them listed in [data/german-corrections.json](data/german-corrections.json) (the build of a chapter applies
-them). The English is by Claude (Anthropic); a second Claude instance compared each piece with the German. From chapter 18
-on, the reviewer looked at every doubtful place, every `[?]` and every footnote mark on the page scans. **Chapters 5–17
-have not been compared with the scans** in this way. A `[?]` that is not settled is kept in both languages, and
-[data/doubts-vol-4.md](data/doubts-vol-4.md) lists the readings that were corrected and those that stay open, with their pages.
+them). The English is by Claude (Anthropic); a second Claude instance compared each piece with the German. Chapters 1–17
+were compared with the page scans from the first line to the last; from chapter 18 on, the reviewer looked at every
+doubtful place, every `[?]` and every footnote mark on the scans. A `[?]` that is not settled is kept in both languages, and
+[data/doubts-vol-4.md](data/doubts-vol-4.md) lists the places that stay open, with their pages.
 
 `python3 scripts/check_segments.py` checks the chapters: the joined German equals the extracted German, and both
 languages have the same blocks, page marks, footnote marks and `[?]`. It needs Itkin's repository in
 `../corpora/loew-flora-itkin`. `scripts/segments.py` cuts a section into sentence rows and builds the two files;
-`scripts/merge_pieces.py` joins the reviewed pieces of a chapter, applies their corrections and builds it.
+`scripts/merge_pieces.py` joins the reviewed pieces of a chapter, applies their corrections and builds it;
+`scripts/apply_scan.py` applies the corrections of a later scan check to a finished chapter.
 
 `python3 scripts/check_sefaria_links.py` tests, after a build, every Sefaria link of the Volume IV pages: does the
 place exist, and does a Hebrew word that Löw quotes stand there? What it could not confirm in chapters 6–11 and 14–16

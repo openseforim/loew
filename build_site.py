@@ -69,23 +69,23 @@ ITKIN_CREDIT = (
 )
 VOL4_DOCS = [
     {"slug": "iv-vorwort", "kind": "entry", "entry": "iv-vorwort", "vol": "IV", "pages": [],
-     "source": "itkin", "title": "Preface (Alexander Kohut Memorial Foundations)",
-     "short": "Preface", "sub": "Vol. IV · English preface on the Alexander Kohut Memorial Foundations"},
+     "source": "itkin", "title": "Preface", "title_de": "Vorwort",
+     "short": "Vol. IV: Preface", "sub": "Volume IV, pp. VII–X"},
     {"slug": "iv-01-einleitung", "kind": "entry", "entry": "iv-01-einleitung", "vol": "IV",
      "pages": list(range(1, 10)), "source": "itkin", "title": "1. Introduction", "title_de": "Einleitung",
-     "short": "Vol. IV, ch. 1: Introduction", "sub": "Vol. IV pp. 1–9 · method, scope, and earlier literature"},
+     "short": "Vol. IV, ch. 1: Introduction", "sub": "Volume IV, pp. 1–9"},
     {"slug": "iv-02-natursinn", "kind": "entry", "entry": "iv-02-natursinn", "vol": "IV",
-     "pages": list(range(10, 28)), "source": "itkin", "title": "2. Sense of Nature", "title_de": "Natursinn",
-     "short": "Vol. IV, ch. 2: Sense of nature", "sub": "Vol. IV pp. 10–27 · observation of nature and etymology"},
+     "pages": list(range(9, 28)), "source": "itkin", "title": "2. Sense of Nature", "title_de": "Natursinn",
+     "short": "Vol. IV, ch. 2: Sense of nature", "sub": "Volume IV, pp. 9–27"},
     {"slug": "iv-03-pflanzen-der-bibel", "kind": "entry", "entry": "iv-03-pflanzen-der-bibel", "vol": "IV",
      "pages": list(range(28, 40)), "source": "itkin",
      "title": "3. Plants of the Bible", "title_de": "Pflanzen der Bibel",
      "short": "Vol. IV, ch. 3: Plants of the Bible",
-     "sub": "Vol. IV pp. 28–39 · Hebrew list, frequency, Luther, groupings, and count"},
+     "sub": "Volume IV, pp. 28–39"},
     {"slug": "iv-04-mischnische-einteilung", "kind": "entry", "entry": "iv-04-mischnische-einteilung", "vol": "IV",
      "pages": list(range(40, 43)), "source": "itkin",
      "title": "4. Mishnaic Classification", "title_de": "Mišnische Einteilung der Pflanzen",
-     "short": "Vol. IV, ch. 4: Mishnaic classification", "sub": "Vol. IV pp. 40–42 · plant categories and terminology"},
+     "short": "Vol. IV, ch. 4: Mishnaic classification", "sub": "Volume IV, pp. 40–42"},
     {"slug": "iv-05-teile-der-pflanzen", "kind": "entry", "entry": "iv-05-teile-der-pflanzen", "vol": "IV",
      "pages": list(range(43, 52)), "source": "itkin", "title": "5. Parts of Plants", "title_de": "Teile der Pflanzen",
      "short": "Vol. IV, ch. 5: Parts of plants", "sub": "Volume IV, pp. 43–51"},
@@ -821,7 +821,7 @@ def doc_html(doc: dict) -> str:
 # Words of the German text (Itkin's edition, tags taken off), to say how much of the work is done. The whole work is
 # all four volumes without the indexes and the two lists of abbreviations. The number of a chapter is its section there.
 WORK_WORDS = 966846
-SECTION_WORDS = {7: 2898, 120: 4245, 121: 2924, 122: 372, 123: 261, 124: 458, 125: 1239, 126: 888, 127: 2453, 128: 2857,
+SECTION_WORDS = {7: 2898, 115: 539, 116: 2873, 117: 6439, 118: 4247, 119: 1161, 120: 4245, 121: 2924, 122: 372, 123: 261, 124: 458, 125: 1239, 126: 888, 127: 2453, 128: 2857,
                  129: 14869, 130: 7143, 131: 2540, 132: 7281, 133: 4407, 134: 9690, 135: 9175, 136: 3706, 137: 2355,
                  138: 3407, 139: 13162, 140: 5027, 141: 4341, 142: 940, 143: 484, 144: 4986, 145: 3144, 146: 3453,
                  147: 5174, 148: 5444, 149: 5660, 150: 1187, 151: 1076, 152: 4472, 153: 5713, 154: 13321, 155: 6002}
@@ -890,7 +890,7 @@ def index_html() -> str:
 Jewish literature, in German, with Hebrew, Aramaic, Syriac, Arabic and Greek on every page.</p>
 <h2>What this is, and what it is not</h2>
 <ul class="plain">
-<li><b>Volume IV, chapters 5–40:</b> {ITKIN_CREDIT.split("; all")[0]}; from chapter 18 on, the doubtful readings were checked on the scans:
+<li><b>Volume IV, chapters 1–40:</b> {ITKIN_CREDIT.split("; all")[0]}; chapters 1–17 were compared with the scans throughout, the later ones at the doubtful places:
 <code>[?]</code> marks an uncertain reading of the transcription, and there is
 <a href="{REPO}/blob/main/data/doubts-vol-4.md">a list of the doubtful readings</a>.
 Translated with Claude, aligned sentence by sentence; a second Claude instance compared the English with the German.

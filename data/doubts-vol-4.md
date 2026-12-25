@@ -1,560 +1,443 @@
 # Doubtful readings in Volume IV
 
-Chapters 5–17 (chapters 18–40 are in the last part): to check on the scans. The German is Igor Mendel Itkin's transcription (v1.0.0, commit 4a7f713); no scan was seen for this list.
-So a line here can be a mistake of the transcription, a misprint in the book, or no mistake at all. Suggested readings are guesses from the context and are not used in the German text; some lines say how the English renders the place.
-
-In references to the Jerusalem Talmud and similar works, the transcription has `ʿ` where the print probably has a raised c (column c): `5ʿ₆₈` is read as folio 5c, line 68, and the English says so.
-
-| Chapter | Pages | `[?]` | `ʿ` for c | Other doubts |
-| --- | --- | --- | --- | --- |
-| 5, Teile der Pflanzen | 43–51 | 2 | 10 | 20 |
-| 6, Verba | 52–56 | 8 | 3 | 19 |
-| 7, Neues Testament | 57–58 | 0 | 0 | 1 |
-| 8, Apokryphen | 59 | 0 | 0 | 4 |
-| 9, Josephus | 60–61 | 0 | 0 | 7 |
-| 10, Pseudepigraphen | 62–65 | 0 | 0 | 3 |
-| 11, Koran | 66–68 | 0 | 0 | 5 |
-| 12, Pflanzen der Mišna | 69–75 | 3 | 1 | 8 |
-| 13, Targume. Talmud. Midraschim | 76–81 | 6 | 0 | 14 |
-| 14, Gruppierung der mišnisch-talmudischen Pflanzen | 82–122 | 11 | 2 | 85 |
-| 15, Wortwanderung | 123–141 | 11 | 0 | 37 |
-| 16, Irrtümliches und Ungelöstes | 142–147 | 4 | 1 | 18 |
-| 17, Gaonen | 148–166 | 10 | 3 | 61 |
-| Total | | 55 | 20 | 282 |
-
-## Chapter 5, Teile der Pflanzen (pp. 43–51, section 120)
-
-### Marked `[?]` in the transcription (2)
-
-- p. 49, ¶25: `רובונא[?] syr. Weinrebe`
-- p. 49, ¶27: `yri 46, 2. Pf 160. ns touǵna[?] paille (DUVAL`
-
-### `ʿ` where a raised column letter c is expected (10)
-
-- p. 43, ¶7: `), Sabb. 3, 1. 2. j III 5ʿ₆₈. T`
-- p. 44, ¶13: `m nur Ukz. 2, 1. Sifra 70ʿ WEI`
-- p. 45, ¶18: `erklärung RAbD zu Sifra 56ʿ WEI`
-- p. 45, ¶19: `(נ׳ אחת שלחמדה j Mk III 81ʿ₅₅. F`
-- p. 48, ¶24: `I 26ᵇ₆. ₈. ק׳ j Sabb. I 3ʿ₆₉ = T`
-- p. 48, ¶24: `Kt. II 26ᵈ₇₀. j Kid. I 60ʿ₂₅. ₂₉`
-- p. 49, ¶25: `I 4₃. Suk. 2, 3. j Bk X 7ʿ₁₁. T`
-- p. 49, ¶25: `תאינה) Git. 5, 8. j VI 47ʿ₁₁. Me`
-- p. 49, ¶25: `בדי אילן m (j Nazir VII 56ʿ₄₆. Ḥu`
-- p. 49, ¶26: `ea III 22₁₆. j Sab. III 5ʿ₆₇). —`
-
-### Noticed while translating (20)
-
-- p. 44, ¶11: `זיבי Wurzel bei KRUPNIK`: Löw's own index (vol. IV) has `זיחי 4, 44`; one of the two is misread or misprinted
-- p. 44, ¶15: `כלידא Ex. 25, 23 targ. für גביע`: verse 23 is about the table; the cups (גביע) are in 25:31, 33, 34; perhaps 25, 33
-- p. 44, ¶15: `כפתר bh (2, 239)`: vol. II p. 239 treats cotton, while Syriac כמתרא, pear, is in vol. III p. 239, so perhaps `3, 239` (the Aramaic index also gives כמתרא 3, 239); the index has the spelling כפתור
-- p. 45, ¶18: `LEVY FW 25`: by the book meant, this is Heinrich Lewy, Die semitischen Fremdwörter im Griechischen (elsewhere `LEWY FW`), not Jacob Levy; check the spelling
-- p. 45, ¶18: `ZUCKERMANN und SCHWARZ p. 255`: probably Zuckermandel, the editor of the Tosefta (vol. I also has the form ZUCKERMANN)
-- p. 46, ¶20: `stellae viae lactucae`: “lactucae” (of lettuce) for “lacteae” (Milky Way)? Misprint, or Payne Smith's own wording that Löw mocks.
-- p. 46, ¶20: `Targ Ly sv`: Targum, then Levy s.v.; the Targum passage is not named, perhaps a missing point.
-- p. 46, ¶20: `Hg 107 n. 105ᵃ`: rendered “p. 107 note, 105a”; it is not clear which edition 105a belongs to.
-- p. 47, ¶21: `Taan. 3, 1. 4, 3`: for עוקץ of an animal one expects Tamid (Tam. 3, 1. 4, 3); check the abbreviation.
-- p. 47, ¶21: `Sab. 7, 4`: spelled with one b, and the reference for עוקץ as a plant stalk could not be confirmed; check the abbreviation.
-- p. 47, ¶21: `Ukz. 1, 6.), Artischocke`: closing bracket without an opening one; balanced in the English.
-- p. 47, ¶21: `zu Lev. 25, 13`: the word discussed stands in Lev. 25, 47; check the verse.
-- p. 47, ¶21: `b aram.` after עפי: read as Biblical Aramaic, elsewhere printed `bibl.-aram.`; check for a missing letter.
-- p. 48, ¶24: `j X 37ᵇ vorl. b 19ᵃ`: after Pesachim 10 the Bavli page should probably be 109ᵃ.
-- p. 48, ¶24: `Arch. 1, 95).`: closing bracket without an opening one (also `עצה.)` after T Ḥul. VI); left out in the English.
-- p. 48, ¶24: `T Er. II 139₂₀. *)IV 142₁₂`: the mark stands before IV, elsewhere after the title; check its place.
-- p. 48, ¶24: `Maim. H. Mikw. 8, 13`: stands after חבילי; check whether the bracket belongs to it.
-- p. 49, ¶25: `8, 4.)`: closing bracket without an opening one; left out in the English.
-- p. 50, ¶27: `H. Nizkē māmōn 1, 2. 13. 14`: rendered 1:2, 13, 14; ¶24 has 13, 14 as chapter and paragraph, so “1, 2. 13, 14” is likely.
-- pp. 50–51, ¶30: `עצון branches`, `כשב bois`, `חבה חנטה`, `pulpa`: Hebrew letters without the Arabic dots (ghuṣūn, khashab) and `pulpa` among French words; check for lost dots and for “pulpe”.
-
-## Chapter 6, Verba (pp. 52–56, section 121)
-
-### Marked `[?]` in the transcription (8)
-
-- p. 54, ¶9: `1, 713. — מנע bh V 17. — מסס[?] bh F 3, 99. — מס`
-- p. 55, ¶9: `. Gö 13. Hasade 7, 39. — פסס[?] bh F 2, 461. — פ`
-- p. 55, ¶9: `25. — הפקיל F 2, 127. — פקם[?] F 1, 23. 531 f.`
-- p. 55, ¶9: `8. Hasade 7, 39. — רכן, רכם[?] bh F 2, 413. KRA`
-- p. 56, ¶11: `6₂₃. 99₁₅. — רצן 41₂₄. — שוה[?] 33₃. 34₂₇. 39₁₆.`
-- p. 52, note 1: `טל, נטע, יטע, נכש, לנער, הנץ[?], מנקב, סוך, סכין`
-- p. 52, note 1: `מסתת, עודר, מעדר, עלה, עֹקר[?], עושין, מעשן, מפ`
-- p. 52, note 1: `חובין, תולין, תרמלו, מתריף. [?]`
-
-### `ʿ` where a raised column letter c is expected (3)
-
-- p. 52, ¶3: `in (Sab. 7, 2**). j VII 9ʿ. 10ᵃ.`
-- p. 53, ¶5: `(T Ber. VII 14₂₅. j IX 13ʿ₁₄. b`
-- p. 53, ¶5: `CHER T I 430. j Šek. V 48ʿ₇₃ lau`
-
-### Noticed while translating (19)
-
-- p. 53, ¶4: `Zeitschrift f. d. rel. Interessen des Judentums 2, — 1845 — 274`: The two dashes round the year look like a trace of the setting (perhaps “2, 1845, 274”). The English keeps them.
-- p. 53, ¶7: `Šir. r. 6, 5, p. 64ᵇ Romm`: On Sefaria the saying of R. Levi (plowing, sowing …) stands in Song of Songs Rabbah 5:16, not 6:5; perhaps another division of the text. The English keeps 6:5.
-- p. 53, ¶8: `Gö = GOLDMANN, Ölbaum`: Goldmann's book is called “Der Ölbau in Palästina”, as in Löw's own list. The English keeps “Ölbaum” in this key but writes Ölbau in the citations.
-- p. 54, ¶9: `דרם F 1, 66. 231. 2, 322. 353`: Probably דרס (final mem read for samekh): the Flora has דרס and דרוסות at vol. 2, pp. 322 and 353.
-- p. 54, ¶9: `הדם F 2, 258`: Probably הדס: vol. 2, p. 258 has only הדס and מהדס.
-- p. 54, ¶9: `זלף F 16. 144`: The volume number is missing or lost. Vol. 1, p. 144 has the verb (zālaf, zillēf); “16” was not found in the Flora text (perhaps “1, 6” or “1, 16”, but neither page has the word in Hebrew). The English keeps “16, 144”.
-- p. 54, ¶9: `חמם bh F 1, 65`: Probably חמס: vol. 1, p. 65 has חמס, from Job 15:33 (to shed, of the vine), and no חמם.
-- p. 54, ¶9: `מרם F 1, 734`: Probably מרס: Mishnah Sheviit 2:10 has ממרסין of rice, the passage that vol. 1, p. 734 discusses (printed there too as ממרם). The same applies to ממרם in the note *).
-- p. 55, ¶9: `פקם[?] F 1, 23. 531 f. 3, 26`: Probably פקס: vol. 1, p. 23 has פקס and פיקס, and Mishnah Maasrot 1:5 has משיפקסו (vol. 1, p. 532 cites that Mishnah, there too printed פקם).
-- p. 55, ¶9: `ערם F 1, 717 und Kil. 4, 7`: Probably ערס: Mishnah Kilayim 4:7 has ערסן, and vol. 1, p. 717 connects the verb with עריסה.
-- p. 55, ¶9: `פרם bh F 1, 231. 679`: Perhaps פרס: vol. 1, p. 679 has פורס and פרוסות and no פרם; p. 231 is printed פרם there too.
-- p. 55, ¶9: `קלף F 1, 231. 713, 734`: Comma for a full stop after 713. Vol. 1, pp. 713 and 734 both have the verb, so the English reads three pages of vol. 1.
-- p. 55, ¶9: `קסם bh F 1, 100. 111`: Probably קסס (to turn sour, of wine), and not קסם: vol. 1, pp. 100 and 111 speak of spoiled wine, where the transcription prints קמם and קומם, the same confusion of mem and samekh.
-- p. 55, ¶9: `קשקש F 1, 66. 2, 38. 280`: 280 is probably a slip for 289: vol. 2, p. 289 lists קשקש among the verbs of the olive tree, and p. 280 does not have the word.
-- p. 56, ¶9: `תכם F 1, 102`: Perhaps תסס (to ferment): vol. 1, p. 102 has no תכם, but it has תוסם (surely תוסס) in a passage on wine that turns sour.
-- p. 56, ¶9: `תפה F 1, 82. 2, 461. 3, 213. 290. 292. 461`: Probably תפח (to swell): vol. 2, p. 461 and vol. 3, pp. 213, 290 and 292 have תפח, נתפח and תפוח. The last number, 461, may repeat the 461 of vol. 2; nothing was found at vol. 3, p. 461.
-- p. 56, ¶¶10–11: `Die in unserer Liste vorkommenden sind gesperrt gedruckt`: The transcription gives the spaced type as italics, and the English does the same. דבר and רסם are marked but are not in the list (it has דבק, רסס, רסק); עדר is in the list but is not marked.
-- p. 56, ¶11: `רסם 43₄. 18₂₅. 36₁`: The page numbers run out of order; perhaps 13₄. The verb may be רסס. Rendered as printed.
-- p. 56, ¶11: `דבר 2₁₉. ₂₀. 3₉. 15₂₄. 18₇. 14₁₉`: The page numbers run out of order at the end. Rendered as printed.
-
-## Chapter 7, Neues Testament (pp. 57–58, section 122)
-
-### Noticed while translating (1)
-
-- p. 57, ¶3: `Feigenbaum und seine unreife und reife Frucht: sykon, syke, olynthos`: The Greek words do not follow the order of the German (sykon is the ripe fig, olynthos the unripe one), and syke has no length mark, unlike the other forms (sykē). The English keeps the order and the form as printed.
-
-## Chapter 8, Apokryphen (p. 59, section 123)
-
-### Noticed while translating (4)
-
-- p. 59, ¶2: `Schwadengras (1, 706, Aspalathus`: The closing bracket after 706 is missing. The English closes it.
-- p. 59, ¶2: `Epheu (2 M 6, 7. 107. 3 M 2, 29)`: 2 Maccabees 6 has no verse 107; probably 10, 7 (a comma lost). The English keeps 107 as printed.
-- p. 59, ¶3: `Sap. Sal. 2, 78`: Wisdom 2 has no verse 78; the quotation is 2, 7. 8 (a dot lost). The English keeps 2:78 as printed.
-- p. 59, ¶4: `Weinstock und Weinberg: II Esra 4, 16; Wein: 6, 30`: The vineyards of 4, 16 and the wine of 6, 30 stand in III Esra (1 Esdras), which Löw cites for oil and wheat at 6, 30; II is probably a slip for III. The English keeps 2 Ezra. “3 Ezra” in the English is the book usually called 1 Esdras.
-
-## Chapter 9, Josephus (pp. 60–61, section 124)
-
-### Noticed while translating (7)
-
-- p. 60, ¶2: `(F 2, 93. 3, 359)`: Flora 2, 93 (hyssop) does not speak of šakrōnā or of Josephus; 3, 359 does. The first reference is probably misprinted. Rendered as printed.
-- p. 60, ¶2: `Ant. XX 2, 3`: The amomum of Carrhae stands in Antiquities 20.2.2 in Whiston’s division (20.2.3 there has no plant). Rendered as printed.
-- p. 60, ¶3: `Granatapfel (Ant. III 7, 1. F 3, 215)`: Antiquities 3.7.1 has no pomegranate; it stands in 3.7.4 and 3.7.6. Rendered as printed.
-- p. 60, ¶3: `der lūlāb (3, 288)`: Flora 3, 288 discusses the meaning of hādār (the etrog) and names neither the lūlāb nor Josephus; the reference is probably misprinted. Rendered as printed.
-- p. 60, ¶3: `der persische Apfel (2, 262. 3, 283. 312. 319)`: Flora 3, 319 is the page on the rue in Machaerus, cited just before; it does not speak of the etrog in Josephus. Rendered as printed.
-- p. 60, ¶4: `Eichwald bei Jerusalem (1, 623. 3, 143)`: Flora 3, 143 names an almond pond near Jerusalem in Josephus, not an oak forest; 1, 623 speaks of the forest of Carmel. Rendered as printed.
-- p. 60, ¶5: `Gerste allein: Ant. III 10, 6`: The barley offering stands in Antiquities 3.10.5 in Whiston’s division; 3.10.6 has the loaf of wheat flour. Rendered as printed.
-
-## Chapter 10, Pseudepigraphen (pp. 62–65, section 125)
-
-### Noticed while translating (3)
-
-- p. 62, ¶2: `Testament Levi 2 p. 460`: Page 460 is too low: Testament of Simeon 6 is on p. 464 and Testament of Levi 8 on p. 467 of the same edition, and Löw himself quotes this sentence of the Testament of Levi from p. 466 in Flora 1, 51. The English keeps p. 460.
-- p. 63, ¶7: `IV Esra 9, 26 p. 285`: Slip for p. 385: 4 Ezra 9:17 and 9:21 are on p. 384, and Flora 1, 210, cited here, gives p. 385. The English keeps p. 285.
-- p. 64, ¶10: `Ladanum, Mandeln ähnlich (Hen. 31, 2`: Unclear whether “similar to almonds” describes the ladanum or is an entry of its own (“almonds, similarly”). The English connects it with ladanum.
-
-## Chapter 11, Koran (pp. 66–68, section 126)
-
-### Noticed while translating (5)
-
-- pp. 66–67, ¶¶2–8: `Sure 4, 52. 56. 79. 123 etc.`: The verse numbers often differ from the Cairo edition used today by one to four (e.g. 2, 58 = 2:61; 2, 268 = 2:266; 37, 60 = 37:62; 56, 27. 28 = 56:28, 29), as in the older European (Flügel) count. They are Löw’s numbers, not errors; the English keeps them.
-- p. 67, ¶6: `צריע daria-Strauch (88, 6)`: The Arabic word of 88:6 is ḍarīʿ; “daria” is probably a misprint or misreading (dots, length mark and ʿ lost). The English keeps the form.
-- p. 67, ¶¶5, 8: `talḥ`: The Arabic word has ṭ; the Flora elsewhere prints ṭalḥ (1, 678; 2, 255). The dot is missing in both places. Kept as printed.
-- p. 68, ¶8: `nach arabischen Dichtern … [8. V. 1923.]`: A date in square brackets, probably of a letter from Horovitz to Löw; the text does not say so. Rendered as a plain date.
-- p. 68, ¶8: `RENÉ BASSÉ, 1001 Contes`: The author is René Basset (Mille et un contes, récits et légendes arabes). The English keeps the spelling of the print.
-
-## Chapter 12, Pflanzen der Mišna (pp. 69–75, section 127)
-
-### Marked `[?]` in the transcription (3)
-
-- p. 69, ¶2: `אלוום[?], אלוים Aquila`
-- p. 70, ¶9: `חזזית[?] Lichen, Flech`
-- p. 73, ¶18: `lanze neben אירן (אורז, ארן [?] 2, 121) T Švi`
-
-### `ʿ` where a raised column letter c is expected (1)
-
-- p. 72, ¶17: `VIII 25ᵇ₂₅ = j Sukka I 52ʿ₃₂. K`
-
-### Noticed while translating (8)
-
-- p. 69, ¶2: `Lycium europaeum L., Bockshorn`: the usual German name is Bocksdorn (Löw has it elsewhere); Bockshorn is fenugreek. Translated by the Latin as boxthorn
-- p. 70, ¶9: `Pirus aria Ehrb.`: the author is probably Ehrh. (Ehrhart), as in vol. I `E. Telmateia Ehrh.`; Ehrb. is Ehrenberg
-- p. 70, ¶9: `חילת siehe חילף`: the entry itself is spelled חלף
-- p. 72, ¶17: `siehe talm. אעין דמשה`: another passage of the Flora (a list of the Targum renderings of עץ שמן) has אעין דמשח; ה is probably a slip for ח
-- p. 73, ¶¶19, 20: `צלףּ`, `קטףּ`, and p. 74, ¶22: `שרףּ`: a dagesh in the final pe; perhaps only an artefact of the transcription
-- p. 73, ¶20: `קוצה … (Siehe הריע)`: the safflower entry is חריע, so ה is probably a slip for ח
-- p. 74, ¶22: `שיפה siehe השיפה`: the list has only חשיפה (vol. I p. 578 knows both readings)
-- p. 74, ¶23: `Prunus Malus`: probably Pirus Malus, as in the heading of vol. III p. 212
-
-## Chapter 13, Targume. Talmud. Midraschim (pp. 76–81, section 128)
-
-### Marked `[?]` in the transcription (6)
-
-- p. 76, ¶3: `44, 10. בוטנין; ברקנא גדא? [?] גמא; דרדרא; ה`
-- p. 76, ¶4: `גידא Jer. 9, 14 (ms. גירין[?] DALMAN); Kl.`
-- p. 78, ¶7: `ארזפתא (אזר׳[?])? b 2, 367. —`
-- p. 79, ¶16: `יחנונא[?]? j 2, 224. —`
-- p. 79, ¶19: `מרמהו[?] b Teucrium Ma`
-- p. 80, ¶21: `סמתרי[?] pl. b Drachen`
-
-### Noticed while translating (14)
-
-- p. 76, ¶3: `אלמוגין Jes. 40, 20. 44, 10`: the list below gives `אורנא Jes. 40, 20. 44, 14`; the verses seem to belong to אורנא, and 44, 10 should probably be 44, 14
-- p. 76, ¶4: `בוצלא Lv. 11, 5`: the verse is about the hyrax, not onions; perhaps a misprint (onions stand in Num. 11, 5)
-- p. 76, ¶4: `גידא Ex. 16, 31. Num. 11, 17 = גד`: coriander stands in Num. 11, 7 (so under כוסבר, p. 77)
-- p. 77, ¶4: `הובאי … j Num. 23, 41`: chapter 23 has only 30 verses
-- p. 77, ¶4: `כובא … Ez. 24, 24`: probably 28, 24 (סלון, קוץ), a verse Löw cites elsewhere for סלון
-- p. 77, ¶4: `כובא … Gn. 3, 18. 4, 16`: Genesis 4, 16 has no thorn; check the number
-- p. 77, ¶4: `קדרום Gn. 6, 14`: Löw's index has קדרוס 4, 77 and vol. III quotes Onkelos as קדרוס; final ם probably misread for ס (also in chapter 12, p. 73: קדרום, קתרום)
-- p. 77, ¶4: `קניא … Ps. 68, 3`: probably 68, 31 (חית קנה)
-- p. 77, ¶4: `שושנתא … Zech. 14, 6`: probably Hos. 14, 6 (כשושנה), which vol. II cites for the Aramaic word
-- p. 77, ¶4: `קרסולא … Hos. 9, 6 קמוש`: the sign = before קמוש seems to be missing
-- p. 77, ¶4: `כובא … Spr. 26, 9 (15, 9 קרצובי וכובי)`: Proverbs 15, 9 has no thorn; probably 15, 19 (משכת חדק)
-- p. 78, ¶7: `אסא j bgd`: printed with a space, elsewhere jbgd
-- p. 79, ¶19: `מרמהו[?]`: another chapter of vol. IV has מרמהוז
-- p. 80, ¶24: `ציהרא b Kid. 48ᵇ`: a later chapter of vol. IV has צידרא for the same passage
-
-## Chapter 14, Gruppierung der mišnisch-talmudischen Pflanzen (pp. 82–122, section 129)
-
-### Marked `[?]` in the transcription (11)
-
-- p. 84, ¶10: `אילא s. Helichrysum? — הבּבא[?] דערבא s. Epilobi`
-- p. 84, ¶10: `— מנישכא s. Viola. — מרמהוז[?] b. Teucrium 2, 8`
-- p. 84, ¶10: `סבגול ns. unbekannt. — סביסק[?] Mandragora. — סי`
-- p. 84, ¶10: `נג, פותנק b. 2, 76. — קז מפר[?], קז נפר ns. unbe`
-- p. 86, ¶20: `IV 84 FRIEDMANN) beisammen: [?]barḳānīm, sīrīm,`
-- p. 87, ¶28: `und [p. 87] נעצוץ bh; סגוהג[?] syr. tribulus; ס`
-- p. 106, ¶161: `eerzwiebel 2, 190. — סביסך =[?] יברוחא jb 3, 365`
-- p. 111, ¶191: `NZBERG יינות הכשרות והפסולות[?] למצוה New-York 1`
-- p. 118, ¶255: `קועא, קונאא, שחמא, שעותניא. [?]`
-- p. 118, ¶256: `(צה), קדר, שחור, שני, תכלת. [?]`
-- p. 121, ¶283: `ff. KRAUSS Arch. 3, 149 f). [?]`
-
-### `ʿ` where a raised column letter c is expected (2)
-
-- p. 89, ¶34: `העולם באילנות j Bb II 13ʿ₃₂).`
-- p. 96, ¶81: `: T Švi. I 61₂₉. j VII 37ʿ₆₀. j`
-
-### Noticed while translating (85)
-
-- p. 82, ¶6: `ייעא j GZBG., אפרח Samar.), aber Sabbion. Lesarten ינע, Ms יעא`: “Sabbion.” is not in Löw’s list of abbreviations; it is taken as the Sabbioneta edition of Onkelos, whose variants are meant.
-- p. 82, ¶6: `Vers 20 נעי`: The reading of Onkelos Numbers 17:20 on Sefaria is ינעי; the form here may lack its first letter. Rendered as printed.
-- p. 83, ¶9: `Flieder 1, 332`: At this page the Flora speaks of the elder (Hollunder), which is often confused with Flieder; the other pages have Syringa. Rendered “Lilac”.
-- p. 84, ¶9: `Türkenbund 1, 544`: The page treats Cucurbita melopepo L. (turban squash), not a flower, though the word stands here in the list of garden plants and flowers; rendered “Turk’s cap”, which is a name of the squash and of the lily.
-- p. 84, ¶9: `Nelke 1, 220. 336. 2, 80. 118. 275 f.`: Vol. 1, p. 336, treats the flower; vol. 2, pp. 118 and 275 f., are mostly about the clove (Gewürznelke), which German calls by the same word. Rendered “Carnation”.
-- p. 84, ¶12: `Testament Benjamin 16, 30`: The Testament of Benjamin has only 12 chapters; the numbers repeat those of Jubilees 16:30 just before. Probably Testament of Benjamin 4:1 (crowns of glory). Rendered as printed.
-- p. 84, ¶13: `Hamachkim p. 12`: Not in Löw’s list; probably the Sefer ha-Maḥkim of Nathan ben Judah. Title kept as printed.
-- p. 85, ¶13: `Kalla II 4ᵃ CORONEL`: Löw prints only “Kalla”, but Kallah Rabbati is meant: Kallah Rabbati 2 (2:3 on Sefaria) has the righteous sitting with their crowns on their heads. Rendered “Kallah Rabbati 2”; the leaf in Coronel’s edition was not checked.
-- p. 85, ¶14: `קויטני ויציץ, ויניץ קביטני`: The Bohemian given beside it (kwetny wenec) needs ויניץ, and the correction in vol. 4, p. 591 (line 14: ויניץ), may concern the first word. But the Or Zarua on Sefaria (vol. 2, no. 42) also has ויצ״ץ. Kept as printed.
-- p. 85, ¶14: `Or zarua II 18. Sefer Chaßidim 128 WIST`: On Sefaria the story stands in Or Zarua, vol. 2, no. 42, not no. 18; so 18 is perhaps a page. For the Sefer Ḥasidim it is not clear whether 128 is a page or a paragraph. Given as bare numbers.
-- p. 86, ¶26: `egu, (hēgā, ḥag)`: The comma before the bracket looks misplaced: the bracket explains egu, as the brackets after eṭidu and ašagu do.
-- p. 86, ¶28: `באראורד syr.`: Löw's own index (vol. IV) has באדאורד, 4, 86; so ר is probably a misreading of ד.
-- p. 86, ¶28: `assyr. apuu`: In ¶26 the same Assyrian word is written apū; kept as printed.
-- p. 87, ¶28: `צבות Aßaf ?`: Taken as the medical book of Asaph (Venetianer's edition), as in Löw's treatment of קרצבות, not as S. Assaf; the English has “Asaph”.
-- p. 87, ¶28: `צנגים bh.`: The Bible has צנינים (Numbers 33:55, Joshua 23:13), so ג is probably a misreading of ינ. Copied as printed.
-- p. 87, ¶30: `Dactylocnemium aegyptiacum`: The genus is Dactyloctenium, as Löw writes it in his chapter on grasses. Rendered as printed.
-- p. 87, ¶30: `Hyoscyamus reticulatus L., —`: A comma before the dash: a second species may be missing, or the comma is superfluous. Kept.
-- p. 88, ¶30: `Lathyrus … -garganius.`: No such species is known to the translator and no author is given; perhaps gorgonii (Parl.). Rendered as printed.
-- p. 88, ¶30: `Warburgiana Faktorovskyi Eig`: The genus is Warburgina, as in Löw's list in vol. IV. Rendered as printed.
-- p. 88, ¶32: `Kreuzdorn, (Rh. Pal. und Rh. alat.)`: Abbreviated plant names, not in the list of abbreviations (where Rh. is the tractate Rosh Hashanah); written out from the context as Rhamnus palaestina and Rhamnus alaternus.
-- p. 89, ¶38: `ʾarābā … Salix, Weide`: The word is Hebrew ערבה, so one expects ʿ (ʿarābā), not ʾ; kept as printed.
-- p. 91, ¶46: `Acajounuß … Elefantnuß … Malakanuß`: Three separate items in this list, but in vol. 1, p. 202 Löw gives all three as names of one fruit, the marking nut (Semecarpus anacardium). “Acajounuß” can also mean the cashew nut; it is rendered “acajou nut” to leave this open. The spellings “Elefantnuß” and “Malakanuß” differ from vol. 1 and the index (Elefantennuß, Malakkanuß).
-- pp. 91–92, ¶46: `Limone … Zitrone; Quetsche … Zwetsche; Aprikose … Marille; Heidelbeere … Schwarzbeere`: The list gives German synonyms as separate items. The English keeps apart what it can: quetsch / zwetschge, apricot / marille, bilberry / whortleberry. Limone and Zitrone are both the lemon in the Flora (vol. 3, p. 281), and the etrog has its own item, so “lemon” stands twice in the English list.
-- p. 93, ¶59: `Feldkümmel … Kümmel … Pfefferkümmel; Rauke, Raukensenf`: Feldkümmel is caraway (Carum carvi) and Pfefferkümmel is cumin (Cuminum cyminum) in the published chapters. Plain Kümmel, a third item here, mostly means cumin in the Flora, so the list seems to name cumin twice. Rendered caraway / cumin / pepper cumin. Rauke and Raukensenf, both used for Eruca sativa, are rendered garden rocket / rocket.
-- p. 94, ¶66: `124. f.`: A stray dot in the German; rendered 124 f.
-- p. 94, ¶69: `Ruta bracteosa L.`: The usual author of this name is De Candolle (DC.), not Linnaeus; kept as printed.
-- p. 93, note 1: `Oben 427. 502`: Page 427 of vol. 4 has the name Zangwill, but p. 502 of vol. 4 has neither the name nor ginger; p. 502 of vol. 3 treats of ginger and is probably meant. Kept as printed.
-- p. 93, note 1: `American Hebrew (New-York) Vol. 66 p. 511 (1900)`: Vol. 4, p. 427 gives p. 577 for the same article; one of the two numbers must be wrong. Kept as printed.
-- p. 96, ¶80: `Ferula Scuntziana`: Probably a slip for Ferula Szowitziana D.C., which Löw names beside F. persica in vol. 3, p. 459. Kept as printed.
-- p. 96, ¶83: `(Sabb. 23ᵈ)`: The leaf cannot be right: the Bavli has no side d, and the Yerushalmi Shabbat ends before leaf 23. Probably Bavli Shabbat 23a, where the plural השרפין stands (Löw cites 23ᵃ for this saying in vol. 3, p. 167). Kept as printed, without a work name.
-- p. 96, ¶83: `Maim. H. Mikw. 2, 1`: In the text on Sefaria the dried sap (שרף) stands in 2:2; 2:1 has the similar list without it. Kept as printed.
-- p. 97, ¶89: `Bech. 6ᵃ`: Bekhorot 6a has nothing on incense; the baraita is in Keritot 6a (Löw cites Ker. 6ᵃ himself in para 82). Kept as printed.
-- p. 98, ¶92: `Kle hamikd. 2, 2`: Löw himself corrects this to 2, 4 (vol. 4, pp. 575 and 591); the Arabic names are in 2:4. Kept as printed in the text.
-- p. 98, ¶96: `BAEHR`: Printed AEHR with a small-capitals B: Bähr, Symbolik (elsewhere in the Flora BÄHR). Rendered Baehr.
-- p. 99, ¶99: `auf 5—8 je 4·302`: Does not agree with para 98: 16 māne of 717 g are 11.472 kg, not 4.302 (which is 6 māne). The other weights and the total of 263.856 kg are right. Kept as printed.
-- pp. 98-101, ¶¶98, 100, 114, 118: `12. zuletzt in Spuren מעלה עשן und 13. כפת הירדן / 12. Zyklamen-Knolle / 13. Leptadenia`: The numbers 12 and 13 change places: in paras 98 and 100 number 12 is מעלה עשן (Leptadenia) and 13 כפת הירדן (cyclamen), in paras 114 and 118 the reverse. Kept as printed.
-- p. 99, ¶102: `ʾaṭsfār eṭ-ṭīb,`: The usual Arabic form would be ʾaẓfār (Maimonides 2:4 on Sefaria: אצפאר טיב); probably a slip in the print or the transcription. Kept as printed.
-- pp. 99, 100, ¶¶102, 107: `BACHER 122`: The title is missing, and it is not one of the two books of Bacher in Löw’s list (Tannaiten, Amoräer); the English has only “Bacher, p. 122”.
-- p. 100, ¶107: `KNUDZTON`: The name of the editor of the Amarna letters is Knudtzon. Kept as printed.
-- p. 100, ¶114: `F 2, 78. 197`: Cyclamen and כפת הירדן are treated in vol. 3, pp. 76-78, and mentioned again at the rose, vol. 3, pp. 197 f.; the volume number should be 3. Kept as printed.
-- p. 101, ¶118: `F 2, 78`: The baraita’s מעלה עשן is not in vol. 2 at p. 78; Leptadenia is at vol. 1, p. 285, and the loss of the tradition of the priestly family at vol. 3, p. 78. Probably F 3, 78. Kept as printed.
-- p. 98, ¶92: `Nūr ez-zulm 76 ed. KOHUT`: Taken as p. 76 of Kohut’s edition of the Yemenite work Nūr al-ẓalām; the spelling zulm is kept as printed.
-- p. 103, ¶133: `Sie hieß šaḳja, Getränk, ṣaḳjānē ist Plural`: šaḳja with š but the plural ṣaḳjānē with ṣ; probably a mistake for šaḳjānē. Kept as printed.
-- p. 104, ¶138: `Brustbeere 198`: Preuss, p. 198, uses this word for פרידא in Gittin 69a, a plant that Löw himself counts as unsolved. Rendered jujube (vol. 3, p. 134, Zizyphus); in a published chapter the same German word (there Cordia myxa) is rendered sebesten.
-- p. 104, ¶143: `Himmelsschwaden 220. 349`: Preuss, p. 349, uses this word for יבלא in Gittin 68b. It is an old German name of finger grass (Digitaria) and is rendered so; Löw himself identifies יבלא as Cynodon dactylon (vol. 1, p. 698).
-- p. 104, ¶146: `Kraut 194. 668`: Can be herb or cabbage. Preuss has “rohes Kraut” on p. 194, and on p. 668 explains it as ירק חי, raw green vegetables; rendered greens.
-- p. 105, ¶151: `Palmenginster 229`: Preuss, p. 229, uses this word for the remedy against a bee sting, which is אצותא דדיקלא in Ketubot 50a (palm fiber in Sefaria’s translation). Rendered literally: palm broom.
-- p. 106, ¶¶160, 161: `עקץ עקרב / עוקץ עקרב`: The same plant in two spellings in neighbouring paragraphs; both kept.
-- p. 106, ¶161: `אלווא b Aßaf 2, 150`: A full stop is probably missing: Aloe is at Flora vol. 2, p. 150, where Asaf is cited (p. 31). The English separates Asaf from vol. 2, p. 150.
-- p. 106, ¶161: `פשיטנא L A פשישנא Sabb. 110ᵃ`: Page 146 and the index have פשטינא. In Sefaria’s text the word stands in Shabbat 110b, as פשיטנא, not in 110a.
-- p. 106, ¶161: `צידרא Kid. 48ᵇ`: Page 80 has ציהרא for the same passage, and so does Sefaria’s text of Kiddushin 48b; צידרא is a slip. Kept as printed.
-- p. 106, ¶161: `Rizinus b 1 609 f.`: Comma missing after 1; read as vol. 1, pp. 609 f.
-- p. 106, ¶163: `Citrullus Colcynthis Schrad.`: Misprint for Colocynthis; kept.
-- p. 106, ¶164: `Eupatorium cannabium L.`: Misprint for cannabinum; kept.
-- p. 107, ¶165: `Übers. 937, 4`: The 4 can be a note or a section; rendered p. 937, 4.
-- p. 107, ¶167: `Bilsenkraut F 2, 361. 365.`: Vol. 2, p. 361 is about the date palm, with no henbane found in the transcription; henbane is on vol. 3, p. 361. The index also has 2, 361. Kept as printed.
-- p. 107, ¶167: `Tollkirsche 3, 356. 366.`: Probably a misprint for 3, 358: Atropa is treated there, and the index (vol. 4) has 3, 358. 366. Kept as printed.
-- p. 103, note 6: `„Wir müssen Euch sagen … unsere Vorfahren und Alten (Mann`: The opening quotation mark is never closed; the English leaves it open too.
-- p. 105, note 7: `American Orientalist Society`: Probably the American Oriental Society; kept as printed.
-- p. 109, ¶178: `durchschnittlich 5 mm. groß`: Yeast cells cannot be 5 mm in size; micrometers (µ) must be meant. The English keeps “5 mm.” as printed.
-- p. 110, ¶180: `ein Stückhen der Spelzenoberhaut`: Misprint or misreading for “Stückchen”; rendered “a small piece”.
-- p. 110, ¶¶185, 187: `Lactantius, Symposium p. 431 nr. LXXX … in uno`: The riddle on conditum is no. 82 (LXXXII) in the usual numbering of the riddles of Symphosius; here LXXX. The text is by Symphosius, although Löw names Lactantius. Line 2 has no full stop at the end. The Latin and the number are kept as printed.
-- p. 110, ¶185: `Syr. כונדיקון`: Volume 1, p. 60 has the Syriac word for conditum with ṭ (קונדיטון in Hebrew letters); the ק in the middle here looks like a slip for ט. Copied as printed.
-- p. 110, ¶189: `Nordamerikanischen Prohibition (F 1, 114)`: In vol. 1 Prohibition is treated on pp. 86–87; p. 114 is about the ban on the wine of non-Jews. Löw’s index also gives 1, 114 under “Prohibition”. The reference is kept as printed.
-- pp. 110–111, ¶189: `Titel dcs Buches`: Misreading for “des Buches”; translated accordingly.
-- p. 111, ¶190: `The Levitical impurity of the Gentiles Wine`: The English title is irregular (“Gentiles Wine”). Büchler’s article in JQR 17 (1926) is called “The Levitical Impurity of the Gentile in Palestine before the Year 70”; Löw’s words may describe the part from p. 57 on. Kept as printed.
-- p. 111, ¶191: `יינות הכשרות והפסולות[?] למצוה`: An auction catalogue gives the title of Ginzberg’s responsum with the masculine forms (Teshuvah bi-devar yenot ha-kesherim veha-pesulim le-mitsvah), so הכשרים והפסולים would be expected. Copied as printed.
-- p. 112, ¶201: `Questio alcoholica`: “Quaestio” would be expected in the Latin title; kept as printed.
-- p. 113, ¶202: `Zu F 1, 73`: The correction in vol. 4, p. 591 (p. 113, line 17: 173) belongs here: the poems of dispute are in vol. 1, pp. 173–175. The text keeps “p. 73” as printed; the correction stands in note 1 of the page.
-- p. 113, ¶204: `Juda Halevis IV 4`: No edition is named; the number is left as printed.
-- p. 115, ¶234: `ZIMMELS, MhrM b. Baruch 109 n. 327`: “Beiträge” is missing here: Flora 1 cites the same place as Zimmels, Beitr. Mhrm. b. Baruch. The English writes Beiträge and Meir of Rothenburg for MhrM b. Baruch.
-- p. 116, ¶237: `Vom Rechtskauf der Juden in Schlesien`: Löw’s own correction (vol. 4, p. 591) reads Rechtskampf; the English keeps the printed title in the text and the correction in the note.
-- p. 117, ¶246: `will ירענה für Leontice leontopetalum L. in Anspruch nahmen`: Grammar: nehmen is expected. Translated “wants to claim”.
-- p. 118, ¶252: `Kohl (in the list of dyestuffs)`: The word can be cabbage or kohl (eye paint). Rendered “kohl”: the list is of coloring matters and also has pūkh and stibnite, and the plant index does not give this page under Kohl (cabbage). But Löw usually writes koḥl, so it is not certain.
-- p. 118, ¶252: `Gilbholz, Gilbwurz`: Löw uses both elsewhere for Curcuma (Gilbwurz is “turmeric” in the incense list of this chapter), but Curcuma and Turmeric stand separately in this list; rendered literally yellowwood, yellowroot.
-- p. 118, ¶255: `כבליא`: The index of the Flora has ככליא for this page; one of the two is a misprint or a misreading. Kept as printed.
-- p. 118, ¶256: `צחור (צה)`: Probably צח is meant: the index of the Flora has צח for this page. Kept as printed.
-- p. 119, ¶268: `Baumvolle 2, 240`: Misprint for Baumwolle; translated “cotton”.
-- p. 120, ¶271: `פתילת הארן`: Mishnah Shabbat 2:1 has פתילת האידן, and Löw prints פתילת האדן in Flora 3, p. 332; but Chapter 12 and the index also have הארן. ר is probably a misprint for ד. Kept as printed.
-- p. 120, ¶273: `Santolinum`: Santolina two paragraphs earlier; kept as printed.
-- p. 120, ¶277: `j II Num. 11, 26; addendum: Ez. 39, 11`: The seven years of burning the weapons are in Ezekiel 39:9–10, not 39:11 (the burial of Gog). Kept as printed in the note.
-- p. 121, ¶281: `כרטים, קרטים`: Probably כרטיס, קרטיס (Greek chartes), with final mem read for samekh. Kept as printed.
-- p. 121, ¶283: `Letzteres sachlich unmöglich: haḳoṣīm …`: The last word of the list is העפצים, but the sentence goes on to speak of haḳoṣīm; it is not clear which one “Letzteres” means. Translated literally (“the last”).
-- p. 121, ¶¶281, 282: `Jesaja di Trani Šibbŏlē p. 153; Taam Zĕkēnīm 55ᵃ`: Short titles kept as Löw prints them; the editions are not named in his list.
-- p. 122, ¶286: `manifacture`: Misprint in the English title (manufacture); kept.
-
-## Chapter 15, Wortwanderung (pp. 123–141, section 130)
-
-### Marked `[?]` in the transcription (11)
-
-- p. 125, ¶6: `tzitzyphia. Es ist als זוזפא[?] nach dem Orient`
-- p. 130, ¶25: `תא, akantha כובא, akoron ויץ[?], akrochordones ל`
-- p. 130, ¶26: `רומא דארעא, beleninon לוגבד[?], bliton קטפא, זר`
-- p. 130, ¶26: `שרא, bryon לועא (קטתא, חזיתא[?]), bryon thalassi`
-- p. 130, ¶28: `א דדברא, dendritis סתא הלכתא[?], *diktamnos קרנא`
-- p. 131, ¶33: `atōnia חרובא, kichōrion חדבא[?], kissos חבלבלא ר`
-- p. 131, ¶34: `, leukē חורא, leukoïon כיריג[?], ligystikon תבלא`
-- p. 132, ¶38: `pitys ארזא ועורא (ערפתא חורא[?] ?), platanos דול`
-- p. 135, ¶63: `e, die Zirbelnuß strobilos ’[?] und die Frucht d`
-- p. 137, ¶71: `pehlevi jurd-ak, gr. krithē[?], hordeum. Der eu`
-- p. 140, ¶97: `bāsa. — קשבא ḳasb. — צר ḍūra[?]. — קורייטי ḳurei`
-
-### Noticed while translating (37)
-
-- p. 124, ¶5: `122 spathē ist nicht zu שבט gehörig`: The other page numbers of Lewy in this list run from 20 to 52, so “122” looks wrong (perhaps 22). Lewy’s book was not available. Kept as printed.
-- p. 124, ¶5: `29 führt lepidin des Diosk.`: The next sentence has lepidion for the same plant; lepidin looks like a slip. Kept as printed.
-- p. 124, ¶5: `Diosk. I 281 Spr. I 209 W.`: The addendum in Flora, vol. 4, p. 476 gives “Diosk. I 281. Spr. II 209 W.” for the same passage: the volume of Wellmann’s edition is I in one place and II in the other. Rendered as printed (vol. 1).
-- p. 125, ¶6: `MARTI zu Amos 3, 15 … בת־הבנים`: The verse has the plural בתי; one expects בתי הבנים, “houses of ebony.” Marti’s commentary was not available. The Hebrew is kept as printed.
-- p. 125, ¶6: `apobalsamon siehe balsamon`: Probably opobalsamon, which Löw prints on p. 132 (opobalsamum). Kept as printed.
-- p. 126, ¶8: `akylas LW 44`: Elsewhere, on pp. 69 and 128, Löw prints akylos. Kept as printed.
-- p. 126, ¶10: `Als Fremdwörter aus dem Griechischen sind die … fremden Wörter`: The sentence has no participle after “als” (perhaps “anzusehen” or “zu betrachten” is missing). Rendered as “Foreign words from Greek are …”.
-- p. 127, ¶11: `rote Rübe (DALMAN 2, 55)`: Not a volume and page of Arbeit und Sitte: Flora, vol. 1, p. 444 gives the same reference as “DALMAN WB² 55”, that is, the second edition of Dalman’s dictionary, p. 55; a raised 2 was lost here. Rendered “Dalman, 2nd ed., p. 55”.
-- p. 127, ¶11: `iris … F 1, 2`: The iris stands in Flora, vol. 2, p. 2, where ireos is discussed; vol. 1, p. 2 has nothing on it. Kept as printed.
-- p. 127, ¶11: `narkissos LW 367 Narzisse F 1, 220`: Flora, vol. 1, p. 220 deals with ivy and does not name the narcissus. Kept as printed.
-- p. 127, ¶11: `sagalina 3, 16`: Flora, vol. 3, p. 16 does not have the word; it stands at vol. 3, p. 490 (Löw’s index, too, gives 3, 490). Rendered as printed.
-- p. 128, ¶12: `Gruppieren lassen sich die 61 Entlehnungen`: The groups that follow contain only 38 names. Kept as printed.
-- p. 128, ¶19: `mēlopopōn`: Probably a slip for mēlopepōn, as on pp. 127–128. Kept as printed.
-- p. 129, ¶22: `chydaei FW! 2, 230`: Wrong page: Löw treats chydaei on vol. 2, p. 320 (his index also has 2, 320); 230 is a slip of transposed digits. The English keeps p. 230.
-- p. 129, ¶22: `karpēsion 3, 62. karyophyllon 1, 334.`: The dash between the two entries is missing; the English follows the print and adds none.
-- p. 129, ¶22: `kyminon. —`: Entry without any reference, unlike the others; kept as printed.
-- pp. 130–132, ¶¶24–42: `[Die mit * bezeichneten werden auch transkribiert und nicht übersetzt.]`: The asterisks do not agree between list A and list C: for example *aigeiros, *hyperikon and *papyros in A have no entry in C; *daphnē, *maker and *peukē are starred in C but not in A. Copied as printed.
-- p. 131, ¶29: `הרגנין ? erysimon`: A comma or period between the two entries seems to be missing (also after סומקא ? gentianē, para 30, and several times in para 33–34); kept as printed.
-- p. 132, ¶36: `nardoš`: Probably a slip for nardos; kept as printed.
-- p. 132, ¶40: `staphylinos גזר, auch LW.`: LW. without a page can mean Krauss, Lehnwörter, or simply “loanword”. Rendered “also a loanword”, because Löw lists staphylinos among the Greek loanwords on p. 128.
-- p. 132, ¶40: `sykomoraia תאתא פכידהתא`: The index of the Flora has תאתא פכיהתא (vol. 1, pp. 224, 275; vol. 4, p. 132); one of the two spellings is wrong. Kept as printed.
-- p. 134, ¶61: `*pissos`: In list A the plant is pisos, without an asterisk; the spellings do not agree. Kept as printed.
-- p. 135, ¶63: `Quitte (melimela,) … strobilos ’[?]`: The comma stands inside the bracket and a stray apostrophe follows strobilos. Both are kept as printed.
-- p. 136, ¶65: `Socken aus Phenon`: The place is spelled Phenan in the sentence before. Kept as printed.
-- p. 136, ¶65: `mème drap`: The French of Dozy should have même. Dozy’s book was not looked at; the quotation is kept as printed.
-- p. 138, ¶74: `אשכרוע nicht urkarīnu`: Printed without a dash after the entry אשוחא, although it is an entry of its own; the English gives it a row of its own.
-- p. 138, ¶75: `בצל bison? 2, 216`: Wrong page and probably a wrong word: Flora, vol. 2, p. 216 deals with flax; the onion stands at vol. 2, p. 126, where Löw gives the Assyrian word as biṣru, from the same page of Holma (66). So “bison” is probably a misprint or misreading of biṣru, and 216 of 126. Kept as printed.
-- p. 138, ¶77: `דשא dišu HB 68`: HB is not in the key at the head of the list; probably KB 68 (Holma), as in the next entry. Kept as “HB 68”.
-- p. 138, ¶78: `היגא egu … H 13 = dadānu`: Flora, vol. 2, p. 418 gives, from the same page of Delitzsch, egu = ašagū. Kept as printed.
-- p. 138, ¶79: `zafra Helichrysum Aucheri Boiss. bei HERZFELD Nr. 78`: This is the plant list in Sarre-Herzfeld, not L. Herzfeld, Handelsgeschichte: Flora, vol. 1, p. 444 cites the same plant and name as “SARRE-HZFLD. 84 zafra”. The number differs (84 there, 78 here). Rendered as “in Herzfeld (no. 78)”.
-- p. 139, ¶82: `כפתר kaptaru 3, 229`: kaptaru is discussed at Flora, vol. 3, p. 239, not p. 229 (which deals with the apple). Rendered as printed.
-- p. 139, ¶87: `ערמון irmānu 3, 81`: Flora, vol. 3, p. 81 deals with the pomegranate and has neither ערמון (plane tree) nor irmānu; the same page is rightly cited for רומנא armannu on p. 140 (para 91). The plane tree stands at vol. 3, pp. 65 ff. Rendered as printed.
-- p. 139, ¶90: `קנבום ḳunubu`: The final letter should be samekh: קנבוס, hemp, as on p. 135 (para 64). The Hebrew is kept as printed.
-- p. 139, ¶90: `קוטנין kiṭṭnu`: Flora, vol. 2, p. 281 has kid-(ṭ)tnu, from Küchler. Kept as printed.
-- p. 140, ¶92: `ziimziimmu MEISZNER 291`: The entry has no Hebrew or Aramaic word at its head. Kept as printed.
-- p. 140, ¶93: `תיאה tijatu 3, 14`: Flora, vol. 3, p. 14 does not have the word; tijatu stands at vol. 3, p. 126. Rendered as printed.
-- p. 140, ¶97: `[Zum Dattelbaum:`: The square bracket is opened but never closed; it probably ends after <i>ḳureiṭā</i>. Kept as printed.
-
-## Chapter 16, Irrtümliches und Ungelöstes (pp. 142–147, section 131)
-
-### Marked `[?]` in the transcription (4)
-
-- p. 143, ¶3: `Venusberges טמישית, טשמיקת [?] denken; zahra sc`
-- p. 145, ¶4: `ch ein Pflanzenname. — עסוום[?]? F 3, 459. — עצה`
-- p. 146, ¶5: `פרחביל, פרחביני׳, פרה לבין. [?] Verschieden davo`
-- p. 147, ¶5: `ten (F 1, 338. 342) dḥamarān[?], damrān, zamrān:`
-
-### `ʿ` where a raised column letter c is expected (1)
-
-- p. 143, ¶3: `). — חפריתא j Švi. III 34ʿ₆₈ Hei`
-
-### Noticed while translating (18)
-
-- p. 143, ¶3: `דין ובצר T Švi V 68₇ דן וצר j V 37ᵇ₁₈`: Folio 37b of the Yerushalmi belongs to Sheviit chapter 7, where Sefaria has דן וצד; “V” is probably a slip for VII. The English keeps “Yerushalmi 5”, so a link on it goes to the wrong chapter.
-- p. 146, ¶5: `פרחלבן T Kil. V 68₆. j VII 37ᵇ₂₈`: Page 68 of the Tosefta is Sheviit 5 and folio 37b is Yerushalmi Sheviit 7, and both have the word there on Sefaria; “Kil.” is a slip for “Švi.”. The English keeps Kilayim as printed, so links on both citations go to the wrong tractate.
-- p. 143, ¶3: `nach Tūb hāāreṣ des Nathan Spira, sv. 1662`: “sv.” (s.v.) gives no sense before a year; probably “st.” (died) 1662. The English has “s.v.” as printed.
-- p. 143, ¶3: `Bedeutungen, die zur Gemüseflanze nicht passen`: Misprint for “Gemüsepflanze”; translated “vegetable plant”.
-- p. 143, ¶3: `(Cast. st. שכמיתא pulchritudo?)`: “st.” is read as “statt” (instead); it is not clear which of the two forms Castellus has.
-- p. 144, ¶4: `Maim. H. Tum. M. 8, 5`: Read as Maimonides, Hilkhot Tumat Met 8:5. On Sefaria the law that matches this Tosefta (what may be sown and planted in a field with a grave) is 8:3; 8:5 is about moving a grave. Perhaps another numbering. Kept 8:5.
-- p. 144, ¶4: `יהנונא F 2, 224`: The place cited treats יחנון / יחנונא with ח; the ה is probably a misreading. Kept as printed.
-- p. 144, ¶4: `ירוקה PdRE 20. — כמין כברה ist nicht „sponge“`: The two entries seem to belong together: Pirkei de-Rabbi Eliezer 20 reads כמין כברה, and Löw names כברה ירוקה as a variant. The dash between them may be a mistake. Kept as two entries.
-- p. 144, ¶4: `bishopbreed, the name of a flower`: The usual English plant name is “bishop’s weed”; perhaps a misprint in Maclean, in Löw or in the transcription. Kept as printed.
-- p. 145, ¶4: `denn I bedeutet im Phl. sowohl n als v`: “I” probably stands for the upright stroke that is the Pahlavi letter for n and v, not for a Latin letter. Kept as “I”.
-- p. 145, ¶4: `vergl. arab. siḏr.!`: Full stop before the exclamation mark; one of the two is probably superfluous. Kept.
-- p. 145, ¶4: `סבגול ns sōgūl`: The transliteration has no b; perhaps סוגול is meant. Kept as printed.
-- p. 145, ¶4: `סורם F 2, 438. j Ned. IV 38ᵈ₅`: Vol. 2, p. 438 has סורס, and so has Yerushalmi Nedarim 4 on Sefaria (מי סורס וקרחין); the final ם is probably a misreading of ס. Kept as printed.
-- p. 145, ¶4: `S. KLEIN טבריה Ha-ṣōfe SA 12`: “SA” is read as “Sonderabdruck” (offprint), p. 12.
-- p. 146, ¶5: `Zitat wie zu לופון S. 18 NEUBAUER 471ᵃ vorl. (EISENSTEIN 66 nur עשב אחד)`: By the citation at לופון, p. 18 is Neubauer's and 471a is a page of Eisenstein's Ozar Midrashim, so a word or sign seems to be missing. The English follows the printed order.
-- p. 146, ¶5: `j Gn. 30, 37 GZBGR.`: Read as Ginsburger, the editor of the Palestinian Targum (vol. 1, p. 580 has “Gzbgr., Fragmententargum”); elsewhere the same letters mean Ginzberg.
-- p. 146, ¶5: `קדתא syr. Pf 327. … nomen plantae. — PSm 3062. 3484 nur Geop.`: The dash before “PSm” cuts one entry in two; “PSm 3062 …” still belongs to קדתא. Dash kept.
-- p. 146, ¶5: `Šaʿarē tĕsūbā n. 233`: Elsewhere in the Flora the title is Šaʿarē tĕšūbā; the háček is missing. Kept as printed.
-
-## Chapter 17, Gaonen (pp. 148–166, section 132)
-
-### Marked `[?]` in the transcription (10)
-
-- p. 149, ¶11: `הילבנא[?] oder חילבנא E`
-- p. 149, ¶12: `חאחי[?] = syr. Pflaum`
-- p. 149, ¶12: `e steckt in ראיוי, LAA חריות[?], חריי[?]. Gao`
-- p. 149, ¶12: `in ראיוי, LAA חריות[?], חריי[?]. Gaon. Aßaf 1`
-- p. 149, ¶12: `הירשי[?] ob syrisch כר`
-- p. 149, ¶13: `כאכא[?] F 1, 670 eine`
-- p. 149, ¶14: `מרגובנא[?] F 2, 240 = sy`
-- p. 151, ¶24: `urz wird kĕrūmša als ġubeirā[?] bestimmt (F 3`
-- p. 158, ¶80: `, 390 letzte Zeile zu פפּייר[?]. —`
-- p. 159, ¶84: `h דרא „frisch“, arab. אס רגד[?]. —`
-
-### `ʿ` where a raised column letter c is expected (3)
-
-- p. 149, ¶12: `[?] = syr. Pflaumen. Hg 7ʿ₁₅ Ven`
-- p. 162, ¶100: `ms. Leyden, daselbst p. 31ʿ. —`
-- p. 165, ¶118: `des Ḥemdat Jamīm (II f 108ʿ) de`
-
-### Noticed while translating (61)
-
-- p. 149, ¶9: `Hg. 547 Hild.`: page 547 stands far from the other pages of this chapter for the same passage (58, 60); perhaps p. 54, line 7 with a lost subscript
-- p. 149, ¶11 and ¶17: `Ebenso Aßaf`, `bei Aßaf`: taken as Asaf the physician, not Assaf, *Teshuvot ha-Geonim* (always `Gaon. Aßaf` with a page)
-- p. 149, ¶14: `Geonica 321. Ohg Sabbat 1, 21. 61. 50`: no volume for Geonica (elsewhere in the chapter `Geonica 2, 325`), and the page order 21, 61, 50 is odd
-- p. 149, ¶16: `Hg 606 Hild.`: same question, perhaps p. 60, line 6 with a lost subscript
-- pp. 149–154, all paragraphs: `Ohg Sabbat 2, 249` and similar: the second figure may be a paragraph number, not a page (¶24 cites the same passage as `p. 70 Nr. 249`; pages are marked `p.` elsewhere, and the additions to this volume have `Ohg zu Sabb. Nr. 253`); the translation gives the bare figures as printed. Check in Lewin's edition
-- p. 150, ¶22: `[א]כנגר wächst wild bei uns`: check the place of the bracketed א and the word
-- p. 150, ¶22: `hizér` as the Arabic name beside `ḥizrā`: check whether the h has a dot
-- p. 151, ¶26: `paḳḳūōt`: elsewhere on the same pages `paḳḳūʿōt`; the ʿ may be missing
-- p. 151, ¶29: `Fönnkrautsamens`: probably a misreading or misprint of Foenkraut-/Fönkrautsamens (fenugreek)
-- p. 151, ¶30: `ǵulǵaun`: Persian for “rose-colored” is gulgūn; check the letters
-- p. 151, ¶31: `Ohg Sabbat 2 p. 2, 325`: broken reference; perhaps `Geonica 2, 325` was meant, which is cited in ¶50
-- p. 151, ¶31: `S. unten 151`: the note itself stands on p. 151, so the page of the reference must be wrong
-- p. 152, ¶36: `southword`: misprint or misreading of `southward` in the English quotation from Post (kept in the translation)
-- p. 152, ¶37: `S 34.169`: read as pages 34 and 169 of Schweinfurth; check the point
-- p. 152, ¶37: `ṯamām`, `ṯumām`, `ṯummām`: three spellings of one Arabic name in one paragraph
-- p. 153, ¶42: `parfumiert משחא כבישא: man legt`: a full stop seems to be missing before משחא כבישא (the translation begins a new sentence there)
-- p. 154, ¶52: `Der erste, bei den sie vorkommen`: read `bei dem`
-- p. 154, ¶52: `בירנאן בדינגאן`: check the letters; Löw reads *bāḏinǵān*
-- p. 154, ¶55: `Zedernholz wird im Wasser feucht`: vol. I p. 278 quotes the same saying of Saadia with oak; probably Löw's own inconsistency
-- p. 155, ¶58: `ʿausaǵ 64`: bare number; `AS` or another title seems to be missing.
-- p. 155, ¶58–72: `AS 259` … `AS 407`: read as Dalman, *Arbeit und Sitte*, vol. 1 (see the translator's note there), although `AS` alone is elsewhere Ascherson and Schweinfurth
-- p. 155, ¶63: `hiṭṭa`: probably `ḥiṭṭa`.
-- p. 155, ¶63: `miaʿ`: probably `maiʿa` (storax).
-- p. 155, ¶68: `suās סואס, nicht סוס`: check the romanization and both Hebrew-script forms.
-- p. 155, ¶70: `מטֹלה` (for *ṣeĕlīm*): dot over the letter; check.
-- p. 155, ¶72: `Hiob 30, 4 שכֹר`: probably `שגֹר` (Arabic "trees"); check.
-- p. 155, ¶72: `Jes. 7, 23-25. AS 407. ḳeiṣūm Jes. 5, 6. 9, 17. 10, 17. AS 407`: `AS 407` stands twice; check.
-- p. 155, ¶73: `ṣnaubar`: elsewhere in the chapter `ṣenaubar`.
-- p. 156, ¶75: `שומשק איזביון`: order of the two words (mixed run).
-- p. 156, ¶75: `טפיח hat drei Bedeutungen: a) eine Pflanze`: only a) follows.
-- p. 156, ¶75: `פותא Ohg 1, 210`: tractate missing (Sabbat?).
-- p. 156, ¶75: `ארנא lies ארנא`: Löw's index (p. 595) has `אדנא lies ארנא 4, 156`; the first word is probably `אדנא`.
-- p. 156, ¶75: `אגרנא F 3, 454`: the index (p. 595) has `אגדנא 1, 387. 3, 454 … 4, 156`; probably `אגדנא`.
-- p. 156, ¶75: `ארלא 1, 193`: the index (p. 595) has `אדל, ~א 1, 193 … 4, 156`; probably `אדלא`.
-- p. 156, ¶75: `האמא F 1, 512. 3, 428`: stands among the words with ח; the index (p. 603) has `חאמא 1, 512. 3, 428. 4, 156`; probably `חאמא` (radish).
-- p. 157, ¶77: `ʾaḳaḳjā, inǵās`: p. 158 has `ʾaḳāḳija`, `ʾinǵāṣ`.
-- p. 157, ¶77: `handaḳūḳ, hizir`: `handaḳūḳ` stands beside `ḥandaḳūḳ` in the same list; `hizir` unclear.
-- p. 157, ¶77: `ʿusfūr, ʿuṣfūr`: check that both forms are printed.
-- p. 157, ¶77: `Hg 111₅`, `Hg 57₆`: check the small line numbers.
-- p. 157, ¶77: `חפוס`: the index (p. 605) has `חפום[?] 4, 157`; check the last letter.
-- p. 158, ¶80: `ḥanṭal`: p. 157 has `ḥandal`; `kiṯṯā ul-ḥimār`: p. 157 has `ḳiṯṯā`.
-- p. 158, ¶80: `ʿnaʿna`: probably `naʿnaʿ`, as on p. 157.
-- p. 159, ¶84: `(so schreibt auch M. hagadol 3, 21 Zeder: = …`: the bracket is not closed. `3, 21` is Flora 3, 21 (cedar, with a quotation from M. hagadol there).
-- p. 159, ¶84: `אדארא`: the index (p. 595) has `אדאדא 4, 159` and `אדד[?] 4, 159`; check both letters and `אדר`.
-- p. 159, ¶84: `[ח]וזיתא`: the index (p. 603) has `(ח)זויתא 4, 159`; probably `[ח]זויתא`.
-- p. 159, ¶84: `כמונא Feldkümmel 3, 435`: Löw's slip, not a transcription error: Flora 3, 435 f. gives Feldkümmel = Carum carvi (caraway) and Pfefferkümmel = Cuminum cyminum = כמונא. Rendered "caraway" as printed.
-- p. 159, ¶84: `נניא Ammi 3, 421. 3₇. 9`: check whether `9` is a small line number (p. 3, line 9) or a page of Epstein's text (rendered p. 9).
-- p. 160, ¶84: `דפרחי 1, 324 כירושיאתא`: word order probably `כירושיאתא דפרחי`.
-- p. 160, ¶84: `רטיבתא-יבשתא 3, 4`: rendered as p. 3, line 4 of Epstein's text, since Flora 3, 4 is sesame and the index does not list the word there; check whether `3₄` is printed.
-- p. 160, ¶84: `sīsunbar 1, 510. 277`: the index (p. 612) has `סיסנבר 1, 510. 2, 77`; probably `2, 77` (Flora 1, 277 is the sycamore).
-- p. 160, ¶84: `א־סיסנא`, `ד־ערא`: check hyphen and letters (index p. 612: `א׳[?]סיסנא`).
-- p. 162, ¶98: `Angias`: the usual form of the name in Josippon is Agnias; check for transposed letters
-- p. 162, ¶103: `מורלין A II`: the meaning of `II` after the siglum A is unclear (a second reading or a second list of A?)
-- p. 163, ¶107: `ceci Maulbeeren, תותים gelsa?`: Italian ceci means chickpeas; check the gloss
-- p. 163, ¶107: `cocumari, lies sicomori`: check the spelling of the gloss
-- p. 163, ¶107: `bŏtnīm`: ¶105 has `boṭnīm` with ṭ; check for a lost dot
-- p. 163, ¶107: `pulcedeki` (quinces): unexplained gloss; check the spelling
-- p. 163, ¶108: `Bundehišu`: probably `Bundehišn` (u for n)
-- p. 164, ¶108: `raniǵ` (coconut): ¶105 has `rānig`; check the vowel length and the ǵ
-- p. 165, ¶118: `akaanis`, `sofaifas`, `zergoilas`, `albajotas` (acorns): check the spelling of the Ladino fruit names
-- p. 166, note 1: `Blätter breiter, aber dichter als die der Myrte`: the contrast "broader, but denser" is odd; check the wording in the addendum, p. 576
-
-## Links to Sefaria, chapters 6–11 and 14–16
-
-Tested with `scripts/check_sefaria_links.py` against Sefaria's public API (23-Dec-2026). Every link leads to an existing chapter, verse or leaf. The test compares a word that Löw quotes with the Hebrew text there; the lines below are what it left open.
-
-### The word was not found at the place
-
-- Ch. 6, p. 55, ¶9: `רטה, T Tahorot 4`: not in Sefaria's text of that chapter.
-- Ch. 14, p. 96, ¶79: `שעף, T Mikvaot 6`: not in Sefaria's text of that chapter; the word stands in Tosefta Chullin 2:2 and Parah 6:3.
-- Ch. 14, p. 96, ¶81: `סרף, T Pesachim 1`: Löw gives it as a variant; not in Sefaria's text of that chapter (it has סרף in 2:21).
-- Ch. 16, p. 143, ¶3: `חפריתא, j Sheviit 3 (34c)`: not in Sefaria's text of that chapter.
-- Ch. 16, p. 145, ¶4: `נכורתא, j Sheviit 7 (37b)`: not in Sefaria's text of that chapter.
-- Ch. 16, p. 145, ¶4: `סורם, j Nedarim 4 (38d)`: Sefaria has סורס (final mem for samekh).
-- Ch. 16, p. 142, ¶3: `איזייא, Lamentations Rabbah 1`: Löw cites Buber's edition, which was not tested; the word is in Yerushalmi Maaser Sheni 4, which he cites with it.
-- Ch. 16, p. 144, ¶4: `כבריתא, Jeremiah 2:22, Malachi 3:2` and ch. 14, p. 96, ¶79 `שעבי, Genesis 37:25`: words of the Peshitta and of the Samaritan Targum, which Sefaria's Hebrew text of the verse cannot confirm.
-
-### Another place has the word (the English keeps Löw's reference and has a translator's note)
-
-- Ch. 6, p. 53, ¶7: `Song of Songs Rabbah 6:5`: 5:16.
-- Ch. 14, p. 96, ¶83: `Maimonides, Hilkhot Mikvaot 2:1`: 2:2.
-- Ch. 14, p. 97, ¶89: `Bekhorot 6a`: Keritot 6a.
-- Ch. 14, p. 98, ¶92: `Maimonides, Kelei ha-Mikdash 2:2`: 2:4.
-- Ch. 14, p. 106, ¶161: `Shabbat 110a`: 110b.
-- Ch. 16, p. 143, ¶3: `j 5 (37b), דן וצר`: Yerushalmi Sheviit 7.
-- Ch. 16, p. 146, ¶5: `T Kilayim 5 and j 7 (37b), פרחלבן`: Tosefta Sheviit 5 and Yerushalmi Sheviit 7.
-
-### No link, because Sefaria has no such chapter
-
-- Ch. 6, p. 53, ¶5: `Tosefta Berakhot 7`.
-- Ch. 16, p. 143, ¶3: `Tosefta Eruvin 11`: the word stands in chapter 8 there.
-
-### Not tested
-
-- Links in sentences where Löw quotes no word in Hebrew script: only the existence of the place was tested.
-- The leaf, column and line numbers of the Yerushalmi and the page and line numbers of Zuckermandel's Tosefta.
-
-## Chapters 18–40
-
-These chapters were compared with the scans at the doubtful places (not letter by letter). A reading that the scan or the sense
-settles is corrected in the German, and the correction is in [german-corrections.json](german-corrections.json); the other
-lines are open: errors of the print itself, references that do not agree, words without an explanation.
-
-| Chapter | Pages | Lines | Of them corrected |
+The German is Igor Mendel Itkin's transcription (v1.0.0, commit 4a7f713), with our corrections, which are all listed in
+[german-corrections.json](german-corrections.json). Chapters 1–17 were compared with the page scans from the first line to
+the last; chapters 18–40 at the doubtful places. A correction makes the German agree with the print. A misprint of the book
+itself stays in the German ("so in the print"), and the English has the right form.
+
+The lines below are the places that stay open: errors of the print, references that do not agree with the text cited, words
+without an explanation. For chapters 1–4 and 18–40 the list also gives the more important corrections.
+
+| Chapter | Pages | Corrections in the German | Open places |
 | --- | --- | --- | --- |
-| 18, Medizinische Schriftsteller | 167–177 | 42 | 14 |
-| 19, Nachgaonäische Zeit I | 178–200 | 62 | 14 |
-| 20, Nachgaonäische Zeit II | 201–222 | 159 | 105 |
-| 21, Karäer | 223–231 | 24 | 9 |
-| 22, Palästina-Hebräisch | 232–240 | 37 | 21 |
-| 23, Jargon | 241–252 | 32 | 2 |
-| 24, Garten und Park | 253–286 | 81 | 17 |
-| 25, Halacha | 287–301 | 28 | 13 |
-| 26, Ritus | 302–313 | 20 | 5 |
-| 27, Die Pflanzen der jüdischen Küche | 314–316 | 3 | 0 |
-| 28, Maße | 317–318 | 2 | 0 |
-| 29, Handel und Anbau | 319–331 | 22 | 3 |
-| 30, Folklore | 332–340 | 13 | 0 |
-| 31, Aberglaube | 341–349 | 33 | 12 |
-| 32, Agada und Dichtung | 350–364 | 25 | 7 |
-| 33, Symbolik | 365–378 | 16 | 4 |
-| 34, Kunst | 379–395 | 27 | 1 |
-| 35, Jede Pflanze hat ihren Stern | 396–399 | 6 | 2 |
-| 36, Kabbala und Alchemie | 400–402 | 7 | 1 |
-| 37, Jüdische Beziehungen | 403–415 | 32 | 1 |
-| 38, Pflanzen als Namen | 416–430 | 38 | 23 |
-| 39, Philosophie und Wissenschaft | 431–467 | 65 | 16 |
-| 40, Anhang | 468–482 | 50 | 39 |
-| Total | | 824 | 309 |
+| Vorwort | VII–X | 0 | 0 |
+| 1, Einleitung | 1–9 | 1 | 11 |
+| 2, Natursinn | 9–27 | 5 | 24 |
+| 3, Pflanzen der Bibel | 28–39 | 8 | 19 |
+| 4, Mišnische Einteilung der Pflanzen | 40–42 | 3 | 11 |
+| 5, Teile der Pflanzen | 43–51 | 20 | 18 |
+| 6, Verba | 52–56 | 29 | 10 |
+| 7, Neues Testament | 57–58 | 0 | 1 |
+| 8, Apokryphen | 59 | 0 | 4 |
+| 9, Josephus | 60–61 | 0 | 7 |
+| 10, Pseudepigraphen | 62–65 | 0 | 3 |
+| 11, Koran | 66–68 | 0 | 5 |
+| 12, Pflanzen der Mischna | 69–75 | 23 | 5 |
+| 13, Targume. Talmud. Midraschim | 76–81 | 27 | 13 |
+| 14, Gruppierung der mischnisch-talmudischen Pflanzen | 82–122 | 25 | 78 |
+| 15, Wortwanderung | 123–141 | 39 | 36 |
+| 16, Irrtümliches und Ungelöstes | 142–147 | 25 | 19 |
+| 17, Gaonen | 148–166 | 41 | 52 |
+| 18, Medizinische Schriftsteller | 167–177 | 16 | 28 |
+| 19, Nachgaonäische Zeit I | 178–200 | 14 | 48 |
+| 20, Nachgaonäische Zeit II | 201–222 | 105 | 54 |
+| 21, Karäer | 223–231 | 10 | 15 |
+| 22, Palästina-Hebräisch | 232–240 | 21 | 16 |
+| 23, Jargon | 241–252 | 2 | 30 |
+| 24, Garten und Park | 253–286 | 17 | 64 |
+| 25, Halacha | 287–301 | 13 | 15 |
+| 26, Ritus | 302–313 | 5 | 15 |
+| 27, Die Pflanzen der jüdischen Küche | 314–316 | 0 | 3 |
+| 28, Maße | 317–318 | 0 | 2 |
+| 29, Handel und Anbau | 319–331 | 3 | 19 |
+| 30, Folklore | 332–340 | 0 | 13 |
+| 31, Aberglaube | 341–349 | 12 | 21 |
+| 32, Agada und Dichtung | 350–364 | 7 | 18 |
+| 33, Symbolik | 365–378 | 4 | 12 |
+| 34, Kunst | 379–395 | 1 | 26 |
+| 35, Jede Pflanze hat ihren Stern | 396–399 | 2 | 4 |
+| 36, Kabbala und Alchemie | 400–402 | 1 | 6 |
+| 37, Jüdische Beziehungen | 403–415 | 1 | 31 |
+| 38, Pflanzen als Namen | 416–430 | 23 | 15 |
+| 39, Philosophie und Wissenschaft | 431–467 | 16 | 49 |
+| 40, Anhang | 468–482 | 39 | 11 |
+| Total | | 558 | 831 |
 
-### Chapter 18, Medizinische Schriftsteller (pp. 167–177)
+## Chapter 1, Einleitung (pp. 1–9)
+
+- p. 3, ¶11: `N. J. VAVILOV`: So in the print (scan). The initials are N. I. (Nikolai Ivanovich); the English has N. I.
+- p. 4, ¶16: `Ex. 2,8`: So in the print (scan). Nahmanides' explanation of “milk and honey” stands on Exodus 3:8 (text on disk). The English keeps Löw's number; note 1a.
+- p. 4, ¶16: `Jalk. Jes. 268`: So in the print (scan). Section 268 of the Yalkut on the Prophets belongs to Jeremiah; the words קלה מכל הארצות לבשל פירותיה stand in section 271, on Jer 3:19 (text on disk). Note 1b.
+- p. 5, ¶23: `M. Till. 23,4 ... Šir r. 4,11 ... Bem. r. 19, 26`: So in the print. The three midrashim on disk speak of the plants that Miriam's well brought up in the wilderness; in Midrash Tehillim the words stand in 23:3. (Song of Songs Rabbah 4:12-14 only compares the well with the time to come.) What Löw says of the Messianic time stands in Sifra, Bechukotai 1:3-5. Note 1c.
+- p. 5, ¶23: `golddenargroße Erbsen`: So in the print. All the sources on disk (Sifra, Bechukotai 1:1; Taanit 23a; Leviticus Rabbah 35:10) have lentils, עדשים. The English keeps “peas”; note 1d.
+- p. 7, ¶30: `108^{*}[?]`: The print has 108; behind it there is only a speck of dirt, no asterisk, and no footnote on the page. Corrected in the German: `108^{*}[?] einheimische -> 108 einheimische`.
+- p. 7, ¶30: `karkōm`: Among the imports from the distant Orient the biblical word is meant: Curcuma longa, turmeric (Löw, vol. 4, ch. 3, and vol. 2, p. 7); saffron is the Mishnaic sense. The English has [turmeric].
+- p. 7, ¶33: `Lc. 15,6`: So in the print (scan). The carob pods stand in Luke 15:16. The English keeps Löw's number; note 1e.
+- p. 7, ¶44: `SPITZDORFER`: So in the print (scan). Perhaps Spreitzenhofer is meant (from general knowledge, not checked). The English keeps the printed name.
+- p. 7, ¶48: `BIEROLIET`: So in the print (scan). Perhaps Biervliet is meant (from general knowledge, not checked). The English keeps the printed name.
+- p. 8, ¶55: `DINSMORE, I. E.`: So in the print (scan). The author is John Edward Dinsmore; the English has J. E.
+- p. 8, ¶57: `BOULOUNOY`: So in the print (scan). The author's name is Bouloumoy (general knowledge; the name stands nowhere else in the Flora); the English has Bouloumoy.
+
+## Chapter 2, Natursinn (pp. 9–27)
+
+- p. 12, ¶11: `WENLE`: So in the print (scan). The author of Der Krieg in den Tiefen der Menschheit is Karl Weule; the English has Weule.
+- p. 12, ¶11: `יישוב העולם באילנות`: Löw gives no place; the words stand in Yerushalmi Bava Batra 2:10 (text on disk). Note 1b.
+- p. 13, ¶17: `R. Joḥanan b. Jeḥezkel ... Ber. 43ᵃ`: So in the print (scan). The Talmud has Rav Judah (b. Ezekiel, of Pumbedita), Berakhot 43b. English keeps Löw's name and place; note 1d.
+- p. 13, ¶18: `Jalk. Jes. 302`: So in the print (scan). Section 302 of the Yalkut on the Prophets on disk is on Jeremiah 21; the passage on the roads (והיו הדרכים מעלים היגים) stands in section 436, on Isaiah 29:1. Note 1e.
+- p. 13, ¶19: `R. Ḥanina b. Papa hatte einen Garten`: So in the print (scan). Chullin 60b on disk: Rav Naḥman bar Papa had the garden; the saying of R. Ḥanina b. Papa is on 60a. Note 1f.
+- p. 14, ¶20: `für die baldige Erlösung.`: So in the print (scan): the closing quotation mark is missing. The English closes the quotation here.
+- p. 14, ¶20: `V. r. 23,3`: So in the print (scan). The words on Sabbaths, festivals and the table of kings stand in Leviticus Rabbah 23:6 on disk. Note 1g.
+- p. 15, ¶25: `ḳaṭaf`: No sense given in the English: Löw does not say here which plant he means (Keritot 6a: עצי הקטף).
+- p. 15, ¶25: `Pes. 53ᵃ; <i>c)</i>`: So in the print (scan): the closing bracket after 53ᵃ is missing. The English closes it.
+- p. 15, ¶27: `sĕnūʿīn`: So in the print (scan), with s and no dot; the word is צנועין. English: tzenu'in.
+- p. 15, ¶27: `Nūri*)`: The footnote is on this page of the print; in the data it is note 1 at the end of piece 2.
+- p. 18, ¶45: `SchA JD 296, 14`: So in the print (scan). The words stand in Yoreh De'ah 297:14 on disk. Note 1j.
+- p. 17, ¶37: `אירום[?]`: In this print ס and final ם look alike (scan). The sense decides: Flora 2, 3 treats Iris, אירוס, and records there Lipschütz's 'Krauseminze oder Ingwer'. Corrected in the German: `אירום[?] -> אירוס`.
+- p. 15, ¶25: `Bohnenart, sowie Nigella und Lauch ... (T Teb. j. I 684₁₆. ₁₉)`: So in the print (scan). Tosefta Tevul Yom 1:1 on disk: the large beans (פולין הגמלונין) are in a saying of R. Simeon; R. Simeon b. Gamaliel names הקצה (Löw reads קצח, Nigella), השום (garlic) and השנונית. Note 1h.
+- p. 16, ¶27: `Flasche mit eingedrücktem Boden (T Mikw. VI 659₂₈)`: So in the print (scan). The only place of R. Joḥanan b. Nuri in Tosefta Mikvaot on disk is 7:5, צלוחית שאוגנה חוזרת לתוכה: the rim, not the bottom. Note 1i.
+- p. 18, ¶46: `Bitterkraut`: The English gives the literal sense [bitter herb], for maror. As a plant name Bitterkraut is Picris, oxtongue (Löw himself says so in the chapter on the Compositae); Goldschmidt may mean either.
+- p. 23, ¶71: `rittlings liegend`: So in the print. “Rittlings” is “astride”; Löw's vol. 2, p. 439 says of the same bud “gleichsam auf dem Rücken liegt”, so “rücklings” is meant. The English has “lying on its back”.
+- p. 23, ¶72: `rīhānē[?]`: The print has rīhānē, clearly, without a dot under the h (vol. 2, p. 80 has rīḥānē). Corrected in the German: `<i>rīhānē</i>[?] -> <i>rīhānē</i>`.
+- p. 24, ¶76: `w,ḏ[?]`: The print has w, then two small hooks one above the other (the Egyptological alef), then ḏ: Egyptian wꜣḏ, “green”. Corrected in the German: `<i>w,ḏ</i>[?] -> <i>wꜣḏ</i>`.
+- p. 25, ¶78: `הימצא`: The print has חימצא (Aramaic, chickpea; vol. 2, p. 427). At 12 times size the left leg of the first letter begins close under the roof, as in the sure ח of חמיץ, חרדל and לחכא on this page; in the sure ה of רגילה it begins much lower. Corrected in the German: `הימצא -> חימצא`.
+- p. 25, ¶79: `√חרד`: The print has two letters, √חד, “sharp”. Corrected in the German: `√חרד -> √חד`.
+- p. 25, ¶79: `lablāb`: The sense [ivy, bindweed] is from Löw's own text (vol. 1, Araliaceae and Convolvulaceae): Arabic lablāb from Syriac ḥĕbalbālā.
+- p. 25, ¶80: `Füllenfüß`: So in the print; Füllenfuß is meant (so the index of vol. 4). Futquing stands only here in the Flora: no sense found.
+- p. 26, ¶84: `duāʾ`: So in the print; Arabic dawāʾ, medicine, is probably meant.
+- p. 26, ¶86: `habaḳḳuḳ`: So in the print, h without a dot; the index of vol. 4 has חבקוק for this page. The English has ḥavakkuk. The senses are Löw's: the proper name, and Akkadian ḥambaḳūḳu, a garden plant (vol. 2, Labiatae; vol. 4, ch. 15).
+- p. 27, ¶87: `sirpad, karpas`: Senses from Löw's own text: sirpad = “Urtica, Nessel ??” (vol. 4, ch. 3), so “[nettle?]”; karpas = “Baumwollstoff” in the Bible (vol. 2, Gossypium). The list here is of Biblical words; in the Mishnah karpas is celery.
+- p. 27, ¶88: `zarzīr, ḥanāmal, ṣelāṣal, šaʿalabbim, taḥmas`: No sense given in the English: the words stand only here in the Flora, and the identifications are disputed.
+- p. 27, ¶90: `ʾoznīt, ʾarnītā, dabdebānīt, ʿarṭanītā`: Senses from Löw's own text: ʾoznīt, an unidentified herb named beside purslane (vol. 3, pp. 71 f.; Ha-Reubeni: Aristolochia); dabdebānīt, overripe grapes (vol. 1, p. 81); ʿarṭanītā, originally cyclamen, then also Leontice (vol. 1, p. 289; vol. 3, p. 77). For ʾarnītā no sense found (index: vol. 3, pp. 331, 494), so none is given.
+- p. 27, ¶90: `tornītā,.`: So in the print (comma and full stop); a name may have dropped out at the end of the list.
+
+## Chapter 3, Pflanzen der Bibel (pp. 28–39)
+
+- p. 31, ¶18: `סוף[?]`: The print has סוף, clear. Corrected in the German: `סוף[?] -> סוף`.
+- p. 32, ¶21: `קלֹה`: The print has קלח (closed ḥet; the dot is the top of the lamed). Mishnaic for stalk. The English has קלח. Corrected in the German: `קלֹה -> קלח`.
+- p. 32, ¶24: `שרים`: The print has a dalet: שדים, the valley of Siddim (Gen 14:3); so also Flora 1, 625. The English has שדים. Corrected in the German: `שרים -> שדים`.
+- p. 33, ¶25: `שלג[?]`: The print has שלג, clear. Corrected in the German: `שלג[?] -> שלג`.
+- p. 34, ¶34: `הציר[?]`: So in the print: הציר with he, a misprint for חציר (p. 30 has it right). The [?] can go; the English has חציר. Corrected in the German: `הציר[?] -> הציר`.
+- p. 35, ¶39: `hobṇīm[?]`: The print has hobnīm; the dot is a speck under the b. Corrected in the German: `<i>hobṇīm</i>[?] -> <i>hobnīm</i>`.
+- p. 37, ¶54: `kĕṣ̌iʿa[?]`: The print has kĕṣiʿa (k without a dot, so in the print, for ḳ). Corrected in the German: `<i>kĕṣ̌iʿa</i>[?] -> <i>kĕṣiʿa</i>`.
+- p. 30, note 5: `הגב[?] Koh. 12, 5`: The print (p. 575) has חגב: the left leg is long and near the roof, as in every ḥet of this type (compared by pixels with the he and ḥet of the same pages); so also Eccl 12:5. Corrected in the German: `הגב[?] -> חגב`.
+- p. 32, note 7: `*שים`: So in the print (p. 591): the correction itself has a misprint for *שום, the word in line 5 from the bottom of p. 32. The English has *שום.
+- p. 29, ¶5: `M. Till. 29, 2 p. 223`: So in the print; the words stand in Midrash Tehillim 27:2. Translator's note.
+- p. 30, ¶14: `HL 4, 11`: So in the print; the word stands in Song 4:14. Translator's note.
+- p. 36, ¶44: `Jos. 19, 14 (twice)`: So in the print; Nahalal is Josh 19:15, and so Flora 2, 419. Translator's note.
+- p. 36, ¶44: `2 K 5, 22`: So in the print; there is no rosh in that verse. Probably 2 Kgs 6:25. Translator's note.
+- p. 36, ¶41: `c) Nicht ... c) ʾēbe`: So in the print: the letter c) stands twice. The English has it once.
+- p. 35, ¶40: `[Dazu bemerkt Luther: ... reiff sind.)`: So in the print: the bracket [ is closed by a round one. The English has ].
+- p. 39, ¶72: `maăkhol`: So in the print; the Hebrew is ma'akhal. The English has ma'akhal.
+- p. 38, ¶70: `Akeda 3-1, 29`: So in the print. The explanation of deshe, esev and etz stands in gate 3 of Akedat Yitzḥak (on Sefaria 3:5:3); the meaning of Löw's numbers is not clear.
+- p. 39, ¶74: `Baal ha-ṭūrim zu Num. 15, 20; Birke Joßef OḤ 203`: Not checked: the two works are not on disk.
+- p. 39, ¶74: `Lauch, Porree`: Two German words for kinds of leek; the English has leek with both words.
+- p. 29, note 4: `29 Z. 17 oben 572 Z. 20`: So in the print (p. 575). Read as: see above, p. 572, line 20 (the addenda of vol. 4). The scan of p. 572 is not on disk, so the line was not looked up.
+- p. 31, note 6: `Crajes-Gedenkbuch`: So in the print (p. 575): Crajes in small capitals; the book is the Chajes-Gedenkbuch (so chapter 38). The English has Chajes.
+- p. 29, ¶5: `Chisik / p. 36 Chizik`: So in the print: two spellings of one name; both kept.
+- p. 34, ¶34: `70-mal: ארז`: The Tanakh on disk has the word 73 times (without Ezek 27:24 ארוזים and Zeph 2:14 ארזה). The text stays.
+- p. 34, ¶34: `Zwölfmal: שטה`: The count on the Tanakh on disk: 28 times for the tree and its wood (26 of them in Exodus), place names not counted. Twelve does not fit any count that was tried. The text stays.
+- p. 34, ¶34: `Fünfzehnmal: אלון`: The Tanakh on disk has allon 9 times and elon as a tree 8 or 9 times, so 17 or 18 together (personal and place names not counted); neither count gives 15. The text stays.
+- p. 34, ¶34: `Neunzehnmal: חציר`: The Tanakh on disk has the word 22 times (the parallel verses 2 Kgs 19:26 and Isa 37:27 both counted). The text stays.
+- p. 36, ¶44: `a. O. und 2, 33`: Not clear if vol. 2 of the Flora or of Ha-Sadeh is meant; Flora 2, 33 is on the walnut. The English keeps the bare number.
+
+## Chapter 4, Mišnische Einteilung der Pflanzen (pp. 40–42)
+
+- p. 40, ¶2: `Ber. 3, 1`: So in the print. Mishnah Berakhot 3:1 has nothing on plants; the division stands in 6:1 (text on disk). Note 1a.
+- p. 40, ¶5: `jarḳōṭ, d. ʿjĕwānīt`: So in the print; jarḳōt and d. jĕwānīt are meant. The English has yarkot, dela'at yevanit.
+- p. 41, ¶5: `jĕrōkā`: So in the print. Löw's own volumes do not have the word alone in another place (only ירוקה שעל פני המים, vol. 1, p. 15, a water plant), and Ginzberg, Legends 5, 115 is not on disk; left without a translation.
+- p. 41, ¶5: `T I 74₁₃ (behind Bik. 2, 6)`: Page 74 of Zuckermandel's edition is Tosefta Kilayim, not Bikkurim; the English says Tosefta Kilayim 1.
+- p. 41, ¶5: `Zu jarḳōt sāde, kĕrēšē sāde`: So in the print, with a comma; a colon is meant, as in the sentence before. The English has a colon.
+- p. 41, ¶6: `כדא דארעא`: The print has סדא, samekh, clear; the index of the Flora has סדא דארעה too. The English has סדא. Corrected in the German: `כדא דארעא -> סדא דארעא`.
+- p. 41, ¶6: `עמירא. [?]`: The print has עמירא, clear, and nothing behind it. Corrected in the German: `עמירא. [?] -> עמירא.`.
+- p. 41, ¶6: `גלא רגיא`: The letters are clear in the print. The sense (perhaps fresh grass) is not given by Löw and is not certain; left without a translation.
+- p. 41, ¶7: `ʿăsabbīm Švi. 2, 1`: So in the print. The word is not in Mishnah Sheviit 2:1; it is in 4:1 and 9:6 (text on disk). Note 1b.
+- p. 41, ¶7: `liḳḳēt ʿăsabbīm Kil. 2, 5`: So in the print. Mishnah Kilayim 2:5 has צמחים, and 5:7 has only עשבים, not the phrase. Citations kept; note 1c.
+- p. 41, ¶7: `alū bah Sabb. 4, 1`: So in the print. Mishnah Shabbat 4:1 has only בעשבים; the words “came up in it” stand in Mishnah Megillah 3:3 (עלו בו עשבים). The Tosefta place (chapter 10 in the text on disk) has עשבים, also without “came up.” Citation kept.
+- p. 41, ¶7: `likkēṭ j II 81ᵃ₁₆`: So in the print. In the text on disk the words מלקט עשבים stand in Yerushalmi Moed Katan, chapter 1, not in chapter 2. Citation kept.
+- p. 41, ¶8: `M Till. 23, 4`: In the text on disk the words stand in 23:3; perhaps another numbering of the paragraphs. Citation kept.
+- p. 42, ¶11: `zĕrĕʿōnīm`: The print has zērĕʿōnīm. The English is the same for both. Corrected in the German: `zĕrĕʿōnīm -> zērĕʿōnīm`.
+
+## Chapter 5, Teile der Pflanzen (pp. 43–51)
+
+- p. 44, ¶11: `זיכי Wurzel`: So read on the scan, but Löw’s own index has זיחי 4, 44. One of the two is a misprint.
+- p. 44, ¶15: `כלידא Ex. 25, 23`: So in the print. Verse 23 is about the table; the cups (גביע) are in Exodus 25:31, 33 and 34.
+- p. 44, ¶15: `כפתר bh (2, 239)`: So in the print. Vol. 2, p. 239 is about cotton. Perhaps vol. 3, p. 239 is meant, where the Syriac כמתרא, pear, stands.
+- p. 45, ¶18: `LEVY FW 25`: So in the print. The book is by Heinrich Lewy, Die semitischen Fremdwörter im Griechischen.
+- p. 45, ¶18: `ZUCKERMANN`: So in the print. Probably Zuckermandel, the editor of the Tosefta.
+- p. 46, ¶20: `stellae viae lactucae`: So in the print. “Lactucae” (of lettuce) stands for “lacteae” (of the Milky Way).
+- p. 46, ¶20: `Targ Ly sv`: So in the print. The passage of the Targum is not named.
+- p. 46, ¶20: `Hg 107 n. 105ᵃ`: So in the print. It is not clear to which edition 105a belongs.
+- p. 47, ¶21: `Taan. 3, 1. 4, 3`: So in the print. The word stands in Mishnah Tamid 3:1 and 4:3; the English has Tamid.
+- p. 47, ¶21: `Ukz. 1, 6.), Artischocke`: So in the print. The closing bracket has no opening one.
+- p. 47, ¶21: `zu Lev. 25, 13`: So in the print. The word discussed stands in Leviticus 25:47; the English has 25:47.
+- p. 48, ¶24: `j X 37ᵇ vorl. b 19ᵃ`: So in the print. Pesachim 19a does not fit. The Bavli speaks of roasted grain on 109a and on 119b.
+- p. 48, ¶24: `Arch. 1, 95).`: So in the print. The closing bracket has no opening one, and the same is true of the one after עצה.
+- p. 48, ¶24: `*)IV 142₁₂`: So in the print. The mark stands before IV; elsewhere it stands after the title.
+- p. 48, ¶24: `Maim. H. Mikw. 8, 13`: So in the print. It is not clear whether the bracket belongs to this reference.
+- p. 49, ¶25: `8, 4.)`: So in the print. The closing bracket has no opening one.
+- p. 50, ¶27: `H. Nizkē māmōn 1, 2. 13. 14`: So in the print. Page 48 has 13, 14 as chapter and paragraph, so 1, 2. 13, 14 is probably meant.
+- p. 50, ¶30: `עצון, כשב, שגר, חנטה; pulpa`: So in the print. The Arabic words stand in Hebrew letters without the Arabic dots, and “pulpa” stands among French words.
+
+## Chapter 6, Verba (pp. 52–56)
+
+- p. 53, ¶4: `2, — 1845 — 274`: So in the print. The two dashes round the year look like a trace of the typesetting.
+- p. 53, ¶7: `Šir. r. 6, 5`: So in the print. On Sefaria the saying of R. Levi stands in Song of Songs Rabbah 5:16.
+- p. 53, ¶8: `GOLDMANN, Ölbaum`: So in the print. The title of the book is “Der Ölbau in Palästina”.
+- p. 54, ¶9: `זלף F 16. 144`: So in the print. The volume number is missing. Vol. 1, p. 144 has the verb; the 16 was not found.
+- p. 55, ¶9: `קלף F 1, 231. 713, 734`: So in the print. The comma after 713 stands for a full stop: three pages of vol. 1 are meant.
+- p. 55, ¶9: `קשקש F 1, 66. 2, 38. 280`: So in the print. Page 280 does not have the word; vol. 2, p. 289 has it.
+- p. 56, ¶9: `תפח F … 3, 213. 290. 292. 461`: So in the print. The verb was not found at vol. 3, p. 461; the number may repeat the 461 of vol. 2.
+- p. 56, ¶11: `gesperrt gedruckt`: So in the print. עדר is in the list of the note but is not printed in spaced type.
+- p. 56, ¶11: `רסס 43₄. 18₂₅. 36₁`: So in the print. The page numbers are out of order; perhaps 13₄.
+- p. 56, ¶11: `דבר … 18₇. 14₁₉`: So in the print. The page numbers are out of order at the end.
+
+## Chapter 7, Neues Testament (pp. 57–58)
+
+- p. 57, ¶3: `sykon, syke, olynthos`: So in the print. The Greek words do not follow the order of the German (olynthos is the unripe fig, sykon the ripe one), and syke has no length mark.
+
+## Chapter 8, Apokryphen (pp. 59)
+
+- p. 59, ¶2: `Schwadengras (1, 706, Aspalathus`: So in the print. The closing bracket after 706 is missing.
+- p. 59, ¶2: `2 M 6, 7. 107`: So in the print. 2 Maccabees 6 has no verse 107; the English has 10:7.
+- p. 59, ¶3: `Sap. Sal. 2, 78`: So in the print. Wisdom 2 has no verse 78; the English has 2:7, 8.
+- p. 59, ¶4: `II Esra 4, 16; Wein: 6, 30`: So in the print. Both passages stand in III Esra (1 Esdras); the English has 3 Ezra.
+
+## Chapter 9, Josephus (pp. 60–61)
+
+- p. 60, ¶2: `(F 2, 93. 3, 359)`: So in the print. Vol. 2, p. 93 is about hyssop and does not name the plant of Josephus; vol. 3, p. 359 does.
+- p. 60, ¶2: `Ant. XX 2, 3`: So in the print. In Whiston’s division the amomum of Carrhae stands in Antiquities 20.2.2.
+- p. 60, ¶3: `Ant. III 7, 1`: So in the print. In Whiston’s division the pomegranate stands in Antiquities 3.7.4 and 3.7.6.
+- p. 60, ¶3: `der lūlāb (3, 288)`: So in the print. Vol. 3, p. 288 names neither the lulav nor Josephus.
+- p. 60, ¶3: `(2, 262. 3, 283. 312. 319)`: So in the print. Vol. 3, p. 319 is about the rue in Machaerus and not about the etrog.
+- p. 60, ¶4: `(1, 623. 3, 143)`: So in the print. Vol. 3, p. 143 names an almond pond near Jerusalem, and vol. 1, p. 623 the forest of Carmel; neither has an oak forest near Jerusalem.
+- p. 60, ¶5: `Ant. III 10, 6`: So in the print. In Whiston’s division the barley offering stands in Antiquities 3.10.5.
+
+## Chapter 10, Pseudepigraphen (pp. 62–65)
+
+- p. 62, ¶2: `Testament Levi 2 p. 460`: So in the print. Löw quotes the same sentence from p. 466 in vol. 1, p. 51; the English has p. 466.
+- p. 63, ¶7: `IV Esra 9, 26 p. 285`: So in the print. Vol. 1, p. 210 gives p. 385 for the same passage; the English has p. 385.
+- p. 64, ¶10: `Ladanum, Mandeln ähnlich (Hen. 31, 2`: So in the print. It is not clear whether “similar to almonds” describes the ladanum or is an entry of its own.
+
+## Chapter 11, Koran (pp. 66–68)
+
+- p. 66, ¶2: `Sure 4, 52. 56. 79. 123`: So in the print. Here and in the whole chapter the verse numbers follow the older European count (Flügel). They differ by a few verses from the Cairo edition used today.
+- p. 67, ¶5: `talḥ`: So in the print. The Arabic word is ṭalḥ, as vol. 1, p. 678 has it. The dot is also missing in the later passage on this page; the English has ṭalḥ.
+- p. 67, ¶6: `צריע daria-Strauch`: So in the print. The Arabic word of sura 88:6 is ḍarīʿ; the English has this form.
+- p. 68, ¶8: `[8. V. 1923.]`: So in the print. This is probably the date of a letter from Horovitz to Löw; the text does not say so.
+- p. 68, ¶8: `RENÉ BASSÉ`: So in the print. The author is René Basset; the English has this form.
+
+## Chapter 12, Pflanzen der Mischna (pp. 69–75)
+
+- p. 69, ¶2: `Lycium europaeum L., Bockshorn`: So in the print. The usual German name is Bocksdorn, which Löw has elsewhere; Bockshorn is fenugreek. The English has boxthorn, after the Latin name.
+- p. 70, ¶9: `Pirus aria Ehrb.`: So in the print. The author of the name is probably Ehrh. (Ehrhart); Ehrb. is Ehrenberg. The English has Ehrh.
+- p. 70, ¶9: `חילת siehe חילף`: So in the print; the entry itself is spelled חלף.
+- p. 72, ¶17: `עסווס?`: The print has the same shape for ס and final ם. Read with ס, because vol. 2 of the Flora (on savory) gives עסווס as a variant of סווס.
+- p. 74, ¶23: `Prunus Malus`: So in the print; probably a slip for Pirus Malus, the name in vol. 3, p. 212. The English has Pirus malus.
+
+## Chapter 13, Targume. Talmud. Midraschim (pp. 76–81)
+
+- p. 76, ¶3: `אלמוגין Jes. 40, 20. 44, 10`: So in the print. The list below gives אורנא Isa 40:20, 44:14; the verses seem to belong to אורנא, and 44:10 should probably be 44:14.
+- p. 76, ¶3: `ברקנא גדא? גמא`: The print has no semicolons between these words. The list below has them as three names (ברקנא, גידא, גומא), and the English separates them.
+- p. 76, ¶4: `בוצלא Lv. 11, 5. Num. 11, 4. 6`: So in the print. Leviticus 11:5 is about the hyrax, not onions; onions stand in Numbers 11:5.
+- p. 76, ¶4: `גידא Ex. 16, 31. Num. 11, 17 = גד?`: So in the print. Coriander stands in Numbers 11:7, as Löw has it under כוסבר on p. 77.
+- p. 77, ¶4: `הובאי … j Num. 23, 41`: So in the print. Numbers 23 has only 30 verses.
+- p. 77, ¶4: `כובא … Gn. 3, 18. 4, 16`: So in the print. Genesis 4:16 has no thorn.
+- p. 77, ¶4: `כובא … Ez. 24, 24`: So in the print. Probably Ezekiel 28:24 (brier and thorn), a verse that Löw cites elsewhere for the same words.
+- p. 77, ¶4: `כובא … Spr. 26, 9 (15, 9 קרצובי וכובי)`: So in the print. Proverbs 15:9 has no thorn; probably 15:19 (a hedge of thorns).
+- p. 77, ¶4: `קטיא j Num. 11, 4`: So in the print. The cucumbers stand in Numbers 11:5.
+- p. 77, ¶4: `קניא … Ps. 68, 3`: So in the print. Probably Psalms 68:31 (the beast of the reeds).
+- p. 77, ¶4: `קרסולא … Hos. 9, 6 קמוש`: So in the print. The sign = before קמוש seems to be missing.
+- p. 77, ¶4: `שושנתא … Zech. 14, 6`: So in the print. Probably Hosea 14:6 (like the lily), which vol. 2 cites for the Aramaic word.
+- p. 80, ¶24: `ציהרא b Kid. 48ᵇ`: The print is clear here, but a later chapter of vol. 4 gives the same passage with צידרא.
+
+## Chapter 14, Gruppierung der mischnisch-talmudischen Pflanzen (pp. 82–122)
+
+- p. 82, ¶6: `Sabbion. Lesarten`: So in the print. The abbreviation is not in Löw’s list; it is taken as the Sabbioneta edition of Onkelos.
+- p. 82, ¶6: `Vers 20 נעי`: So in the print. Onkelos on Numbers 17:20 has ינעי on Sefaria; the first letter may be missing.
+- p. 83, ¶9: `Flieder 1, 332`: So in the print. At this page the Flora speaks of the elder, which is often confused with Flieder; the other pages have Syringa. Rendered “Lilac”.
+- p. 84, ¶9: `Türkenbund 1, 544`: So in the print. The page treats the turban squash (Cucurbita melopepo), not a flower. Rendered “Turk’s cap”, a name of the squash and of the lily.
+- p. 84, ¶9: `Nelke 1, 220. 336. 2, 80. 118. 275 f.`: So in the print. Some of these pages are about the clove, for which German uses the same word. Rendered “Carnation”.
+- p. 84, ¶12: `Testament Benjamin 16, 30`: So in the print. The Testament of Benjamin has only 12 chapters; the numbers repeat those of Jubilees 16:30 just before. Probably Testament of Benjamin 4:1.
+- p. 84, ¶13: `Hamachkim p. 12`: So in the print. The work is not in Löw’s list; probably the Sefer ha-Maḥkim of Nathan ben Judah.
+- p. 85, ¶13: `Kalla II 4ᵃ CORONEL`: So in the print. Kallah Rabbati 2 is meant; the leaf in Coronel’s edition was not checked.
+- p. 85, ¶14: `Or zarua II 18. Sefer Chaßidim 128 WIST`: So in the print. On Sefaria the story stands in Or Zarua, vol. 2, no. 42, so 18 is perhaps a page. For the Sefer Ḥasidim it is not clear whether 128 is a page or a paragraph.
+- p. 86, ¶26: `egu, (hēgā, ḥag)`: So in the print. The comma before the bracket looks superfluous: the bracket explains egu.
+- p. 86, ¶28: `assyr. apuu`: So in the print. In paragraph 26 the same Assyrian word is written apū.
+- p. 87, ¶28: `צבות Aßaf ?`: So in the print. Taken as the medical book of Asaph.
+- p. 87, ¶28: `צנגים bh.`: So in the print. The Bible has צנינים (Numbers 33:55, Joshua 23:13); the English has the right word.
+- p. 87, ¶30: `Dactylocnemium aegyptiacum`: So in the print. A misprint for Dactyloctenium, as Löw writes elsewhere; the English has the right name.
+- p. 87, ¶30: `Hyoscyamus reticulatus L., —`: So in the print. A comma stands before the dash: a second species may be missing, or the comma is superfluous.
+- p. 88, ¶30: `Lathyrus … -garganius.`: So in the print. No such species is known to the translator and no author is given; perhaps gorgonii (Parl.).
+- p. 88, ¶30: `Warburgiana Faktorovskyi Eig`: So in the print. A misprint for Warburgina, as Löw writes elsewhere; the English has the right name.
+- p. 88, ¶32: `Kreuzdorn, (Rh. Pal. und Rh. alat.)`: So in the print. The abbreviations are not explained; written out from the context as Rhamnus palaestina and Rhamnus alaternus.
+- p. 89, ¶38: `ʾarābā`: So in the print. The word is Hebrew ערבה, so ʿarābā is expected.
+- p. 91, ¶46: `Acajounuß … Elefantnuß … Malakanuß`: So in the print. Three separate items here, but vol. 1, p. 202 gives all three as names of one fruit, the marking nut. “Acajounuß” can also mean the cashew nut; rendered “acajou nut”. Vol. 1 and the index write Elefantennuß and Malakkanuß.
+- p. 91, ¶46: `Limone … Zitrone; Quetsche … Zwetsche; Aprikose … Marille; Heidelbeere … Schwarzbeere`: So in the print. The list, which goes on to p. 92, gives German synonyms as separate items. “Lemon” therefore stands twice in the English.
+- p. 93, ¶59: `Feldkümmel … Kümmel … Pfefferkümmel; Rauke, Raukensenf`: So in the print. The list seems to name cumin twice, and Rauke and Raukensenf are both used for Eruca sativa. Rendered caraway / cumin / pepper cumin and garden rocket / rocket.
+- p. 93, note 3: `Oben 427. 502`: The addendum on p. 575 was not compared with a scan. Page 502 of vol. 4 has neither the name Zangwill nor ginger; p. 502 of vol. 3 treats of ginger and is probably meant.
+- p. 93, note 3: `American Hebrew (New-York) Vol. 66 p. 511 (1900)`: The addendum on p. 575 was not compared with a scan. Vol. 4, p. 427 gives p. 577 for the same article; one of the two numbers must be wrong.
+- p. 94, ¶66: `124. f.`: So in the print. The point after 124 is superfluous; rendered 124 f.
+- p. 94, ¶69: `Ruta bracteosa L.`: So in the print. The usual author of this name is De Candolle (DC.), not Linnaeus.
+- p. 96, ¶80: `Ferula Scuntziana`: So in the print. Probably a slip for Ferula Szowitziana D.C., which Löw names beside F. persica in vol. 3, p. 459.
+- p. 96, ¶83: `(Sabb. 23ᵈ)`: So in the print. The leaf cannot be right: the Bavli has no side d, and the Yerushalmi Shabbat ends before leaf 23. Probably Bavli Shabbat 23a, where the plural השרפין stands.
+- p. 96, ¶83: `Maim. H. Mikw. 2, 1`: So in the print. In the text on Sefaria the dried sap (שרף) stands in 2:2.
+- p. 97, ¶89: `Bech. 6ᵃ`: So in the print. Bekhorot 6a has nothing on incense; the baraita is in Keritot 6a.
+- p. 98, ¶92: `Kle hamikd. 2, 2`: So in the print. Löw himself corrects this to 2, 4 (vol. 4, p. 591); the English keeps the printed number and has the correction in the note.
+- p. 98, ¶92: `Nūr ez-zulm 76 ed. KOHUT`: So in the print. Taken as p. 76 of Kohut’s edition of the Yemenite work Nūr al-ẓalām.
+- p. 99, ¶98: `12. zuletzt in Spuren מעלה עשן und 13. כפת הירדן`: So in the print. The numbers 12 and 13 change places: in paragraphs 98 and 100 number 12 is מעלה עשן (Leptadenia) and 13 כפת הירדן (cyclamen), in paragraphs 114 and 118 the reverse.
+- p. 99, ¶99: `auf 5—8 je 4·302`: So in the print. This does not agree with paragraph 98: 16 māne of 717 g are 11.472 kg; 4.302 kg is 6 māne. The other weights and the total are right.
+- p. 99, ¶102: `ʾaṭsfār eṭ-ṭīb,`: So in the print. The usual Arabic form is ʾaẓfār.
+- p. 99, ¶102: `BACHER 122`: So in the print. The title is missing here and in paragraph 107, and the book is not one of the two by Bacher in Löw’s list.
+- p. 100, ¶107: `KNUDZTON`: So in the print. The editor of the Amarna letters is Knudtzon; the English has the right name.
+- p. 100, ¶114: `F 2, 78. 197`: So in the print. Cyclamen and כפת הירדן are treated in vol. 3, pp. 76–78 and 197 f.; the volume number should be 3.
+- p. 101, ¶118: `F 2, 78`: So in the print. The smoke-raiser is not in vol. 2 at p. 78; probably vol. 3, p. 78 is meant.
+- p. 103, ¶133: `Sie hieß šaḳja, Getränk, ṣaḳjānē ist Plural`: So in the print. The plural belongs to šaḳja, so šaḳjānē is meant; the English has shakyane.
+- p. 103, note 6: `„Wir müssen Euch sagen … unsere Vorfahren und Alten (Mann`: The opening quotation mark is never closed. The page of the addendum (vol. 4, p. 575) was not at hand for a comparison.
+- p. 104, ¶138: `Brustbeere 198`: The print is clear; the sense is not certain. Preuss, p. 198, uses the word for פרידא in Gittin 69a, a plant that Löw counts as unsolved. Rendered jujube.
+- p. 104, ¶143: `Himmelsschwaden 220. 349`: The print is clear; the sense is not certain. Preuss, p. 349, uses the word for יבלא in Gittin 68b. It is an old German name of finger grass and is rendered so; Löw himself identifies יבלא as Cynodon dactylon (vol. 1, p. 698).
+- p. 104, ¶146: `Kraut 194. 668`: The word can mean herb or cabbage. Preuss, p. 668, explains it as raw green vegetables; rendered greens.
+- p. 105, note 7: `American Orientalist Society`: Probably the American Oriental Society. The page of the addendum (vol. 4, p. 575) was not at hand for a comparison.
+- p. 105, ¶151: `Palmenginster 229`: The print is clear. Preuss, p. 229, uses the word for אצותא דדיקלא in Ketubot 50a (a palm fiber). Rendered literally: palm broom.
+- p. 106, ¶161: `אלווא b Aßaf 2, 150`: So in the print. A full stop after Aßaf is probably missing: aloe is in Flora, vol. 2, p. 150. The English separates Asaf from the reference.
+- p. 106, ¶161: `סביסך =[?] יברוחא`: Above the equals sign the print has a very small smudged word that cannot be read; the words on both sides are clear.
+- p. 106, ¶161: `פשיטנא L A פשישנא Sabb. 110ᵃ`: So in the print. Löw's page 146 and his index have פשטינא, and the word stands in Shabbat 110b, not 110a.
+- p. 106, ¶161: `Rizinus b 1 609 f.`: So in the print. A comma is missing after 1; read as vol. 1, pp. 609 f.
+- p. 106, ¶163: `Citrullus Colcynthis Schrad.`: So in the print. Misprint for Colocynthis; the English has the right form.
+- p. 106, ¶164: `Eupatorium cannabium L.`: So in the print. Misprint for cannabinum; the English has the right form.
+- p. 107, ¶165: `Übers. 937, 4`: So in the print. The 4 can be a note or a section of the page.
+- p. 107, ¶167: `Bilsenkraut F 2, 361. 365.`: So in the print. Henbane is in vol. 3, p. 361, not in vol. 2, p. 361; Löw's index has the same 2, 361.
+- p. 107, ¶167: `Tollkirsche 3, 356. 366.`: So in the print. Probably a misprint for 3, 358: the plant is treated there, and Löw's index has 3, 358. 366.
+- p. 109, ¶178: `durchschnittlich 5 mm. groß`: So in the print. Yeast cells cannot be 5 mm in size; micrometers must be meant.
+- p. 110, ¶180: `ein Stückhen der Spelzenoberhaut`: So in the print. Misprint for Stückchen (small piece).
+- p. 110, ¶185: `Syr. כונדיקון`: So in the print. Vol. 1, p. 60 has the Syriac word for conditum with ṭ (קונדיטון), so ק in the middle is perhaps a slip for ט.
+- p. 110, ¶185: `Lactantius, Symposium p. 431 nr. LXXX`: So in the print. The riddle is by Symphosius, where it is usually no. 82.
+- p. 110, ¶189: `Nordamerikanischen Prohibition (F 1, 114)`: So in the print. Vol. 1 speaks of Prohibition on pp. 86–87; p. 114 is about the ban on the wine of non-Jews. Löw's index has the same 1, 114.
+- p. 111, ¶189: `Titel dcs Buches`: So in the print. Misprint for des.
+- p. 111, ¶190: `The Levitical impurity of the Gentiles Wine`: So in the print. Büchler's article is called “The Levitical Impurity of the Gentile in Palestine before the Year 70”.
+- p. 111, ¶191: `יינות הכשרות והפסולות למצוה`: So in the print. An auction catalogue gives the title of Ginzberg's responsum with the masculine forms (ha-kesherim veha-pesulim).
+- p. 112, ¶197: `smaṭ lil-ḥalīl … chamr mamnuʿ lil-ḥalīl`: So in the print. The Arabic word is khalīl (the Friend, Abraham), so ḫ is expected and not ḥ; the English has khalīl.
+- p. 112, ¶201: `Questio alcoholica`: So in the print. Quaestio is expected in the Latin title.
+- p. 113, ¶203: `ככלות יין תרד עיני`: So in the print. The first line of Ibn Gabirol's poem is, as far as we know, ככלות ייני תרד עיני; this was not checked in an edition.
+- p. 113, ¶204: `Juda Halevis IV 4`: So in the print. Löw does not name the edition.
+- p. 115, ¶234: `ZIMMELS, MhrM b. Baruch 109 n. 327`: So in the print. The word Beiträge is missing; vol. 1 cites the same place as Zimmels, Beitr. The English adds it.
+- p. 117, ¶246: `in Anspruch nahmen`: So in the print. Misprint for nehmen.
+- p. 118, ¶252: `Kohl (in the list of dyestuffs)`: The print is clear, but the word can be cabbage or kohl (eye paint). Rendered kohl, because the list also has pūkh and stibnite; Löw usually writes koḥl, so it is not certain.
+- p. 118, ¶252: `Gilbholz, Gilbwurz`: The print is clear. Löw uses both elsewhere for Curcuma, but Curcuma and Turmeric stand separately in this list; rendered literally yellowwood, yellowroot.
+- p. 119, ¶268: `Baumvolle 2, 240`: So in the print. Misprint for Baumwolle (cotton).
+- p. 120, ¶273: `Santolinum`: So in the print. Santolina two paragraphs earlier.
+- p. 120, note 14: `Ez. 39, 11`: The seven years of burning the weapons are in Ezekiel 39:9–10, not 39:11. The page of the addendum (vol. 4, p. 576) was not at hand for a comparison.
+- p. 121, ¶281: `Jesaja di Trani Šibbŏlē p. 153`: So in the print. A short title; Löw's list does not name the edition.
+- p. 121, ¶282: `Taam Zĕkēnīm 55ᵃ`: So in the print. A short title; Löw's list does not name the edition.
+- p. 121, ¶283: `Letzteres sachlich unmöglich: haḳoṣīm …`: So in the print. The last word of the list is העפצים, but the sentence goes on to speak of haḳoṣīm; it is not quite clear which one “Letzteres” means.
+- p. 122, ¶286: `manifacture`: So in the print. Misprint for manufacture.
+
+## Chapter 15, Wortwanderung (pp. 123–141)
+
+- p. 124, ¶5: `122 spathē ist nicht zu שבט gehörig`: So in the print. The other page numbers of Lewy in this list run from 20 to 52, so 122 is probably a misprint (perhaps for 22). Lewy’s book was not looked at.
+- p. 124, ¶5: `lepidin des Diosk.`: So in the print. The next sentence has lepidion for the same plant; lepidin is probably a misprint.
+- p. 125, ¶6: `בת־הבנים`: So in the print. The verse (Amos 3:15) has the plural בתי; one expects בתי הבנים, “houses of ebony.” Marti’s commentary was not looked at.
+- p. 125, ¶6: `apobalsamon`: So in the print. Probably a misprint for opobalsamon, the form on p. 132 (opobalsamum).
+- p. 126, ¶8: `akylas LW 44`: So in the print. On pp. 69 and 128 Löw has akylos.
+- p. 126, ¶10: `Als Fremdwörter aus dem Griechischen sind die … fremden Wörter`: So in the print. The sentence has no participle (perhaps “anzusehen” or “zu betrachten” is missing). The English has “Foreign words from Greek are …”.
+- p. 127, ¶11: `rote Rübe (DALMAN 2, 55)`: So in the print. It is not a volume and page of Arbeit und Sitte: Flora, vol. 1, p. 444 gives the same reference as “DALMAN WB² 55”, the second edition of Dalman’s dictionary, p. 55. The English says “Dalman, 2nd ed., p. 55”.
+- p. 127, ¶11: `iris … F 1, 2`: So in the print, but the iris stands in Flora, vol. 2, p. 2; vol. 1, p. 2 has nothing on it.
+- p. 127, ¶11: `narkissos LW 367 Narzisse F 1, 220`: So in the print, but Flora, vol. 1, p. 220 deals with ivy and does not name the narcissus.
+- p. 127, ¶11: `sagalina 3, 16`: So in the print, but the word stands at Flora, vol. 3, p. 490 (so also Löw’s index).
+- p. 128, ¶12: `die 61 Entlehnungen`: So in the print. The groups that follow have only 38 names.
+- p. 128, ¶19: `mēlopopōn`: So in the print. Probably a misprint for mēlopepōn, as on pp. 127–128.
+- p. 129, ¶22: `chydaei FW! 2, 230`: So in the print, but Löw treats chydaei at vol. 2, p. 320 (so also his index); 230 is a slip of transposed digits. The English keeps p. 230.
+- p. 129, ¶22: `karpēsion 3, 62. karyophyllon 1, 334.`: So in the print: the dash between the two entries is missing at the end of the line.
+- p. 129, ¶22: `kyminon. —`: So in the print: this entry has no reference, unlike the others.
+- p. 130, ¶24: `Die mit * bezeichneten`: So in the print. The asterisks do not agree between list A and list C: *aigeiros, *hyperikon and *papyros in A have no entry in C; *daphnē, *maker and *peukē have a star in C but not in A.
+- p. 130, ¶26: `beleninon לזגכד`: So in the print. The letters are clear except the third, which could also be נ; the word is not found elsewhere in the Flora.
+- p. 131, ¶29: `הרגנין ? erysimon`: So in the print: a comma or period between the two entries is missing (also after סומקא ? in para 30, and several times in paras 33–34).
+- p. 132, ¶40: `staphylinos גזר, auch LW.`: So in the print. LW. without a page can mean Krauss, Lehnwörter, or simply “loanword”. The English has “also a loanword”, because Löw lists staphylinos among the Greek loanwords on p. 128.
+- p. 134, ¶61: `*pissos`: So in the print. In list A the plant is pisos, without an asterisk.
+- p. 135, ¶63: `Quitte (melimela,) … strobilos ’`: So in the print: the comma stands inside the bracket, and a small stray mark, probably a slipped comma, stands after strobilos. The English leaves the mark out and puts the comma after the bracket.
+- p. 136, ¶65: `Socken aus Phenon`: So in the print. The place is spelled Phenan in the sentence before.
+- p. 136, ¶65: `mème drap`: Printed “mème un drap”, a misprint for the French même. The English has même.
+- p. 136, ¶65: `ṣūf ul-bacḥr`: So in the print. Löw corrects the word to baḥr on p. 591 (note 1 of this page); the English has the corrected form.
+- p. 138, ¶74: `אשכרוע nicht urkarīnu`: So in the print: no dash after the entry אשוחא, although אשכרוע is an entry of its own. The English gives it a row of its own.
+- p. 138, ¶75: `בצל bison? 2, 216. KB 66`: So in the print, probably with two misprints: the onion stands at Flora, vol. 2, p. 126, where Löw gives the Assyrian word as biṣru, from the same page of Holma (66).
+- p. 138, ¶77: `דשא dišu HB 68`: So in the print. HB is not in the key at the head of the list; probably a misprint for KB 68 (Holma), as in the next entry.
+- p. 138, ¶78: `היגא egu … H 13 = dadānu`: So in the print. Flora, vol. 2, p. 418 gives, from the same page of Delitzsch, egu = ašagū.
+- p. 138, ¶79: `zafra Helichrysum Aucheri Boiss. bei HERZFELD Nr. 78`: So in the print. This is the plant list in Sarre-Herzfeld, not L. Herzfeld, Handelsgeschichte: Flora, vol. 1, p. 444 cites the same plant and name as “SARRE-HZFLD. 84 zafra”. The numbers differ (84 and 78).
+- p. 139, ¶82: `כפתר kaptaru 3, 229`: So in the print, but kaptaru is discussed at Flora, vol. 3, p. 239; p. 229 deals with the apple.
+- p. 139, ¶87: `ערמון irmānu 3, 81`: So in the print, but Flora, vol. 3, p. 81 deals with the pomegranate; the plane tree stands at vol. 3, pp. 65 ff. The same page is rightly cited for רומנא armannu on p. 140.
+- p. 139, ¶90: `קוטנין kiṭṭnu`: So in the print. Flora, vol. 2, p. 281 has kid-(ṭ)tnu, from Küchler.
+- p. 140, ¶92: `ziimziimmu MEISZNER 291`: So in the print: the entry has no Hebrew or Aramaic word at its head.
+- p. 140, ¶93: `תיאה tijatu 3, 14`: So in the print, but tijatu stands at Flora, vol. 3, p. 126; p. 14 does not have it.
+- p. 140, ¶97: `[Zum Dattelbaum:`: So in the print: the square bracket is never closed; it probably ends after ḳureiṭā.
+- p. 141, ¶98: `ḳeṭrānā: ḳitrān`: The print has no dot under the t of ḳitrān; the English has the right form qiṭrān.
+
+## Chapter 16, Irrtümliches und Ungelöstes (pp. 142–147)
+
+- p. 142, note 1: `אגים`: The last letter can be ס or final ם in this type; the word was not checked in Budge’s book.
+- p. 143, ¶3: `דן וצד j V 37ᵇ₁₈`: So in the print. Folio 37b belongs to Sheviit chapter 7, where the words stand; “V” is probably a slip for VII. The English keeps “Yerushalmi 5”.
+- p. 143, ¶3: `חפריתא j Švi. III 34ᶜ₆₈`: The print is clear, but the word was not found in Sefaria’s text of Yerushalmi Sheviit 3.
+- p. 143, ¶3: `nach Tūb hāāreṣ des Nathan Spira, sv. 1662`: So in the print. “sv.” gives no sense before a year; probably “st.” (died) 1662.
+- p. 143, ¶3: `Gemüseflanze`: So in the print; a misprint for “Gemüsepflanze”, vegetable plant.
+- p. 143, ¶3: `Cast. st. שכמיתא pulchritudo?`: So in the print. “st.” is read as “statt” (instead of); it is not clear which of the two forms Castellus has.
+- p. 144, ¶4: `Maim. H. Tum. M. 8, 5`: So in the print. On Sefaria the law that matches this Tosefta is Hilkhot Tumat Met 8:3; perhaps another numbering.
+- p. 144, ¶4: `ירוקה PdRE 20. — כמין כברה`: So in the print, with the dash. The two entries seem to belong together: Pirkei de-Rabbi Eliezer 20 has כמין כברה, and Löw names כברה ירוקה as a variant.
+- p. 144, ¶4: `bishopbreed`: So in the print. The usual English plant name is “bishop’s weed”; perhaps a misprint in Maclean or in Löw.
+- p. 145, ¶4: `denn I bedeutet im Phl.`: So in the print. “I” probably stands for the upright stroke that is the Pahlavi letter for n and v.
+- p. 145, ¶4: `siḏr.!`: So in the print, with a full stop before the exclamation mark.
+- p. 145, ¶4: `סבגול ns sōgūl`: The print has the ב clearly, but the transliteration has no b; perhaps סוגול is meant.
+- p. 145, ¶4: `Ha-ṣōfe SA 12`: So in the print. “SA” is read as “Sonderabdruck” (offprint), p. 12.
+- p. 145, ¶4: `עסווס`: The last letter can be ס or final ם in this type. Read as ס, because vol. 2 of the Flora gives עסווס as a variant of סווס.
+- p. 146, ¶5: `פרחלבן T Kil. V 68₆. j VII 37ᵇ₂₈`: So in the print. Both places are in Sheviit (Tosefta 5, Yerushalmi 7); “Kil.” is a slip for “Švi.”. Chapter 12, p. 73, gives line 58 for the same place in the Yerushalmi.
+- p. 146, ¶5: `S. 18 Neubauer 471ᵃ vorl. (Eisenstein 66 …)`: So in the print. By the citation at לופון (p. 144), p. 18 is Neubauer’s and 471a is a page of Eisenstein’s Ozar Midrashim, so a word or a sign seems to be missing.
+- p. 146, ¶5: `j Gn. 30, 37 Gzbgr.`: So in the print. Read as Ginsburger, the editor of the Palestinian Targum.
+- p. 146, ¶5: `nomen plantae. — PSm 3062`: So in the print. The dash cuts one entry in two: “PSm 3062 …” still belongs to קדתא.
+- p. 146, ¶5: `Šaʿarē tĕsūbā`: So in the print, without the háček of tĕšūbā.
+
+## Chapter 17, Gaonen (pp. 148–166)
+
+- p. 149, ¶9: `Hg. 547 HILD.`: So in the print. The page number is far from the other pages cited for this passage (58, 60); perhaps p. 54, line 7 is meant.
+- p. 149, ¶11: `חילבנא oder חילבנא`: So in the print: the same word stands twice. One of the two should begin with ה: Flora 1, 221 quotes the form הילבנא from Geonica. The English gives הילבנא or חילבנא.
+- p. 149, ¶14: `Geonica 321. Ohg Sabbat 1, 21. 61. 50`: So in the print, without a volume for Geonica (Flora 2, 241 cites the word from Geonica, vol. 2, pp. 297, 321, 325) and with the figures 21, 61, 50 in this order.
+- p. 149, ¶16: `Hg 606 HILD.`: So in the print; perhaps p. 60, line 6 is meant.
+- p. 150, ¶19: `Ohg Sabbat 2, 249 and similar references`: So in the print. The second figure is probably the number of a responsum or explanation, not a page: ¶24 cites the same passage as p. 70, no. 249.
+- p. 150, ¶22: `arab. hizér`: So in the print, without a dot under the h, beside ḥizrā and ḥizrē with a dot.
+- p. 151, ¶26: `paḳḳūōt`: So in the print; on p. 150 the word is spelled paḳḳūʿōt.
+- p. 151, ¶29: `Fönnkrautsamens`: So in the print, for Fönkrautsamens (fenugreek seed).
+- p. 151, ¶30: `ǵulǵaun`: So in the print. The Persian word for rose-colored is gulgūn.
+- p. 151, ¶31: `Ohg Sabbat 2 p. 2, 325`: So in the print; the reference is damaged. Perhaps Geonica 2, 325 is meant, which ¶50 cites.
+- p. 151, ¶31: `S. unten 151`: So in the print, although the note itself stands on p. 151.
+- p. 152, ¶36: `southword`: So in the print, for southward; the English keeps Löw's quotation from Post as printed.
+- p. 152, ¶37: `S 34.169`: So in the print, with a point and no space; read as pages 34 and 169 of Schweinfurth.
+- p. 152, ¶37: `ṯamām, ṯumām, ṯummām`: So in the print: three spellings of one Arabic name.
+- p. 153, ¶42: `parfumiert משחא כבישא: man legt`: So in the print; a full stop is missing before משחא כבישא. The English begins a new sentence there.
+- p. 154, ¶52: `Der erste, bei den sie vorkommen`: So in the print, for “bei dem”.
+- p. 154, ¶55: `Zedernholz wird im Wasser feucht`: So in the print. Flora 1, 278 quotes the same saying of Saadia with oak in place of cedar.
+- p. 155, ¶58: `ʾāhū, ʾātād`: So in the print, without the dots under h and t that Löw writes elsewhere.
+- p. 155, ¶58: `ʿausaǵ 64`: So in the print; before 64 a title is missing, probably AS (Dalman, Arbeit und Sitte).
+- p. 155, ¶63: `hiṭṭa`: So in the print, without a dot under the h; the word is ḥiṭṭa (wheat).
+- p. 155, ¶63: `miaʿ`: So in the print; probably maiʿa (storax) is meant.
+- p. 155, ¶72: `שכ̇ר`: So in the print, a kaf with a dot. Probably שג̇ר is meant, Arabic šaǵar, “trees”.
+- p. 155, ¶73: `ṣnaubar`: So in the print; elsewhere in the chapter ṣenaubar.
+- p. 156, ¶75: `טפיח hat drei Bedeutungen: a) eine Pflanze`: So in the print: only the first of the three meanings follows.
+- p. 156, ¶75: `פותא Ohg 1, 210`: So in the print, without the tractate; probably Shabbat, as in the entry חלות חריע (1, 220).
+- p. 157, ¶77: `ʾaḳaḳjā, inǵās`: So in the print; p. 158 has ʾaḳāḳija and ʾinǵāṣ.
+- p. 157, ¶77: `zarġūn`: So in the print here and on p. 158. The Arabic word is zarǵūn (zarjūn), which the English gives.
+- p. 157, ¶77: `ʿusfūr, ʿuṣfūr`: So in the print: two spellings of one word.
+- p. 157, ¶77: `handaḳūḳ, hizir`: So in the print, without dots under the h. handaḳūḳ repeats ḥandaḳūḳ of the same list; hizir is perhaps the word that p. 150 spells hizér.
+- p. 158, ¶80: `kiṯṯā ul-ḥimār`: So in the print; p. 157 has the right form ḳiṯṯā, which the English gives.
+- p. 158, ¶80: `ʿnaʿna`: So in the print, for naʿnaʿ (mint), as on p. 157; the English gives naʿnaʿ.
+- p. 159, ¶84: `(so schreibt auch M. hagadol 3, 21 Zeder: = ...`: So in the print: the bracket is not closed.
+- p. 159, ¶84: `כמונא Feldkümmel 3, 435`: So in the print. In Flora 3, 435 f. כמונא is cumin (Pfefferkümmel), and Feldkümmel is caraway. The English keeps caraway.
+- p. 160, ¶84: `ניניא Ammi 3, 421. 3₇. 9`: So in the print, with a 9 of full size; read as p. 9 of Epstein's text.
+- p. 160, ¶84: `רטיבתא-יבשתא 3, 4`: So in the print, with figures of full size. Read as p. 3, line 4 of Epstein's text, because Flora 3, 4 is on sesame.
+- p. 160, ¶84: `sīsunbar 1, 510. 277`: So in the print, for 1, 510. 2, 77, as in Löw's index (p. 612); the English gives vol. 2, p. 77.
+- p. 160, ¶84: `דפרחי 1, 324 כירושיאתא`: So in the print; the two words belong together, כירושיאתא דפרחי, as in the English.
+- p. 160, ¶84: `ʿabjaḍ`: So in the print, for ʾabjaḍ (abyaḍ, white).
+- p. 162, ¶98: `Angias`: So in the print; the usual form of the name in Josippon is Agnias.
+- p. 162, ¶103: `מורלין A II`: So in the print; what II means after the siglum A is not clear (a second reading, or a second list of A).
+- p. 163, ¶105: `rānig`: So in the print; p. 164 has raniǵ. The Arabic word is rānij.
+- p. 163, ¶107: `pulcedeki`: So in the print; the gloss is not explained.
+- p. 163, ¶107: `ceci Maulbeeren`: So in the print; ceci is Italian for chickpeas, so the gloss is perhaps a miswriting of a word for mulberries (gelsi). Löw himself puts a question mark.
+- p. 163, ¶108: `Bundehišu`: So in the print, a misprint for Bundehišn; the English has the right form.
+- p. 164, ¶108: `raniǵ`: So in the print; p. 163 has rānig.
+- p. 165, ¶118: `zergoilas`: So in the print; the fruit is not identified.
+- p. 165, ¶118: `akaanis`: So in the print; the fruit is not identified.
+- p. 165, ¶118: `sofaifas`: So in the print; probably the Spanish word for jujubes (azufaifas).
+- p. 166, ¶118: `albajotas`: So in the print; Spanish bellotas, acorns.
+- p. 166, ¶118: `פריסין`: So in the print; Löw does not say which fruit is meant.
+- p. 166, ¶118: `maoziz`: So in the print; the fruit is not identified.
+- p. 150, note 1: `Blätter breiter, aber dichter als die der Myrte`: So in the print (vol. 4, p. 577); after "aber" one expects the opposite, perhaps "less dense".
+
+## Chapter 18, Medizinische Schriftsteller (pp. 167–177)
 
 - p. 170, ¶19: `עֹורה pers.`: So in the print: Hebrew letters, with a dot over the ayin for ghayn, that is غورة (Flora, vol. 2, Palmaceae, has غورة, غورك beside Asaf's גורך). The English keeps the printed form.
 - p. 172, ¶40: `דווקום`: Greek daukos. On the scan samekh and final mem are alike; the sense decides. Corrected in the German: `דווקום -> דווקוס`.
@@ -599,7 +482,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 176, ¶68: `iunci rạdix [?]`: The mark on the scan is a speck; the reading is sure. Corrected in the German: `iunci rạdix</i> [?] -> iunci radix</i>`.
 - p. 176, ¶74: `D 1 [?] 83 W`: The print has D 1 83 W, with the figure 1 for the volume number I. Corrected in the German: `D 1 [?] 83 W -> D 1 83 W`.
 
-### Chapter 19, Nachgaonäische Zeit I (pp. 178–200)
+## Chapter 19, Nachgaonäische Zeit I (pp. 178–200)
 
 - p. 178, ¶5: `סואם`: Romanized suēs, with final s. Löw himself writes 'sirpad suās סואס, nicht סוס' in vol. IV, chapter 17. Corrected in the German: `סואם -> סואס`.
 - p. 179, ¶5: `rōtem = ratan`: So in the print. The Arabic word for broom is ratam (compare Hebrew rōtem); the English has ratam.
@@ -664,7 +547,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 198, ¶108: `ciguĕ[?]`: The print has ciguĕ, clear; French ciguë (hemlock) is meant. Corrected in the German: `ciguĕ</i>[?] -> ciguĕ</i>`.
 - p. 200, ¶113: `בונטוש. [?]`: The print is clear; nothing in it asks for the [?]. Corrected in the German: `בונטוש. [?] -> בונטוש.`.
 
-### Chapter 20, Nachgaonäische Zeit II (pp. 201–222)
+## Chapter 20, Nachgaonäische Zeit II (pp. 201–222)
 
 - p. 203, ¶4: `ṣamaǵ iskenderānī`: So in the print (ǵ clear); ṣamġ, gum, is meant. The English has ṣamagh.
 - p. 202, ¶4: `hašīšat ed-dam; hašīšat surūr`: So in the print. The Arabic word has ḥ (ḥašīšat). The English keeps h as Löw prints it.
@@ -826,7 +709,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 220, ¶69: `סנט̇ליר`: The scan has סנטליר. Corrected in the German: `סנט̇ליר -> סנטליר`.
 - p. 214, ¶61: `עוזרין`: The scan has עזררין. Corrected in the German: `עוזרין -> עזררין`.
 
-### Chapter 21, Karäer (pp. 223–231)
+## Chapter 21, Karäer (pp. 223–231)
 
 - p. 227, ¶8: `no. 40 טרוךְ`: The scan has final pe. Flora I 514 (Raphanus) quotes this place of Kaleb: arab. طروف (ṭurūf) = radish. Corrected in the German: `טרוךְ -> טרוף`.
 - p. 228, ¶8: `no. 60 יולךְ`: The scan has final pe. Turkish yulaf, oats. Corrected in the German: `יולךְ -> יולף`.
@@ -853,7 +736,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 225, ¶8: `no. 7 שוגאן[?]`: The word is clear on the scan. Corrected in the German: `שוגאן[?] -> שוגאן`.
 - p. 225, ¶8: `no. 12 זיזפון[?]`: The word is clear on the scan. Corrected in the German: `זיזפון[?] -> זיזפון`.
 
-### Chapter 22, Palästina-Hebräisch (pp. 232–240)
+## Chapter 22, Palästina-Hebräisch (pp. 232–240)
 
 - p. 232, ¶3: `Minzkraut`: So in the print. Rendered “mint”: Löw’s point seems to be Minze (mint) taken as Münze (coin), as in Katzenminze; the Magdir gives דרכמונית to Tordylium.
 - p. 233, ¶4: `Lexidia des Waʿad ha-lāšōn`: So in the print. Name of the series not verified; kept as printed.
@@ -893,7 +776,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 237, ¶59: `Erophila אביבית[?]`: The word is clear on the scan. Corrected in the German: `אביבית[?] -> אביבית`.
 - p. 239, ¶74: `Tordylium דרכמונִית[?]`: The mark on the scan is a speck; the reading is sure. Corrected in the German: `דרכמונִית[?] -> דרכמונית`.
 
-### Chapter 23, Jargon (pp. 241–252)
+## Chapter 23, Jargon (pp. 241–252)
 
 - p. 244, ¶12: `הזלנום`: Glosses hazelnuß. On the scan samekh and final mem are alike; the sense decides. Corrected in the German: `הזלנום -> הזלנוס`.
 - p. 250, ¶44: `unasdus`: So in the print. Flora, vol. 1, p. 495, which this list cites, has uuasdus: that is meant. The English keeps the printed form.
@@ -928,7 +811,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 250, ¶40: `spirlingen 3, 238`: So in the print. Löw lists the word among the glosses for the pear; it is probably Speierling, the fruit of Sorbus domestica (Flora, vol. 3, p. 248). Sense given: sorb apples.
 - p. 248, ¶20: `kluḅnik[?]`: The mark on the scan is a speck; the reading is sure. Corrected in the German: `kluḅnik[?] -> klubnik`.
 
-### Chapter 24, Garten und Park (pp. 253–286)
+## Chapter 24, Garten und Park (pp. 253–286)
 
 - p. 254, ¶10: `Jud. 9, 1`: So in the print (scan). The parable of Jotham is Judges 9:8–15; perhaps a cut-off number. Note 1a.
 - p. 255, ¶16: `⁵² T X 349₃₀`: So in the print (scan). After Bm 10, 6 this is Tosefta Bava Metzia, but p. 349 of Zuckermandel lies in Bava Kamma: probably 394₃₀. English keeps 349.
@@ -1012,7 +895,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 265, note 9: `⁶⁷ᵇ[?]`: The scan of p. 265 has ⁶⁷ᵇ (number of the list in section b). Corrected in the German: `⁶⁷ᵇ[?] -> ⁶⁷ᵇ`.
 - pp. 259, 265, 266, 267, notes 3, 4, 7, 8, 9, 10: `²⁷⁶ …; ⁹ …; ³⁰ . …; ⁴⁸ .; ²⁴ . …; ¹²² .`: These six are not notes of Löw: the print has no footnotes there. The transcription turned a raised number of the running text into a footnote mark and copied other text of the chapter into the note. The scans have in place of the marks: p. 259 “²⁶⁶, ²⁷⁶ wird von ḳarfīf” (piece 1, para 32) and “Kluge⁹ sv.” (piece 1, para 34: the ninth edition); p. 265 “überall gleich ³⁰.” and “neben dem Hause ⁴⁸. ²⁴. ⁶⁷ᵇ.” (piece 2, para 75); p. 266 “baal ha-ginna ²⁴” (piece 2, para 84); p. 267 “von Jericho ¹²². ⁷⁰” (piece 2, in the sentence on Sebaste). The editor should put the numbers back in the German and the English and take out the six notes.
 
-### Chapter 25, Halacha (pp. 287–301)
+## Chapter 25, Halacha (pp. 287–301)
 
 - p. 288, ¶8: `בומבערי`: So in the print (seen on the scan). The gloss for blackberries lacks a resh; perhaps ברומבערי (Brombeere) is meant. Kept.
 - p. 289, ¶11: `finta de la çarça idea`: So in the print (seen on the scan). No Spanish word “finta” fits; probably fruta. The gloss in brackets follows that sense.
@@ -1043,7 +926,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 300, ¶68: `טעטין`: So in the print (seen on the scan). Should mean tobacco or snuff; perhaps טיטין / טיטון. Kept.
 - p. 300, ¶69: `Piazza Novana; Pamphil`: So in the print (seen on the scan). English: Piazza Navona, Pamphili (the usual forms).
 
-### Chapter 26, Ritus (pp. 302–313)
+## Chapter 26, Ritus (pp. 302–313)
 
 - p. 302, ¶6: `Erbsen zum ză̄chōr`: The print has only the macron, no breve. Corrected in the German: `Erbsen zum <i>ză̄chōr -> Erbsen zum <i>zāchōr`.
 - p. 302, ¶6: `Beim ză̄chōr`: The print has only the macron, no breve. Corrected in the German: `Beim <i>ză̄chōr -> Beim <i>zāchōr`.
@@ -1066,18 +949,18 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 312, ¶106: `mehabešṭ we-talmido`: So in the print. Perhaps talmidaw (his pupils) is meant; kept as ve-Talmido.
 - p. 313, ¶110: `Bodenschatz berichtet 1728`: So in the print. Bodenschatz's Kirchliche Verfassung der heutigen Juden appeared in 1748-49 (general knowledge, not on disk); 1748 is probably meant. Kept.
 
-### Chapter 27, Die Pflanzen der jüdischen Küche (pp. 314–316)
+## Chapter 27, Die Pflanzen der jüdischen Küche (pp. 314–316)
 
 - p. 314, ¶4: `kpaba (p. 192 ein Gewürz)`: So in the print. The word is not identified; left without a sense.
 - p. 314, ¶4: `raisin`: French for grape; in a recipe perhaps raisins (raisin sec). The English has [grape].
 - p. 314, ¶4: `Algier`: Beside France, Poland and Romania the country is probably meant: the English has Algeria.
 
-### Chapter 28, Maße (pp. 317–318)
+## Chapter 28, Maße (pp. 317–318)
 
 - p. 318, ¶6: `Kid. 1, 6`: So in the print. Maimonides gives the weights of dinar, issar, darkemon and peruta on Mishnah Kiddushin 1:1 and the sela on 1:2; on 1:6 there is no such reckoning in the text on disk. Kept, with note 1a.
 - p. 317, ¶4: `Goldmann, Ölbaum p. 28`: So in the print. The title of the book is Der Ölbau in Palästina; the English has Ölbau.
 
-### Chapter 29, Handel und Anbau (pp. 319–331)
+## Chapter 29, Handel und Anbau (pp. 319–331)
 
 - p. 321, ¶14: `⁵) … ⁷)`: So in the print: the list of sources goes from 5 to 7. The missing ⁶) probably belonged before Koh. r. 6, 1. 9, 13. Translator's note.
 - p. 321, ¶14: `Sifra 28 Weiss`: So in the print. Flora, vol. 1, pp. 69 and 106, has Sifra 28ᵃ for the same passage (Vayikra Dibbura DeChovah, ch. 22:7).
@@ -1102,7 +985,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 326, ¶39: `De suikerhandel van Amsterdam 1813`: So in the print. 1813 is probably the end of the period in the title of the book and not its year (from general knowledge). Kept.
 - pp. 320-330, ¶6, 24, 34, 38, 61: `^{1}) … ^{2}) after the page marks`: Pages 319-331 have no printed footnotes. The six notes are Löw's addenda (vol. 4, pp. 578 and 586), which the edition hangs on the beginning of the page. None is a raised number of Löw's read as a footnote mark. No change needed.
 
-### Chapter 30, Folklore (pp. 332–340)
+## Chapter 30, Folklore (pp. 332–340)
 
 - p. 333, ¶10: `GA RŠbA 393`: So in the print (scan). Teshuvot haRashba part I on disk has the responsum to R. Jacob b. Makhir (old cock, head in its feathers, garlic on the door) as no. 395:1-3. Löw's number is kept, with translator's note.
 - p. 334, ¶13: `ġubbeire DALMAN AS 1, 429. 543. 547).`: So in the print (scan): the opening bracket before Dalman is missing; the English has it. The senses Inula undulata or Ambrosia maritima are from Löw's own addendum (vol. 4, p. 505).
@@ -1118,7 +1001,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 340, ¶40: `Hosbeja`: So in the print (scan), and nowhere else in the Flora. Probably Hasbaya at the foot of Mount Hermon, but not proved (Zion 1930 is not on disk). The English keeps Löw's form.
 - p. 340, ¶37: `f Blumen und Bäume auf Gräbern`: So in the print (scan). Section f is not in the list of contents at the head of the chapter (para 2), which ends with e. Kept.
 
-### Chapter 31, Aberglaube (pp. 341–349)
+## Chapter 31, Aberglaube (pp. 341–349)
 
 - p. 341, ¶4: `מפּני ברקות, LA פּני ברקי׳, לפּני רבים`: So in the print. Sense of ברקות not clear, as Löw says; left without a translation. The Tosefta on disk (Shabbat 7:4; Lieberman 6:7) has פני ברקי', פני ברקית; ברקית is an eye disease in Tosefta Shabbat 8:10 Lieberman, but Löw does not say so.
 - p. 342, ¶15: `Ṣēdā le-dereḳh`: The point under k is a speck; Löw writes derekh elsewhere. Corrected in the German: `le-dereḳh -> le-derekh`.
@@ -1154,7 +1037,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 348, ¶41: `Rabbenu Tam (1000-1071)`: So in the print; he lived about 1100–1171. Note 1f.
 - p. 349, ¶45: `C<small>ARUZ</small>`: So in the print; J. V. Carus, Geschichte der Zoologie, is meant. English: Carus.
 
-### Chapter 32, Agada und Dichtung (pp. 350–364)
+## Chapter 32, Agada und Dichtung (pp. 350–364)
 
 - p. 350, ¶2: `Perek Šīrā`: The scan has a dot under the k. Corrected in the German: `Perek Šīrā -> Pereḳ Šīrā`.
 - p. 350, ¶6: `Abot Natan 34 p. 119`: So in the print; the passage stands in chapter 39 of version 1 (tn 1a).
@@ -1182,7 +1065,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 358, note 1: `J<small>OSEF</small> M<small>ASSEB</small>`: Joseph Massel, the Hebrew poet and printer in Manchester, is meant (from general knowledge); the English has Massel. Print or transcription error: no scan of p. 586 on disk, so no fix.
 - p. 351, ¶8: `M. Till. z. St.`: So in the print. The saying of R. Aḥa is not in Midrash Tehillim 96 on disk; it stands in Pesikta DeRav Kahana 27 and Leviticus Rabbah 30:4, as Löw cites.
 
-### Chapter 33, Symbolik (pp. 365–378)
+## Chapter 33, Symbolik (pp. 365–378)
 
 - p. 365, ¶2: `c) Tropen … g) Sprichwörter`: So in the print. The contents list has seven parts, a to g; the headings of the chapter run a to f, and there is no heading for the tropes. The English keeps both as printed.
 - p. 371, ¶55: `die Sphären`: So in the print. The Maggid Meisharim has ספירן, the sefirot. The English keeps spheres. Note 1a.
@@ -1201,7 +1084,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 377, ¶96: `Portas vasia Samo`: So in the print; probably vasa. The English keeps vasia.
 - p. 378, ¶98: `Paʿaneaḫ[?]`: The print has ḥ with the dot below: Paʿaneaḥ. Corrected in the German: `Paʿaneaḫ[?] -> Paʿaneaḥ`.
 
-### Chapter 34, Kunst (pp. 379–395)
+## Chapter 34, Kunst (pp. 379–395)
 
 - p. 380, ¶7: `RIEFENBERG`: So in the print. The author of Palästinensische Kleinkunst (Berlin 1927) is Adolf Reifenberg; the English has Reifenberg. From general knowledge.
 - p. 381, ¶14: `NARKESS`: So in the print. The curator of the Bezalel Museum is Mordecai Narkiss; the English has Narkiss. From general knowledge.
@@ -1231,7 +1114,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 394, ¶81: `Sosso, WELINGALIA, ABOLAIS, SUZMIENTO, LINDSBERG`: So in the print; perhaps misprints. Kept as printed; to be checked in the Jewish Encyclopedia, s.v. Coats of Arms.
 - p. 379 (note 2), n2: `CRAWFOOT-BALDENSPERGER`: So in the print (seen on the scan of p. 587); three lines below, in the addendum to p. 409, the same page prints CROWFOOT-BALDENSPERGER. The authors are Grace M. Crowfoot and Louise Baldensperger (From Cedar to Hyssop), so the English has Crowfoot.
 
-### Chapter 35, Jede Pflanze hat ihren Stern (pp. 396–399)
+## Chapter 35, Jede Pflanze hat ihren Stern (pp. 396–399)
 
 - p. 397, ¶5: `מזר von Eiern`: The print has a dalet with a dot above, probably for Arabic ḏ (mḏr, to be rotten, of eggs). Corrected in the German: `gehört zu מזר von -> gehört zu מד̇ר von`.
 - p. 397, ¶5: `ממדרא[?]`: The print is clear. Corrected in the German: `ממדרא[?] -> ממדרא`.
@@ -1240,7 +1123,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 398, ¶11: `הצמ״ה`: So in the print. Probably the periodical Ha-Tzofeh (Ha-Tzofeh me-Eretz Hagar, later Ha-Tzofeh le-Ḥokhmat Yisrael), which Löw cites elsewhere as הצמא״ה; not checked in a source. Kept.
 - p. 398, ¶13: `Im 15. Jh. ... Samuel Masnuth`: So in the print. Samuel b. Nissim Masnut is usually placed earlier (13th century); not checked in a source. Kept.
 
-### Chapter 36, Kabbala und Alchemie (pp. 400–402)
+## Chapter 36, Kabbala und Alchemie (pp. 400–402)
 
 - p. 400, ¶5: `רזין כתומים. [?]`: The first letter in the print is a samekh, as in דרמוסקין two lines below. The Zohar has סתימין. Corrected in the German: `רזין כתומים. [?] -> רזין סתומים.`.
 - p. 400, ¶5: `רזין טמירין פשט, דרש, רמז`: So in the print: רזין טמירין stands first, with no comma after it, probably misplaced at the turn of the line. In the Zohar (Balak, vol. 3, p. 202a) it stands after gematria. The English follows the print, with note 1a.
@@ -1250,7 +1133,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 402, ¶11: `כגון עתירי דבי מרקיעיא ... סבסגין`: So in the print. The end is not clear; note 1c gives the sense of the beginning.
 - p. 402, ¶14: `Sefer ha-berit I 65ᵇ`: Not on disk; I read as volume 1 (it can also be part 1).
 
-### Chapter 37, Jüdische Beziehungen (pp. 403–415)
+## Chapter 37, Jüdische Beziehungen (pp. 403–415)
 
 - p. 404, ¶10: `Mosesbráten [?]`: The print has Mosesbraten with a stray speck above the a, and no [?]. Corrected in the German: `Mosesbráten [?] -> Mosesbraten`.
 - p. 403, ¶5: `(p. 120)`: The place is Leunis p. 120, not Löw's own volume: vol. 2, p. 433 says 'Leunis p. 120 n. 13 errs when he wants to trace cicer back to Hebrew kikkar'. English: ibid., p. 120.
@@ -1285,7 +1168,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 587, note 3: `F 1, 536 n. 4, 508`: Read as vol. 1, p. 536 note, and vol. 4, p. 508 (the addendum to that note: stones on Mount Carmel, melons cursed by Elijah). Checked in the text of the Flora.
 - p. 403, ¶5: `baḳlat und šauk el-jahudijja`: Löw gives no sense. [herb and thorn of the Jewess] follows the Arabic construct; el-yahudiyya could also mean the Jewish community.
 
-### Chapter 38, Pflanzen als Namen (pp. 416–430)
+## Chapter 38, Pflanzen als Namen (pp. 416–430)
 
 - p. 416, ¶5: `כשק[?]`: The print has final pe, clearly. Corrected in the German: `כשק[?] -> כשף`.
 - p. 416, ¶10: `הציר = הארא`: Enlarged 9 times, he (short left leg) and ḥet (long left leg) differ: both words have ḥet in the print. Corrected in the German: `הציר = הארא -> חציר = חארא`.
@@ -1326,7 +1209,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 423, ¶62: `benefseğ`: The print has a circumflex over the g. Corrected in the German: `benefseğ -> benefseĝ`.
 - p. 429, ¶86: `šōšannā sehr oft`: So in the print: šöšannā, a misprint for šōšannā. The German follows the print. Corrected in the German: `šōšannā</i> sehr -> šöšannā</i> sehr`.
 
-### Chapter 39, Philosophie und Wissenschaft (pp. 431–467)
+## Chapter 39, Philosophie und Wissenschaft (pp. 431–467)
 
 - p. 431, ¶2: `Jakob Albalag`: So in the print. Löw himself has Isak Albalag in the heading of section h (p. 446), so Jakob is a slip here. Kept; the editor may correct it to Isaac.
 - p. 432, ¶8: `wo neulich die Läufer`: So in the print; probably meant: nämlich (namely). Translated as printed: of late.
@@ -1394,7 +1277,7 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 433, note 2: `כרסיאה`: The print has a samekh at the beginning; Löw's guess Syria fits it. Corrected in the German: `כרסיאה -> סרסיאה`.
 - p. 433, note 2: `נצרא`: So in the print, clear. The country is not identified; left without a sense.
 
-### Chapter 40, Anhang (pp. 468–482)
+## Chapter 40, Anhang (pp. 468–482)
 
 - p. 473, ¶104: `giuzā[?]`: The scan shows gauzā (nut): the a after g is worn and has a speck above it. Corrected in the German: `<i>giuzā</i>[?] -> <i>gauzā</i>`.
 - p. 475, ¶141: `היה תדוני`: The scan shows חיה תדוני. The word תדוני is Löw's misprint: his correction (vol. 4, p. 591; note 1) gives אדוני, that is חיה אדוני. The scan of p. 591 has a clear dalet. Corrected in the German: `היה תדוני -> חיה תדוני`.
@@ -1446,3 +1329,38 @@ lines are open: errors of the print itself, references that do not agree, words 
 - p. 482, ¶155: `F[?] 2, 200`: The print has F. Corrected in the German: `F[?] 2, 200 -> F 2, 200`.
 - pp. 480–482, ¶155: `brackets`: The brackets that do not close in 29a and 68 and the missing stop after 71 are so in the print.
 - p. 483, note 1: `ארוני`: The scan of p. 591 has a clear dalet, the same letter as in תדוני on p. 475. Corrected in the German: `ארוני -> אדוני`.
+
+## Links to Sefaria, chapters 6–11 and 14–16
+
+Tested with `scripts/check_sefaria_links.py` against Sefaria's public API (23-Dec-2026). Every link leads to an existing chapter, verse or leaf. The test compares a word that Löw quotes with the Hebrew text there; the lines below are what it left open.
+
+### The word was not found at the place
+
+- Ch. 6, p. 55, ¶9: `רטה, T Tahorot 4`: not in Sefaria's text of that chapter.
+- Ch. 14, p. 96, ¶79: `שעף, T Mikvaot 6`: not in Sefaria's text of that chapter; the word stands in Tosefta Chullin 2:2 and Parah 6:3.
+- Ch. 14, p. 96, ¶81: `סרף, T Pesachim 1`: Löw gives it as a variant; not in Sefaria's text of that chapter (it has סרף in 2:21).
+- Ch. 16, p. 143, ¶3: `חפריתא, j Sheviit 3 (34c)`: not in Sefaria's text of that chapter.
+- Ch. 16, p. 145, ¶4: `נכורתא, j Sheviit 7 (37b)`: not in Sefaria's text of that chapter.
+- Ch. 16, p. 145, ¶4: `סורם, j Nedarim 4 (38d)`: Sefaria has סורס (final mem for samekh).
+- Ch. 16, p. 142, ¶3: `איזייא, Lamentations Rabbah 1`: Löw cites Buber's edition, which was not tested; the word is in Yerushalmi Maaser Sheni 4, which he cites with it.
+- Ch. 16, p. 144, ¶4: `כבריתא, Jeremiah 2:22, Malachi 3:2` and ch. 14, p. 96, ¶79 `שעבי, Genesis 37:25`: words of the Peshitta and of the Samaritan Targum, which Sefaria's Hebrew text of the verse cannot confirm.
+
+### Another place has the word (the English keeps Löw's reference and has a translator's note)
+
+- Ch. 6, p. 53, ¶7: `Song of Songs Rabbah 6:5`: 5:16.
+- Ch. 14, p. 96, ¶83: `Maimonides, Hilkhot Mikvaot 2:1`: 2:2.
+- Ch. 14, p. 97, ¶89: `Bekhorot 6a`: Keritot 6a.
+- Ch. 14, p. 98, ¶92: `Maimonides, Kelei ha-Mikdash 2:2`: 2:4.
+- Ch. 14, p. 106, ¶161: `Shabbat 110a`: 110b.
+- Ch. 16, p. 143, ¶3: `j 5 (37b), דן וצר`: Yerushalmi Sheviit 7.
+- Ch. 16, p. 146, ¶5: `T Kilayim 5 and j 7 (37b), פרחלבן`: Tosefta Sheviit 5 and Yerushalmi Sheviit 7.
+
+### No link, because Sefaria has no such chapter
+
+- Ch. 6, p. 53, ¶5: `Tosefta Berakhot 7`.
+- Ch. 16, p. 143, ¶3: `Tosefta Eruvin 11`: the word stands in chapter 8 there.
+
+### Not tested
+
+- Links in sentences where Löw quotes no word in Hebrew script: only the existence of the place was tested.
+- The leaf, column and line numbers of the Yerushalmi and the page and line numbers of Zuckermandel's Tosefta.

@@ -1,0 +1,1080 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 1,
+   "para": 1,
+   "text": "1. Introduction. [p. 1]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 2,
+   "text": "<b>1a</b> In the <i>Erziehung des Menschengeschlechts</i> [The Education of the Human Race], the greatest, richest and freest of his books, though not the best known <span class=\"cit\">(Gundolf, <i>Lessing</i>, 1929, p. 6)</span>, Lessing strikingly worked out the infinite influence of the word of Scripture on the faithful. He used the image of the catechism, of which only the tables are left and which nevertheless still presents the whole content to posterity. Nowhere does this hold true as it does among the Jews."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 2,
+   "text": "In his construction Lessing evidently thought of no other example than this one, although Alexandrians read their Homer, and Persians their Avesta, with exactly the same eyes as Jews read their Bible."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 2,
+   "text": "Yet it would be mistaken to rate the influence of the word of Scripture on its adherents too highly."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 2,
+   "text": "Since the whole outlook of the believer in Scripture was steeped in religion, everything was referred back to religion, that is, to the Bible as its fully valid representative."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 2,
+   "text": "Now the conditions of each present time had to put up with being cut to the measure of the Bible. Yet, by virtue of the inexorable logic of facts, they in turn exercised a significant influence on the interpretation of Scripture."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 2,
+   "text": "The most interesting thing in the history of the halakhah is the process by which what has come about in history comes to terms with the word of Scripture."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 2,
+   "text": "It is precisely the authorities who seem to hold most strictly to the letter, e.g. R. Akiva, who, looked at closely, make the word of Scripture most open to reinterpretation in accordance with life. And precisely the most surprising derivations and the most questionable inferences are the clearest marks of a reckoning with a changed situation, which, despite all veneration of the divine word, involuntarily goes beyond that word."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 2,
+   "text": "What is astonishing is not the Rabbis’ minute attention to detail, but the intellectual energy with which they were able to keep life and teaching connected, an energy called forth and nourished by the unshakable, deep-rooted conviction of the divinity of the teaching."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 2,
+   "text": "From [p. 2] his own standpoint Wellhausen <span class=\"cit\">(<i>Israelitische und jüdische Geschichte</i>, 4th ed., 1901, p. 302)</span> puts it thus: The Pharisees stood up for the further development of the Torah."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 2,
+   "text": "“Through their exegesis they disregarded the letter of Scripture, with quite deliberate arbitrariness.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 3,
+   "text": "The relations of the Jews to the plant world are, like the whole of Jewish life, interwoven throughout with religious views and customs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 3,
+   "text": "Legal rules led the Rabbis to study the flora of their surroundings thoroughly, just as legal rules compelled them to know the fauna."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 3,
+   "text": "Homiletic discourses and moral discussions led to thoughtful interpretation of the phenomena of plant life."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 3,
+   "text": "Halakhah and Aggadah preserve a treasure of popular knowledge of nature."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 3,
+   "text": "In more recent times, therefore, many have voiced the wish that the botanical information of the Talmud be collected."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 3,
+   "text": "So, for example, Sprengel <span class=\"cit\">(<i>Geschichte der Botanik</i>, vol. 1, p. 175)</span>, Meyer and Clément-Mullet, who on this occasion, to be sure, betray a naive but not surprising unfamiliarity with Jewish literature."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 3,
+   "text": "Individual attempts to fulfill this wish have been made, though with very little success."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 3,
+   "text": "My <i>Flora</i> is the first attempt to draw an approximately complete picture of the relations of the Jews to the plant kingdom."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 4,
+   "text": "The task was, first of all, to determine the plants of the Jewish sources."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 4,
+   "text": "The Hebrew and Aramaic plant names had to be identified."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 4,
+   "text": "It seemed advisable to attempt the solution of this task in the order of the natural plant families."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 4,
+   "text": "Further, it was necessary to establish which cultivated plants had become known to the Jews, and when these plants appeared in history."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 4,
+   "text": "The relations of the plant world to law, Aggadah and folklore could not be passed over."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 5,
+   "text": "To determine the plant names I have drawn on the Aramaic and Arabic sources."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 6,
+   "text": "The oldest part of my collection dates from the year 1874. I tried to give the lexical treatment of the material in my <i>Aramäische Pflanzennamen</i> <span class=\"cit\">(Leipzig, 1881)</span>, but I must remark that I would no longer wish to vouch for the identifications that I gave then."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 7,
+   "text": "The determination of the plants named in the Jewish sources was in large part very difficult."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 7,
+   "text": "The preliminary studies were mostly inadequate."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 7,
+   "text": "Old Beckmann warned as early as 1799: with technical terms one must not trust the dictionaries <span class=\"cit\">(vol. 4, p. 11)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 8,
+   "text": "[p. 3] I treated a small part of the material used here earlier, in monographs: asphodel, emmer, bitter vetch and vetch, <i>ezov</i> [hyssop], <i>karpas</i> [celery], rice, lily, <i>Cuscuta</i> [dodder], <i>borit</i> [soap plant], squill and horsetail."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 8,
+   "text": "These were attempts to master the stubborn material."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 8,
+   "text": "I gave a condensed summary of my results in the <i>Jewish Encyclopedia</i> (<i>Plants, Botany, Horticulture</i> and the articles: <i>Beet, Lily, Millet, Myrtle, Nard, Oil, Rose, Thorns and Thistles, Willow</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 9,
+   "text": "I have likewise collected names of animals and minerals."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 9,
+   "text": "Individual animal families have appeared as monographs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 9,
+   "text": "God willing, I hope still to be able to lay the fauna and the minerals of the Jews before my colleagues in the field."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 3,
+   "para": 10,
+   "text": "1b. The plant world of Palestine."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 11,
+   "text": "N. I. Vavilov establishes the five most important centers of origin of the cultivated plants."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 12,
+   "text": "The first center is southwestern Asia, including India, southern Afghanistan and the adjoining regions of Bukhara, Kashmir, Persia, eastern and central Asia Minor, and Transcaucasia."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 12,
+   "text": "From this immense center have come the soft wheats, as also <i>Triticum compactum</i> [club wheat], likewise rye, small-seeded flax, small-seeded peas, lentils, <i>Cicer</i> [chickpea], a number of vegetables, Indian cottons, and a number of fruit trees, such as apricot, peach and the like."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 13,
+   "text": "The third center, the hearth of the Mediterranean region, comprises the whole coast of the Mediterranean with Syria, Palestine, Greece and its islands, the Iberian and Apennine peninsulas, and the western and southwestern regions of Asia Minor together with Egypt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 13,
+   "text": "The Mediterranean region is above all the original home of some fruit trees: the olive tree, the carob and the fig tree; further, of cultivated species of oats, of the large-seeded varieties of flax, of the large-fruited pulses: horse beans, lentils, <i>Lathyrus</i> [vetchling], <i>Ervum monanthos</i> [one-flowered vetch], <i>Ervum ervilia</i> [bitter vetch] etc., of such fodder plants as <i>Hedysarum coronarium</i> [sulla] and <i>Trifolium alexandrinum</i> [Egyptian clover], and of many vegetables <span class=\"cit\">(<i>Verhandlungen des V. internationalen Kongresses für Vererbungswissenschaft</i>, Berlin, 1927, vol. 1; <i>Die Ernährung der Pflanze</i>, Berlin, 1928, p. 373)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 14,
+   "text": "In high antiquity we already find in Palestine the immigrant cultivated plants of the first center beside the native fruit trees, the olive tree and the fig."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 14,
+   "text": "Tacitus finds almost no difference between [p. 4] the Italian and the Palestinian cultivated plants: <i>uber solum, fruges nostrum ad morem praeterque eas balsamum et palmae</i> [a fertile soil, crops after our manner and, besides these, balsam and palms] <span class=\"cit\">(<i>Histories</i> 5:6)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 15,
+   "text": "The difference between the ancient plant cultivation of Palestine and that of China meets us clearly in the book <i>Zhouli</i> — allegedly from the year 1100 BCE — which names 6 field crops as already known in primeval times: barley, bean, soybean, two species of millet, and rice, whose introduction is ascribed to the emperor Shennong (2838–2699 BCE) <span class=\"cit\">(v. Lippmann, <i>Geschichte des Zuckers</i>, 2nd ed., p. 256)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 16,
+   "text": "The biblical praise of Palestine as a land where milk and honey flow is explained by Nahmanides in his commentary on Ex 2:8{tn:a} <span class=\"cit\">(fol. 46c)</span>: The land is praised as a region of good air, offering good pasture and abundant water."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 16,
+   "text": "Abundant milk is produced only where there is healthy air and abundant green fodder."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 16,
+   "text": "But since good green fodder thrives only on meadows and mountain slopes, it is stressed that for this reason there is also rich soil, whose fruits are juicy and sweet until they overflow with honey."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 16,
+   "text": "It is a land whose grain, new wine and oil are famous, as are its flocks and herds."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 16,
+   "text": "According to the Mishnaic conception, Palestine is the highest land on earth (Sifre Deuteronomy 23 <span class=\"cit\">(p. 69b)</span>, 37 <span class=\"cit\">(p. 75b)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 16,
+   "text": "No soil brings forth its produce so easily as the Palestinian (Sifre Deuteronomy 37 <span class=\"cit\">(p. 76b)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 16,
+   "text": "Its fruits are the most digestible, and their yield exceeds the land’s own needs (Sifre Deuteronomy 316 <span class=\"cit\">(p. 135b)</span>; Yalkut Shimoni, Isaiah 268{tn:b})."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 17,
+   "text": "The “glory of Palestine” was found in the biblical verse Deut 8:8, where the promised land is extolled as a land of wheat and barley, grapevine, fig and pomegranate, olive tree and date palm — so <i>devash</i>, honey, of the text was understood."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 17,
+   "text": "These are the “seven species” (Mishnah Bikkurim 1:3; Sifre Deuteronomy 297 <span class=\"cit\">(p. 127a)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 17,
+   "text": "Richard Beer-Hofmann, in <i>Jaákobs Traum</i> <span class=\"cit\">(p. 132, line 1212)</span>, has Gabriel say:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 18,
+   "text": "Land — whose meadows heaven’s rain waters,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 19,
+   "text": "Whose earth repays the seed a hundredfold."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 20,
+   "text": "Thereupon Uriel:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 21,
+   "text": "With springs, brooks, deep wells within,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 22,
+   "text": "Grain, honey, wine, oil, fig and pomegranate! …"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 23,
+   "text": "The exceedingly rich plant world of Palestine, which belongs in the coastal land to the Mediterranean flora, in the hill country to the Oriental steppe vegetation, and in the <i>Ghor</i> [the Jordan depression] to the subtropical flora, is extolled in Bible and Talmud just as in secular literature."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 23,
+   "text": "In the first centuries CE it is said: Palestine’s vegetation is very rich. [p. 5] Its fertility rose to its highest point when Israel took possession of the land and when it went out into exile (Sifre Deuteronomy 37 <span class=\"cit\">(p. 76b)</span>, 316 <span class=\"cit\">(p. 135b)</span>; Pesikta Rabbati <span class=\"cit\">(p. 132a)</span>; Yalkut Shimoni, Jeremiah 328)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 23,
+   "text": "But its fertility will prove still more glorious in the time of the Messiah."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 23,
+   "text": "On the day of sowing the fruit will ripen; indeed, even the wood of the fruit trees will become edible{tn:c} (Midrash Tehillim 23:4 <span class=\"cit\">(ed. Buber, p. 200)</span>; Song of Songs Rabbah 4:11 <span class=\"cit\">(ed. Romm, fol. 28b)</span>; Numbers Rabbah 19:26 <span class=\"cit\">(ed. Romm, fol. 82b)</span>; <span class=\"cit\">see Ginzberg, <i>Legends</i>, vol. 6, p. 21</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 23,
+   "text": "Wonderful, too, was the yield in the time of Queen Salome: wheat as large as kidneys, barley as large as olives, peas as large as gold denars!{tn:d}"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 23,
+   "text": "Samples of it were kept for the later generations, so that one might see what the consequences of sin are (Sifra, Bechukotai <span class=\"cit\">(ed. Weiss, p. 110d)</span> and parallels)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 23,
+   "text": "It is unseemly, indeed insolent, that the soil, plowed and manured, does not refuse its yield to the conquerors even after the Destruction (Yerushalmi Taanit 4 <span class=\"cit\">(69b, line 31)</span>; Lamentations Rabbah, Petichta, end)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 23,
+   "text": "Miriam’s well accompanied Israel on its wandering in the desert (Taanit 9a)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 23,
+   "text": "Each of the 12 encamped tribes channeled the water to itself and planted fig, apple and pomegranate trees, and grapevines too, all of which bore fruit on the very same day, as once in the time of the Creation (Yalkut Shimoni, Haggai, beginning)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 24,
+   "text": "In this connection let Irenaeus, <span class=\"cit\"><i>Adversus haereses</i> 5:33</span>, be recalled: <i>Multitudinem autem tritici et vini quomodo haereditavit hic, qui propter famem factam in terra, in qua habitabat, in Aegyptum transmigravit, subiectus Pharaoni, qui tunc regnabat in Aegypto?</i> [But how did he inherit an abundance of wheat and wine, he who, because of the famine that had come about in the land in which he dwelt, moved to Egypt, subject to Pharaoh, who then reigned in Egypt?]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 24,
+   "text": "<i>Praedicta itaque benedictio ad tempora regni sine contradictione pertinet, quando regnabunt iusti surgentes a mortuis: quando et creatura renovata et liberata multitudinem fructificabit universae escae, ex rore coeli et ex fertilitate terrae;</i> [The blessing foretold therefore belongs unquestionably to the times of the kingdom, when the just will reign, rising from the dead: when creation too, renewed and set free, will bear an abundance of every kind of food, from the dew of heaven and from the fertility of the earth;]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 24,
+   "text": "<i>quemadmodum presbiteri meminerunt, qui Joannem discipulum Domini viderunt, audisse se ab eo, quemadmodum de temporibus illis docebat Dominus, et dicebat: Venient dies, in quibus vineae nascentur singulae decem millia palmitum habentes, et in una palmite dena millia brachiorum, et in uno vero palmite dena millia flagellorum, et in unoquoque botro dena millia acinorum, et unumquodque acinum expressum dabit viginti quinque metretas vini…</i> [as the elders, who saw John, the disciple of the Lord, remember having heard from him how the Lord used to teach about those times and say: The days will come in which vines will grow, each having ten thousand shoots, and on one shoot ten thousand branches, and on one shoot again ten thousand twigs, and on every cluster ten thousand grapes, and every grape, when pressed, will give twenty-five measures of wine …]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 24,
+   "text": "<i>Similiter et granum tritici decem millia spicarum generaturum, et unamquamque spicam habituram decem millia granorum et unumquodque granum quinque bilibres similae clarae mundae; et reliqua autem poma et semina et herbam secundum congruentiam iis consequentem…</i> [Likewise a grain of wheat too will bring forth ten thousand ears, and every ear will have ten thousand grains, and every grain five double pounds of clear, pure fine flour; and the other fruits too, and seeds and grass, in the proportion that befits them …]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 25,
+   "text": "The praise of Palestine is at the same time evidence of its ancient cultivation."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 25,
+   "text": "Rosen says very rightly that one must not believe that the vine thrives anywhere [p. 6] in Palestine without care."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 25,
+   "text": "Only the diligence and the insight of man can compel the soil in Palestine to give its yield."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 25,
+   "text": "Where this condition is lacking, the soil at once takes on the character of a waste."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 25,
+   "text": "To this peculiarity refers the reason given in Gen 2:5, “for there was no man there to till the land” <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 12, p. 502)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 26,
+   "text": "The number of biblical plant names, some 120, does not match the rich vegetation of Palestine."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 26,
+   "text": "The legal part of the Bible has occasion to mention a whole series of animal names, whereas for plant names we are dependent on chance mention in narrative, prophetic or poetic writings."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 26,
+   "text": "How much chance plays a part here is shown, for example, by the caper, which is mentioned only once, in the book of Ecclesiastes, and even there was misunderstood by the tradition."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 26,
+   "text": "And yet it is one of the characteristic plants of our region."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 26,
+   "text": "Kasimir Edschmid said recently in a feuilleton <span class=\"cit\">(“Phoenizisches,” <i>Frankfurter Zeitung</i>, 15 July 1928)</span>: Just before the gates of Acre the wild capers bloom like dog roses."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 27,
+   "text": "The Mishnaic literature enriches the list by some 180 plant names, mostly of good Hebrew stock."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 27,
+   "text": "In biblical and Mishnaic Hebrew a considerable part of the ancient Hebrew store of plant names has been preserved for us."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 27,
+   "text": "This stock was later enriched by loanwords that designated immigrant cultivated plants."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 27,
+   "text": "Apart from the plants of Palestine and Egypt, the Bible knows almost only spices and aromatics, which found their way from South Asia to distant lands and gained entry into their sacrificial customs <span class=\"cit\">(Gildemeister and Hoffmann, pp. 4 ff.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 28,
+   "text": "Herder says: In Hebrew the abundance of sensuous designations is very noticeable, and yet how little we have left of it!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 28,
+   "text": "More than 250 botanical names in so small a book as our remains of the Hebrew writings are, writings of so uniform a subject, mostly history or poetry of the Temple; think how rich the language would be if we had it in poems about common life and all its scenes, indeed if only we still had all that is named in what is left."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 28,
+   "text": "Perhaps it went here as with almost all ancient peoples: out of the deluge of the ages only so much was saved as Noah could save in the ark <span class=\"cit\">(<i>Vom Geist der Ebräischen Poesie</i>, Leipzig, 1825, vol. 1, p. 8)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 29,
+   "text": "With regard to the determination of the Hebrew plant names, Nöldeke wrote to me years ago that in his opinion it must be considerably [p. 7] more difficult still than that of the Aramaic ones."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 29,
+   "text": "“Well, you will no doubt accomplish what is humanly possible” <span class=\"cit\">(11 July 1910)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 30,
+   "text": "The Hebrew Bible knows about 108 native plant names and some 14 loanwords."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 30,
+   "text": "These come, in the older period, from Egypt (<i>aḥu</i> [reed grass], <i>gome</i> [papyrus], <i>suf</i> [reed, rush], <i>shitta</i> [acacia]), and in part, as names of articles of trade, from the more distant Orient (<i>ahalot</i> [aloeswood], <i>algummim</i> [almug wood], <i>bedolaḥ</i> [bdellium], <i>hovnim</i> [ebony], <i>karkom</i> [turmeric], <i>nerd</i> [nard], <i>kidda</i> [cassia flowers], <i>ketzi'a</i> [cassia], <i>kinnamon</i> [cinnamon])."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 30,
+   "text": "An outpost of the later borrowings from Persian is the late biblical <i>egoz</i>, the walnut."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 7,
+   "para": 31,
+   "text": "1c. Literature."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 32,
+   "text": "From the great mass of the relevant literature, most of it outdated, let the following works be cited:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 33,
+   "text": "1663. Bochart, Samuel, <i>Hierozoicon</i>. London."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 33,
+   "text": "Bochart’s immense knowledge can be admired in his botanical excursuses too."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 33,
+   "text": "See, for example, what is said in <span class=\"cit\">vol. 1, pp. 697, 708</span> about the carob on Luke 15:6{tn:e}."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 34,
+   "text": "1664. Cocquius, A., <i>Historia plantarum, arborum et herbarum in Scriptura Sacra</i>. Vlissingen, quarto <span class=\"cit\">(Roest, <i>Catalogue Almanzi</i>, p. 218, no. 3059)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 35,
+   "text": "1699. Ursinus, Joh. Henr., <i>Arboretum biblicum</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 36,
+   "text": "1725. Hiller, M., <i>Hierophyticon sive commentarius in loca Scripturae Sacrae quae plantarum faciunt mentionem</i> <span class=\"cit\">(Roest, p. 245, no. 3517)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 37,
+   "text": "1745. Celsius, Olaf, <i>Hierobotanicon</i>. Uppsala."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 38,
+   "text": "1756. Strand, Bened. Joh., <i>Flora Palaestina, sub praesidio D. D. Car. Linnaei proposita</i> … [submitted under the presidency of Carl Linnaeus], Uppsala, 10 March 1756. <span class=\"cit\">(Caroli Linnaei <i>Amoenitates academicae</i>, 1759, vol. 4, pp. 443–467.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 39,
+   "text": "1830. Rosenmüller, E. F. K., <i>Biblische Naturgeschichte</i>, vol. 1, pp. 69–329."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 40,
+   "text": "1861. Cultrera, <i>Flora biblica</i>. Palermo."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 41,
+   "text": "1871. Hamilton, <i>La botanique de la Bible</i>. Nice."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 42,
+   "text": "1878. Smith, <i>Bible plants</i>. London."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 43,
+   "text": "1880. Zeller, H., <i>Wild flowers of the holy Land</i>. London."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 44,
+   "text": "1881. Spitzdorfer, <i>Beiträge zur Flora von Palästina</i> <span class=\"cit\">(k. k. Zoologisch-botanische Gesellschaft, Vienna)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 45,
+   "text": "1884. Tristram, H. B., <i>The Fauna and Flora of Palestine</i>. London."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 46,
+   "text": "1884. Kinzler, <i>Biblische Naturgeschichte</i>. 9th edition."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 47,
+   "text": "1885. Balfour, <i>Plants of the Bible</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 48,
+   "text": "1885. Bieroliet, M. van, <i>Les plantes de la Bible</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 49,
+   "text": "1887–8. Groser, W. H., <i>Trees and plants of the Bible</i>. <i>Scripture Natural History</i>. London."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 50,
+   "text": "[p. 8] 1889. Tristram, H. B., <i>The Natural History of the Bible</i>. London."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 51,
+   "text": "1891. Hart, <i>The Flora and Fauna of Sinai, Petra and Wady Araba</i>. London."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 52,
+   "text": "1896. Post, George E., <i>Flora of Syria, Palestine and Sinai</i>. Beirut."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 53,
+   "text": "1906. Henslow, G., <i>Plants of the Bible: their ancient and mediaeval history popularly described</i>. London."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 54,
+   "text": "1907. Temple, A., <i>Flowers and trees of Palestine</i>. London."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 55,
+   "text": "1911. Dinsmore, J. E., <i>Die Pflanzen Palestinas</i> — with the addition of the Arabic names by Prof. D. Dr. G. Dalman. Leipzig <span class=\"cit\">(offprint from the <i>Zeitschrift des Deutschen Palästina-Vereins</i>, 1911)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 56,
+   "text": "1923. Grobba, Fritz, <i>Die Getreidewirtschaft Syriens und Palestinas seit Beginn des Weltkrieges</i>. Hannover <span class=\"cit\">(<i>Kiryat Sefer</i> 1, p. 271)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 57,
+   "text": "1930. Bouloumoy, L., <i>Flore du Liban et de la Syrie</i>. 2 vols. Text and atlas of 512 plates. Paris. 432 pp., quarto."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 58,
+   "text": "1931. Eig, A., Zohary, M., Feinbrun, N., <i>The Plants of Palestine</i>. Jerusalem. LXXVI + 426 pp., octavo, with 380 illustrations. (Hebrew: <i>Magdir le-tzimḥei Eretz Yisrael</i> [Key to the plants of the Land of Israel].)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 59,
+   "text": "For more recent Hebrew literature see under chapter 39, at the end."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 60,
+   "text": "I owe the following references to Mr. G. A. Kohut:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 61,
+   "text": "1705. Lange, I. M., <i>De herba Borith, ad Jerem. II. 22 et Mal. III. 2</i>. Altdorf, quarto."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 62,
+   "text": "1715. Rosenfeld, D., <i>De</i> חבצלת השרון [the rose of Sharon] <i>s. rosa Saronitica, ad Cant. II, 1</i>. Wittenberg, quarto."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 63,
+   "text": "1724. Campe, F. A., <i>De cedro</i>. Utrecht, quarto."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 64,
+   "text": "1725. Pehnen, G. von, אסור אשרה [the prohibition of the Asherah] <i>de arbore non plantanda ad altarem Dei ad Deut. XVI, 21</i>. Jena, quarto."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 65,
+   "text": "1728. Iken, C., <i>De lilio Saronitico</i>. Bremen, quarto."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 66,
+   "text": "1741. Iken, C., <i>De justo, ut palma germinante, ut Cedrus in Libano crescente, ad Ps. XCII, 13</i>. Burgsteinfurt, quarto."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 67,
+   "text": "1743. Michaelis, C. B., <i>De herba Borith ad Jer. II, 22 et Mal. III, 2</i>. Halle, quarto."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 68,
+   "text": "1757. Trew, C. J., <i>Cedrorum Libani historia earumque character botanicus c. illo Laricis, Abjetis Pinique comparatus</i>. Nuremberg, quarto."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 69,
+   "text": "A pupil of Linnaeus, Benedictus Johannes Strand, wrote in the year 1756, at the instigation and under the guidance of his great teacher, a dissertation: <i>Flora Palaestina</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 69,
+   "text": "It rests on lectures of Linnaeus and collects its material from the travel descriptions of Hasselquist <span class=\"cit\">(died 1752)</span>, the collections of Rydelius, Pococke and Rauwolf, and the <i>Hierobotanicon</i> of Celsius, which had appeared in 1745–1752 [p. 9]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 69,
+   "text": "In 1748 Linnaeus had pointed out the importance of the question in his lectures: <i>summa oris facundia auditoribus suis inculcavit, quam deplorando fato Flora Palaestina in hanc usque diem neglecta jacuerit…</i> [with the greatest eloquence of speech he impressed on his hearers by how deplorable a fate the flora of Palestine has lain neglected to this very day …]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 70,
+   "text": "The dissertation appeared at Uppsala, 1756, 32 + 2 pp., quarto."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 70,
+   "text": "I know only the reprint in Linnaeus’s <i>Amoenitates academicae</i> <span class=\"cit\">(1759, vol. 4, pp. 443–467)</span>, and owe this book to the courtesy of <i>Hofrat</i> [court councillor] Prof. Dr. Árpád von Degen in Budapest."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 71,
+   "text": "Strand collects around 600 species arranged according to the Linnaean system, and gives the systematic name, exceptionally also an Arabic one or, following Celsius, a biblical Hebrew one, and the indication of the habitat in general terms, e.g. <i>Palaestina, Judaea, Libanon, Arabia</i> etc., also “gardens.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 71,
+   "text": "The whole is, for its time, a very respectable achievement, even when it is compared with the 2000 numbers of Dinsmore."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 72,
+   "text": "Interesting details are: he records <i>Salvia pomifera</i> [apple-bearing sage] from Judaea."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 72,
+   "text": "This <i>Salvia</i>, which has become important for us through Ha-Reubeni’s discovery that <i>tappuḥei ha-keretiyyim</i> [apples of the Cretans] means this plant, is not known to Dinsmore and Eig from Palestine."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 73,
+   "text": "To <i>Ornithogalum umbellatum</i>, at home in Palestine, called star of Bethlehem in English, Strand puts <i>Chirchonim</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 73,
+   "text": "That is the Linnaean conjecture for <i>ḥarei yonim</i> [dove’s dung] <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 188)</span>. According to Alpinus, <i>kali</i> is the name of <i>Salicornia europaea</i> [glasswort] (on the Dead Sea) and <i>Mesembryanthemum nodiflorum</i> [ice plant], but <i>kali</i> (?) is also given for <i>Cicer arietinum</i> [chickpea]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 73,
+   "text": "No. 523 has maize cultivated in Palestine: perhaps the earliest report of it?"
+  }
+ ],
+ "notes": [],
+ "warnings": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "So Löw prints it; Nahmanides gives this explanation on Exodus 3:8."
+  },
+  {
+   "id": "b",
+   "text": "So Löw prints it; the words stand in Yalkut Shimoni on the Prophets, section 271, on Jer 3:19."
+  },
+  {
+   "id": "c",
+   "text": "The three midrashim that Löw cites here speak of the plants that Miriam’s well brought forth in the wilderness. That in time to come the seed will bear fruit on the day of sowing, and that the wood of the tree will be eaten, stands in Sifra, Bechukotai, chapter 1:3–5."
+  },
+  {
+   "id": "d",
+   "text": "So Löw writes; the sources have lentils (Sifra, Bechukotai, chapter 1:1; Taanit 23a; Leviticus Rabbah 35:10)."
+  },
+  {
+   "id": "e",
+   "text": "So Löw prints it; the carob pods are mentioned in Luke 15:16."
+  }
+ ],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "IV",
+  "section": 116,
+  "title": "Einleitung",
+  "pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "itkin_srefs_count": 8,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}
