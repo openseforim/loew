@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 24%: Vol. I, 17 sections of pp. 1–321; Vol. IV, chapters 1–40
+- **Status:** In progress · about 30%: Vol. I, 22 sections of pp. 1–321; Vol. IV, chapters 1–40
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -33,6 +33,11 @@ printed paragraph. The translation stays close to the German; citations are inli
 | Cryptogams | 1–44 | 913 | [folder](data/entries/i-kryptogamae/) |
 | Acanthaceae (Acanthus Family) | 45–47 | 59 | [folder](data/entries/i-acanthaceae/) |
 | Aceraceae (Maple Family) | 47 | 15 | [folder](data/entries/i-aceraceae/) |
+| Ampelidaceae (Vine Family), 1: Viticulture and the Vine | 48–76 | 503 | [folder](data/entries/i-ampelidaceae-1/) |
+| Ampelidaceae (Vine Family), 2: Wine and Vinegar | 76–107 | 560 | [folder](data/entries/i-ampelidaceae-2/) |
+| Ampelidaceae (Vine Family), 3: Halakhah | 107–131 | 382 | [folder](data/entries/i-ampelidaceae-3/) |
+| Ampelidaceae (Vine Family), 4: Ritual | 131–154 | 404 | [folder](data/entries/i-ampelidaceae-4/) |
+| Ampelidaceae (Vine Family), 5: Aggadah, Poetry, Medicine | 154–189 | 842 | [folder](data/entries/i-ampelidaceae-5/) |
 | Anacardiaceae (Pistachio Family) | 190–204 | 286 | [folder](data/entries/i-anacardiaceae/) |
 | Araceae (Arum Family) | 213–218 | 119 | [folder](data/entries/i-araceae/) |
 | Araliaceae (Ivy Family) | 219–221 | 58 | [folder](data/entries/i-araliaceae/) |

@@ -1,0 +1,4152 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 48,
+   "para": 1,
+   "text": "<b>Ampelidaceae.</b> [p. 48]^{1})^{2})"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 48,
+   "para": 2,
+   "text": "Vitis vinifera L."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 3,
+   "text": "<i>Übersicht</i>: 1. Literatur. 2. Alter der Weinkultur."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 3,
+   "text": "Weinbau im Gebiet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 3,
+   "text": "N. pr. l. Fremdländisches bei Juden und Syrern. 3. Familiennamen und Buchtitel. 4. Weingarten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 3,
+   "text": "Bearbeitung."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 3,
+   "text": "Verba. 5. Weinstock. 6. Zucht. 7. Teile des Weinstocks."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 3,
+   "text": "Synonymik von Zweig. 8. Blüte. 9. Traube. 10. Teile der Traube. 11. Beere unreif, reif."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 3,
+   "text": "Kern und Schale."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 3,
+   "text": "Überreif."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 3,
+   "text": "Rosinen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 3,
+   "text": "Anhang: Staphis agria. 12. Most."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 3,
+   "text": "Gärung. 13. Wein. 14. Eigenschaften des Weines: a) klar, trüb; Hefe; b) Farbe; c) Geruch; d) Alter; e) Güte; f) Geschmack; g) Zusätze. 15. Essig. 16. <i>Halacha</i>: a) <i>kilajīm</i>; b) <i>ʿōlēlot</i>; c) <i>ʿorlā</i>; d) Trankverbote; e) Armsündertrunk; f) Opferwein; g) heidnischer Opferwein, <i>nesek.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 3,
+   "text": "Entstehung und Abbröckeln des Verbotes; h) Weinbau, Weinschank, Weinhandel; Beschränkungen; i) Anhang: Branntwein. 17. <i>Ritus</i>: a) Libation, Becher der Eulogie; <i>ḳiddūš;</i> Abendmahl; Mischwein; b) Habdala; c) Toast; d) Beschneidung; e) Trauung; f) Trauer; g) Purim. 18. <i>Agada</i>: a) Wertung, Trinkregeln, Trunkenheit. b) Bibel, Apokryphen und Pseudapokryphen. c) Noa. d) Segen Jakobs. e) Traum Pharaos. f) Hagelplage. g) Moabiterinnen. h) Israel und der Weinstock. i) Heiligtum, Gelehrte, Fromme, Messias, das Weib und der Weinstock. j) Verschiedenes. 19. <i>Kabbala</i>. 20. <i>Sprichwort</i>. 21. <i>Folklore</i>. 22. <i>Dichtung und Fabel</i>. 23. <i>Kunst</i>. 24. <i>Medizin</i>. 25. <i>Syrisches und Fremdsprachliches</i>. 26. Ampelopsis hederacea W. Zaunrebe. 27. Vitis orientalis Lam. 28. Cissus, Klimme."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 3,
+   "text": "Anhang: 29. Guttiferaceae. 30. Meliaceae."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 4,
+   "text": "1. <b>Literatur</b>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 4,
+   "text": "Allgemein: <i>Hehn</i>⁸, Kulturpflanzen und Haustiere 65—95."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 4,
+   "text": "S<small>CHRADER</small>, Reallexikon des indogermanischen Altertums."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 4,
+   "text": "B<small>ABO</small> und M<small>ACH</small>, Handbuch des Weinbaues und der Kellerwirtschaft."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 4,
+   "text": "I. Weinbau³. Berlin 1909, 1910."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 4,
+   "text": "II. Kellerwirtschaft⁴. Berlin 1910."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 4,
+   "text": "Bibl.-talm. Zeit: Die bibl. WBB. und Archäologien."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 4,
+   "text": "Jew. Enc. und Oṣar Israel sv."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 4,
+   "text": "B<small>USSE</small>, E., Der Wein im Kult des AT. Freiburg 1922, 70 Seiten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 4,
+   "text": "K<small>EIMER</small>, L., Die Gartenpflanzen im alten Ägypten. Hamburg-Berlin 1924 I, 62. 157."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 4,
+   "text": "K<small>LEIN</small>, S., Weinstock, Feigenbaum und Sykomore in Palästina. S<small>CHWARZ</small>-Festschrift. 389—396."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 4,
+   "text": "R<small>OSENZWEIG</small>, A., Geselligkeit und Geselligkeitsfreuden in Bibel und Talmud. Berlin 1895. S. 46 ff."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 4,
+   "text": "S<small>TARK</small>, M., Der Wein im jüdischen Schrifttum und Cultus. Wien 1902, 32 Seiten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 48,
+   "para": 4,
+   "text": "Z<small>APLETAL</small>, V., Der Wein in der Bibel, Freiburg 1920, 80 Seiten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 5,
+   "text": "[p. 49] Nicht zugänglich war mir: L<small>UTZ</small>, H. F., Viticulture and Brewing in the Ancient Orient. 1922. 173 Seiten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 5,
+   "text": "D<small>ÖLLER</small>, J., Der Wein in Bibel und Talmud. Rom 1923 (Biblica, vol. 4) (REJ. 79, 101)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 6,
+   "text": "Nur aus REJ. 81, 97 kenne ich: K<small>OPLOWITZ</small>, Isidore, מדרש יין ושכר."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 6,
+   "text": "Talmudic and midrashic Exegetics on wine and strong drink in Hebrew and English."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 6,
+   "text": "Compiled and translated."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 6,
+   "text": "Detroit. Mich. 1923, 66 p."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 49,
+   "para": 7,
+   "text": "2. Weinbau, allgemein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 8,
+   "text": "a) Der Ursprung des Weinstocks reicht in frühere Erdperioden zurück (B<small>ABO</small> 1, 1)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 8,
+   "text": "Es deutet vieles darauf hin, daß seine Kultur in den nördlich vom Kaukasus und vom Kaspisee liegenden Landstrichen, vielleicht auch in den Ländern des westlichen Kleinasiens heimisch ist (B<small>ABO</small> 3)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 8,
+   "text": "In die Urzeit verlegt wird ja auch die Weinpflanzung Noas in der Araratgegend."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 9,
+   "text": "Im Gilgamešepos sagt der babylonische Noa: Mit Most, Sesamwein, Öl und Traubenwein tränke ich das Volk (J<small>EREMIAS</small> ATAO³ 122)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 9,
+   "text": "Bei einem Göttermahl wird Marduk mit dem Kampfe gegen Tiâmat betraut: Sie aßen Brot und mischten (?) Wein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 9,
+   "text": "Der süße Trank berauschte ihren . . . vom Weintrinken wurden sie voll (?) im Leibe, sie wurden sehr betrunken, ihr Herz schlug hoch. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 9,
+   "text": "Tafel III vom Siebentafelepos (a. O. 10)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 10,
+   "text": "Die Weinrebe, die unter den Pflanzenbildern der sogenannten „Botanischen Kammer“ der Festhalle am Ostende des großen Ammontempels von Karnak in der üblichen egyptischen Stilisierung einen erheblichen Raum beansprucht, war den Egyptern seit den ältesten Zeiten bekannt und ihr Vorhandensein ist nicht nur durch zahllose Abbildungen aus allen Dynastien, sondern auch durch wohlerhaltene substantielle Funde schon aus den ältesten Epochen bezeugt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 10,
+   "text": "(S<small>CHWEINFURTH</small>, Pflanzenbilder im Tempel von Karnak [Theben]. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 10,
+   "text": "L. K<small>EIMER</small> I, 62, 113 ff.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 11,
+   "text": "Die biblischen Nachrichten über den Wein sind sehr oft eingehend behandelt worden, am erschöpfendsten und schönsten von Z<small>APLETAL</small>, der die wichtigsten Texte aus Bibel und Apokryphen wörtlich mitteilt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 12,
+   "text": "b) Die wilde Rebe wächst nach Dioskurides (I 680 Spr., III 4 W.) am schönsten in Syrien, Phönikien und Kilikien."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 12,
+   "text": "Nach A<small>NDERLIND</small> kommt sie in Syrien in vier Arten vor (ZDPV. 11, 160, Z<small>APLETAL</small> 30)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 12,
+   "text": "Sie wird bh. Feldrebe <i>gefen sāde</i> geheißen haben."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 49,
+   "para": 12,
+   "text": "So heißt allerdings 2. K. 4, 39 die Koloquinte, deren Früchte dort [p. 50] <i>paḳḳūʿōt sāde</i> genannt werden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 12,
+   "text": "Der Ausdruck wird ursprünglich die wilde Rebe, dann wildwachsende, rankende Gewächse allgemein bezeichnet haben."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 12,
+   "text": "Die Blüte hieß griechisch <i>oinanthē</i>, syr. <i>karmā dabrājā</i>, die Frucht באשים pl., wozu ein sg. <i>bĕūšā</i> (nicht wie in den WBB. <i>bāuš</i>) anzusetzen ist. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 12,
+   "text": "Unser wilder Wein, Vitis Labrusca L., stammt aus Nordamerika (K<small>ERNER</small> 2, 674. H<small>EHN</small> 90)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 12,
+   "text": "Die Hängebrücken über den Tondjfluß bestehen aus Reben von wildem Wein (S<small>CHWEINFURTH</small>, Im Herzen 416. 420)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 13,
+   "text": "Unter den Ranken eines fremden Weinstocks (Jer. 2, 21), die Moše Ibn Esra Taršīš, p. 58 erwähnt, will Saul Joseph den wilden Wein oder den Weinstock Sodoms verstehen (Mishbeṣeth Tarshish 193)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 14,
+   "text": "c) B<small>ABO</small> 2, 1046: Der größte Teil des heutigen Syriens, das nach A<small>UHAGEN</small> (H., Beiträge zur Kenntnis der Landwirtschaft Syriens: Der Weinbau. Heilbronn 1908) in der Hauptsache die Fläche des alten Palästina deckt, bildet eine Hochebene."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 14,
+   "text": "Die Rebe wird sowohl in den sandigen Küstenebenen, als auch auf den trockenen Hängen des Küstengebirges und des östlichen Kulturlandes gebaut."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 14,
+   "text": "Die Trauben, die vielfach eine erstaunliche Größe erreichen, reifen je nach der Höhenlage von Ende Juni bis Anfang Oktober."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 14,
+   "text": "Sie werden außer zur Weinbereitung entweder als Tafeltrauben zum Rohgenuß verwendet, oder, wie überall in der Türkei, zu allen möglichen Produkten (Traubenhonig, Traubenkuchen usw.), namentlich aber zu Rosinen, die als Damaszener in den Handel kommen, verarbeitet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 14,
+   "text": "Von den Weinen schätzt man besonders den des Karmel, des Libanon und den von Engedi, Sorek und Hebron."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 14,
+   "text": "Im Libanon reicht der Weinbau bis 1200 m über Meer."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 14,
+   "text": "Am verbreitetsten ist eine weiße Rebsorte mit länglich-großbeerigen Trauben."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 14,
+   "text": "Im Libanon wird hauptsächlich, und zwar durch kurzes Aufkochenlassen des Mostes vor der Gärung, süßer Wein, sogenannter <i>hello</i> hergestellt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 14,
+   "text": "Jedoch ist der in geringerer Menge auf die gewöhnliche Weise bereitete Wein, <i>murr</i>, wegen seines wunderbaren Bukettes sehr geschätzt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 14,
+   "text": "Sofern er von weißfrüchtigen Sorten stammt, kommt er als vino doro in den Handel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 14,
+   "text": "Über Palästina als Weinland handelt Z<small>APLETAL</small> 1 ff."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 15,
+   "text": "d) Weintraube und Feige sind das wichtigste Obst der biblischen und mišnischen Zeit.*)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 15,
+   "text": "An 16 Stellen sind sie als Vertreter des Obstes nebeneinander genannt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 50,
+   "para": 15,
+   "text": "Sollen noch andere genannt [p. 51] werden, so treten Granatapfel oder Olive oder beide hinzu.*)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 51,
+   "para": 15,
+   "text": "Alles erschöpfend sagt der Prophet Joel: Getreide, Most, Öl, Weinrebe, Feige, Granatapfel, Palme, Apfel und alle Bäume des Feldes (1, 11. 12)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 51,
+   "para": 15,
+   "text": "Der Weinstock und seine Frucht werden allein oft genannt, Feigenbaum oder Feige allein an fünf Stellen, Gn. 3, 7. Jer. 24, 1—8. 29, 17. Nah. 3, 12. 2 K. 20, 7 = Jes. 38, 4."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 51,
+   "para": 16,
+   "text": "Bei dem ganz späten Verfasser des Preisgesanges der Schöpfung stehen neben Waldbäumen, wie bei Joel, der Weinstock, die Feige, der Granatapfel, die Dattelpalme und der Apfel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 51,
+   "para": 16,
+   "text": "Der Ölbaum, dessen Öl bei Joel im vorhergehenden Verse erwähnt ist, ist hier vergessen worden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 51,
+   "para": 17,
+   "text": "e) Eine ständige Gruppe bilden in der Bibel Getreide, Most und Öl דגן־תירוש־יצהר: Num. 18, 12. Dt. 7, 13. 11, 14. 12, 17. 14, 23. 18, 4. 28, 51. 2 K. 18, 32. Jer. 31, 12. Hos. 2, 10. 24. Joel 2, 19. 24. (Micha 6, 5.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 51,
+   "para": 17,
+   "text": "Hag. 1, 11. Neh. 5, 11. 10, 38. 40. 13, 5. 12. 2 C. 31, 5. 32, 28."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 51,
+   "para": 18,
+   "text": "Getreide und Most."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 51,
+   "para": 18,
+   "text": "Gn. 27, 28. 37. Dt. 33, 28. Jes. 36, 17. 62, 8. Hos. 2, 11. 7, 14. 9, 2. Joel 1, 10. Zach. 9, 17. Ps. 4, 8. Most neben Weinstock: Jes. 24, 7. Most und Wein: Hos. 4, 11. Most allein: Jud. 28, 51. Jes. 65, 8. Spr. 3, 10."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 51,
+   "para": 19,
+   "text": "Mišnisch: Wein und Öl nebeneinander genannt: (Suk. 4, 9. 10. j IV 54ᵈ₁₆ auch Wasser); TŠvi VI 70₁₃. TMš. II 88_{14 f}. TEr. VII 146_{20 ff}. Šek. 4, 8. T. II 176₁₇. TBk. III 351₁₇. TBm. III 376₁₈. 378₁₂. VI 384₁₇. TBb. V 405₃. Az. 4, 2. T. VII 471₂₄. TTem. IV 555₃₁. Neben Öl und Honig: TSota I 294₂. TMikw. I 652₂₇. Wein und Honig Bk. 10, 4. T. X 368₃₀."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 51,
+   "para": 20,
+   "text": "Der Wein ist auch bei Sirach als lebenswichtig bezeichnet. 39, 26."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 51,
+   "para": 21,
+   "text": "Noch im Testament Levis (K<small>AUTZSCH</small> 2, 466) heißt es: Von dem Anteil des Herrn wirst du deinen Lebensunterhalt haben und er selber wird dein Acker, <i>Weinstock</i>, Früchte, Gold und Silber sein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 51,
+   "para": 22,
+   "text": "f) Weinstock und Palme treffen in Palästina zusammen: beide finden sich als charakteristische Pflanzen des Landes auf den jüdischen Münzen dargestellt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 51,
+   "para": 22,
+   "text": "Die wichtigsten Obstarten Palästinas waren Weinstock, Olive und Feige, die darum in der Bibel gern [p. 52]^{1}) nebeneinander gestellt werden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 22,
+   "text": "Eine alte Oliven oder Weinpflanzung soll man nicht verkaufen, sie gehört zur Vornehmheit des Hauses (שבח בית אביה Kt. 8, 5)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 22,
+   "text": "Die Weinkultur geht ins höchste Altertum zurück und blühte in den neuen Kolonien wieder auf."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 22,
+   "text": "Der Wein war ein Hauptprodukt Palästinas, besonders in Askalon und Gaza (S<small>CHÜRER</small> 2, 37 aus dem 4. Jh.: Totius orbis descriptio)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 22,
+   "text": "S. K<small>LEIN</small> hat die talmudisch bezeugten Weingegenden auf Grund sorgfältiger Sammlung und Untersuchung der Quellen nachgewiesen (S<small>CHWARZ</small> Festschr. 389 ff.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 22,
+   "text": "Den berühmteren Weinen Palästinas hat schon R<small>ELAND</small> seine Aufmerksamkeit zugewendet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 22,
+   "text": "Er stellt die Nachrichten üben den Wein von Askalon, Gaza, Sarepta, Saron und Tyrus zusammen (188. 381. 589. 792. 986)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 23,
+   "text": "1. Aus <i>Judaea</i> stammte der Wein für die Trankopfer im Heiligtum, und zwar speziell aus <i>ḳĕrōḥajim</i>, <i>ʿatolnājim</i> (Adeni zur Stelle) <i>bēt rīmā</i>, <i>bēt lābān</i>, <i>kĕfar sagna</i>.*)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 23,
+   "text": "Weinreich ist die Gegend von Hebron, südlich davon <i>kĕfarʿazīz</i>, und Gebalene im südlichsten Teil."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 23,
+   "text": "Auf Weinbau weist <i>gofnā</i> nördlich, <i>bet hakerem</i> westlich von Jerusalem."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 23,
+   "text": "Wein wuchs in Saron und in der <i>šĕfēlā</i>, Caesarea, Lydda, Jamnia, Askalon, Gaza, Jaffa und östlich davon in <i>bĕnē bĕraḳ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 24,
+   "text": "2. <i>Samaria</i>: <i>ĕn kūšī</i> (?) <i>ʾugdur</i> (<i>ḥudēra</i>, südlich von Caesarea?), <i>burgĕtā</i> (<i>ch. berḳīt</i> an der Sichemstraße?)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 24,
+   "text": "Wein der Samaritaner בי כותאי Ḥull. 6ᵃ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 25,
+   "text": "3. <i>Galilaea</i>: <i>meǵdel kĕrūn</i> östlich, <i>kābūl</i> südöstlich von Akkō; Karmel, Sepphoris und Tiberias, die Genezaretebene, <i>ch. ṣellāme</i> nördlich von der <i>baṭṭōf</i>-Ebene; in <i>nagnīgar</i> bei Nazaret lag der Weinberg des R. Joḥanan b. Nūrī."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 25,
+   "text": "Zu <i>nagnīgar</i> S. K<small>LEIN</small> brieflich, 1925: jKil. IV. 29ᵇ₃₀. jEr. I. 19ᶜ₁₉. jSukka I. 52ᵃ₄₄ überall נגניגר zu lesen (B<small>ÜCHLER</small> Amhaareṣ 308)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 25,
+   "text": "<i>Kafr sabt</i> südwestlich von Tiberias und in dessen Nähe <i>pĕlugta</i> (<i>ĕš-šaǵǵara</i> oder <i>lūbije</i>?) und בית חורתן nach K<small>LEIN</small> ebenfalls in Galilaea."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 26,
+   "text": "4. Aus dem <i>Ostjordanlande</i> werden Weinstöcke des zur Dekapolis gehörigen <i>ābēl</i>, Abila (K<small>LEIN</small>, Eber hajardēn 9) genannt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 26,
+   "text": "Auch sonst ist der Weinbau im Gaulān und der Trachonitis bezeugt (K<small>LEIN</small> 51. 56)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 27,
+   "text": "5. Als besonders stark wird der ammonitische Wein bezeichnet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 52,
+   "para": 28,
+   "text": "Über Wein im Tale Genezaret Jos. bj. III. 10, 8. K<small>RAUSS</small>, Arch. 2, 603."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 29,
+   "text": "[p. 53]^{1})^{2}) Ortsnamen in Palästina: <i>ʾābēl kĕrāmīm</i>; mišnisch: <i>biḳʿat bēt kerem</i> Nid. 1, 7. T. III. 644₈. b. 20ᵃ. K<small>RAUSS</small>, Arch. 2, 603, aber <i>bik-at bē ṭarfā</i> auf dem Königsberge wird kaum von den Weinblättern benannt sein (K<small>RAUSS</small> a. O.). <i>kerm</i>, S<small>OCIN</small>, Arabische Ortsapell. ZDPV. 22, 18."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 29,
+   "text": "שבמה an Weinpflanzungen reicher Ort? ܣܒܡܐ (شبام F<small>RAENKEL</small> 154) haben die syrischen Glossographen in ܣܒ ܡܐܐ hundertfältig tragend zerlegt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 30,
+   "text": "<i>gŏfna</i> (S<small>EETZEN</small> 4, 342) in Judaea."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 30,
+   "text": "Davon die Synagoge der von dort nach Sepphoris Ausgewanderten <i>kĕništā dĕgŏfnā</i> (jNazir VII. 56ᵃ₉.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 30,
+   "text": "(K<small>RAUSS</small>, Galil. Synag. Ruinen 10. K<small>LEIN</small>, S., Beitr. 32 und in K<small>LEINS</small> Rez. der K<small>RAUSSSCHEN</small> Schrift in Isr. Monatsschrift 1912 Nr. 5)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 30,
+   "text": "Journal of the Jewish Palestine Exploration Society I, 2 (1925) 176. S<small>CHÜRER</small> 2, 374 irrig „Synagoge des Weinstocks“."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 30,
+   "text": "Schon L<small>IGHTFOOT</small> hatte richtig: Synagoge der Gophniter."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 31,
+   "text": "Den Ruhm der Weine Syriens verkündet Horaz, wenn er neben den Schätzen des Auslands indischem Gold und Elfenbein der vina Syra gedenkt (Od. I. 31)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 31,
+   "text": "Jakob von Edessa nennt den Weinstock, dessen Samen in einer fleischigen Hülle liegt, das beste und hervorragendste aller Gewächse (N<small>ÖLD</small>. OS. 576)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 32,
+   "text": "R<small>ITTER</small> weist im Register, zu Band 16 und 17 Weinbau im Gebiete nach in Amanus, Casius, Ǵebel Arbaīn, G. Machmel, Gebirge Juda, Hermon, Libanon, Antilibanon, Nasairiergebirge, in Antakie, Askalon, Baalbek, Beilān, Beirūt, Beitḍīn, Beṭlehem, Bhamdun, Bint, Ǵebeil, Deir el-Kamr, Eden, Gaza, Gofna, Gezzīn, Haleb, Hebrōn, Helbōn, Homs, Jerusalem, Joppe, Karietein, Kuteifa, Ladikie, Maarra, Nahr Kadiša, Nazaret, Saida, Saidanaja, Suweidije, Surghāja, Tripolis und Zahleh."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 32,
+   "text": "Wilde Weinreben bei Seleucia, Wein aus wilden Trauben bei Suweidīje (17, 1268, 1231)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 33,
+   "text": "Aus tannaitischer Zeit haben sich Berichte über wunderbare Trauben Palästinas erhalten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 33,
+   "text": "Rabbi fordert den Perida (LAA. Periri, Pedat) auf, er möge ihm die ungeheure Traube seines Weingartens zeigen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 33,
+   "text": "Sie nahen dem Weingarten, da fragt Rabbi: beschädigt der Ochs dort nicht den Weinberg?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 33,
+   "text": "Der Ochs, lautet die Antwort, das ist die ungeheure Traube!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 33,
+   "text": "Rabbi führt HL. 1, 12 an: So lange der König in seinem Kreise weilt, spendete meine Narde ihren Duft."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 33,
+   "text": "Das Heiligtum ist aber zerstört und du — der Boden Palästinas — verharrest in Verstocktheit [und trägst weiter reichlich]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 33,
+   "text": "Sogleich verschwand die Wundertraube (jPea VII. 20ᵇ₃)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 34,
+   "text": "Im Parallelberichte des babli (Kt. 112ᵃ) heißt es: R. Josua b. Levi kam nach גבלא und sah in einen Weinberg hinein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 53,
+   "para": 34,
+   "text": "Er [p. 54] sprach: es sind Kälber im Weinberge!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 54,
+   "para": 34,
+   "text": "Antwort: es sind Trauben קטופי (Ms. M. קטופני).*)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 54,
+   "para": 34,
+   "text": "Da rief er: Land! Land! nimm deine Früchte zurück. Für wen bringst du sie hervor. Für diese Völker (Ms. M), die uns bedrängen um unserer Sünden willen!?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 54,
+   "para": 34,
+   "text": "Übers Jahr kam R. Abba bar Adda (LA. Ḥijja) dahin und sprach: Es sind Ziegen im Weinberge!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 54,
+   "para": 34,
+   "text": "Da rief man ihm zu: Geh, tu uns nicht wie dein Freund!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 54,
+   "para": 35,
+   "text": "In neuerer Zeit hat der Weinbau durch die älteren Kolonien des B<small>ARONS</small> E. v. R<small>OTHSCHILD</small> und durch die neueren, von der zionistischen Bewegung gegründeten einen neuen Aufschwung genommen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 54,
+   "para": 35,
+   "text": "Über die Ergebnisse der ersteren findet man die Daten im Rapport der Jewish Colonization Association vom Jahre 1908 (Paris 1909) 88 ff."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 54,
+   "para": 35,
+   "text": "Die JCA. berichtet in demselben Rapport auch über die neueren Weinbaukolonien in Bessarabien (120. 129. 154. 165). 1897 fand man in Rußland 11.300 Juden mit Gartenbau, 7400 mit Milchwirtschaft, 1700 mit Tabakbau, 780 mit Weinbau, 200 mit Bienenzucht beschäftigt (K<small>APLUN</small>-K<small>OGAN</small>, Die Wanderbewegungen der Juden — 1913 — 82)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 54,
+   "para": 36,
+   "text": "Der Weinbau in Palästina leidet gegenwärtig infolge des geringeren Weinabsatzes nach Egypten sehr."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 54,
+   "para": 36,
+   "text": "Dieses Land, das Hauptabsatzgebiet der Weine Palästinas, bezieht neuerdings mehr als früher italienische, griechische und syrische Weine."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 54,
+   "para": 36,
+   "text": "Da in Palästina die Bevölkerung größtenteils mohammedanisch ist und daher keinen Wein trinkt, macht sich dieser Übelstand für den Weinbau besonders fühlbar."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 54,
+   "para": 37,
+   "text": "S<small>CHUBERT</small> berichtet 1837 (R<small>ITTER</small> 16, 255), die Juden Hebrons hätten in neuerer Zeit ein einträgliches Gewerbe ergriffen: die Bereitung von Rosinen, Dibs und Wein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 54,
+   "para": 37,
+   "text": "Mit ersteren wird ein großer Handel getrieben."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 54,
+   "para": 37,
+   "text": "Die Juden sind schon in Besitz von Weingärten gekommen und jeder der Juden, die vor Jahrzehnten nicht einmal in Hebron geduldet wurden, besitzt seit Ibrahim Paschas Zeit seine kleinen Grundstücke, besonders Öl- und Weingärten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 54,
+   "para": 37,
+   "text": "Die Mohammedaner tragen ihnen, zumal aus dem Tale Eškōl, ihre Trauben frisch und getrocknet zu, zum Verkauf, zum Einkochen von Dibs oder zur Weinbereitung."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 54,
+   "para": 37,
+   "text": "Die hebronsche Rebe ist nach H<small>ASSELQUIST</small> von derselben Art, wie die rheinische, der Wein wie Rheinwein, aber [p. 55]^{1}) reicher an Gewürz und Zuckergehalt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 37,
+   "text": "H<small>ASSELQUIST</small> hielt dafür, die veredelte Rebe stamme aus der Zeit der Kreuzzüge aus Hebrōn."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 38,
+   "text": "Die Weinberge der Juden in Hebrōn waren wohl die ersten, die in neuerer Zeit jüdischer Arbeit dienten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 38,
+   "text": "Die neuere Kolonisation hat hier Wandel geschaffen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 38,
+   "text": "Sie begann 1882 mit dem Weinbau, der ersten Beschäftigung der neuen Kolonisten, in Rišōn le-Ṣijōn, Rehōbōt, Gedērā, Zichrōn Jaakōb und soll gegenwärtig 11.600 Dunam Weingärten bestellen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 38,
+   "text": "Über die Schwierigkeiten des Anfangs berichtet Hasade 3, 357, wo auch das Auftreten der Phylloxera 1892 und die Einfuhr amerikanischer Reben beschrieben wird."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 38,
+   "text": "Über letztere 1, 7, 20. 1, 9, 13. 17 ff. 1, 10, 17. Es wurden amerikanische, französische und spanische Reben eingeführt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 38,
+   "text": "Die Kellereien in Rišōn le-Ṣijōn fassen 73.000 hl Wein und sind mit Cognac und Likörbereitung verbunden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 38,
+   "text": "Der Ertrag soll im vorigen Jahre (1924) 1,320.000 Gallonen betragen haben."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 38,
+   "text": "Neuerdings wird, zumeist infolge der nordamerikanischen Prohibition, alkoholfreier und kondensierter Traubensaft erzeugt (Zsidó Szemle, Wochenschrift Budapest 1. V. 1925: J. Enc. sv. Wine 535)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 38,
+   "text": "Auch die deutschen Kolonien Palästinas treiben Weinbau (T<small>RIETSCH</small>, D., Palästina-Handbuch 1919, 86)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 38,
+   "text": "Trauben und Weinertrag der Kolonien in Palästina im Jahre 1925 7400 Tonnen Trauben und 25000 hl Wein (Hasade 5, 541)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 39,
+   "text": "Keren Hajessod veröffentlicht 1925 (Der Keren Hajessod und der Aufbau Palästinas, London p. 19) folgende Daten: Im Jahre 1923 wurden aus Palästina 1,836.363 Liter Wein ausgeführt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 39,
+   "text": "Erzeugt wurden im selben Jahre 2,516.455 Liter."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 40,
+   "text": "Der Ertrag in fünf Kolonien war in demselben Jahre: Petach Tikwa 100, Sichron Jakob 107, Rehobot 68, Ness Ṣiona 60, Rischon le-Ṣion 40 Kantar (R<small>UPPIN</small>, Landwirtschaftliche Kolonisation in Palästina 1925, 106. Hasade 5, 511)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 41,
+   "text": "Aus Anlaß des 14. Zionistischen Kongresses in Wien (1925) berichtete die Neue Freie Presse am 28. VIII: In der Palästinaausstellung kann man Wein aus dem Heiligen Lande trinken."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 41,
+   "text": "Leichten Tischwein, aber auch einen schweren, dunkelroten Tropfen, dessen Duft und Geschmack dem alten Sherry ähnelt, aber auch an andere südeuropäische Weine, wie Malaga und Wermut, erinnert."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 41,
+   "text": "Es sind Reben vom Berge Karmel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 41,
+   "text": "Jahrhundertelang sind die felsigen Klippen wüst und öde gelegen, bis unter Baron Rothschildscher Ägide dort burgundische Reben trefflichster Art angepflanzt wurden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 55,
+   "para": 41,
+   "text": "Heute ist das Gebiet bei Hebron eine ergiebige Weingegend, zahlreiche [p. 56]^{1})^{2}) Weinhauer haben dort ihre Riede und die Fechsung beträgt über 50.000 Hektoliter."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 41,
+   "text": "Die großen Kellereien, in die die Genossenschaft der palästinensischen Weinbauern ihren Ertrag liefert, sind auf das allermodernste, mit großen Zementfässern und hygienischen Pressen, eingerichtet, und die Marke „Rischon Le-Zion“ hat bereits ihren guten Ruf. 1924 gab es 16.704 Dunam Weinberge in den Kolonien."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 41,
+   "text": "(E<small>LWOOD</small> M<small>EAD</small>, Agricultural Development in Palestine.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 42,
+   "text": "Die Traubenzeit währt in Palästina infolge der Verschiedenheit der Weindistrikte vom Juni bis zum November."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 43,
+   "text": "In <i>Mōṣa</i>, einer kleinen Kolonie bei Jerusalem (Flora 3, 323), wächst einem Juden der köstlichste Wein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 43,
+   "text": "Wüst, steinig, verkarstet war das Land ringsum, nur die alten Terrassen waren noch kenntlich."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 43,
+   "text": "Dort hat der neue Einwanderer einen herrlichen Weingarten gepflanzt (Menora, Monatschr. Wien, Oktober 1924, p. 18)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 44,
+   "text": "Ein Artikel: I<small>MMANUEL</small> B<small>ERNER</small>, Der Weinbau im Gebirge Juda (Deutsche Kolonialztg. I — 1884 — 428) war mir nicht zugänglich."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 45,
+   "text": "D. <i>Geographisches</i>. 1. Der Wein von Ammon wird in einer tannaitischen Erzählung über die Verführung der Israeliten durch die Moabiterinnen erwähnt: צרצור היין העמוני der besonders feurige ammonitische Wein trug die Hauptschuld (Sifre I 131 f. 47ᵇ₂₂. CT Sifre, p. 171. jSnh. X 28ᵈ₁₃. b 106ᵃ Tanch. Balak 18, B<small>UBER</small> 27 aus Jelamdenu)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 46,
+   "text": "2. Für Ortsnamen haben Kommentare zu B. r. 98, 10 גורדלי und חרדלי gehalten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 46,
+   "text": "Ebenso Ly sv. Die Wörter Sabb. 63ᵇf. = Jalk. Jes. 264 f. 41ᵈ l. Z. Die Lesart ebenso in Ms. M."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 46,
+   "text": "Raši hält es für weißen und dunklen Wein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 47,
+   "text": "Die sämtlichen Erklärungen bei K. sv. sind verfehlt, ebenso J<small>ASTROWS</small> Erklärung: a nickename, for an inferior white wine, adopted as a play on <i>ḥardĕlī</i>, a dark red wine (mustard colored)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 48,
+   "text": "Lonsano, Maarich sv. יין kombiniert zwei zu seiner Zeit in Jerusalem übliche Weinnamen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 48,
+   "text": "„Heute noch gibt es in Jerusalem zwei Weinsorten גינדלי (s. oben <i>ǵendalī</i>) und חמדני."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 48,
+   "text": "Die Trauben der ersteren sind weich im Zerkauen und geben einen schwachen Wein, die letzteren sind hart zum Kauen und geben starken Wein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 49,
+   "text": "3. Haurān."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 49,
+   "text": "Im Altertum ein gesegnetes Weingebiet (Z<small>APLETAL</small> 6 nach W<small>ETZSTEIN</small>, Reisebericht im Haurān und ZDPV 9, 279)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 56,
+   "para": 50,
+   "text": "Nach älterer Annahme sucht E<small>HRENTREU</small>, Fft. Jahrb. 9 S. A., Nr. 39. S. K<small>LEIN</small>, Schwarz-Festschrift S. A. XII und ʿEber hajardēn 57 den Haurān Wein in חמר חיווריין der Räucher-Barajta Kerit. 6ᵃ. jJoma IV 41ᵈ₃₄. b 97ᵇ. Die Sache hat lautliche Schwierigkeiten, die [p. 57]^{1})^{2}) ich aber der ansprechenden Sacherklärung gegenüber nicht urgieren möchte."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 50,
+   "text": "Über Weinbau im Haurān ZDPV. 21, 16. Die vermeintliche Herkunft des Wortes von חיוור „weiß“ hat die Deutung auf weißen Wein veranlaßt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 50,
+   "text": "RŠbM. z. St. hält es darum für das tannaitische בוריק."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 51,
+   "text": "4. Italien: איטלקי T. Pes. II 157₁₂. jAz. I 40ᵃ₆₄ M<small>ÜLLER</small> Ḥillūf minhāgīm Nr. 19, p. 20."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 52,
+   "text": "5. Karmelwein: der Saronwein השרוני ist dem ungemischten jungen Karmelwein הכרמלי ähnlich (T. Nidd. III 644₁₂. b 21ᵃ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 53,
+   "text": "6. Kilikischer Wein TŠvi V 67₂₉ S<small>CHWARZ</small>, p. 213. jḤalla IV 60ᵇ₃₅. N<small>EUBAUER</small>, Géogr. 314 nach Plinius."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 54,
+   "text": "7. Aßaf (ms. München 34) יין קפריסין sieben Weine — d. i. der Wein vom Libanon, Hermon, dem Karmel, den Bergen Jerusalems und Samarias, der von Cypern (כפתֹר) und von Egypten — sind die hervorragendsten unter allen Weinsorten. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 54,
+   "text": "Alle anderen Sorten sind diesen gegenüber nichts, denn alle stehen meeresweit ab von ihnen an Güte, Aroma, Geschmack und Heilkraft."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 55,
+   "text": "Aßafs Auswahl möchte ich die Columellas 3, 8 gegenüberstellen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 55,
+   "text": "Ihm sind ohne Zweifel die edelsten Weine der Welt der Massiker, Surrentiner, Albaner und Cäcuber (L<small>ENZ</small> 592)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 56,
+   "text": "Egyptische Weine lobt auch Athenaeus, der auch die Sage verzeichnet, der erste Weinstock sei in Egypten gefunden worden (Ath. I 34ᵃ. ᵈ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 56,
+   "text": "B<small>ABO</small>⁴ 2, 1046: Der beste Cyperwein wächst am südlichen Fuße des Zentralgebirgstocks Olymp, wird fast ausschließlich von kleinen Winzern erzeugt und heißt Commanderia. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 56,
+   "text": "Der meiste Wein, der als Cipro getrunken wird, ist übrigens Nachahmung oder sehr gepantscht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 56,
+   "text": "Die guten Sorten sind viel zu teuer, um bei uns als Medizinalweine in Betracht zu kommen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 56,
+   "text": "Im römischen Altertum zählte der Cyperwein zu den vorzüglichsten Weinen (B<small>ECKER</small>, Gallus 3, 240)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 56,
+   "text": "Nach Raši ist קפריסין ein Städtename, es ist aber nicht die Stadt Kypros des Herodes (gegen S<small>TARK</small> 22)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 56,
+   "text": "Andere haben an „Wein“ aus Kapern gedacht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 56,
+   "text": "Šiltē gibbōrīm 96ᵃ: aus der Wurzelrinde der Kaper bereiteter Wein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 56,
+   "text": "Das ist sachlich unwahrscheinlich und, da das Material nach der Barajta durch Ḥaurānwein vertreten werden kann, unmöglich."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 57,
+   "text": "8. Libanonwein, auch heute noch erzeugt, schon biblisch (Hos. 14, 8 K<small>AUTZSCH</small>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 57,
+   "para": 57,
+   "text": "B<small>UDDE</small> wollte hier für <i>lĕbāṇōn</i> nach Ez. 27, 18 <i>ḥelbōn</i> einsetzen (Studies in the History of Religions Presented to C<small>RAWFORD</small> H<small>OWELL</small> T<small>OY</small> . . . New York 1912, 210). <i>ḥilbunu</i>-Wein, assyrisch, Jeremias ATAO.³ 626."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 58,
+   "text": "[p. 58] 9. Unsicher ist der Wein aus פלוגתא (LA. פרוגיתא Sabb. 147 b פתגותא V. r. 5, 3. Bem. r. 10, 3 f. 35ᵈ Romm.), der das Exil der zehn Stämme verschuldet hat."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 58,
+   "text": "R<small>APOPORT</small>, Erech Millin 113 und danach W<small>IESNER</small>, N<small>EUBAUER</small> und B<small>ACHER</small> P. 3, 57 irrig: phrygischer Wein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 58,
+   "text": "Er wird von palästinischen Lehrern genannt und muß aus einer untergaliläischen Ortschaft stammen (siehe oben 52)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 58,
+   "text": "S<small>CHWARZ</small>, d. h. Land 150, kombiniert es mit <i>fatigha</i> unweit Safed."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 59,
+   "text": "10. Saron."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 59,
+   "text": "Siehe oben Nr. 5."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 60,
+   "text": "11. <i>Sĕnīr</i> יין קרוש aus Sĕnīr (Sota 48ᵇ. Suk. 12ᵃ. K<small>LEIN</small> ʿEber hajarden 68)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 61,
+   "text": "12. Mesopotamien und Armenien: R<small>ITTER</small>, wilde Reben und Weintrauben in Mesopotamien 11, 658. Im eigentlichen Mesopotamien gedeihen Weintrauben, Oliven und Maulbeeren trefflich, jedoch ohne daß sie besonders kultiviert würden (11, 495)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 61,
+   "text": "Im Euphratsystem erwähnt R<small>ITTER</small> Trauben bei Erzingan (10, 771)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 61,
+   "text": "Das Tigristal bei Sert hat berühmte Trauben (11, 89 nach Abulfeda und Haǵi Chalfa)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 61,
+   "text": "Das Dorf Mojen am Tigris liegt zwischen Weinbergen, die aber nicht wie in Persien in Reihen gepflanzt und nicht wie in Europa an Pfählen gezogen werden, sondern ohne Ordnung durch die Felder verteilt sind, an jedem Hause an Brettern und Pfählen als Laubdach bis zu der Dachterrasse emporranken und die dort gewöhnlichen Schlafstätten überschatten (11, 115)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 62,
+   "text": "Im Westen von Bagdad fanden schon Xenophons Griechen Überfluß an Korn, Datteln und Wein (Anab. II 3. R<small>ITTER</small> 10, 18)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 62,
+   "text": "Diarbekr wird von Chini mit Trauben beliefert (699)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 62,
+   "text": "Gehänge und Fuß des Mardinberges tragen Weingärten (11, 388)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 62,
+   "text": "Die Christen bereiten in Mardin viel Rosinen und Branntwein (a. O.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 62,
+   "text": "In der Ebene von Muš viel Weintrauben (10, 664. 676. 679 f.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 62,
+   "text": "Bei Palu ranken die Reben ohne Stützen an Bäumen empor (10, 713)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 62,
+   "text": "Mosul hat wildwachsende Reben (11, 202) und wird von Sinǧar mit Trauben versorgt (451)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 62,
+   "text": "Bei dem Dorf Pelvere Weinberge auf warmem Kalkboden (10, 893)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 63,
+   "text": "<i>Ararat</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 63,
+   "text": "Die Armenier „seit Noas Zeiten“ gute Weinbauer (10, 319)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 63,
+   "text": "Beim Dorfe Arghuri am Nordfuße des Ararat sind einige Weingärten angelegt, wohl mehr um der Tradition von Noas Reben, auf welche die Einwohner stolz sind, zu genügen, als um des Weines willen, der hier nicht gewonnen wird."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 63,
+   "text": "Die Trauben aber, die schon Mitte September reifen, sind sehr gut."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 58,
+   "para": 63,
+   "text": "Die Meinung, daß die hiesigen Reben infolge der Sünde keine Trauben tragen, hat keinen wahren Hintergrund sagt P<small>ARROT</small> (10, 480)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 64,
+   "text": "[p. 59] Aus jüdischen Quellen sind zu erwähnen: וולשפט für Weinpreise maßgebend (B<small>ERLINER</small>, Beitr. 34. 66. F<small>UNK</small>, Babyl. 2, 156)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 64,
+   "text": "Der Hauptaltar der Kirche von Etš-miadzin steht zugleich in der Mitte der alten Hauptstadt Vagharšabad, auch Walaršabad. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 64,
+   "text": "Die nahegelegenen armenischen Dörfer bebauen große Weinberge, die berühmte Weinsorten tragen (R<small>ITTER</small> 10, 519)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 65,
+   "text": "In Machuza wurde statt des Essigs Wein zur Hautpflege verwendet (Sabb. 109ᵃ. B<small>ERLINER</small> 41)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 65,
+   "text": "Es gab da jüdische Weinhändler mit heidnischer Kundschaft (Az. 47ᵇ. 78ᵃ. B<small>ERLINER</small> 40)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 65,
+   "text": "Nehardea Az. 56ᵇ. B<small>ERLINER</small> 50."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 66,
+   "text": "Nach סיכרא führt Rabbīnā Wein. Kt. 100ᵇ. B<small>ERLINER</small> 56. In Nehar Panja hat Gĕnībā Wein. jGitt. VI. 48ᵃ₅₈ (unrichtig כפר), b 65ᵇ. B<small>ERLINER</small> 33. 58. 66. MS. 29, 33. Vgl. Sabb. 127ᵃ. Az. 74ᵇ. Bm. 84ᵃ (K. sv. דקורי)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 67,
+   "text": "<i>Fremdländisches bei Juden</i>. 1. Ἀψινθίτης.*)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 67,
+   "text": "Absinth ist ein Kraut, das aus Griechenland kam und heute noch unter diesem Namen bekannt ist — so berichten die Gaonim (Gaon. Hark. 23 und danach R. Ḥan. K<small>RAUSS</small> LW. 2, 111. 470)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 68,
+   "text": "Wermutwein ווערמוט וויין — לענה Tur und BJ. JD. 123. Azulaj Birke Josef z. St. Šebut Jaakob I 63. Ḥawwōt Jair 111. F<small>LEKELES</small>, Tĕšūbā mēahăbā 345 (hier auch der ungarische Wein aus Ménes מעניש)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 68,
+   "text": "Ṣemaḥ ṣedeḳ 54. Paḥad Jiṣḥak sv. יין מר."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 69,
+   "text": "2. Ἡλιαστόν אליוסטון Men. 9, 6. יין אליסטון T. IX 526₁₁. היליסטון Bb. 97ᵇ. LAA. הליוסטון Ms. M. איליוסטון Šeeltot 54. אליוסטן mit der Erklärung Hg. 50 vorl.: כדרתיח במעצרתיה."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 69,
+   "text": "Die Erklärung bei Isak Ghajjat I 2: Guter Wein, der zu säuren beginnt, ist nur geraten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 69,
+   "text": "K<small>RAUSS</small>, Arch. 2, 239: aus an der Sonne getrockneten Trauben gepreßt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 70,
+   "text": "3. <i>Carenum</i> siehe bei Most."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 71,
+   "text": "4. Karyota ist jSabb. XIV 14ᶜ₃₀ aus dem ungelösten קרורטין herzustellen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 71,
+   "text": "Flora 2, 322 cariotum, Palmwein mit Traubenwein gemischt: ein Heiltrank, der auch zum Vergnügen getrunken wird (P<small>REUSS</small> 514)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 59,
+   "para": 71,
+   "text": "Es ist weder claretum (Mußafia) noch akoritēs (K<small>RAUSS</small>), am wenigsten kydōnitēs (S<small>CHLATTER</small>, Verkanntes Griechisch 70)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 72,
+   "text": "[p. 60]^{1})^{2}) 5. Konditon K<small>RAUSS</small> LW. 2, 512. Sophokles 679, conditum: Lex. Rusticum sv. Syrisch ܩܘܢܕܝܛܘܢ, ܩܢܕܝܛܘܢ BB. 1738. 1804. BA. bei PSm. 3544; ܟܘܢܕܝܩܘܢ 1707 قنذيذ F<small>RAENKEL</small> 162 f. Im Edikt Diokletians sind apsinthites, konditon, mustarium, rosaton nebeneinander genannt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 73,
+   "text": "קונדיטון I. ¹) Mech. H<small>OFFM</small>. 33. MT. 174. ²) Soferim 15, 7. MV. 709₇."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 74,
+   "text": "II. Im j: ³) Ber. II 4ᵇ₄₇. ⁴) Ter. VIII 45ᶜ₂₇. ⁵) Sabb. VIII 11ᵃ₃₆. ⁶) XIX 16ᵈ₇₅. ⁷) Pes. X 37ᶜ₂₈. ⁸) Joma I 39ᵃ₄₇. ⁹) Beza I 60ᵈ_{23·30}. ¹⁰) Mk. II 81ᵇ₂₂. ¹¹) III 83ᶜ₅₉. ¹²) Jeb. X 11ᵇ_{26·30} = Kidd. I 59ᵇ₇₆. ᶜ₅. ¹³) Ned. IV 38ᵈ₄. ¹⁴) Az. II 41ᵃ_{21·37}."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 75,
+   "text": "III. ¹⁵) Pesikta 102ᵇ. ¹⁶) Tanḥ. vajēšeb 8 und B<small>UBER</small> n. 65. ¹⁷) MTill. 23, 3, p. 199 B<small>UBER</small>. ¹⁸) M. Sam. 19, p. 103 B<small>UBER</small>. ¹⁹) Šir r. 7, 10. ²⁰) Echa r. 2, p. 117 B<small>UBER</small>. ²¹) Pirke de-R. Eliezer 44, p. 105ᵃ (Warschau 1852)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 76,
+   "text": "IV. ²²) Ibn Esra: ZDMG. 57, 461. R<small>OSIN</small>, Reime I 87, 70. MS. 55, 422 f."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 77,
+   "text": "Conditum wird neben Essig²¹), neben gewöhnlichem Wein⁵. ⁷), altem Wein חמר עתיק, יין ישן³. ⁸. ¹¹. ¹⁹) genannt, mit dem Verbum שחק verbunden⁶. ⁹), als scharf חד, neben Absinth, der bitter, und gekochtem Wein, der süß ist⁴. ¹⁴. ¹⁶) und bestand aus Wein, Honig und Pfeffer¹⁵)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 77,
+   "text": "Konditon scheint auch <i>mēšullāš</i> „das Dreifache“ geheißen zu haben (Pesikta 105ᵇ. P 3, 409 n. 4. Flora 3, 53)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 77,
+   "text": "Dieselbe Zusammensetzung: feiner Wein, reiner Honig und Pfeffer bei Römern = B<small>UDGE</small>, Syr. Med. I. 605. BB."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 77,
+   "text": "Bei Kolbo Nr. 96 f. 104ᵈ wird <i>konditon</i> durch פומינט wiedergegeben."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 78,
+   "text": "6. Für unrichtig halte ich die B<small>UXTORF</small>sche, von allen späteren angenommene Identifikation von מרקא mit meracum und habe hiefür die briefliche Zustimmung S. F<small>RAENKELS</small>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 78,
+   "text": "Traditionell steht die Bedeutung des Wortes, das neben חמרא (Erub. 29ᵇ. Gitt. 69ᵇ) und neben שכר (Jeb. 80ᵃ) steht, nicht fest."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 78,
+   "text": "R. Ḥ. erklärt: auf der Hefe liegen gelassener Wein; Rāši schwankt zwischen „gemischt“ und „stark“."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 78,
+   "text": "J<small>ASTROW</small> hat irrigerweise an מרוקא (מוריקא) gedacht und es yellowish, pale wiedergegeben."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 78,
+   "text": "Das Wort kommt in volkstümlichen Rezepten in Babylon vor, ist <i>gut aramäisch</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 78,
+   "text": "P<small>REUSS</small> 205 „Wein“ oder „reiner Wein“."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 60,
+   "para": 79,
+   "text": "7. Οἰνάνθη. hyl. 30. B<small>ÜCHLER</small> MS. 49, 15. K<small>RAUSS</small> LW. sv. und Arch. 2, 210. 239. K<small>RAUSS</small>, Bäder 60 אלונתית ¹) TTer. IX 42₁₁. ²) TDem. I 46₂₅. ³) TŠvi VI 69₁₇ = TMš. II 88₁₄. ⁴) TSabb. XII 127₁₄. ⁵) TAz. IV 467₂₀ (S<small>CHWARZ</small> T. I 219. 303. 351). ⁶) jBer [p. 61] I 3ᵃ₉. ⁷) VI 10ᵈ₃₃. ⁸) Švi VII 37ᵇ₁₇. ⁹) Sabb. XIV 14ᶜ₄. ¹⁰) jBeza I 60ᵈ₂₀. ¹¹) b Sabb. 134 a. ¹²) 140ᵃ, ¹³) Az. 30ᵃ. ¹⁴) Ḥull. 6ᵃ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 80,
+   "text": "Oinanthinos des Diosk. hält Honein mit Recht für einen mit Blüten des wilden Weins angesetzten Wein (BB. 71)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 80,
+   "text": "Das <i>ʾaluntit</i> der Tannaim wird aus Wein, Wasser und Balsam bereitet und dient zum Salben im Bade."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 80,
+   "text": "Die Identifikation der aus Wein bereiteten <i>ʾaluntit</i> mit dem aus der Blüte des wilden Weinstocks bereiteten oenanthium scil. unguentum des Plinius hat sachliche Schwierigkeiten, ist aber immer noch eher annehmbar, als das gänzlich unmögliche oleunctus (K. und danach S<small>CHWARZ</small> T. a. O.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 80,
+   "text": "Oenanthium muß auf wohlriechende Salbe überhaupt übertragen worden sein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 80,
+   "text": "Salmasius hat nachgewiesen, daß die Salbe nicht aus der Weinblüte, sondern aus einer oinanthe genannten Pflanze bereitet wurde und daß später der Name oenanthinon blieb, obwohl man die Salbe nicht mehr aus dieser Pflanze bereitete, priscum nomen in hoc unguento remansit, modus σκευασίας mutatus est: οἰνάνθια … unguenta posteriores vocarunt, quae ad delicias tantum et voluptatem suavitatis comparabantur."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 80,
+   "text": "Dies ist das hebr. אלונתית."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 81,
+   "text": "8. Οἰνόμελι, mulsum."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 81,
+   "text": "Die vorislamischen Araber kannten einen Wein, dem Bienenhonig beigemischt war (J<small>ACOB</small>, Beduinenleben² 102) und auch in der Mišna wird ein solcher Honigwein unter der griechischen Bezeichnung oinomeli erwähnt (Sabb. 20, 2)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 81,
+   "text": "Er wurde nach Tanchum in manchen kalten Ländern als erwärmendes Getränk bereitet (B<small>ACHER</small>, Tanchum 17)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 81,
+   "text": "Rezepte für mulsum gibt Diosk (I 702 Spr. III. 12 W.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 81,
+   "text": "Komplizierter ist das Rezept Geop. VIII, 25: es gehören dazu außer Honig und Pfeffer noch Myrrhe, Kassia, Kostus und Narde."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 81,
+   "text": "Schon Niclas zur Stelle hat 1781 auf die talmudischen Nachrichten über אנומלין und יינ׳ verwiesen, nach denen Honig und Pfeffer dazu gehört."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 81,
+   "text": "Des Palladius Rezept VI, 17 kennt nur Wein und Honig."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 82,
+   "text": "Das mišnische Wort und seine Varianten belegt K<small>RAUSS</small> LW. sv.: Ter. 11, 1. Sabb. 20, 2. j XIV 14ᶜ₁₉. b 140ᵃ. Az. 30ᵃ. Bestbezeugt ist יינומילין."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 82,
+   "text": "Vgl. M<small>AINZER</small>, Jagd 1910, 71. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 82,
+   "text": "Für mulsum der Römer sei auf B<small>ECKER</small>, Gallus 3, 241, F<small>ORBIGER</small> 1, 44 verwiesen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 83,
+   "text": "Wein mit Honig gemischt R. Js. Ghajjat I, 2."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 84,
+   "text": "9. Ὀμφακίτης. Ὀμφάκιον succus est uvae acerbae, ὀμφάκινον vero (scil. elaion) oleum est ex oliva immatura et viridi factum (hyl. 32)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 84,
+   "text": "Die Ableitungen von ὄμφαξ, der unreifen Traubenbeere, kommen in jüdischen Quellen nicht vor."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 84,
+   "text": "Auch bei Syrern nur bei den Glossographen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 61,
+   "para": 84,
+   "text": "BA. und BB. erklären ᵃ) ὄμφαξ und (tr. auch entstellt [p. 62]^{1}) ܢܦܩܝܘܢ. BB. 1264) ᵇ) ὀμφάκιον: Wein aus unreifen Trauben*) ܚܡܪܐ ܕܒܣܪܐ رب الحصرم und ܥܨܪܐ ܕܒܣܪܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 62,
+   "para": 84,
+   "text": "Durch Verwechslung mit ὀμφάκινον setzen sie auch für b) parfümiertes Öl, Olivenöl mit wohlriechenden Ingredienzien bereitet. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 62,
+   "para": 84,
+   "text": "Wenn BS. zu ὀμφακόμελι ܢܦܩܐ ܕܚܡܪܐ setzt, so ist das nicht als ܢܦܩܐ zur √ܢܦܩ zu stellen, wie PSm. tut, sondern es ist zu انفاق, dem gr.-syr.-ar. LW. verstümmelt فاق (F<small>RAENKEL</small> 148), gehörig."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 62,
+   "para": 84,
+   "text": "Mišnisch wurde aus ὀμφάκινον das LW. אנפקינון, das natürlich nur Öl aus unreifen Oliven bezeichnet (G<small>OLDMANN</small>, Ölbaum 52)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 62,
+   "para": 84,
+   "text": "(Men. 8, 3. T. IX 526. b 86ᵃ Targ. Est. 2, 12, Sifre II 355 f. 147ᵇ. Pes. 43ᵃ [Parallelst. B. r. 98, 6. V. r. 53. Bem. r. 10, 3. Šir r. 4, 8].)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 62,
+   "para": 85,
+   "text": "10. Πρόπομα nur tr. bei Syrern: Frühstückstrank; προπόματα alle angemachten, gewöhnlich zum Frühstücke oder auf der Reise getrunkenen Weine (Ath. II 58ᵇ. 60ᵃ. S<small>CHWEIGHÄUSER</small> z. St., p. 390. Plinius 14, 28, p. 1607 K<small>ÜLB</small>.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 62,
+   "para": 85,
+   "text": "Man trank vor der Mahlzeit Wein, während die Alten nicht einmal Wasser tranken (Plut. Symp. VIII 9 Ende)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 62,
+   "para": 86,
+   "text": "ܦܪܦܘܡܐ tr. Honein BB.: Weinarten mit Zusatz von Honig und Aromata, wie conditum zur Magenstärkung."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 62,
+   "para": 86,
+   "text": "Man reicht sie vor dem Essen, um den Magen zu erwärmen und die Verdauung zu fördern."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 62,
+   "para": 86,
+   "text": "PSm. 3250 aus BA. und Hunt. شربة."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 62,
+   "para": 86,
+   "text": "Aus Lex. Adl.: شرابات جوارش من خمر وسكّار."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 62,
+   "para": 86,
+   "text": "Aus BA. führt PSm. an: الانجمات والافشرجات."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 62,
+   "para": 87,
+   "text": "BB. 1621: ܦܪܝܐܦܘܡܐ — ܐܡܒܓܐ — افشرجات امبجات 1533 n. 14 ܦܛܒܓܐ — فيشارجات."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 62,
+   "para": 87,
+   "text": "Dapes opiparae, bellaria Cast."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 62,
+   "para": 87,
+   "text": "PSm. aus Bt. 1, 66. 309. 2, 239. غول (= حصرم) + افشرج = ausgepreßter Traubensaft رَبّ الحصرم vgl. BA. (عود افشره) حصرف ܥܨܪܐ ܕܦܫܝܫ̈ܐ.**) Ob zu ܟܡܫܘ̈ܢܐ gehörig?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 62,
+   "para": 88,
+   "text": "افشرة Succus expressus ex plantis pec. fructibus, ut cydoniis malis punicis aliisque etiam inspissatis; Cast. انبج Conditum fructuum et florum. Gol."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 63,
+   "para": 89,
+   "text": "[p. 63]^{1}) 11. Rosatum (Flora 3, 199). jŠvi VII 37ᵇ₃₈ ist von sechs Rosenpräparaten die Rede (K<small>RAUSS</small>, LW. 2, 207), von denen Nr. 1 אורוסטין, ארוסיטין, ארוסטי, ms. Rom. אורסטון oder Nr. 5 אודורודוסטון ed. Ven.,*) אודרדידוסטון ms. Rom. ὑδροροσᾶτον, (ὑδροσᾶτον, ῥοσᾶτον,) meinen wird: vin aux roses, mit Wasser versetzt (Soph. 972)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 63,
+   "para": 90,
+   "text": "BB. tr. ܐܕܪܘܣܘܛܘܢ und ܗܕܪܘܣܛܘܢ ماء الروساطون aqua rosata, hydrosaton, DCge. جلّاب — ܚܡܪܐ ܕܒܝܕ ܕܒܫܐ [genauer hydromeli BB. 42 = جلّاب – ماء العسل] wie DCge.: ὑδροσᾶτον = ζουλάπιον. رُساطُون F<small>RAENKEL</small> 163."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 63,
+   "para": 91,
+   "text": "12. Temetum siehe unten bei Wein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 63,
+   "para": 91,
+   "text": "Es ist <i>nicht</i> in חמר erhalten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 63,
+   "para": 92,
+   "text": "<i>Fremdländisches bei Syrern.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 63,
+   "para": 92,
+   "text": "Dioskurides gibt (I 690—738 Spr. III 3—37 W) eine lange Liste mit allerhand Kräutern angemachter Weine."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 63,
+   "para": 92,
+   "text": "BB. hat einen großen Teil aus der syrischen Übersetzung exzerpiert und unter dem Worte ܐܘܢܘܣ οἶνος im Namen Honeins aufgeführt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 63,
+   "para": 92,
+   "text": "Ich stelle die Liste nach dem griechischen Alphabet zusammen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 63,
+   "para": 93,
+   "text": "<i>Übersetzt</i>: akoritēs ܘܨ, anēthinos ܫܒܬܐ, arōmatitēs ܗܪ̈ܘܡܐ, glēchonitēs ܩܘܪܢܝܬܐ ܕܚܩܠܐ, helleboritēs ܚܘܪܒܟܢܐ ܐܘܟܡܐ, thymitēs ܚܫܐ, thymbritēs ܨܬܪܐ, kalaminthitēs ܩܘܪܢܝܬܐ ܕܢܗܪܐ, kedrinos ܩܝܣܐ ܕܐܪܙܐ, mandragoritēs ܝܒܪ̈ܘܚܐ, marathitēs ܫܡܪܐ, melititēs ܕܒܫܢܝܐ, nardou ܫܒܠܬܐ, agrias nardou ܫ̄ ܕܒܪܝܬܐ, nektaritēs ܥܓܪܫܐ (?), oinanthinos ܣܡܕܪ̈ܐ ܐܘܟܝܬ ܦܩܚܐ ܕܚܡܪܐ ܕܒܪܐ, oinomeli ܕܒܫܐ, origanitēs ܩܘܪܢܝܬܐ ܕܛܘܪܐ, panakitēs ܥܩܪܐ ܕܝܪܘܪܐ, rhētinitēs ܪܗܛܢܐ, selīnitēs ܟܪܦܣܐ, skammōnitēs ܣܩܡܘܢܝܐ, skillētikos ܐܣܩܝܠ, tragoriganitēs dem نمّام ähnlich, hyssopitēs ܙܘܦܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 63,
+   "para": 94,
+   "text": "Tr.: asaritēs, bounion, daukitēs, diktamnitēs, elelīsphakitēs, thymelaitēs, kestron, konyzitēs, petroselinitēs, prasion, chamaipityinos."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 63,
+   "para": 95,
+   "text": "3. Familiennamen und Buchtitel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 63,
+   "para": 96,
+   "text": "Moderne jüdische Familiennamen aus dem Kreise des Weinbaues sind: Reblaub (directeur l’école de travail à Paris), Rebenstein und Rebstein, Rebenwurzel (bekannte Selcherfirma in Budapest), Traub, Traube, Traubenberg, Weinbaum, Weinberg, Weinberger, Weiner, Weingarten, Weingärtner, Weinles (S<small>CHWAB</small>, Repert. 2, 183), Weinmann, Weinreb, Weinschenk, Weinstein, Weintraub (berühmter Kantor und Komponist synagogaler Gesänge), Weinzieher."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 63,
+   "para": 96,
+   "text": "Hirschl [p. 64] Weinschenk besang den Tod des gelehrten Vorbeters Lippmann Popper in Prag (1653) in einen Klageliede (D. K<small>AUFMANN</small> G. S. 3, 223)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 64,
+   "para": 96,
+   "text": "Crémieux stammt von der Ortschaft Crémieu in der Dauphiné, deren Namen man in כרמי umbildete (Num. 26, 6. G<small>ROSS</small>, Gallia jud. 262. Jew. Enc. sv. Karmi)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 64,
+   "para": 96,
+   "text": "Aus dem Deutschen wird der neue hebräische Familienname <i>gefen</i> übersetzt sein: Šēm Ṭōb Gefen hat zu dem 1924 in Tel-Abib erschienenen Gedenkbuche für A. S. R<small>ABBINOWITZ</small> (Sefer zikkārōn) einen Beitrag geliefert."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 64,
+   "para": 97,
+   "text": "Auch in den hebräischen Buchtiteln findet der Weinbau seine Vertreter. כרם חמד vielzitierte Jahrbücher von G<small>OLDENBERG</small> (und S. S<small>ACHS</small>), כרם חמד von Asulaj., כ׳ לידידי, כרמי שומרון (K<small>IRCHHEIM</small>) כ׳ עין גדי (Erklärung des ḥad gadja-Liedes, Königsberg 1864). כ׳ שלמה ist siebenfach vertreten, אשכול aus älterer und neuester Zeit anzuführen; אשכול ענבים (F<small>ISCHMANN</small> 1827); גפן יחידית, ענבים במדבר nennt sich eine Erklärung der Pessach haggada. יין לבנון, auch außer Herz Wesels Buch, יין המשומר, יי׳ נסכים, י׳ הרקח ist sechsmal vertreten, י׳ מגתו, משתה היין, י׳ ישן je einmal."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 64,
+   "para": 98,
+   "text": "4. Weingarten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 64,
+   "para": 99,
+   "text": "a) <i>Allgemein</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 64,
+   "para": 99,
+   "text": "Der Weingarten heißt gemeinsemitisch <i>kerem</i> bh., mišn., ass. <i>karumu</i>, aram. <i>karma</i> [arab. <i>karm</i> Weinstock] B<small>OCHART</small>, Phaleg. 820 aus Tzetzes: χαρμι = ἄμπελος."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 64,
+   "para": 99,
+   "text": "Ns. <i>kirmāni</i> = vignes, D<small>UVAL</small> Salam. 14, 15. <i>ḫarmu</i>, B<small>ERGSTRÄSSER</small> Malula 46. 93. Weinstock (Arabismus) und Weinpflanzung."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 64,
+   "para": 100,
+   "text": "F<small>RANZ</small> v. W<small>ENDRIN</small>, dem völkischen Verfasser eines neuen Buches über die Entdeckung des Paradieses (Westermann, Braunschweig, 250 Seiten!), dem die Germanen „das größte und älteste, ja überhaupt das einzige wirkliche Kulturvolk der Menschheit“ sind, ist 1924 der Nachweis gelungen, daß Karmel (Fruchtgarten) und <i>kerem</i> (Weinberg) eine Verstümmelung von Germanien sind."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 64,
+   "para": 100,
+   "text": "Ich entnehme die kostbare Nachricht einer Rezension H<small>ERMANN</small> G<small>UNKELS</small> (Ffter. Ztg. 2. I. 1925)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 64,
+   "para": 101,
+   "text": "Mišn. כרם TTer. VII 58₂₆. Kil. 4, 9. 5, 1. T. III 77₇–₁₅. TKid. I 336₈. Ned. 44ᵇ. TBm. IX 392₁₈. Bb. 4, 8. T. IV 404₅–₁₃. TMak. III 440₂₅. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 64,
+   "para": 101,
+   "text": "מחול הכ׳ Kil. 4, 1—3. 7, 3. T. III 76₂₄. j IV 29ᵇ. תשמיש הכ׳ TBb. III 402₂₀. כ׳ גדול Hadrians jTaan. IV 69ᵃ₁₇. כ׳ רבעי TTer. II 28₈. TMš. V 96₆. jEr. IV 21ᶜ₁₆. TBm. II 375₁₈. ₂₀. TArach. V 551₁₁. Mech. 43ᵇ₁₀ (?) Sifre II 180, 108ᵃ. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 64,
+   "para": 101,
+   "text": "כ׳ ביבנה Ber. 63ᵇ. jTaan. IV 67ᵈ₃₇. Raši Jeb. 42ᵇ. Kt. 4, 6. Ed. 2, 4. TTj. II 685₃₁. Sifre II 247, 119ᵇ. [p. 65]^{1}) D<small>ERENBOURG</small>, Hist. 380. S<small>CHÜRER</small> 2, 266. L<small>EVY</small> Targ. Koh. p VII zu 2, 4. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 101,
+   "text": "כרמים jAz. I 40ᵇ₉. Aram. jMaas. II 49ᵈ₇₃ = jKt. VIII 32ᵇ₁₃. Syrisch. ܟܪܡܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 101,
+   "text": "Davon ܟܪܡܐ und ܟܪ̈ܡܐ Winzer, ܟܪܡܢܝܐ (z. B. γῆ ἀμπελῖτις Diosk. Üb. I 826 Spr. ܡܕܪܐ ܟܪܡܢܝܐ). ܟܪܡܐ ܕܚܘܝܐ Üb. von ὀφιοστάφυλον Pf. 278."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 102,
+   "text": "Die Weinberge lagen vielfach auf Berglehnen, deren abgestufte Terrassierung durch parallele Mauern hergestellt wurde."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 102,
+   "text": "Hinter diese häufte man künstlichen Ackerboden durch Zufuhr von Ackererde zur vorhandenen Erdschicht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 102,
+   "text": "Die einzelne Stufe hieß mišn. <i>madrēgā</i> Kil. 6, 2. T. I 77₁₃–₁₇. j VI 30ᶜ₂–₂₁. pl. <i>madrēgōt</i>. TPea I 19₅. j III 17ᵃ₁₂. Švi. 3, 8. T. III 64₁₄ (V<small>OGELSTEIN</small>, Landwirtschaft 9. K<small>RAUSS</small>, Arch. 2, 545)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 103,
+   "text": "Die Terrassenkultur bezeugt ein im Talmud aus dem Buche Sirach mehrfach angeführter Ausspruch: Alle Tage des Armen sind übel (Spr. 15, 15): ben Sira ergänzt: auch die Nächte!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 103,
+   "text": "Niedriger als alle anderen ist <i>sein</i> Dach, höher als alle anderen liegt <i>sein</i> Weinberg."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 103,
+   "text": "Die Traufe aller Dächer fließt über seines, der Humus seines Weinbergs wird auf die anderen herabgeschwemmt (Kt. 110ᵇ. Bm. 146ᵃ. Snh. 100ᵇ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 103,
+   "text": "Raši zeigt auch hier sein Verständnis für Rebenkultur."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 103,
+   "text": "Er erklärt: Die tiefer liegenden Terrassen sind leichter erreichbar, auf die höherliegenden Stufen hinaufgeschaffter Dung und Humus kommt den tieferliegenden zugute."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 103,
+   "text": "Ben Sew hat die Stelle in seine hebräische Syrachübersetzung eingefügt (31, 6)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 103,
+   "text": "D<small>UKES</small> (Blumenlese 76) und Franz Delitzsch haben sie (zur Gesch. d. jüd. Poesie 1836, 204) abgedruckt (siehe übrigens R<small>YSSEL</small> zu Sir. 34, 4 K<small>AUTZSCH</small>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 104,
+   "text": "Biblisch werden speziell vom Weinstocke die Verba בצר, זמר und עלל gebraucht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 104,
+   "text": "Allgemeinere Beziehungen haben זרע säen, חבל zerstören, חלל auslösen, נטע pflanzen, נטר hüten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 104,
+   "text": "Zweifelhaft ist חמס Hi. 15, 33 abwerfen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 104,
+   "text": "Wenn T<small>ORCZYNER</small> im Rechte ist, so ist בקק technisch für das „Ableeren“ des Weinstocks. Nah. 2, 3; Hos. 10, 1, wo T<small>ORCZYNER</small> übersetzen will: den Weinstock leert Israel ab (M<small>ARTI</small>-Festschrift 1925, 278)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 105,
+   "text": "c) <i>Verba</i>: Die Bedeutung des Weinbaues bezeugt eine reiche Schicht gut hebräischer Verba, die sich auf denselben beziehen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 105,
+   "text": "Auf Ähnliches habe ich für die Kultur des Ölbaums verwiesen (Flora 2, 289)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 105,
+   "text": "In den landwirtschaftlichen Verben des Mišnischen hat sich ja auch sonst ein bemerkenswerter Teil des althebräischen Sprachguts erhalten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 65,
+   "para": 105,
+   "text": "Diese Verba kommen ab und zu gehäuft nebeneinander vor. TBer. VII 14₂₅. b 58ᵃ. Švi. 6, 2. TSabb. IX 123₃. j III [p. 66]^{1}) 9ᶜ₆. VII 10ᵃ₃₄. jŠek. V 48ᶜ₇₃. TMen. IX 525f. Sifra Behar 105ᵇ. Beḥuḳ. 111ᵈ W<small>EISS</small>. Pesikta 46 B<small>UBER</small>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 66,
+   "para": 106,
+   "text": "Zum Weinbau gehörig sind folgende Verba."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 66,
+   "para": 106,
+   "text": "Belege gebe ich nur zur Ergänzung von Ben Jehuda."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 66,
+   "para": 107,
+   "text": "¹) אבק Pi. Pu. ²) באש Hif. ³) בלש (Midraš). ⁴) בעט K<small>RAUSS</small> Arch. 2, 234. ⁵) בצר. ⁶) ברך. ⁷) גרגר. ⁸) גרע Hif. Švi 4, 10. ⁹) דלה Hif. ¹⁰) דלל Hif. ¹¹) דרך. ¹²) דרס. ¹³) הלך K<small>RAUSS</small> Arch. 2, 234. 610. ¹⁴) זהם. ¹⁵) זלף TToh. XI 672₃₈. ¹⁶) זמר Sabb. 73ᵇ Raši zu Lev. 25, 4. ¹⁷) זנב Pi. Švi. 4, 6. TKil. III 77₁ B. r. 42 V. r. 11. ¹⁸) כמר TMen. IX 526₁₄. ¹⁹) מצמץ jBm. VII 11ᵇ₅₉ aussaugen. ²⁰) נטע. ²¹) נכש. ²²) נשר Pea 7, 3. Švi. 2, 6. TKil. III 77₁₃ ff. ²³) סום TŠvi. I 62₃ LA. סימין, סכין. ²⁴) סחט. ²⁵) ספק. ²⁶) עבה Hif. TKil. III 77₈. ²⁷) עדר TBm. VII 386₄. Mk. 3ᵃ. ²⁸) עלל. ²⁹) עסה Krauss Arch. 2, 234. ³⁰) עצר K<small>RAUSS</small> a. O. ³¹) עקץ Pea 7, 3. Sifra Ked. 88ᵃ RAbD. ³²) עשן. ³³) פסק Hif. TBk. XI 371₁₀. b 119ᵇ. ³⁴) קטף Pi. TPea I 19₁₀. B. r. 42. Aram. Peal jBb. VI 15ᶜ₁₅. [5ᵇ₆₆ steht קרטם für TBb. VI 356₁₂ קטף] Targ. Ob. 5. Jer. 49, 9. Siehe unten. — ³⁵) קצץ TBb. IV 404₅–₁₁. ³⁶) קרץ Pea 7, 4 j VII 20ᵃ. (LA. נקצר). ³⁷) (קשקש Flora 2, 289 aram. Suk. 44ᵇ). ³⁸) רכב Hif."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 66,
+   "para": 107,
+   "text": "Für die wichtigeren folgen hier einige Belege."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 66,
+   "para": 108,
+   "text": "⁵) bh; mišn.: Pea 7, 3. T. I 19₇. III 22₂₇. Dem. 6, 7. T. VI 57₁₃. Kil. 6, 2. j VI 30ᵇ₅₃–₅₅. Švi 6, 2. TḤalla II 99₈. TSabb. IX 123₃. j I 3ᶜ₄₈. Kt. 111ᵇ (Sifre II 317). TBm. IX 391₅–₇. Az. 4, 9. T. VII 471_{sf}. j IV 44ᵇ₁₂. ₁₄. TMen. IX 526₁₄. TArach. V 549₂₅. TOhol. XVII 616₃. Tohor. 10, 3."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 66,
+   "para": 109,
+   "text": "Sifra Beḥ. 106ᵃ. Nitp. Js. Ghajjat 1, 3. בצר neben קוצר, אורה, מוסק, גורר, תלש jSabb. VII 9ᶜ₆. 10ᵃ₃₄. בציר jMaas V 51ᵈ₁₁ neben קציר, מסיק jJeb. XV 14ᵈ₂₇. K<small>RAUSS</small>, Arch. 2, 214, 232."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 66,
+   "para": 110,
+   "text": "Man hat dazu mit Recht ass. <i>baṣāru</i>, abschneiden, gestellt, ob auch aram. ܒܥܪ, ist fraglich."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 66,
+   "para": 111,
+   "text": "⁶) Hif. Kil. 7, 1. 2. Švi 2, 6. TRh. I 209₅. Belege bei B<small>EN</small> J<small>EHUDA</small>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 66,
+   "para": 111,
+   "text": "Zur Sache: Die Vermehrung durch Ableger bietet in vollem Maße die Garantie der Fortpflanzung einer bestimmten Sorte, da der Ableger ja nur ein Zweig des Mutterstockes ist."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 66,
+   "para": 111,
+   "text": "Mutter- und Tochterrebe gehören demselben Individuum an."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 66,
+   "para": 111,
+   "text": "Von einem Steckling unterscheidet sich der Ableger dadurch, daß ersterer durch Wurzelbildung selbständig werden muß, während letzterer anfänglich noch von der Mutterpflanze ernährt wird (B<small>ABO</small> 1, 352 f.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 66,
+   "para": 112,
+   "text": "Das Verfahren beschreiben R. Gēršōm und Raši zu Bb. 19ᵃ: Man drückt den Rebenzweig, ohne ihn abzuschneiden, in der Mitte in die Erde, so daß er sich dort bewurzelt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 113,
+   "text": "[p. 67] ¹¹) bh. Belege bei BJ. דורך TḤalla II 99₈. TAz. VII 471₉. jIV 44ᵇ₁₂. TMen. IX 526₁₄. דורכין TTer. IV 67₉. TAz. VII 471₈. Švi. 6, 2. 8, 6. דרוכות Ter. 1, 8. 9. נדרכות T. III 29₂₆.₃₀. לידרך K<small>RAUSS</small> Arch. 2, 234."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 114,
+   "text": "²¹) Pi. Kil. 2, 5. Maas. 3, 3. Ter. 9, 4. Sabb. 12, 3. Bm. 9, 3. T. VII 386₅. Ḥull. 3, 5."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 115,
+   "text": "²⁴) סחט von Trauben jMaas. IV 51ᵇ₁₅. TŠvi. VI 70₂₇. TMr. I 82₇. TMak. V 443₂₈. TUkz. III 689₁₀. Sonst: Maas. 4, 1. Sabb. 22, 1. Toh. 3, 3. Mikw. 3, 3. Machš. 1, 5. B. r. 19, 5."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 116,
+   "text": "Weinlese und was mit ihr zusammenhängt, Kelter und Weinbereitung sind für die biblische Zeit oft, für die nachbiblische von K<small>RAUSS</small> dargestellt worden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 116,
+   "text": "Ich übergehe darum diesen landwirtschaftlichen Teil und werde nur Most und Wein behandeln."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 67,
+   "para": 117,
+   "text": "5. Weinstock."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 118,
+   "text": "a) Der Weinstock heißt assyr. <i>gupnu</i> (Z<small>IMMERN</small>, AF. 55), hebr. <i>gefen</i>, gemeinaram. <i>gufna</i>,*) <i>gĕfettā</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 119,
+   "text": "Letzten Endes ließe sich das Wort zu √גפף: umarmen, umfassen (siehe mein: Kuß, MS. 65, 256) stellen; der Weinstock wäre vom Ranken,**) Umfassen benannt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 119,
+   "text": "Doch ist Etymologisieren bei alten Kulturwörtern meist mißlich."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 120,
+   "text": "Einige Belege fürs Mišnische:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 121,
+   "text": "גפן TKil. III 77₁₇. IV 78₂₉. TErub. I 139₁₁. TNaz. IV 288₂₆ (aber TToh. II 662₂₅ lies גפת)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 122,
+   "text": "גפנים TPea I 19₇. Kil. 6, 6. T. III 77₇–₁₇: jBik. I 64ᵇ₁₅. jKt. VIII 32ᵇ₇–₁₂. TBk. XI 371₁₀. b 59ᵃ. 81ᵃ. TBm. VII 386₄: b 100ᵇ. TBb. V 405₁."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 123,
+   "text": "Zusammensetzungen: ܥܡܪ ܓܘܦܢܐ, צמר גפן Baumwolle, Flora 2, 238."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 124,
+   "text": "<i>gofnā ukkāmā, g. hewwārā, g. dĕdabrā</i> siehe Cucurbitaceae, Bryonia. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 124,
+   "text": "Denom. ܓܦܢ und ܓܘܦ̈ܢܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 125,
+   "text": "b) Weinstock soll auch bh. שׂרקה <i>sōrēḳā</i> sein Gn. 49, 11. <i>sōrēḳ</i> Jes. 5, 2, Jer. 2, 21 gilt für Edelrebe."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 125,
+   "text": "R. Isak Ghajjat: die edelste Rebenart, deren Beeren keine Kerne haben (Salomo b. Melech, Michlal Jōfī z. St.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 126,
+   "text": "Für <i>naḥal sōrēḳ</i> Ri. 16, 4 gibt es eine LA. mit <i>š</i> (M<small>ANDELKERN</small> sv.). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 67,
+   "para": 126,
+   "text": "Ein Arbeiter, angeblich aus der Zeit vor der Zerstörung [p. 68]^{1}) des Heiligtums, heißt שורק oder בר שורק (Knochenkiste vom Ostabhang des Ölbergs: R<small>ABBINOWITZ</small>-Festschrift. S. Zikkārōn, Tel Awiw 1924, 127 ff.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 126,
+   "text": "Hieronymus: <i>sorek</i>, genus vitis optimae."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 126,
+   "text": "Saadja kombiniert es mit سريق."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 126,
+   "text": "Neuere stellen es zu √ <i>šarḳu</i>, assyrisch hellrotes Blut, شرق rot, vom Blute."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 127,
+   "text": "Falsch: L<small>AGARDE</small>: شرقى bei K<small>ÖNIG</small> sv. Über ܣܩܪ siehe meine Bemerkung bei K<small>RAUSS</small> LW. 2, 392."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 128,
+   "text": "c) ܣܐܬܐ, ܣܬܐ (zu √ וסד N<small>ÖLD</small>. Gr. § 105, das <i>t</i> im pl. wie zum Thema gehörig behandelt, daher ܣ̈ܬܐ) wird für ἄμπελος, κλῆμα, στέλεχος gesetzt und heißt ursprünglich wohl der Stamm der Rebe."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 68,
+   "para": 129,
+   "text": "6. Zucht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 130,
+   "text": "Am Spalier gezogene Weinstöcke bildeten den עריס (Pea 7, 8. Kil. 6₁–₉. 7, 3. Ed. 2, 4. Es ist das bibl. ערש H. L. 1, 16. عريشة Weinstock, z. B. in Ba'albek ZDPV. 11, 160 E<small>NGELMANN</small>, Glossar 11 sv. alarixes, das Maimūnī (L. Löw g S. 3, 414) auf Grund des mišnischen Wortes richtig erklärte (Pf. 89). Ein Relief von Kujundschik zeigt Sardanapals Gelage in einer Weinlaube."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 131,
+   "text": "Die für die Sommerzeit auf den flachen Hausdächern errichteten und als Schlafstätten benützten Laubhütten heißen <i>ʿariša</i>, pl. <i>ʿurš</i> (ZDPV. 31, 87)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 131,
+   "text": "Schon R<small>OSEN</small> berichtete bei S<small>EETZEN</small> IV 335, bei den jerusalemer Juden heiße das Laubhüttenfest <i>el-ʿurš</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 132,
+   "text": "דלית, Spalier, ist über ܕܠܝܬܐ ins Arabische als <i>dālije</i> gelangt (F<small>RAENKEL</small> 173)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 132,
+   "text": "So heißt die Weinrebe in Jerusalem arabisch (ZDPV. 11, 162) <i>dāliet ʿaneb</i> (30, 136)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 132,
+   "text": "Als <i>dallītā</i>, Weinlaub, ist es ins Neusyrische zurückgelangt (Maʿlula 3, 25. Mal. Gl. 21). دالية Weinstock (F<small>OUREAU</small>); Ibn Awwām I 364, wo C<small>L</small>.-M<small>ULLET</small> das hebräische Wort dazu stellt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 132,
+   "text": "Es steht in der arabischen Bibelübersetzung für אשכול und שדמה Dt. 32, 32."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 133,
+   "text": "מדלה Kil. 6, 3. Pea 4, 1. גפן מודלה jŠvi. I 33ᵇ₁₈. דלית Pea 5, 1. 2. Kil. 6, 9. Men. 8, 6. דליות TŠvi. VII 72₂. K<small>RAUSS</small>, Arch. 2, 232."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 134,
+   "text": "Auf der Erde fortwachsende Reben, Lagerreben רגליות Pea 7, 8. j 20ᶜ₅₇. Men. 8, 6. Sifre II 284, 124ᵇ opp. עריס."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 135,
+   "text": "Nach Plin. 17, 35 waren in Syrien nur Bodenranken gebräuchlich (H<small>EHN</small>⁷ 753. Pf. 88)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 135,
+   "text": "Es wird aus Karthago, Griechenland, Spanien und der Provence bezeugt (S<small>ZUTÓRISZ</small> 167)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 135,
+   "text": "Man zog die Weinreben aber auch auf Bäume, auf Pfähle דוקרן K<small>RAUSS</small> LW. 2, 194, oder auf Rohr קנים."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 68,
+   "para": 136,
+   "text": "Weinstöcke an Rohr oder an Pfählen, arundo und furcilla des Varro I 8, wie ich LW. nachgewiesen habe. <i>ʿārīs</i> auf Rohr gezogen [p. 69]^{1}) TKil. IV 78₁₆ <i>ḳānīm</i> neben Rebenzweigen, <i>zĕmōrōt</i> genannt. TBm. IX 393₈. TBb. IV 403₂₂. TArach. V 549₂₆. Im Weinberge jKil. IV 29ᵇ₂₈ = jEr. I 19ᶜ₁₆. jSuk. I 52ᵃ₄₁. Zubehör des Weinbergs Bb. 4, 8 כרם = הקנים T. III 402₂₀."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 69,
+   "para": 137,
+   "text": "Die Kultur der Reben an Bäumen kommt meist in südlichen Ländern, besonders in Italien und einigen Punkten Südfrankreichs und Spaniens zur Anwendung (B<small>ABO</small> 1, 703)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 69,
+   "para": 137,
+   "text": "Auf Sykomoren gezogen Kil. 6, 4, wie heute in Gaza (R<small>ITTER</small> 16, 52)."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 69,
+   "para": 138,
+   "text": "7. Teile des Weinstocks, zum Teil auch anderer Pflanzen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 69,
+   "para": 139,
+   "text": "a) <i>Allgemein</i>. בדים dickere Zweige (Malbim); דלית die höchsten Triebe (M<small>ALBIM</small>), זלזל pl. Reben; זמורה: חוטר; יונק Wurzelschoß; לולבי גפנים; מטה Ez. 19, 11; נטישית Ranken; נצר Sproß; סלסלה pl. Ranken; סור? Jer. 2, 21; סעיף, סעפה, סרעפה: עבתים; ענף; עפי; פארה; קציר pl.; שובך Geäst; שוכה; שלחות pl. Ranken; שריגים; שרק nach M<small>ALBIM</small> Synonym von שריג."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 69,
+   "para": 139,
+   "text": "Synonyme für Zweig: M<small>ALBIM</small> Hakarmel 258."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 69,
+   "para": 140,
+   "text": "Aramäisch: ᵃ) ܢܘܪ̈ܒܐ ܕܓܦܬܐ عساليج; ᵇ) מצוגא j I Gn. 40, 10 (TW. שׂריגים); ᶜ) עוֹבָּרתא Targ. Ez. 17, 3. 22. Hos. 14, 6. jNum. 13, 24f. (TW. זמורה und אשכול); עוברא Ps. 80, 16 (TW. כנה); pl. עוברן Ez. 17, 6 (TW. פארת); jGn. 49, 22. Christl.-pal.-syr. ܥܘܒܪܐ = κλῆμα, surculus, palmes; ᵈ) ܥܢܩܐ Sproß. N<small>ÖLD</small>. Gr. § 84 ܥܢܩܝܗ ܕܓܦܬܐ palmites vitis (TW. פארת, יונקות); für ῥίζαι Geop. BA. BB. الشجون والاغصان — لفّ الكرم — ܫܒܫܬܐ ܕܟܪܡܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 69,
+   "para": 140,
+   "text": "Audo ܣܪ̈ܥܦܝܬܐ ܕܓܦܬܐ; ᵉ) שבשבת mišn.; aram.: שבשא, שבשתא, שושבתא Ranke, Zweig = ܫܒܫܬܐ, ܫܒܝܫܬܐ N<small>ÖLD</small>. Gr. § 80 الاغصان الصغار (EN.), sarmenta جرزون (Novaria). BA. BB. شبشة الكرم. Es wird für κλῆμα, κληματίς gesetzt. ᶠ) ܪܙܒܘܢܐ L<small>AG</small>. gA. rāz + bun. Pf. 89. V<small>ULLERS</small> رزبان vinetum. ᵍ) זרגון Weinrebe Pf. 87. 89, p. „goldfarbig“, F<small>LEISCHER</small> zu Ly 1, 564. F<small>RAENKEL</small> 173. K<small>RAUSS</small>, Arch. 2, 210."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 69,
+   "para": 141,
+   "text": "Teile und Produkte des Weinstocks sind Orla 1, 7. 8 u. Sifra nebeneinander genannt. ᵇ) עלים. ᶜ) לולבים. ᵈ) מי הגפנים. ᵉ) סמדר. ᶠ) ענקוקלות. ᵍ) חרצנים. ʰ) זגים. ʲ) תמד."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 69,
+   "para": 142,
+   "text": "b): Blätter. Ber. 55ᵃ. TŠvi V 68₁₅. j VII 37ᵇ₇₁ opp. b). jŠvi III 34ᶜ_{4 f.} ᶜ) עלי גפנים בפילון Fälschung. Sifra 28ᵃ. TBb. V. 405₂ Koh. r. 6, 1 f. 32ᵈ. 9, 13 f. 49ᵇ Romm. Pf. 317. Die jüngsten blättertragenden Zweige der Rebe heißen Sommertriebe, Ruten oder Lotten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 69,
+   "para": 142,
+   "text": "Mitinbegriffen werden die Geiztriebe (Geizen), d. i. die kurzen Seitentriebe der Lotte (B<small>ABO</small> 1, 20, 22)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 69,
+   "para": 142,
+   "text": "Diese Geizen heißen לולבי גפנים Orla 1, 7. Joma 80ᵇ. jNazir VI 54ᶜ₆₈–₇₀ (עלין־לולבין 55ᵃ₄₃) TBk. VI 356₁₂. j VI 5ᵇ₆₆. b 59ᵃ Gaon. H<small>ARK</small>. p. 196 Z. 21. Js. [p. 70]^{1}) Ghajjat I 51. Sifre I 24 f. 8ᵃ F<small>RIEDM</small>. CT 20. Nach Joma 81ᵇ sind damit die im Herbst hervorbrechenden Geizen gemeint."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 70,
+   "para": 142,
+   "text": "Die äußersten Triebe der Rebe kocht man oder legt sie in Essig und Salzbrühe ein (Plin. 14, 23 Ende), was auch talmudisch bezeugt ist (Joma 80ᵇ). ᵉ ᶠ ᵍ ʰ ʲ) Siehe weiter unten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 70,
+   "para": 143,
+   "text": "Sifre zutta CT. 241₅ sollen offenbar alle nicht verholzten Teile — aber nicht Früchte — des Weinstocks aufgezählt werden:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 70,
+   "para": 144,
+   "text": "a) חוטין. b) עלים. c) לולבין. d) מי גפנים. e) סמדר."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 70,
+   "para": 144,
+   "text": "Diese <i>ḥūṭīn</i> können nur die geringelten Gabelchen sein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 70,
+   "para": 144,
+   "text": "Sifre 24 f. 8ᵃ F<small>RIEDM</small>.: CT. 29 spricht nur von Blättern ᵇ) mit Geizen ᶜ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 70,
+   "para": 145,
+   "text": "b) <i>Ranken</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 70,
+   "para": 145,
+   "text": "Die geringelten Gabelchen, clavicula, womit die Weinrebe sich anklammert, capreoli vitis, heißen, wenn sie ein vergabeltes Geschein darstellen, mišnisch ענקוקלות pl. Das ist die einzig richtige Erklärung, bei Aruch im Namen R. Achas aus Šabḥā mitgeteilt.*)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 70,
+   "para": 145,
+   "text": "Das Wort gehört, wie ich schon 1881 (Pf. 89) angegeben habe, zum Syr. ענקא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 70,
+   "para": 145,
+   "text": "Die Erklärung des j „verkümmerte Beeren“ meint dasselbe."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 70,
+   "para": 145,
+   "text": "Sie ist sachlich richtig, etymologisch verunglückt und von den Späteren**) mißverstanden worden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 70,
+   "para": 146,
+   "text": "Die Mišna hält diese Gabelchen (Ranken) für eine Art Frucht des Weinstocks und Sifra 90ᵃ steht darum בוסר, unreife Beere, daneben."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 70,
+   "para": 146,
+   "text": "Sie hat vollkommen Recht, denn die Ranken sind mit den Gescheinen (Blütenständen) entwicklungsgeschichtlich nahe verwandt, was an den sogenannten vergabelten Gescheinen deutlich zu betrachten ist, die verkümmerte Beeren tragen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 70,
+   "para": 146,
+   "text": "Diese verkümmerten Beeren der vergabelten Gescheine hat die Mišna als eine Art Frucht angesehen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 70,
+   "para": 146,
+   "text": "Die Abbildung bei B<small>ABO</small> 1, 26 wird die Sache auch dem Laien deutlich machen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 147,
+   "text": "[p. 71]^{1}) c) זמורה. זמורה bh. abgeschnittene Rebe; mišn. ¹) Kil. 1, 8. ²) T. I 74₁₀. ³) IV 79₇. ⁴) Sabb. 17, 6. ⁵) T. VIII 121₁₄. ⁶) jBeza V 63ᵃ₈. ⁷) TSota XV 322₃. j IX 24ᵇ₁₅. ₁₆. ⁸) jAz. III 43ᵇ₂₁. ⁹) זמורות jSabb. VIII 11ᵇ₂₆. ¹⁰) TBk. XI 371₁₂ (LA. מזמרות l. זמורת S<small>CHWARZ</small> p. 121). ¹¹) Bm. 9, 1. T. IX 393₈. ¹²) TBb. III 402₂₀. ¹³) IV 403₂₂. ¹⁴) TSnh. IX 429₃₁. ¹⁵) Az. 18ᵃ. ¹⁶) TArach. V 549₂₆. ¹⁷) B. r. 31, 14. 36, 3. Abschneiden לזמר ז׳. ¹⁰) Palästinahebr. זמירת הגפן, Rebenschnitt Hasade 4, 460 5, 75. 164. Als Steckling (לנטיעה) verwendet ¹) ²) ⁵) ⁸) ⁹) ¹⁷)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 147,
+   "text": "Am Weinstocke haftend ³)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 148,
+   "text": "Neben Rohr, <i>ḳānīm</i>, auf sie gestützt ¹¹) ¹²) ¹³)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 148,
+   "text": "Zum Verbrennen חבילי ז ¹⁴), ebenso = ¹⁸) Bb. 2, 14. ¹⁰) Sabb. 128ᵃ. ²⁰) Pes. 75ᵃ. Als Elefantenfutter ¹⁷) ¹⁹): der Elefant frißt <i>zĕmōrā</i>, Noa muß daher einen Vorrat davon in die Arche mitnehmen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 149,
+   "text": "Vom Wein berauschte Elefanten kennt das dritte Buch der Makkabäer 5, 2: Ptolemäus IV Philopator befiehlt 500 Elefanten mit viel unvermischtem Wein zu tränken und die so wildgemachten Tiere auf die Juden loszulassen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 149,
+   "text": "(B<small>OCHART</small>, Hieroz. 1, 259.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 150,
+   "text": "<i>baʿal ha-zĕmōrā</i> ⁷) ist der centurio, der als Züchtigungsmittel einen Stock von der Weinrebe trug (F<small>ORBIGER</small>, Rom 3, 269. Plin. 14, 2. 3): vitis gestamen centurionis proprium. Salm. Plin. Ex. 391 bei S<small>ACHS</small> 2, 77, der den hebräischen Ausdruck als Übersetzung des lateinischen erkannte (S. K<small>LEIN</small>, meḥḳĕrē 2, 53)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 150,
+   "text": "B<small>EN</small> J<small>EHUDA</small> sv. hat es irrtümlich auf die lictores und ihre fasces — jetzt durch die Fascisten zu unheimlicher Bedeutung gelangt — bezogen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 150,
+   "text": "Parallelstelle Sabb. 145ᵇ. B<small>UBER</small> zu M. Till. 73 n. 18 verwechselt lictor und centurio."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 150,
+   "text": "Mose und sein Stab werden mit dem vitis des centurio verglichen (Šem. r. 21, 9)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 151,
+   "text": "An der angeblichen neuhebräischen Bedeutung phallus hat BJ. sv. mit Recht gezweifelt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 151,
+   "text": "Mišnisch ist sie nicht, kommt erst in späterer Zeit im Midrasch vor (Pesikta 27ᵇ. Tanḥ. Kiteṣe 10 B<small>UBER</small> 14 und B<small>UBER</small> zu beiden Stellen) und scheint auf einem Mißverständnis zu beruhen oder eine künstliche ad-hoc Bildung zu sein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 151,
+   "text": "Jedenfalls ist es bedauerlich, daß gerade diese Bedeutung aus Ly's WB. ihren Weg in die neuesten WBB. und die Kommentare zu Ez. 8, 17 gefunden hat."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 151,
+   "text": "Übrigens bezeichnet das Wort auch an der Midraš-Stelle, nicht den phallus, sondern das praeputium."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 151,
+   "text": "Die Analogie des deutschen „Rute“ (K. sv.) war nicht anzuführen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 152,
+   "text": "K<small>ÖNIG</small> sv. sagt mit Recht: „Der <i>tiḳḳūn sōfĕrīm</i> Ez. 8, 17 beruht auf Unkenntnis der persischen Sitte, beim Beten einen Zweig an die Nase zu halten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 71,
+   "para": 152,
+   "text": "Es ist nicht an das männliche Glied zu denken."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 72,
+   "para": 153,
+   "text": "[p. 72]^{1}) Aus der <i>zĕmōrā</i> wird Holzkohle bereitet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 72,
+   "para": 154,
+   "text": "Im Tintenrezept Maimūnīs heißt es, man nehme gestoßene מפחם הגפנים <i>Rebenkohle</i> (Pĕēr hadōr Nr. 45)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 72,
+   "para": 154,
+   "text": "L. Löw 1, 158 hat das auf Weintrestern bezogen, woraus nach B<small>USCH</small> 3, 146 im alten Griechenland Tinte bereitet wurde."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 72,
+   "para": 154,
+   "text": "Maimūnī meint aber einjähriges Rebholz, das vielfach zur Erzeugung einer feinen Kohle verwendet wird und bei der Pulverbereitung ganz besondere Vorzüge hat (B<small>ABO</small> 1, 1347)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 72,
+   "para": 155,
+   "text": "<img src=\"figures/78c0c8f096f4.png\">"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 72,
+   "para": 156,
+   "text": "<small>a) Kelch b) Krone c) Diskus d) Staubblätter e) Fruchtknoten – S<small>TRASBURGER</small>¹⁵ 578</small>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 72,
+   "para": 157,
+   "text": "<img src=\"figures/484c2b1458bc.png\">"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 72,
+   "para": 158,
+   "text": "<small>a) Knospenlage, b) Öffnung der Knospe, c) Blumenkrone – B<small>ABO</small>³ 1, 35</small>"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 72,
+   "para": 159,
+   "text": "8. Blüte. סמדר."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 72,
+   "para": 160,
+   "text": "Innerhalb des Kelchrandes ist die fünfblättrige Blumenkrone eingefügt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 72,
+   "para": 160,
+   "text": "Ihre Blättchen berühren sich in der Knospenlage mit den Rändern (klappige Knospendeckung) und sind außerdem an ihren oberen Enden durch einen kurzen weißen Filz zu einer an der Spitze etwas eingezogenen oder flachen Kappe verbunden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 72,
+   "para": 160,
+   "text": "Bei Eintritt der Vollblüte lösen sich die Blättchen dieser Kappe vom Blütenboden, rollen sich etwas nach außen auf, ohne sich seitlich weiter zu trennen, und werden dann in Form eines fünflappigen Mützchens von der Blüte abgeworfen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 72,
+   "para": 160,
+   "text": "Die so geöffnete Blüte trägt hinter den Blattnarben der abgefallenen Blumenkrone fünf aufrechtstehende Staubblätter — die männlichen Blütenteile (B<small>ABO</small>³ 1, 34)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 72,
+   "para": 161,
+   "text": "Die Blütenblättchen stehen also umgekehrt auf dem Kelchrande."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 72,
+   "para": 161,
+   "text": "Diese auffallende Eigenschaft hat die Namengebung סמדר veranlaßt, denn das ist eine Form wie ܣܘܣܝ, ܣܣܩܠ, ܣܩܒܠ, ܣܪܗܒ (N<small>ÖLD</small>. syr. 119. mand. 212. B<small>ROCKELMANN</small>, VG. 1, 164) von ܡܕܪ *) ns. <i>umwenden</i>, auf den Kopf stellen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 72,
+   "para": 161,
+   "text": "Die verzweifelte Etymologie bei Ges. Thes. הדר + סם wird niemand billigen, und mit [p. 73]^{1}) מדרא (!) Abfluß — K<small>ÖNIG</small> sv. — hängt es auch nicht zusammen. פתח הסמדר HL. 7, 13 „ob die Gescheine sich erschlossen“ (B<small>UDDE</small>) zeigt, daß von der aufgehenden Knospe die Rede ist, wie Ibn Esra richtig erklärt: wenn die Blüte des Weinstocks aufgeht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 73,
+   "para": 161,
+   "text": "Genauer heißt <i>sĕmādar</i> das Mützchen, die <i>Knospenhülle</i>, darum steht es neben der spatha palmae מתחלא, der Scheide der Dattelrispe (Ber. 36ᵇ. Pes. 52ᵇ. Flora 2, 334)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 73,
+   "para": 161,
+   "text": "Mišnisch Orla 1, 7. Git. 3, 8. Bk. 58ᵇ meint dasselbe Wort, und wenn R. Jōßē sich der Meinung der anderen Lehrer entgegenstellt und <i>sĕmādar</i> für eine Frucht erklärt, so hat er einfach schon die Knospe zu Unrecht als Frucht ansehen wollen und wurde mit vollem Rechte überstimmt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 73,
+   "para": 161,
+   "text": "D<small>ERENBOURG</small> hat in <i>sĕmādar</i> den Fruchtansatz finden wollen (ZAW. 1885: 304. 1886: 98), aber D<small>UVAL</small> hat dies (REJ. 14, 277) mit Recht zurückgewiesen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 73,
+   "para": 161,
+   "text": "P<small>INSKER</small>, Liḳḳūṭē erklärt: سمنذر وهو اسم العناقيذ فى ابتدى حروجها من الكرم (REJ. 15, 160)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 73,
+   "para": 162,
+   "text": "Syrer ܣܡܕܪܐ (Aphraates, BA., EN.-Blüte des Weinstocks, οἰνάνθη ܐܘܢܝܬܐ PSm. 2656 f. Pf. 89, G<small>EIGER</small> jZ. 5, 157) und ܣ̄ ܕܟܪܡܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 73,
+   "para": 162,
+   "text": "Aus dem syr. Diosk. I 467 Spr.: φύλλα ἔχει ὥσπερ σταφυλῖνος, ἄνθη δὲ λευκά: ܐܘܢܐܢܬܝ, ܛܘܦܘܛܘ … ܝܥܝܬܐ ܡܕܡ ܕܛܪ̈ܦܝܗ ܕܡܝܢ ܠܕܣܛܦܠܝܢ ܘܗܒܒ̈ܝܗ ܚܘܪ̈ܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 73,
+   "para": 163,
+   "text": "Diosk. I 687 Spr.: die eine Art der wilden Rebe läßt ihre Früchte nicht reifen, bringt aber die Blüte. oinanthe, hervor. 690 Spr. . . . Oinanthe, die Frucht des wilden Weines, wenn er blüht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 73,
+   "para": 163,
+   "text": "Auch Galen XIII 120 nennt die blühenden Gescheine der wilden Rebe oinanthe."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 73,
+   "para": 163,
+   "text": "D<small>UVAL</small> verweist noch auf Geop. V, 41. VII 20."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 73,
+   "para": 164,
+   "text": "9. <b>Traube.</b> אשכול."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 73,
+   "para": 164,
+   "text": "Bh. und mišnisch: אשכול; pl. ־ות nach H. H<small>IRSCHFELD</small> denom. von אשך MS. 69, 225. Maas 2, 6. TNaz. IV 288₂₀. jBm. VII 11ᵇ₇₄. Ukz. 1, 3. א׳ שלענבים TBik. II 101₂₇. Sabb. 144ᵇ. TMak. V 443₂₆. Mid. 3, 8; pl. TUkz. I 686₂₉. jAz. IV 44ᵃ₆₃. Kt. 111ᵇ. Übertragen: 1. Ovarium BJ. sv. H. H<small>IRSCHFELD</small> sieht in <i>eškōl</i> ein Denom. von אשך Hode."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 73,
+   "para": 164,
+   "text": "Obwohl auch סגל, wie F. P<small>ERLES</small> bemerkt, im Midraš tadšē — bei A. E<small>PSTEIN</small>, Miḳadmōnijōt p. xx und Anm. dazu, wo E<small>PSTEIN</small> auf אשכול שלביצים TZab. V 680₁₅ — für <i>bēṣīm</i> steht, hat die Sache fürs Aramäische ihre Schwierigkeit. 2. אין א׳ אלא גדול Sifre II 323, 138ᵇ₃₂. Sota 9, 9. TBk. VIII 362₉. S<small>CHÜRER</small> 2, 294. BJ. sv. Aram. סגולא*) davon mit [p. 74] S. F<small>RAENKEL</small> zu trennen, wäre sehr gewagt (K<small>RAUSS</small>, Arch. 2, 232). ܣܓܘܠܐ christl.-pal.-syr. S<small>CHULTH</small>. sv. Peš.: Traube Num. 13, 24. Dt. 32, 32, βότρυς Geop."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 165,
+   "text": "Nach Audo: Traube allgemein, nach Cardahi: Dattel und Weintraube."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 165,
+   "text": "EN.: عنقود, das bei Syrern als ܥܢܩܘܕܐ auftaucht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 165,
+   "text": "Audo ܥܕܩܐ ܕܥܢ̈ܒܐ und ܣܓܘܠܐ ܕܥܢ̈ܒܐ. ܥܕܩ̈ܐ (Locken, N<small>ÖLD</small>. Gr. p. 53)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 165,
+   "text": "Cardahi عنقود = عذق، الخُصلة من العنب."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 165,
+   "text": "BA., BB.: عناقيد العنب ܥܕܩ̈ܐ ܕܥܢ̈ܒܐ ܛܘܛܝܬܐ botrus Jes. 65, 8. EN.: خصلة."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 165,
+   "text": "Eine Homilie des Aphraates heißt so."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 165,
+   "text": "BA., BB.: runde oder kleine Traube عنقود صغير, die am Stocke sitzen bleibt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 165,
+   "text": "Jüd.-aram. טוטְלִיתא Pf. 89. jLev. 19, 10. j II Dt. 24, 21. TW.: עוללות."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 165,
+   "text": "Man ist versucht in dem rätselhaften טוטפות dies *טוֹטַֿוְתא zu suchen: die Kopftefilla hängt über den Augen wie eine kleine Traube."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 74,
+   "para": 166,
+   "text": "10. Teile der Traube."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 167,
+   "text": "Die verzweigten Achsensysteme der Trauben heißen Kämme oder Rappen, mišnisch פסיגה שלאשכל, pl. פסיגין, der unverzweigte Teil der Hauptachse heißt שדרה (שיזרה)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 167,
+   "text": "An den Rappen sitzen die Beeren גרגר (Ukz. 1, 5 nicht <i>gargīr</i>. Midd. 3, 8): TPea III 22₁₆ p. 80 S<small>CHWARZ</small>; RŠ. zu 7, 4. j VII 20ᵃ₅₂. Tor. sel. riš. 2, 41, E<small>PSTEIN</small> zu Ps. Haj 140. Sifre II 357 f. 149ᵃ₃ F<small>RIEDM</small>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 168,
+   "text": "Benannt ist <i>pĕsīgā</i> vom Querstehen der Rappen in bezug auf die Hauptachse, nicht vom Abreißen, wie man sonst annahm."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 168,
+   "text": "Man reißt ja nicht die Rappen, sondern die Beeren ab. פסג Hif. heißt nicht, wie Raši sagt, schreiten, sondern: ohne auf den Weg zu achten übers Quer auf das Ziel losgehen. jKt. XIII 36ᵇ₆ steht dafür in demselben Sinne מקדד (LA. מקדר)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 169,
+   "text": "Der Ausdruck dient zur Erklärung des mišnischen כַּתָּף, opp. נַטָּף, so vokalisiert Adeni, die nach den Kommentaren zu Pea 7, 4 und Maim. H. Mattnot An. 4, 17 f. zu erklären sind."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 169,
+   "text": "So einfach, wie sich das W<small>ALTER</small> B<small>AUER</small> nach seiner Zeichnung in seiner Übersetzung des Traktates Pea (T<small>ÖPELMANN</small> Gießen 1915) vorstellt, liegt die Sache nicht (siehe Adeni z. St. K<small>RAUSS</small> Arch. 2, 232)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 170,
+   "text": "RAbD. gibt zum Sifre zwei Erklärungen, die er durch zwei Zeichnungen deutlich machen wollte."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 74,
+   "para": 170,
+   "text": "Die Zeichnungen fehlen leider [p. 75] in der Handschrift."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 170,
+   "text": "Er erläutert die j-Stelle 1. פסיגין = כתף זו על גב זו, 2. נטף = התלויות בשדרה ויורדות."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 171,
+   "text": "a) Die Trauben hängen auf פסיגין, Kämmen (אשנגר״ש)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 171,
+   "text": "An der Seite des Stieles oben sind die meisten; liegen sie eng aneinander, so können sie nicht herabhängen und werden breit wie Schultern (כתף)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 171,
+   "text": "An der unteren Spitze der Traube stehen die Kämme nicht gedrängt, die Beeren hängen darum da herab (נטף)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 172,
+   "text": "b) Die obersten paarweise auftretenden Rappen, gleichsam Zwillinge, tragen viele Beeren und gehen in die Breite, wie die menschliche Schulter (כתף), die unteren sitzen einzeln am Stiele, die Beeren sitzen nicht gedrängt, sondern frei herabhängend (נטף)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 172,
+   "text": "Weiters wird erläutert, wie hier sich Zweifelfälle ergeben können."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 173,
+   "text": "An derselben Mišnastelle ist von einer Nebentraube an der <i>ărkubbā</i> (Knie des Menschen und Tieres Jeb. 12, 1. 16, 4. Snh. 7, 2. P<small>REUSS</small> 62) die Rede (Kil. 7, 13), die mit der Traube abgeschnitten wird und darum als zu dieser gehörig nicht den Armen anheimfällt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 173,
+   "text": "Dies könnte folgendes meinen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 173,
+   "text": "Der Traubenstiel trägt nicht selten noch einen verholzten Rankenarm, der zuweilen verästelt und ᵃ) mit einigen Beeren besetzt, oft auch zu einer kleinen ᵇ) Nebentraube ausgestaltet ist."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 173,
+   "text": "Die Ansatzstelle dieser sogenannten Nebentrauben wird als fruchtbarer Knoten (<i>ărkubbā</i>) des Traubenstieles bezeichnet (B<small>ABO</small>³ 1, 38)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 173,
+   "text": "Im Falle a) fällt die Nebentraube den Armen anheim, im Falle b) gehört sie dem Weinbergbesitzer: sie wird eben mit der Haupttraube abgeschnitten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 173,
+   "text": "Die Abbildung bei B<small>ABO</small> verdeutlicht die Sache."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 174,
+   "text": "Diese Erklärung wird aber dem Ausdrucke נקרצת nicht gerecht, der eigentlich besagt: das Mitgepflücktwerden des Teiles trete automatisch ein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 175,
+   "text": "RAbD. erklärt zum Sifra 88ᵃ: Aus dem Knoten, an dem der lange Stiel der Traube sitzt, entspringt noch ein Stiel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 175,
+   "text": "Man kann nun im Zweifel darüber sein, ob dieser aus dem Stiel der Traube oder direkt aus der Lotte entspringt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 175,
+   "text": "In ersterem ᵃ) Falle gehört auch der zweite Stiel zur Traube, obwohl er von den anderen Kämmen פסיגים derselben absteht, und gehört dem Weinbergbesitzer; in letzterem ᵇ) Fall ist es ein besonderer Trieb der Lotte und fällt als עוללות den Armen zu."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 175,
+   "text": "Reißt man die Traube ab und beide Stiele gehen mit, so ist der erstere ᵃ) Fall eingetreten, bleibt der zweite Stiel sitzen, so ist es ein besonderer Trieb, und verfällt als עוללות den Armen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 75,
+   "para": 175,
+   "text": "Spaltet sich aber der Stiel beim Abreißen, so daß die eine Hälfte mit der Traube in der Hand des Pflückers bleibt, so ist der [p. 76] Tatbestand, ob eine Zwillingstraube oder nur eine Nachbartraube vorliegt, zweifelhaft und das fragliche Objekt fällt an die Armen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 76,
+   "para": 176,
+   "text": "יד הפרכיר ¹) Sifra Šem: 56ᶜ lies 50 für ־ד. ²) פרכירי ענבים jBik. I 64ᵇ₁₂. פרכיל RAbD. Sifra a. O. ³) Ukz. 1, 3 T. I 686₄₃ auch bei RŠ. פרכילי ענבים *) ⁴) Az. 4, 2. ⁵) Sabb. 22ᵃ. ⁶) Beza 30ᵇ. ⁷) Sukka 10ᵃ. TSuk. I 192₂₂ אשכולות של ענבים. ⁸) TTem. IV 555₃₁. ⁹) Šem. r. 15, 17. פרכל Maim. ed. Dérenbourg Ukz. im Komm. אפרכיל minder bezeugte LA. für פרכיל. ¹⁰) Sabb. 45ᵃ. פרכין bei Zuck. und Wilna T. a. O."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 76,
+   "para": 177,
+   "text": "Erklärung: Ps. Haj 138 auch bei Aruch: mit einem Stück der Lotte abgeschnittene Trauben."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 76,
+   "para": 177,
+   "text": "Dasselbe Maim. und R. Ašer."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 76,
+   "para": 177,
+   "text": "Diese richtige Bedeutung ergibt sich aus dem Zusammenhange der Mišna."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 76,
+   "para": 177,
+   "text": "Das mitausgeschnittene Stück der Lotte ragt beiderseits auf Handbreite hervor, das bildet den Griff, יד הפרכיל."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 76,
+   "para": 177,
+   "text": "An diesem konnte die Traube in der Laubhütte aufgehängt werden⁷), indem man das Lottenstück durch die lockere Bedachung durchschob."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 76,
+   "para": 177,
+   "text": "Doch konnte man natürlich die Traube auch am Stiele aufhängen TSuk. I 192₂₂. Darauf folgt יד האשכול der Griff, d. h. der Stiel der Traube und endlich זנב האשכול, der Schweif der Traube, die untere Spitze des Kammes nach Entfernung (ריקנה) der Beeren."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 76,
+   "para": 178,
+   "text": "Etymologie: Ich mußte schon bei K<small>RAUSS</small> LW. sv. gegen die Identifikation mit φραγέλλιον Einspruch erheben (K<small>RAUSS</small> Arch. 2, 236. 607 n. 616)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 76,
+   "para": 178,
+   "text": "Es ist so wenig flagellum, wie pergula (! Mußafia, L<small>IPSCHÜTZ</small>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 76,
+   "para": 178,
+   "text": "Die in Sifra und j bezeugte Form פרכיר ist die ursprüngliche, sie wurde in פרכיל dissimiliert und ist eine Parelbildung von פכר, ܦܪܟܠ vinxit, ܦܟܪܐ, ܦܘܪܟܠܐ vinculum."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 76,
+   "para": 179,
+   "text": "הסיג שלרצפית Ukz. 1, 2 vorher הסיג של אשכול T. I 686₂₉ auch bei Ps. Haj. z. St. LA. הסג (Maim. ms. arab.), auch הסיב ist vertreten (ms. des Ps. Haj. p. 138)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 76,
+   "para": 180,
+   "text": "Ich habe keine Erklärung, aber jedenfalls ist סיג nicht Blütenstaub (Ly) und רצפית keine spezielle Pflanze."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 76,
+   "para": 180,
+   "text": "Maimūni: סיג der Staub auf manchen Pflanzen; רצפית wie Spinneweb."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 76,
+   "para": 180,
+   "text": "Ganz anders Aruch (RŠ. und RAšer)."
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 589): <b>48</b> Z. 17 und <b>56</b> Z. 19: Ammoniterinnen.",
+   "page": 48
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Nachtrag (Bd. IV, S. 487): <b>48</b>: Reiche literarische Nachweise über den Wein gibt S<small>PIVAK</small>, Kirjat Sefer 2, 278 ff unter dem Titel אין שכרות לישראל. Er verzeichnet allgemeine Schriften über den Wein, Poetisches, Streitgedichte, Purimliteratur, pomologische, archäologische, philologische und medizinische Schriften, sowie die Schriften über Bibel, Alkohol und Prohibition, Wein und Kultus. Auch auf die betreffenden Artikel der Realenzyklopädien wird verwiesen. — Z. 22: streiche: Anhang Meliaceae. Über Zucht, Verwertung usw. siehe Ginze S<small>CHECHTER</small> 1, 92!",
+   "page": 48
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Mišnisch: Ned. 11, 5. 6. T. VII 283_{7 ff.} Kerit 4, 3. T II 564₂₃.",
+   "page": 50
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "a) Weinstock, Traube, b) Feige, c) Granatapfel, d) Olive: a b Num. 13, 23. 1 K. 5, 5. 2 K. 18, 31. Jes. 34, 7. 36, 16. Jer. 5, 17. 8, 13. Hos. 2, 14. 9, 10. Joel 2, 22. Micha 4, 4. Hab. 3, 17. Zach. 3, 10. Ps. 105, 33. HL. 2, 13. Neh. 13, 15. c b d Jud. 9, 8 ff. b a c Num. 20, 5. b a d Hab. 3, 17. a b c d Dt. 8, 8. Hag. 2, 19.",
+   "page": 51
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 487): <b>52</b> Z. 20: <i>ʿēn</i>. — n.: Sogane S. K<small>LEIN</small>, Ješurun 14, 370 f. — <i>burgĕta</i> Weinort ברקתא S. K<small>LEIN</small>, Enc. Jud. sv. Barketa.",
+   "page": 52
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Irrig H<small>ANEBERG</small>, Rel. Altertümer 1869, 387, nach S<small>CHWARZ</small>, d. h. Land 141 Sogane in Galilaea und „die weiße Stadt auf dem Berge“ = Nazaret.",
+   "page": 52
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 589): <b>53</b> Z. 2: <i>biḳʿat</i>.",
+   "page": 53
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Nachtrag (Bd. IV, S. 487): <b>53</b> Z. 3: Nach S. K<small>LEIN</small>, Lehrerstimme 1919, 23 <i>nĕṭōfā</i> (S. K<small>RAUSS</small>).",
+   "page": 53
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Das Wort bedeutet Trauben wie قَطْف abgeschnittene Traube von ܩܛܳܦܐ Weinlese.<br>Daß auch aram. ḳaṭfā Traube vorhanden war, erweist dieser Name für Atriplex von der Traubenform der Blüte (Siehe Chenopodiaceae).",
+   "page": 54
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 487): <b>55</b>: Anbauvorschriften, Hasade 7, 431.",
+   "page": 55
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 589): <b>56</b> Z. 28: nickname.",
+   "page": 56
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Nachtrag (Bd. IV, S. 487): <b>56</b> Z. 29: <i>ḥardĕlī</i> S. K<small>LEIN</small> briefl. XII. 1926: Vielleicht nach <i>ḥardel</i>, Senf benannt. Kein Ortsname. — Z. 2 vu.: F 1, 94. S. K<small>LEIN</small> brieflich: חיווריין-Wein dürfte, wie der Zyperwein, aus dem Auslande gekommen sein. Vielleicht aus Euareia, Aueria (ZDPV — 1923 — 184 Nr. 174) aramäisch wohl חוורייא, jetzt Ḥawarīm, westlich von Palmyra. Es war in der Araberzeit ein bedeutender Ort: Ḥuwwārīm (H<small>ARTMANN</small>, Palästina unter den Arabern 6). Ob es aber eine Weingegend ist?",
+   "page": 56
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 589): <b>57</b> Z. 15: Kreta.",
+   "page": 57
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Nachtrag (Bd. IV, S. 487): <b>57</b>: Der berühmte echte „Zyperer“ ist längst sagenhaft geworden; sein Name — nicht sein Feuer und sein Ruhm — lebt heute vielfach in Falsifikaten fort (L<small>ILLY</small> K<small>LAUDY</small> in Neue Freie Presse 31. III. 1931). — Vorl. Z.: B. r. p. 1260 n. T<small>HEODOR</small>.",
+   "page": 57
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Das gr. LW. im Talmud (bj und Midrasch) אפסינתין, פסינתטין. Arabisch <i>isfint</i> (F<small>RAENKEL</small> 162). Auch armenisch <i>apʿsndin</i> (H<small>ÜBSCHMANN</small> 342). — Aus dem französischen absinthe nochmals ins Türkische gewandert = <i>absent</i>.",
+   "page": 59
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 589): <b>60</b> Z. 21: <i>mĕšullāš</i>.",
+   "page": 60
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Nachtrag (Bd. IV, S. 487): <b>60</b> opp. zu konditon סקריקון. Ob sikerikon von sikera künstlicher Wein, Cider etc.?",
+   "page": 60
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 589): <b>62</b> Z. 22: אלאנגאת (H<small>OROVITZ</small>).",
+   "page": 62
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Daher ὀμφακόμελι Diosk. I 715 Spr. Honein: ein Getränk aus ماء الحصرم والعسل BB. 67. 161.",
+   "page": 62
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "ܦܫܝܫܬܐ PSm. Speise aus Honig, Öl und Mehl für die Wachmannschaft. Edulium ex amylo, aqua et melle confectum Golius: فالوذج, بسيسة. Letzteres, farina tritici tosti, butyro vel oleo, etiam melle inuncta et commixta, quam ita citra aliam coctionem edunt Arabes. An eine Verwandtschaft mit אשישה Rosinenkuchen (B<small>EN</small> J<small>EHUDA</small> setzt irrig auch einen sg. אשיש an) ist nicht zu denken.",
+   "page": 62
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 487): <b>63</b>: Zu Weinbaum und Weintraub: Ha-sifrut ha-jafa 59. 865. 867. Smoira als Familienname (F. P<small>ERLES</small>).",
+   "page": 63
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "D<small>ALMAN</small> zitiert diese LA. für Nr. 1.",
+   "page": 63
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 589): <b>65</b> Z. 23: Sirach.",
+   "page": 65
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 487): <b>66</b> Z. 5.: באש Hasade 6, 584. Verba 7, 39. Für דרך Tanḥ. Ḥaje Sara 3 steht Šem. r. 15, 22. Jalk. Ps. 829 רפש. S. K<small>RAUSS</small>.",
+   "page": 66
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "גופן Onk. Gn. 49, 22 BA. ܓܘܦܢܐ. Ns. <i>gofna</i> B<small>ERGSTRÄSSER</small> Mal. Gl. 30. Auch der Ortsname lautet <i>gofnā</i>. B<small>ROCK</small>. V. Gr. 1, 201. — جفن Cardahi, Novaria.",
+   "page": 67
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "Daher im Geop. 44₂₁ für kissos, Epheu. Man fühlte noch die Urbedeutung klimmende, rankende Pflanze.",
+   "page": 67
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 488): <b>68</b>: כפר עריס Tarbiṣ I S. A. letopografia p. 1. TKel. Bm. XI 589₁₅ עדיס bei RŠ 20, 2 עריס. Josephus: Garis. — Frankfurter Zeitung 6. I. 1927: Der älteste Weinstock der Welt befindet sich in der Rheinpfalz und zwar in Oberlustadt bei Germersheim. Der Stammumfang dieses Stockes beträgt etwa 120 cm., seine Wurzeln haben die ansehnliche Länge von etwa 80 m. Dieser Weinstock trägt alljährlich noch prächtige Früchte. Seine Pflanzzeit dürfte in das Jahr 1500 fallen, wie Professor Dr. D<small>ADE</small>-Berlin und andere Weinbausachverständige angegeben haben. — Obadja aus Bertinoro war in Palermo 1487/8 und erzählt: Die Synagoge dieser Stadt hat nirgends ihresgleichen. Im äußeren Hofe stehen Steinsäulen von Weinstöcken umwunden, wie ich sie nirgends gesehen habe. Der eine Weinstock war 5 Spannen dick (Jahrb. f. Gesch. der Juden 3 — 1863 — 196).",
+   "page": 68
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 488): <b>69</b>: <i>zargūn</i> T<small>ELEGDI</small> 52.",
+   "page": 69
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 488): <b>70</b>: Im Herbst werden die Kräuter und die Triebe des Weinstocks hart: ירח האיתנים (J. K<small>ARA</small>, Frankfurter Jahrb. 13, 26 hebr.).",
+   "page": 70
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Die Šeeltōt-Stelle Nr. 100 f. 31ᵃ ist korrupt und hat das gleichbedeutende קנוקנות an unrechter Stelle.",
+   "page": 70
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "A<small>LBRECHT</small> ist in seiner Orla-Übersetzung durch seine Vorgänger irregeleitet worden, was entschuldbar ist. Leider ist aber auch die Übersetzung der vorhergehenden Mišna völlig mißlungen. סמדר ist durchaus nur Blüte, nicht „Herling oder Beerenbüschel, der gleich nach dem Ende der Blüte an der Rebe sich zeigt“. מי גפני' ist nicht aus diesen Herlingen gepreßtes Wasser, sondern die Rebträne, d. i. der auf der Schnittfläche der Rebe hervorquillende Blutungssaft, der nach dem Frühjahrsschnitt in verhältnismäßig großen Mengen aus den Schnittwunden des Holzes austritt und eine sehr verdünnte wässerige Lösung von organischen und anorganischen Substanzen ist (B<small>ABO</small> 1, 94). תמד ist nicht Trester, sondern Tresterwein, Lauer. Es ist ohne Eingehen auf die Sachen auch der einfachsten Mišna nicht beizukommen.",
+   "page": 70
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 589): <b>71</b> Z. 12: <i>zĕmōrā</i>.",
+   "page": 71
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 488): <b>72</b> Z. 4 vu.: כרבל. Anm.: auch arab. <i>madar</i>, aeth. <i>medr</i> (H<small>OROVITZ</small>), סמדר it. agresto. J. P<small>ERLES</small> Beiträge 127. Eine Spur dieses <i>s</i> steckt vielleicht in סקטר bei B<small>ACHERS</small> Perser S. b. S. p. 94 Nr. 735 adjungere?",
+   "page": 72
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Verschieden davon 1. ܡܕܪ verderben, faul werden, wie mišn. מזר vom Ei, 2. ܡܕܪ syr. und ns., mišn. מדר dust, earth, soil.",
+   "page": 72
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 589): <b>73</b> Z. 15: אלענאקיד—אבתדא כׄרוגהא (H<small>OROVITZ</small>).",
+   "page": 73
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Ebenso ein Vokalzeichen und ein Akzent: ◌ֶ, von der Gestalt benannt, O<small>LSHAUSEN</small>, Gramm. p. 59. Um den Vokal <i>e</i> unterzubringen, den das Wort bezeichnete, sprach man סֶגול, oder mit Bensew, Talmud L. ʿibrī Einleitung: סֶגֶל. Ibn Esra, Mōznājīm, Offenbach 1791 p. 2ᵇ סגול כמו אשכול. <i>Segol</i> und <i>segolta</i> G<small>ESENIUS</small> Lehrgeb. 1817, p. 38 wahrscheinlich: Traube. B<small>ACHER</small>, ZDMG. 49, 15. סְגֶלְתָא H<small>EIDENHEIM</small>, Mišp. haṭ. Rödelheim 1808, p. 7ᵃ. 30ᵃ. O<small>LSHAUSEN</small>, Gramm. p. 89. Der Akzent heißt auch שרי Sam. Arkevolti, Arug. habōsem, Amsterd. 1730 f. 85. E<small>WALD</small>, Gramm. p. 146 n. 1.",
+   "page": 73
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Falsch gebraucht RSbM. das Wort Bb. 97ᵇ wenn er <i>ṣimmūḳīm</i> durch פ׳ ע׳ יבשים erklärt.",
+   "page": 76
+  }
+ ],
+ "abbrevs": {
+  "Kirjat Sefer": "A Quarterly Bibliographical Review. Jerusalem I ff",
+  "SCHECHTER": "S. Schechter (Ausgabe der Abot de-Rabbi Natan)",
+  "BABO": "A. von Babo und E. Mach, Handbuch des Weinbaues und der Kellerwirtschaft",
+  "bibl.": "biblisch",
+  "Jew. Enc.": "Jewish Encyclopedia",
+  "sv.": "sub voce (unter dem Stichwort)",
+  "KEIMER": "L. Keimer, Die Gartenpflanzen im alten Ägypten",
+  "SCHWARZ": "Jos. Schwarz, Das h. Land. Frankfurt a. M. 1852. hebr. ed. Luncz, Jerusalem 1900",
+  "REJ.": "Revue des Études Juives",
+  "a. O.": "am angeführten Ort",
+  "SCHWEINFURTH": "G. Schweinfurth, Arabische Pflanzennamen aus Aegypten, Algerien und Jemen (auch: Im Herzen von Afrika)",
+  "ZDPV.": "Zeitschrift des Deutschen Palästina-Vereins",
+  "K.": "Kohut, Aruch (completum)",
+  "syr.": "syrisch",
+  "KERNER": "A. Kerner von Marilaun, Pflanzenleben",
+  "HEHN": "V. Hehn, Kulturpflanzen und Haustiere in ihrem Übergang aus Asien nach Griechenland und Italien",
+  "KAUTZSCH": "E. Kautzsch, Die Apokryphen und Pseudepigraphen des Alten Testaments",
+  "Enc. Jud.": "Encyclopaedia Judaica. Berlin",
+  "SCHÜRER": "E. Schürer, Geschichte des jüdischen Volkes im Zeitalter Jesu Christi",
+  "KRAUSS": "S. Krauss (LW. = Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum; Arch. = Talmudische Archäologie)",
+  "Arch.": "S. Krauss, Talmudische Archäologie",
+  "FRAENKEL": "S. Fraenkel, Die aramäischen Fremdwörter im Arabischen",
+  "SEETZEN": "U. J. Seetzen, Reisen durch Syrien, Palästina, Phönicien, die Transjordan-Länder, Arabia Petraea und Unter-Aegypten",
+  "NÖLD": "Th. Nöldeke",
+  "RITTER": "C. Ritter, Die Erdkunde im Verhältnis zur Natur und zur Geschichte des Menschen (Bände zu Sinai, Palästina und Syrien)",
+  "LAA.": "Lesarten",
+  "Ms. M.": "Münchener Talmudhandschrift",
+  "LA.": "Lesart",
+  "Hasade": "Hebr. landwirtschaftliche Monatschrift. Tel-Aviv 1921 ff",
+  "Eškōl": "Eškōl, ed. Auerbach, Halberstadt 1867 und ed. Albeck, Berlin 1910",
+  "J. Enc.": "The Jewish Encyclopedia",
+  "BUBER": "S. Buber (Herausgeber von Midrasch-Ausgaben)",
+  "Jalk.": "Jalkut Schimoni",
+  "Jes.": "Jesaja",
+  "JASTROWS": "M. Jastrow, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature",
+  "B. r. p.": "B. r. p., ed. Theodor und Albeck. Berlin 1912 ff",
+  "THEODOR": "J. Theodor, Bereschit Rabba mit kritischem Apparat und Kommentar",
+  "z. St.": "zur Stelle",
+  "NEUBAUER": "A. Neubauer, La géographie du Talmud",
+  "LENZ": "H. O. Lenz, Botanik der alten Griechen und Römer",
+  "Sabb.": "Traktat Schabbat",
+  "BACHER P.": "W. Bacher (T. = Die Agada der Tannaiten; P. = Die Agada der palästinensischen Amoräer)",
+  "MS.": "Monatsschrift für Geschichte und Wissenschaft des Judentums",
+  "LW.": "S. Krauss, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum",
+  "HÜBSCHMANN": "H. Hübschmann, Armenische Grammatik",
+  "Gaon.": "Responsen der Gaonen",
+  "Hark.": "Ausgabe Harkavy",
+  "BJ.": "Ben Jehuda, Millon (Thesaurus totius Hebraitatis)",
+  "JD.": "Jore Dea",
+  "Hg.": "Halachot gedolot",
+  "PREUSS": "Julius Preuss, Biblisch-talmudische Medizin (Berlin 1911)",
+  "BB.": "Bar Bahlul (Lexicon Syriacum)",
+  "BA.": "Bar Ali (syrisch-arabisches Lexikon)",
+  "PSm.": "Payne Smith, Thesaurus Syriacus",
+  "Mech.": "Mechilta",
+  "MT.": "Midrasch Tannaim, ed. D. Hoffmann",
+  "Echa r.": "Echa rabbati",
+  "ZDMG.": "Zeitschrift der Deutschen Morgenländischen Gesellschaft",
+  "ROSIN": "David Rosin, Ein Compendium der jüdischen Gesetzeskunde. Breslau 1871",
+  "BUDGE": "E. A. W. Budge, Syrian Anatomy, Pathology and Therapeutics or The Book of Medicines",
+  "BUXTORF": "J. Buxtorf, Lexicon Chaldaicum, Talmudicum et Rabbinicum",
+  "FRAENKELS": "S. Fraenkel, Die aramäischen Fremdwörter im Arabischen",
+  "JASTROW": "M. Jastrow, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature",
+  "Diosk.": "Dioskurides, De materia medica",
+  "hebr.": "hebräisch",
+  "JACOB": "G. Jacob, Altarabisches Beduinenleben",
+  "BACHER": "W. Bacher (T. = Die Agada der Tannaiten; P. = Die Agada der palästinensischen Amoräer)",
+  "Geop.": "Geoponica",
+  "tr.": "transkribiert",
+  "BS.": "Bar Serošewai (syrischer Lexikograph)",
+  "GOLDMANN": "F. Goldmann, La figue en Palestine à l’époque de la Mischna (auch: Der Ölbau in Palästina zur Zeit der Mišnah)",
+  "Targ.": "Targum",
+  "V. r.": "Wajikra rabba",
+  "Hunt.": "Cod. Huntington CLXX der Bodleiana (bei Payne Smith verarbeitet)",
+  "Bt.": "Ibn al-Baiṭār, Heil- und Nahrungsmittel",
+  "PERLES": "Kalman Avigdor Perle, Sefer Oṣar lĕšōn ḥakkāmīm. Warschau 1900",
+  "SACHS": "M. Sachs, Beiträge zur Sprach- und Alterthumsforschung",
+  "mišn.": "mischnisch",
+  "arab.": "arabisch",
+  "BOCHART": "S. Bochart, Hierozoicon",
+  "DUVAL": "R. Duval (Herausgeber des Lexicon Syriacum des Bar Bahlul)",
+  "LEVY": "J. Levy, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim",
+  "Üb.": "Übersetzung",
+  "Pf.": "I. Löw, Aramäische Pflanzennamen (Leipzig 1881)",
+  "VOGELSTEIN": "H. Vogelstein, Die Landwirtschaft in Palästina zur Zeit der Mišnah",
+  "DUKES": "Dukes, Rabbinische Blumenlese. Leipzig 1844",
+  "Ps.": "Psalmen",
+  "B. r.": "Bereschit rabba",
+  "Krauss Arch.": "Samuel Krauss, Talm. Archäologie. Leipzig I-III. 1910-1912",
+  "BROCK": "C. Brockelmann, Lexicon Syriacum",
+  "Cardahi": "Al-lobab. Beirut 1887. Syr.-arab. WB",
+  "assyr.": "assyrisch",
+  "ZIMMERN": "H. Zimmern, Akkadische Fremdwörter (Leipzig 1915, Register 1917)",
+  "AF.": "H. Zimmern, Akkadische Fremdwörter",
+  "Tarbiṣ": "Hebr. Zeitschrift J. N. Epsteins. Jerusalem 1929 ff",
+  "MANDELKERN": "S. Mandelkern, Veteris Testamenti concordantiae",
+  "LAGARDE": "P. de Lagarde (gA. = Gesammelte Abhandlungen)",
+  "Kil.": "Traktat Kilajim",
+  "FOUREAU": "F. Foureau, Essai de catalogue des noms arabes et berbères de quelques plantes etc. cult. en Algérie (Paris 1896)",
+  "Ibn Awwām": "Ibn Awwām, ed. Clement-Mullet",
+  "Plin.": "Plinius, Naturalis historia",
+  "TW.": "J. Levy, Chaldäisches Wörterbuch über die Targumim",
+  "Audo": "Syr.-arab. WB. Mossoul I. II. 1897",
+  "EN.": "Elias Nisibenus, in: Lagarde, Praetermissorum libri duo (Göttingen 1879)",
+  "LAG": "P. de Lagarde (gA. = Gesammelte Abhandlungen)",
+  "VULLERS": "J. A. Vullers, Lexicon Persico-Latinum etymologicum",
+  "HARK": "A. Harkavy, Responsen der Geonim",
+  "Ex.": "Exodus",
+  "M. Till.": "Midrasch Tehillim",
+  "BACHERS": "W. Bacher (T. = Die Agada der Tannaiten; P. = Die Agada der palästinensischen Amoräer)",
+  "STRASBURGER": "E. Strasburger, Lehrbuch der Botanik für Hochschulen",
+  "ns.": "neusyrisch",
+  "BROCKELMANN": "C. Brockelmann, Lexicon Syriacum",
+  "Ges. Thes.": "W. Gesenius, Thesaurus philologicus criticus linguae Hebraeae et Chaldaeae",
+  "ZAW.": "Zeitschrift für die alttestamentliche Wissenschaft",
+  "RŠ.": "R. Simson aus Sens (Mischnakommentar)",
+  "Ps. Haj": "J. N. Epstein, Der gaonäische Kommentar zur Mišnaordnung Teharoth zugeschrieben R. Haj Gaon. Berlin 1923",
+  "Maim.": "Maimonides",
+  "GESENIUS": "W. Gesenius, Thesaurus und Handwörterbuch",
+  "RDK.": "R. David Kimchi",
+  "RATNER": "B. Ratner, Ahawath Zion we-Jeruscholaim (Varianten und Ergänzungen zum Jerusalemer Talmud)",
+  "CARDAHI": "G. Cardahi, Al-Lobab, syrisch-arabisches Wörterbuch",
+  "AUDO": "Th. Audo, syrisches Wörterbuch (Mossul 1897)",
+  "P.": "George E. Post, Flora of Syria, Palestine, and Sinai (Beirut 1896)",
+  "NÖLD.": "Th. Nöldeke",
+  "SCHULTHESS": "F. Schulthess, Lexicon Syropalaestinum",
+  "MACLEAN": "A. J. Maclean, A Dictionary of the Dialects of Vernacular Syriac",
+  "Mal.": "Maleachi",
+  "Gal.": "Galen",
+  "LIPPMANN": "E. O. von Lippmann (u. a. Geschichte des Zuckers; Abhandlungen und Vorträge zur Geschichte der Naturwissenschaften)",
+  "VENETIANER": "L. Venetianer, Asaf Judaeus, der aelteste medizinische Schriftsteller in hebraeischer Sprache",
+  "Abulw.": "Abulwalid (Jona ibn Ǵanāḥ), Kitāb al-uṣūl",
+  "n. pr. m.": "nomen proprium masculinum (männlicher Eigenname)",
+  "Joßif Omez": "[ed. Brüder Michael] Frankfurt a. M. 1928",
+  "MEYER": "E. H. F. Meyer, Geschichte der Botanik",
+  "KRONER": "H. Kroner (Ausgaben und Übersetzungen der medizinischen Schriften des Maimonides)",
+  "Maim. bĕrīūt": "Maimonides, Hanhāgat ha-bĕrīūt, ed. J. Saphir (Jerusalem 1885)",
+  "ROBINSON": "E. Robinson, Palästina und die südlich angrenzenden Länder",
+  "Hild.": "Ausgabe Hildesheimer",
+  "GA.": "Gutachten (Responsum)",
+  "B. Joß.": "Bet Josef (Josef Karo, Kommentar zum Tur)",
+  "OCh.": "Orach Chajim",
+  "L. Löw gS": "Leopold Löw, Gesammelte Schriften I-V. Szeged 1889-1900",
+  "BERGGREN": "J. Berggren, Guide français-arabe vulgaire (Upsala 1844)",
+  "DOZY": "R. Dozy, Supplément aux dictionnaires arabes",
+  "Sha": "M. Steinschneider, Heilmittelnamen der Araber (WZKM XI–XII)",
+  "Salt Nr.": "M. Steinschneider, Abu’s Salt und seine Simplicia (Virchows Archiv XCIV, 1883)",
+  "Kašef": "Kachef er-rumūz, übers. von Leclerc (Paris 1874), bei Steinschneider",
+  "FRAAS": "C. Fraas, Synopsis plantarum florae classicae (Berlin 1870)",
+  "ROSENMÜLLER": "E. F. K. Rosenmüller, Biblische Naturgeschichte (Handbuch der biblischen Altertumskunde IV)",
+  "WINER": "G. B. Winer, Biblisches Realwörterbuch",
+  "BROCK.": "C. Brockelmann, Lexicon Syriacum",
+  "BECKMANN": "Johann Beckmann, Beyträge z. Gesch. der Erfindungen 1-4. Leipzig 1782-1799",
+  "LIPPMANNS": "E. O. von Lippmann (u. a. Geschichte des Zuckers; Abhandlungen und Vorträge zur Geschichte der Naturwissenschaften)",
+  "NÖLDEKE": "Th. Nöldeke",
+  "jüd.-aram.": "jüdisch-aramäisch",
+  "Num.": "Numeri",
+  "GRAETZ": "H. Graetz, Geschichte der Juden",
+  "Jer.": "Jeremia",
+  "SANDERS": "D. Sanders, Wörterbuch der deutschen Sprache",
+  "Mak.": "Traktat Makkot",
+  "HARKAVY": "A. Harkavy, Responsen der Geonim",
+  "B. J.": "Bet Josef (Josef Karo, Kommentar zum Tur)",
+  "Ffter Jahrb.": "Jahrbuch der Jüdisch-Literarischen Gesellschaft in Frankfurt a. M. I–XVI (1903–1924)",
+  "Ly.": "J. Levy, Neuhebräisches und chaldäisches Wörterbuch",
+  "DUVAL-BERTHELOT": "M. Berthelot und R. Duval, La chimie au moyen âge II: L’alchimie syriaque",
+  "KÜCHLER": "Küchler, Assyrisch-babylonische Medizin 1904",
+  "pal.-aram.": "palästinisch-aramäisch",
+  "POST": "G. E. Post, Flora of Syria, Palestine and Sinai",
+  "ALBECK": "Ch. Albeck, Das Buch der Jubiläen und die Halacha",
+  "Snh.": "Traktat Sanhedrin",
+  "ZfS.": "Zeitschrift für Semitistik und verwandte Gebiete",
+  "LUNDGREEN": "Friedrich Lundgreen, Die Benutzung der Pflanzenwelt in der alttestamentlichen Religion. Gießen 1908",
+  "KOHUT": "A. Kohut, Aruch completum",
+  "JQR": "Jewish Quarterly Review",
+  "Maddāʿē ha-jahdūt": "~. Jerusalem 1926-27",
+  "HILDESHEIMER": "J. Hildesheimer (Ausgabe der Halachot gedolot)",
+  "LUNCZ": "A. M. Luncz (Jerusalem, Jahrbuch; Luach Erez Israel)",
+  "SchA.": "Schulchan Aruch",
+  "HERZFELD": "L. Herzfeld, Handelsgeschichte der Juden des Altertums. 1879",
+  "STEINSCHNEIDER": "M. Steinschneider, Heilmittelnamen der Araber (WZKM XI–XII)",
+  "Ber.": "Traktat Berachot",
+  "GRUNWALD": "M. Grunwald, Jahrbuch für jüdische Volkskunde (Berlin–Wien 1923)",
+  "MANN": "Jakob Mann, Texts and Studies I. Cincinnati 1931",
+  "Lev.": "Leviticus",
+  "TENDLAU": "Abr. Tendlau, Sprichwörter und Redensarten deutsch-jüdischer Vorzeit. Frankfurt a. M. 1860",
+  "Benjacob": "~, Ozar Ha-Sepharim, Wilna 1880",
+  "Gzbg.": "L. Ginzberg",
+  "Bem. r.": "Bemidbar rabba",
+  "PERLE": "Kalman Avigdor Perle, Sefer Oṣar lĕšōn ḥakkāmīm. Warschau 1900",
+  "DÄHNHARDT": "O. Dähnhardt, Natursagen",
+  "Abot Natan": "Abot Natan, ed. Schechter, Wien 1887",
+  "MZs.": "Magyar Zsidó Szemle (Ungarisch-jüdische Rundschau)",
+  "BACHER T.": "W. Bacher (T. = Die Agada der Tannaiten; P. = Die Agada der palästinensischen Amoräer)",
+  "Šem. r.": "Schemot rabba",
+  "HUCA": "Hebrew Union College Annual, Cincinnati I ff",
+  "HYMAN": "Aaron Hyman, Beth Waad Lachachamim. London 1902",
+  "BERNHARD": "Bernhard, Pflanzenbilder auf griechischen und römischen Münzen. Zürich 1924. —",
+  "Bacher P": "Bacher, Die Agada der paläst. Amoräer I-III. 1892-1899",
+  "Gn.": "Genesis",
+  "WIEDEM": "E. Wiedemann, Beiträge zur Geschichte der Naturwissenschaften",
+  "AS.": "Ascherson und Schweinfurth, Illustration de la flore d’Égypte (Le Caire 1887, Supplément 1889)",
+  "Soc.": "Pflanzennamen aus Socotra (Zettel im Orientalischen Institut der Universität Wien, von D. H. Müller 1902 revidiert)"
+ },
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 501,
+  "title": "Ampelidaceae",
+  "pages": [
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   144,
+   145,
+   146,
+   147,
+   148,
+   149,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157,
+   158,
+   159,
+   160,
+   161,
+   162,
+   163,
+   164,
+   165,
+   166,
+   167,
+   168,
+   169,
+   170,
+   171,
+   172,
+   173,
+   174,
+   175,
+   176,
+   177,
+   178,
+   179,
+   180,
+   181,
+   182,
+   183,
+   184,
+   185,
+   186,
+   187,
+   188,
+   189
+  ],
+  "itkin_srefs_count": 1360,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+ }
+}

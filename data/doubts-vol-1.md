@@ -15,6 +15,11 @@ with the text cited, words without an explanation.
 | Cryptogams | 1–44 | 229 | 30 |
 | Acanthaceae (Acanthus Family) | 45–47 | 10 | 4 |
 | Aceraceae (Maple Family) | 47 | 1 | 2 |
+| Ampelidaceae (Vine Family), 1: Viticulture and the Vine | 48–76 | 115 | 25 |
+| Ampelidaceae (Vine Family), 2: Wine and Vinegar | 76–107 | 163 | 24 |
+| Ampelidaceae (Vine Family), 3: Halakhah | 107–131 | 17 | 15 |
+| Ampelidaceae (Vine Family), 4: Ritual | 131–154 | 19 | 24 |
+| Ampelidaceae (Vine Family), 5: Aggadah, Poetry, Medicine | 154–189 | 79 | 18 |
 | Anacardiaceae (Pistachio Family) | 190–204 | 58 | 8 |
 | Araceae (Arum Family) | 213–218 | 13 | 5 |
 | Araliaceae (Ivy Family) | 219–221 | 6 | 2 |
@@ -28,7 +33,7 @@ with the text cited, words without an explanation.
 | Buxaceae (Boxwood Family) | 316–319 | 19 | 2 |
 | Cactaceae (Cactus Family) | 320–321 | 0 | 2 |
 | Campanulaceae (Bellflower Family) | 321 | 1 | 2 |
-| Total | | 487 | 92 |
+| Total | | 880 | 198 |
 
 ## Cryptogams (pp. 1–44)
 
@@ -245,6 +250,423 @@ with the text cited, words without an explanation.
 - p. 47, ¶4: `Socotra 106. 138`: Löw's own list says that Soc. are slips with plant names of Socotra in Vienna; so the numbers are written without p.
 - p. 47, ¶4: `nišem`: The print has a macron on the e. Corrected in the German: `<i>nišem.</i> -> <i>nišēm.</i>`.
 - p. 47, ¶5: `Analitical key`: So in the print; corrected in vol. 4, p. 589 (the note hangs in the Acanthaceae). The English has Analytical.
+
+## Ampelidaceae (Vine Family), 1: Viticulture and the Vine (pp. 48–76)
+
+- p. 49, ¶10: `Amontempels`: the print has Am-montempels. Corrected in the German: `Amontempels -> Ammontempels`.
+- p. 50, ¶12: `באשׂים[?]`: the print has no point on the shin. Corrected in the German: `באשׂים[?] -> באשים`.
+- p. 51, ¶15: `Jes. 38, 4`: so in the print; Isa 38:21 is meant (translator’s note)
+- p. 51, ¶17: `Micha 6, 5`: so in the print; Mic 6:15 is meant (translator’s note)
+- p. 51, ¶18: `Jud. 28, 51`: so in the print; Judg 9:13 is probably meant (translator’s note)
+- p. 52, ¶22: `üben den Wein`: misprint of the print for über den Wein; translated so
+- p. 52, ¶24: `berkīt`: the print has a dot under the k; the English has berqīt. Corrected in the German: `berkīt -> berḳīt`.
+- p. 53, ¶29: `ܫܒܡܬܐ`: the print has this word, with semkath and no taw. Corrected in the German: `ܫܒܡܬܐ -> ܣܒܡܐ`.
+- p. 53, ¶29: `ܫܒ ܡܐܬܐ`: the print has this word; it is the split of ܣܒܡܐ, “bearing a hundredfold”. Corrected in the German: `ܫܒ ܡܐܬܐ -> ܣܒ ܡܐܐ`.
+- p. 53, ¶29: `Nid. 1, 7`: so in the print; Mishnah Niddah 2:7 is meant (translator’s note)
+- p. 53, ¶29: `bik-at bē ṭarfā`: so in the print, with a hyphen for the ayin; the English has bik'at
+- p. 56, ¶46: `Sabb. 63ᵇf.`: so in the print; the words stand in Shabbat 62b–63a (translator’s note)
+- p. 56, ¶47: `ḥarděli`: the print has a breve on the e and a long i. Corrected in the German: `ḥarděli -> ḥardĕlī`.
+- p. 56, ¶47: `a nickename`: misprint of the print in the quotation from Jastrow; the English has nickname
+- p. 56, ¶50: `b 97ᵇ`: so in the print; Bava Batra 97b is meant (translator’s note)
+- p. 56, ¶50: `חמר חיוורין`: the print has two yods before the nun. Corrected in the German: `חמר חיוורין -> חמר חיווריין`.
+- p. 59, ¶69: `Men. 9, 6`: so in the print; Mishnah Menachot 8:6 is meant (translator’s note)
+- p. 60, ¶72: `ܩܘܢܕܝܣܘܢ[?]`: the print has this word, with initial kaph, as the column number 1707 also asks. Corrected in the German: `ܩܘܢܕܝܣܘܢ[?] -> ܟܘܢܕܝܩܘܢ`.
+- p. 60, ¶76: `Reime I 87, 70`: it is not certain what the number 70 counts; the English keeps the figures without a unit
+- p. 60, ¶77: `mĕšullāš`: so the print; Löw himself corrects it to mĕšullāš (vol. 4, p. 589), so the transcription may have taken the correction in. Corrected in the German: `mĕšullāš -> mēšullāš`.
+- p. 62, ¶84: `ܩܝܘܢ[?]`: the print has this word, a distorted ὀμφάκιον. Corrected in the German: `ܩܝܘܢ[?] -> ܢܦܩܝܘܢ`.
+- p. 62, ¶84: `ܥܨܝܪܐ ܕܒܣܪܐ رب الحصرم und ܚܡܪܐ ܕܒܣܪܐ`: the print has the two pairs in this order, and ܥܨܪܐ without yudh. Corrected in the German: `ܥܨܝܪܐ ܕܒܣܪܐ رب الحصرم und ܚܡܪܐ ܕܒܣܪܐ -> ܚܡܪܐ ܕܒܣܪܐ رب الحصرم und ܥܨܪܐ ܕܒܣܪܐ`.
+- p. 62, ¶84: `ܢܘܦܩܐ[?] ܕܥܨܝܪܐ setzt`: the print has this word. Corrected in the German: `ܢܘܦܩܐ[?] ܕܥܨܝܪܐ setzt -> ܢܦܩܐ ܕܚܡܪܐ setzt`.
+- p. 62, ¶84: `als ܢܘܦܩܐ[?] zur`: the print has this word (with two dots above it). Corrected in the German: `als ܢܘܦܩܐ[?] zur -> als ܢܦܩܐ zur`.
+- p. 62, ¶84: `B. r. 98, 6`: so in the print; the word is not in the text of Genesis Rabbah on disk (translator’s note)
+- p. 62, ¶84: `V. r. 53`: so in the print; Leviticus Rabbah 5:3 is meant (translator’s note)
+- p. 62, ¶86: `ܦܪܘܓܡܐ[?]`: the print has this word = πρόπομα. Corrected in the German: `ܦܪܘܓܡܐ[?] -> ܦܪܦܘܡܐ`.
+- p. 62, ¶86: `الانجمات`: so in the print; الانبجات (preserves, compare انبج at the end of the section) is probably meant; kept in the English
+- p. 62, ¶87: `ܦܪܐܘܓܡܐ[?]`: the print has this word, a form of πρόπομα. Corrected in the German: `ܦܪܐܘܓܡܐ[?] -> ܦܪܝܐܦܘܡܐ`.
+- p. 62, ¶87: `ܐܣܒܓܐ[?]`: the print has this word; it is the Arabic انبج. Corrected in the German: `ܐܣܒܓܐ[?] -> ܐܡܒܓܐ`.
+- p. 62, ¶87: `اسبجات [?]`: the print has this word. Corrected in the German: `اسبجات [?] -> امبجات`.
+- p. 62, ¶87: `ܦܠܓܓܐ[?]`: the print has this word. Corrected in the German: `ܦܠܓܓܐ[?] -> ܦܛܒܓܐ`.
+- p. 62, ¶87: `ܚܡܪܐ ܕܦܫܪܓܐ[?].**) [?]`: the print has this word; the second mark stands for nothing in the print. Corrected in the German: `ܚܡܪܐ ܕܦܫܪܓܐ[?].**) [?] -> ܥܨܪܐ ܕܦܫܝܫ̈ܐ.**)`.
+- p. 62, ¶87: `ܡܫܪܘܓܐ[?]`: the print has this word; the word is also in the section on raisins. Corrected in the German: `ܡܫܪܘܓܐ[?] -> ܟܡܫܘ̈ܢܐ`.
+- p. 62, ¶87: `حصرف`: so in the print; حصرم is probably meant; kept in the English
+- p. 63, ¶90: `ܐܕܪܘܣܛܘܢ[?]`: the print has this word. Corrected in the German: `ܐܕܪܘܣܛܘܢ[?] -> ܐܕܪܘܣܘܛܘܢ`.
+- p. 63, ¶90: `ܥܨܝܪܐ[?] ܕܒܣܡ[?] ܕܕܒܫܐ[?] [?]`: the print has this word. Corrected in the German: `ܥܨܝܪܐ[?] ܕܒܣܡ[?] ܕܕܒܫܐ[?] [?] -> ܚܡܪܐ ܕܒܝܕ ܕܒܫܐ`.
+- p. 63, ¶93: `ܒܣܡ̈ܐ[?]`: the print has this word = ἀρώματα. Corrected in the German: `ܒܣܡ̈ܐ[?] -> ܗܪ̈ܘܡܐ`.
+- p. 63, ¶93: `ܦܘܕܢܬܐ ܕܢܚܠܐ[?]`: the print has this word. Corrected in the German: `ܦܘܕܢܬܐ ܕܢܚܠܐ[?] -> ܩܘܪܢܝܬܐ ܕܚܩܠܐ`.
+- p. 63, ¶93: `ܚܪܒܢܐ ܐܘܟܡܐ`: the print has this word. Corrected in the German: `ܚܪܒܢܐ ܐܘܟܡܐ -> ܚܘܪܒܟܢܐ ܐܘܟܡܐ`.
+- p. 63, ¶93: `ܦܘܕܢܬܐ ܕܢܗܪܐ`: the print has this word. Corrected in the German: `ܦܘܕܢܬܐ ܕܢܗܪܐ -> ܩܘܪܢܝܬܐ ܕܢܗܪܐ`.
+- p. 63, ¶93: `ܡܫܚܐ ܕܐܪܙܐ`: the print has this word. Corrected in the German: `ܡܫܚܐ ܕܐܪܙܐ -> ܩܝܣܐ ܕܐܪܙܐ`.
+- p. 63, ¶93: `ܕܕܒܫܐ[?]`: the print has this word. Corrected in the German: `ܕܕܒܫܐ[?] -> ܕܒܫܢܝܐ`.
+- p. 63, ¶93: `ܢܩܛܪܐ[?]`: the print has this word; the (?) after it is Löw’s own. Corrected in the German: `ܢܩܛܪܐ[?] -> ܥܓܪܫܐ`.
+- p. 63, ¶93: `ܡܫܬܪܐ[?] ܐܘܢܢܬ ܦܩܥܐ[?] ܕܥܨܝܪܐ[?] ܕܒܪܐ[?] [?]`: the print has this word. Corrected in the German: `ܡܫܬܪܐ[?] ܐܘܢܢܬ ܦܩܥܐ[?] ܕܥܨܝܪܐ[?] ܕܒܪܐ[?] [?] -> ܣܡܕܪ̈ܐ ܐܘܟܝܬ ܦܩܚܐ ܕܚܡܪܐ ܕܒܪܐ`.
+- p. 63, ¶93: `ܦܘܕܢܬܐ ܕܛܘܪܐ`: the print has this word. Corrected in the German: `ܦܘܕܢܬܐ ܕܛܘܪܐ -> ܩܘܪܢܝܬܐ ܕܛܘܪܐ`.
+- p. 63, ¶93: `ܚܡܪܐ ܕܫܥܘܪܐ[?]`: the print has this word. Corrected in the German: `ܚܡܪܐ ܕܫܥܘܪܐ[?] -> ܥܩܪܐ ܕܝܪܘܪܐ`.
+- p. 63, ¶93: `ܪܗܛܝܢܐ[?]`: the print has this word. Corrected in the German: `ܪܗܛܝܢܐ[?] -> ܪܗܛܢܐ`.
+- p. 63, ¶93: `selinitēs ܦܪܘܣܐ[?]`: the print has this word, and a long i in the Greek word. Corrected in the German: `selinitēs ܦܪܘܣܐ[?] -> selīnitēs ܟܪܦܣܐ`.
+- p. 63, ¶93: `akoritēs ܘܓ`: the print has ܘܨ, with the same sadhe as in ܨܬܪܐ; it is the Syriac word for Acorus, waṣṣ, in Löw's section on the Araceae. Corrected in the German: `akoritēs ܘܓ -> akoritēs ܘܨ`.
+- p. 63, ¶93: `nektaritēs ܥܓܪܫܐ`: so the print, with initial ayin; Löw's own (?) stands after it; in the section on the Compositae the word is ܢܓܪܫܐ, elecampane
+- p. 64, ¶97: `מנתו`: The print has gimel (“wine from his press”); nun and gimel are nearly alike in this type. Corrected in the German: `מנתו -> מגתו`.
+- p. 64, ¶96: `in einen Klageliede`: So in the print (for “einem”). The English is not affected.
+- p. 65, ¶101: `ܟܪܡܢܐ[?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܟܪܡܢܐ[?] -> ܟܪܡܢܝܐ`.
+- p. 65, ¶101: `ܟܪܡܢܝܬܐ ܐܪܥܐ[?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܟܪܡܢܝܬܐ ܐܪܥܐ[?] -> ܡܕܪܐ ܟܪܡܢܝܐ`.
+- p. 66, ¶107: `דרם`: Samekh and final mem are nearly alike in this type; the verb is דרס, to trample. Corrected in the German: `דרם -> דרס`.
+- p. 66, ¶107: `סום`: So in the print, without a sense in Löw; the Tosefta texts on disk have סכין (Lieberman 1:8) and סמין את הגפנים (1:11). The English gives no gloss.
+- p. 66, ¶110: `ܒܨܪ [?]`: The transcription is wrong; the print has the word on the right. The root is b-ʿ-r, to glean. Corrected in the German: `ܒܨܪ [?] -> ܒܥܪ`.
+- p. 67, ¶124: `ܓܘܦܢܐ [?]`: The print has the same letters with two dots above. Corrected in the German: `ܓܘܦܢܐ [?] -> ܓܘܦ̈ܢܐ`.
+- p. 68, ¶127: `ܣܒܪ [?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܣܒܪ [?] -> ܣܩܪ`.
+- p. 68, ¶128: `ܣܘܟܐܬܐ [?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܣܘܟܐܬܐ [?] -> ܣܐܬܐ`.
+- p. 68, ¶128: `ܣܘܟܬܐ [?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܣܘܟܬܐ [?] -> ܣܬܐ`.
+- p. 68, ¶128: `וסר [?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `וסר [?] -> וסד`.
+- p. 68, ¶128: `ܣܘ̈ܟܬܐ [?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܣܘ̈ܟܬܐ [?] -> ܣ̈ܬܐ`.
+- p. 68, ¶130: `ערים`: Samekh looks like final mem in this type; Mishnah Peah 7:8 and Kilayim 6:1 have עריס, and Löw himself writes <i>ʿārīs</i> on the same page. Corrected in the German: `ערים -> עריס`.
+- p. 68, ¶134: `ערים`: The same. Corrected in the German: `ערים -> עריס`.
+- p. 69, ¶140: `ܢܘ̈ܥܒܐ ܕܓܦܬܐ [?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܢܘ̈ܥܒܐ ܕܓܦܬܐ [?] -> ܢܘܪ̈ܒܐ ܕܓܦܬܐ`.
+- p. 69, ¶140: `ܥܘܢܝܐ [?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܥܘܢܝܐ [?] -> ܥܢܩܐ`.
+- p. 69, ¶140: `ܥܘܢܝܢ [?] ܕܓܦܬܐ [?]`: The first word is wrong in the transcription; the print has the words on the right. Corrected in the German: `ܥܘܢܝܢ [?] ܕܓܦܬܐ [?] -> ܥܢܩܝܗ ܕܓܦܬܐ`.
+- p. 69, ¶140: `لقّ`: The print has fāʾ: the winding of the vine. Corrected in the German: `لقّ -> لفّ`.
+- p. 69, ¶140: `ܫܘܒܫܒܬܐ [?] ܕܓܦܬܐ [?]`: The first word is wrong in the transcription; the print has the words on the right. Corrected in the German: `ܫܘܒܫܒܬܐ [?] ܕܓܦܬܐ [?] -> ܣܪ̈ܥܦܝܬܐ ܕܓܦܬܐ`.
+- p. 69, ¶140: `ܫܒ̈ܫܬܐ [?]`: The print has no plural dots; the sign above is a vowel. Corrected in the German: `ܫܒ̈ܫܬܐ [?] -> ܫܒܫܬܐ`.
+- p. 69, ¶140: `ܫܒܫܒܬܐ [?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܫܒܫܒܬܐ [?] -> ܫܒܝܫܬܐ`.
+- p. 69, ¶140: `ܪܙܒܘ̈ܢܐ [?]`: The print has no plural dots. Corrected in the German: `ܪܙܒܘ̈ܢܐ [?] -> ܪܙܒܘܢܐ`.
+- p. 69, ¶141: `הרצנים`: He for ḥet: Mishnah Orlah 1:8 has חרצנים, pips. Corrected in the German: `הרצנים -> חרצנים`.
+- p. 70, ¶142: `CT 20`: So in the print; para 144 gives p. 29 of the same edition for the same section of the Sifrei, so one of the two numbers is probably a misprint. Not on disk.
+- p. 70, note 30: `קויקנות [?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `קויקנות [?] -> קנוקנות`.
+- p. 71, ¶147: `מומרות`: The transcription is wrong; the print has the word on the right. Corrected in the German: `מומרות -> מזמרות`.
+- p. 71, ¶148: `¹⁰) Sabb. 128ᵃ`: So in the print; probably ¹⁹) is meant (the list goes on with ²⁰), and ¹⁹) is cited in the next sentence).
+- p. 72, ¶161: `ܣܥܣܢ[?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܣܥܣܢ[?] -> ܣܘܣܝ`.
+- p. 72, ¶161: `ܣܡܣܡܠ[?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܣܡܣܡܠ[?] -> ܣܣܩܠ`.
+- p. 72, ¶161: `ܣܡܒܠ[?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܣܡܒܠ[?] -> ܣܩܒܠ`.
+- p. 72, ¶161: `ܣܘܪܗܒ[?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܣܘܪܗܒ[?] -> ܣܪܗܒ`.
+- p. 72, ¶161: `ܣܡܕܪ[?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܣܡܕܪ[?] -> ܡܕܪ`.
+- p. 73, ¶162: `ܐܘܒܠܬܐ[?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܐܘܒܠܬܐ[?] -> ܐܘܢܝܬܐ`.
+- p. 73, ¶162: `ܕܒܪܟܐ[?] ܣ̄[?]`: The transcription is wrong; the print has the word on the right. ܣ̄ is short for ܣܡܕܪܐ. Corrected in the German: `ܕܒܪܟܐ[?] ܣ̄[?] -> ܣ̄ ܕܟܪܡܐ`.
+- p. 73, ¶162: `ܐܘܢܐܢܬܐ … ܚܘ̈ܪܐ. [?]`: The transcription of the whole quotation is wrong; the print has the words on the right (“a certain plant whose leaves are like those of the carrot, and its flowers are white”). Corrected in the German: `ܐܘܢܐܢܬܐ, ܐܘܦܣܦܠܘܣ[?]… ܛܪܦܐ[?] ܐܝܬ ܠܗ[?] ܕܡܝܐ[?] ܠܐܣܛܦܘܠܝܢܘܣ[?] ܕܡܕܡ[?] ܠܐܣܛܦܘܠܝܢܘܣ[?] ܘܗܒܒܘܗܝ[?] ܚܘ̈ܪܐ. [?] -> ܐܘܢܐܢܬܝ, ܛܘܦܘܛܘ … ܝܥܝܬܐ ܡܕܡ ܕܛܪ̈ܦܝܗ ܕܡܝܢ ܠܕܣܛܦܠܝܢ ܘܗܒܒ̈ܝܗ ܚܘܪ̈ܐ.`.
+- p. 73, ¶163: `Blüte. oinanthe`: The full stop is a misprint for a comma; the English has a comma.
+- p. 74, ¶165: `ܓܕܘܡܐ[?] ܕܥܢ̈ܒܐ[?] und`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܓܕܘܡܐ[?] ܕܥܢ̈ܒܐ[?] und -> ܥܕܩܐ ܕܥܢ̈ܒܐ und`.
+- p. 74, ¶165: `ܓܕܘܡܐ[?] (Locken`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܓܕܘܡܐ[?] (Locken -> ܥܕܩ̈ܐ (Locken`.
+- p. 74, ¶165: `ܓܕܘܡܐ[?] ܕܥܢ̈ܒܐ[?] [?] ܛܘܛܠܝܬܐ[?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܓܕܘܡܐ[?] ܕܥܢ̈ܒܐ[?] [?] ܛܘܛܠܝܬܐ[?] -> ܥܕܩ̈ܐ ܕܥܢ̈ܒܐ ܛܘܛܝܬܐ`.
+- p. 74, ¶167: `שידרה`: The transcription is wrong; the print has the word on the right. Corrected in the German: `שידרה -> שיזרה`.
+- p. 74, ¶169: `בַּתָּף`: The print has kaf (the lower right corner is round); Mishnah Peah 7:4 has כתף, shoulder. Corrected in the German: `בַּתָּף -> כַּתָּף`.
+- p. 74, ¶170: `leider*)`: False footnote: the print has no mark here. The words of note 37 are the end of note 36, which runs over from p. 73 to p. 74; the “[…]” is not in the print. Corrected in the German: `fehlen leider*) -> fehlen leider`.
+- p. 73–74, note 36: `סֶגֶל[?]. + note 37`: The print has exactly סֶגֶל; the note goes on at the foot of p. 74 with the words that the transcription made into note 37. In them the print has שרי with no mark of abbreviation. Corrected in the German: `סֶגֶל[?]. -> סֶגֶל. Ibn Esra, Mōznājīm, Offenbach 1791 p. 2ᵇ סגול כמו אשכול. <i>Segol</i> und <i>segolta</i> G<small>ESENIUS</small> Lehrgeb. 1817, p. 38 wahrscheinlich: Traube. B<small>ACHER</small>, ZDMG. 49, 15. סְגֶלְתָא H<small>EIDENHEIM</small>, Mišp. haṭ. Rödelheim 1808, p. 7ᵃ. 30ᵃ. O<small>LSHAUSEN</small>, Gramm. p. 89. Der Akzent heißt auch שרי Sam. Arkevolti, Arug. habōsem, Amsterd. 1730 f. 85. E<small>WALD</small>, Gramm. p. 146 n. 1.`.
+- p. 76, ¶176: `ד־[?]`: The print has the dash before the dalet. The sense of “lies 50 für ־ד” is not clear: the Sifra on disk has יד הפרכיל. Corrected in the German: `ד־[?] -> ־ד`.
+- p. vol. 4, p. 487, note 12: `היווריין`: Ḥet, not he, on the enlarged scan; so also Löw on p. 56 (חיוורין). Corrected in the German: `היווריין -> חיווריין`.
+- p. vol. 4, p. 487, note 12: `הוורייא`: Ḥet, not he, on the enlarged scan (now Ḥawarīm). Corrected in the German: `הוורייא -> חוורייא`.
+- p. vol. 4, p. 488, note 27: `כפר ערים`: Samekh looks like final mem in this type; Tosefta Kelim Bava Metzia 11 and R. Samson of Sens on disk have כפר עריס; Josephus: Garis. Corrected in the German: `כפר ערים -> כפר עריס`.
+- p. vol. 4, p. 488, note 27: `₁₅ עדים`: The same type. Corrected in the German: `₁₅ עדים -> ₁₅ עדיס`.
+- p. vol. 4, p. 488, note 27: `20, 2 ערים`: The same type. Corrected in the German: `20, 2 ערים -> 20, 2 עריס`.
+- p. 65, ¶102: `T. I 77`: So in the print; p. 77 of the Tosefta is Kilayim 3, as Löw cites it elsewhere (T. III 77).
+- p. 66, ¶107: `für TBb. VI 356`: So in the print; the passage is Tosefta Bava Kamma 6 and Yerushalmi Bava Kamma 6 (קירטמה לולבי גפנים), as Löw has it in para 142. Translator’s note.
+- p. 66, ¶109: `גורר`: So in the print; Yerushalmi Shabbat 7:2 on disk has הגודד, cutting dates (Bavli 73b הגודר). The English has גודד.
+- p. 69, ¶142: `c) עלי גפנים`: The letter is raised in the print, as in the list before it. Corrected in the German: `c) עלי גפנים -> ᶜ) עלי גפנים`.
+- p. 74, ¶165: `ܛܘܛܝܬܐ botrus`: In the print this word begins a new paragraph (so does ܥܕܩ̈ܐ before “Locken”); the homily of Aphrahat bears this name. The English has a full stop before it.
+- p. vol. 4, p. 589, note 35: `כרוגהא`: The print has a point above the kaf (= خ). Corrected in the German: `אבתדא כרוגהא -> אבתדא כׄרוגהא`.
+
+## Ampelidaceae (Vine Family), 2: Wine and Vinegar (pp. 76–107)
+
+- p. 77, ¶5: `ܒܣܘܪ̈ܐ`: the print has this word. Corrected in the German: `ܒܣܘܪ̈ܐ[?] -> ܒܣܝܪ̈ܐ`.
+- p. 77, ¶6: `מחט⁹)`: the print has samekh. Corrected in the German: `מחט⁹) -> סחט⁹)`.
+- p. 77, ¶6: `ܚܡܪ̈ܐ ܕܒܣܪ̈ܐ عصارة`: the print has this word. Corrected in the German: `ܚܡܪ̈ܐ[?] ܕܒܣܪ̈ܐ[?] عصارة -> ܥܨܪ̈ܐ ܕܒܣܪܐ عصارة`.
+- p. 77, ¶6: `ܥܨܪܐ ܕܒܣܪ̈ܐ رُبّ`: the print has this word. Corrected in the German: `ܥܨܪܐ[?] ܕܒܣܪ̈ܐ[?] رُبّ -> ܚܡܪܐ ܕܒܣܪܐ رُبّ`.
+- p. 77, ¶6: `Saft. (Raši⁸)) bereiten`: So in the print; the full stop after Saft is a misprint. Translated as one sentence.
+- p. 77, ¶7: `bĕrīūṯ`: the print has a plain t. Corrected in the German: `bĕrīūṯ[?] -> bĕrīūt`.
+- p. 77, ¶7: `אייגראם`: So in the print; samekh is probably meant (Spanish agraz).
+- p. 78, ¶11: `אֻבָשִׁים`: the print has ḥataf qamatz. Corrected in the German: `אֻבָשִׁים -> אֳבָשִׁים`.
+- p. 78, ¶12: `Novaria`: Taken as Thomas Obicini of Novara, Thesaurus arabico-syro-latinus (translator's note). General knowledge; the work is not in Löw's list.
+- p. 78, ¶13: `ܫܪ̈ܘܒܐ`: the print has ḥet (carobs). Corrected in the German: `ܫܪ̈ܘܒܐ[?] -> ܚܪ̈ܘܒܐ`.
+- p. 78, ¶14: `ܚܨܠܬܐ`: the print has this word. Corrected in the German: `ܚܨܠܬܐ[?] -> ܒܥܘ̈ܠܬܐ`.
+- p. 78, ¶17: `עֵנָב`: the print has a yod. Corrected in the German: `עֵנָב -> עֵינָב`.
+- p. 79, ¶17: `ʿĕnwē`: the print has a with an ʿayin sign above it. Corrected in the German: `<i>ʿĕnwē</i>[?] -> <i>a̔nwē</i>`.
+- p. 78, ¶17: `Nöld. Gr. § 94`: Taken as his Syrische Grammatik; not checked in the book.
+- p. 79, ¶18: `Bm. 7, 5`: Sefaria's Mishnah has the grapes in 7:4: only another count
+- p. 79, ¶20: `Az. 28ᵇ אינבתא`: The word (עינבתא, a boil) is on 28a in Sefaria's text (translator's note).
+- p. 79, ¶20: `Sifra Emor 35ᶜ`: So in the print; the leaf is probably 95c (Emor begins there in Weiss's edition). The edition is not on disk.
+- p. 79, ¶21: `ܠܘܠܝܬܐ`: the print has ṭet twice. Corrected in the German: `ܠܘܠܝܬܐ[?] -> ܛܘܛܝܬܐ`.
+- p. 79, ¶22: `ein*) [p. 80]`: the print has no note mark here: the text at the foot of p. 79 continues the note *) of p. 78, so notes 5 and 6 of the chapter are one note (see i-ampelidaceae-2.2). Corrected in the German: `ein*) [p. 80] -> ein [p. 80]`.
+- p. 80, ¶23: `חרצִּנָּה`: the print has no dagesh. Corrected in the German: `חרצִּנָּה[?] -> חרצִנָה`.
+- p. 80, ¶25: `ܦܘܪ̈ܨܢܝܬܐ`: the print has this word. Corrected in the German: `ܦܘܪ̈ܨܢܝܬܐ[?] -> ܦܪ̈ܨܢܬܐ`.
+- p. 80, ¶25: `פַּרְצַנְתָּא`: the print has qubbutz. Corrected in the German: `פַּרְצַנְתָּא -> פֻּרְצַנְתָּא`.
+- p. 80, ¶25: `פַּרְצְנִין`: the print has qubbutz. Corrected in the German: `פַּרְצְנִין -> פֻּרצנין`.
+- p. 80, ¶25: `פִּרְצְמָא`: the print has this word. Corrected in the German: `פִּרְצְמָא[?] -> פֻּרצמא`.
+- p. 80, ¶25: `[p. 80] Num. 6, 4. TW. חרצנים`: 'TW.' is taken as the word of the Hebrew text, as in the other chapters.
+- p. 80, ¶28: `ܩܛܡܘܢܐ`: the print has this word. Corrected in the German: `ܩܛܡܘܢܐ[?] -> ܟܡܫܘ̈ܢܐ`.
+- p. 80, ¶28: `(ܩܛܡ`: the print has this word. Corrected in the German: `(ܩܛܡ[?] -> (ܟܡܫ`.
+- p. 81, ¶30: `شُرَيْق`: the print has fatḥa. Corrected in the German: `شُرَيْق -> شَرَيْق`.
+- p. 81, ¶30: `sōrēḳ und bar sōrēḳ`: the print has k with no dot in these two. Corrected in the German: `<i>sōrēḳ</i> und <i>bar sōrēḳ</i> -> <i>sōrēk</i> und <i>bar sōrēk</i>`.
+- p. 81, ¶31: `ܦܘܪܨܢ̈ܐ`: the print has this word. Corrected in the German: `ܦܘܪܨܢ̈ܐ[?] -> ܟܡܫܘ̈ܢܐ`.
+- p. 81, ¶33: `ענבים`: the transcription is right, but the print has no ḥolam in the second word. Corrected in the German: `ענבים[?] הלבלוֹניות -> ענבים הלבלוניות`.
+- p. 81, ¶34: `ארמדמני`: the print has dalet; so Genesis Rabbah 34:15. Corrected in the German: `ארמדמני -> אדמדמני`.
+- p. 83, ¶42: `R. Abba b. Zabda`: The two parallels on disk differ in the name (translator's note).
+- p. 83, ¶46: `sultanine`: the print has a long i. Corrected in the German: `sultanine 576 -> sultanīne 576`.
+- p. 84, ¶53: `ܡܪܝܬܐ ܕܐܦܣܬ̈ܐ`: the print has this word. Corrected in the German: `ܡܪܝܬܐ[?] ܕܐܦܣܬ̈ܐ[?] -> ܬܪܝܢܐ ܕܐܦܫ̈ܬܐ`.
+- p. 84, ¶54: `ܡܛ̈ܪ ܥܢܒ̈ܐ ܒܨܝܪ̈ܬܐ`: the print has "water of dried grapes". Corrected in the German: `ܡܛ̈ܪ[?] ܥܢܒ̈ܐ ܒܨܝܪ̈ܬܐ[?] -> ܡܝ̈ ܥܢܒ̈ܐ ܝܒܝ̈ܫܬܐ`.
+- p. 84, ¶54: `ܡܪܝܬܐ`: the print has this word. Corrected in the German: `ܡܪܝܬܐ[?] -> ܬܪܝܢܐ`.
+- p. 85, ¶58: `RMO. JD 123, 11`: The Rema cites the responsum with approval (translator's note).
+- p. 85, ¶60: `agva ardiente`: So in the print; Spanish agua ardiente is meant.
+- p. 86, ¶61: `šēkar`: the print has a grave accent. Corrected in the German: `<i>šēkar</i>[?] -> <i>šèkar</i>`.
+- p. 88, ¶71: `ܐܒܫܬܐ`: the print has the plural points. Corrected in the German: `ܐܒܫܬܐ -> ܐܒܫ̈ܬܐ`.
+- p. 88, ¶71: `der unverläßliche K. bei PSm.`: K. is here Karmsedinaya, not Kohut: Löw resolves 'PSm.'s K.' so in vol. 3.
+- p. 88, ¶72: `ܚܡܪܐ ܕܦܫܝ̈ܫܐ`: the print has this word. Corrected in the German: `ܚܡܪܐ[?] ܕܦܫܝ̈ܫܐ[?] -> ܥܨܪܐ ܕܦܫܝ̈ܫܐ`.
+- p. 88, ¶73: `ܝܒܝ̈ܫܬܐ B<small>`: the transcription is right; only the mark goes. Corrected in the German: `ܝܒܝ̈ܫܬܐ[?] B<small> -> ܝܒܝ̈ܫܬܐ B<small>`.
+- p. 88, ¶73: `ܝܒܝ̈ܫܬܐ ܕܛܘܪ̈ܐ`: the transcription is right; only the mark goes. Corrected in the German: `ܝܒܝ̈ܫܬܐ[?] ܕܛܘܪ̈ܐ[?] -> ܝܒܝ̈ܫܬܐ ܕܛܘܪ̈ܐ`.
+- p. 88, ¶75: `ܕܛܘܪܐ ܠܩܠܡܐ ܗܘ ܡܛܠ ܡܠܘ̈ܚܐ`: the print has this word. Corrected in the German: `ܕܛܘܪܐ[?] ܠܩܠܡܐ[?] ܗܘ ܡܛܠ ܡܠܘ̈ܚܐ[?] -> ܕܛܘܪܐ ܥܣܒܐ ܗܘ ܩܛܠ ܩܠܡ̈ܐ`.
+- p. 89, ¶77: `ܡܝܘܝܢܓ`: the print has two tall nuns before the gamal; seen enlarged. Corrected in the German: `ܡܝܘܝܢܓ[?] -> ܡܝܘܢܢܓ`.
+- p. 89, ¶77: `ܕܛܘܪ̈ܐ`: the print has no plural points. Corrected in the German: `ܕܛܘܪ̈ܐ[?] -> ܕܛܘܪܐ`.
+- p. 89, ¶78: `ܣܘܙܐ`: the print has this word. Corrected in the German: `ܣܘܙܐ[?] -> ܣܒܙܐ`.
+- p. 89, ¶78: `ܣܡܛܘܢܐ`: the print has this word. Corrected in the German: `ܣܡܛܘܢܐ[?] -> ܡܩܪ̈ܘܢܐ`.
+- p. 89, ¶81: `ܟܡܫܘܢܐ`: the print has the plural points. Corrected in the German: `ܟܡܫܘܢܐ[?] -> ܟܡܫܘ̈ܢܐ`.
+- p. 89, ¶82: `ܟܫ̈ܘܡ`: the last letter is a final yod, as in ܡܝ̈ on p. 84; seen enlarged. Corrected in the German: `ܟܫ̈ܘܡ[?] -> ܟܫ̈ܘܒܝ`.
+- p. 89, ¶83: `ܐܦܫܬܐ`: the print has these letters, with plural points: a misprint, which Löw corrects in his Berichtigung to p. 89, line 30; the English keeps the misprint, because the correction stands in the notes. Corrected in the German: `ܐܦܫܬܐ -> ܐܫ̈ܦܬܐ`.
+- p. 89, ¶83: `ܣܘܡܩ̈ܬܐ ܕܐܪ̈ܝܟܬ`: the print has this word. Corrected in the German: `ܣܘܡܩ̈ܬܐ[?] ܕܐܪ̈ܝܟܬ[?] -> ܣܘܡܩ̈ܬܐ ܕܐܪ̈ܝܟܢ`.
+- p. 89, ¶84: `*ܟܫܡܫܐ`: the print has this word. Corrected in the German: `*ܟܫܡܫܐ[?] -> *ܟܡܝܫܐ`.
+- p. 89, ¶84: `und daneben.`: the print has no 'und' here. Corrected in the German: `ܐܦܫ̈ܬܐ und daneben. -> ܐܦܫ̈ܬܐ daneben.`.
+- p. 89, ¶85: `ܩܡܘܿܨܐ`: the print has this word, with both vowels. Corrected in the German: `ܩܡܘܿܨܐ[?] -> ܟܶܣܳܢ̈ܐ`.
+- p. 89, ¶85: `כַּבָּנִין`: the print has samekh. Corrected in the German: `כַּבָּנִין[?] -> כִּסָּנין`.
+- p. 89, ¶85: `כֶּם`: the print has samekh. Corrected in the German: `כֶּם[?] -> כֵּס`.
+- p. 90, ¶86: `כַּבָּן`: the print has samekh. Corrected in the German: `כַּבָּן -> כִּסָן`.
+- p. 90, ¶86: `ܟܒܵܐ`: the print has this word. Corrected in the German: `ܟܒܵܐ[?] -> ܟܶܣܐ`.
+- p. 90, ¶86: `ܩܦܠܘ̈ܛܐ`: the print has this word. Corrected in the German: `ܩܦܠܘ̈ܛܐ[?] -> ܩܦܠܘ̈ܫܐ`.
+- p. 91, ¶88: `Tanḥuma ḳoraḥ Ende)`: So in the transcription: a closing bracket with no opening one. The English has the pair.
+- p. 90, ¶92: `מְריתא`: the print has this word. Corrected in the German: `מְריתא[?] -> מריתא`.
+- p. 90, ¶92: `מֵיריתא`: the print has this word. Corrected in the German: `מֵיריתא[?] -> מיריתא`.
+- p. 90, ¶92: `ܡܪܝܬܐ`: so in the print, with no yod. Corrected in the German: `ܡܪܝܬܐ[?] -> ܡܐܪܬܐ`.
+- p. 90, ¶92: `ܡ̈ܪܝܬܐ`: the print has this word. Corrected in the German: `ܡ̈ܪܝܬܐ[?] -> ܡܶܪܝܬܐ`.
+- p. 90, ¶92: `ܡܪܝܬܘܬܐ ܚܡܪܐ`: the print has this word. Corrected in the German: `ܡܪܝܬܘܬܐ[?] ܚܡܪܐ[?] -> ܦܐܪܐ ܡܐܪܝܬܢܝܐ`.
+- p. 90, ¶93: `ܥܣܝܪܐ BA. = ܡܪܝܬܐ`: the print has this word. Corrected in the German: `ܥܣܝܪܐ[?] BA. = ܡܪܝܬܐ[?] -> ܥܨܝܪܐ BA. = ܡܐܪܝܬܐ`.
+- p. 90, ¶93: `ܥܣܝܪܐ = ܕܘܫܐ`: the print has this word. Corrected in the German: `ܥܣܝܪܐ[?] = ܕܘܫܐ[?] -> ܥܨܝܪܐ = ܬܪܝܢܐ`.
+- p. 90, ¶93: `ܚܨܪܡܐ = ܥܢܒ̈ܐ ܠܐ ܒܫܝ̈ܠܬܐ`: the print has this word. Corrected in the German: `ܚܨܪܡܐ[?] = ܥܢܒ̈ܐ[?] ܠܐ ܒܫܝ̈ܠܬܐ[?] -> ܦܫܝ̈ܫܐ = ܥܢܒ̈ܐ ܠܐ ܒܫܝ̈ܠܬܐ`.
+- p. 90, ¶94: `ܥܨܪܐ`: the print has this word. Corrected in the German: `ܥܨܪܐ[?] -> ܥܘܨܪܐ`.
+- p. 90, ¶94: `ܥܨܪ̈ܐ ܚܠܝ̈ܐ`: the print has this word. Corrected in the German: `ܥܨܪ̈ܐ[?] ܚܠܝ̈ܐ[?] -> ܥܘܨܪ̈ܐ ܚܠܝ̈ܐ`.
+- p. 91, ¶94: `ܥܨܘܪܐ`: the print has this word. Corrected in the German: `ܥܨܘܪܐ[?] -> ܦܘܠܪܐ`.
+- p. 91, ¶94: `ܡܘܣܛܘ̈ܢ`: so in the print; one expects ܡܘܣܛܘܢ. Corrected in the German: `ܡܘܣܛܘ̈ܢ[?] -> ܡܘܣܛܪܘܢ`.
+- p. 91, ¶96: `χάροινον`: the print has kappa. Corrected in the German: `χάροινον -> κάροινον`.
+- p. 91, ¶96: `χαρύϊνος`: the print has kappa. Corrected in the German: `χαρύϊνος -> καρύϊνος`.
+- p. 91, ¶97: `ܟܒܫܬ ܡܙ̇ܘܢܐ`: the print has this word. Corrected in the German: `ܟܒܫܬ[?] ܡܙ̇ܘܢܐ[?] -> ܒܝܬ ܩܪܢܐ`.
+- p. 91, ¶97: `ܟܒܫܬ ܡܙܒܢܐ`: the print has this word. Corrected in the German: `ܟܒܫܬ[?] ܡܙܒܢܐ[?] -> ܒܝܬ ܡܕܢܐ`.
+- p. 91, ¶98: `ומשנה`: the print has gimel, as the parallel משגין. Corrected in the German: `ומשנה -> ומשגה`.
+- p. 91, ¶98: `גויא`: the stem of the second letter stands under the middle of its head: zayin, not vav (compare the vav in ובסוף). The printed text on disk has another wording (translator's note). Corrected in the German: `גויא -> גזיא`.
+- p. 91, ¶99: `ܫܘܠܩܐ`: the print has this word. Corrected in the German: `ܫܘܠܩܐ[?] -> ܚܘܠܝܐ`.
+- p. 91, ¶99: `ܫܠܝܩܐ`: the print has this word. Corrected in the German: `ܫܠܝܩܐ[?] -> ܚܠܝܐ`.
+- p. 91, ¶99: `ܚܡܪܐ ܕܡܒܫܠܬܐ`: the print has this word. Corrected in the German: `ܚܡܪܐ ܕܡܒܫܠܬܐ[?] -> ܥܨܝܪܐ ܕܓܦܬܐ`.
+- p. 91, ¶99: `ܡܒܫܠܐ ܕܗܘ ܫܠܝܩܐ الطلى`: the print has this word. Corrected in the German: `ܡܒܫܠܐ[?] ܕܗܘ[?] ܫܠܝܩܐ الطلى [?] -> ܡܒܫܠܐ ܕܗܘ ܚܘܠܝܐ الطلى`.
+- p. 91, ¶99: `ܫܠܝܩܐ BB.`: the print has this word. Corrected in the German: `ܫܠܝܩܐ BB. -> ܚܘܠܝܐ BB.`.
+- p. 91, ¶99: `Es is dasselbe`: So in the print, for ist.
+- p. 92, ¶100: `ܬܣ (= ܐܬܬܣܝ`: the print has this word. Corrected in the German: `ܬܣ (= ܐܬܬܣܝ[?] -> ܬܙ (= ܪܬܚ`.
+- p. 92, ¶100: `Deb. r. 2, 23`: 2:25 in Sefaria's count, and another murder (translator's note).
+- p. 92, ¶100: `Mhril um 1220`: So in the print; the Maharil died in 1427, so 1420 is probably meant (translator's note).
+- p. 94, ¶110: `הוורײן`: the print has ḥet. Corrected in the German: `הוורײן[?] -> חווריין`.
+- p. 94, ¶111: `ܫܪܘܒܐ`: the print has this word. Corrected in the German: `ܫܪܘܒܐ[?] -> ܚܪܘܥܐ`.
+- p. 94, ¶111: `ܫܢܐ`: the print has this word. Corrected in the German: `ܫܢܐ[?] -> ܚܝܐ`.
+- p. 94, ¶111: `ܫܕܬܐ`: the print has this word. Corrected in the German: `ܫܕܬܐ[?] -> ܚܕܬܐ`.
+- p. 94, ¶111: `ܓܦܢܐ`: the print has this word. Corrected in the German: `ܓܦܢܐ[?] -> ܫܦܝܐ`.
+- p. 94, ¶111: `ܡܓܠܠܐ`: the print has this word. Corrected in the German: `ܡܓܠܠܐ[?] -> ܡܨܠܠܐ`.
+- p. 94, ¶111: `ܒܬܢܐ`: the print has this word. Corrected in the German: `ܒܬܢܐ[?] -> ܥܬܝܩܐ`.
+- p. 94, ¶111: `ܕܡܒܪ̈ܐ`: the print has this word. Corrected in the German: `ܕܡܒܪ̈ܐ[?] -> ܕܣܥܪ̈ܐ`.
+- p. 94, ¶111: `ܡܘܡܒܐ`: the print has this word. Corrected in the German: `ܡܘܡܒܐ[?] -> ܣܘܡܩܐ`.
+- p. 94, ¶111: `ܡܢܝܓܐ`: the print has this word. Corrected in the German: `ܡܢܝܓܐ[?] -> ܡܙܝܓܐ`.
+- p. 94, ¶111: `ܬܛܠܪ̈ܐ`: the print has this word. Corrected in the German: `ܬܛܠܪ̈ܐ[?] -> ܬܛܝܪܐ`.
+- p. 94, ¶111: `ܙܒܘܬܢܐ`: the print has this word. Corrected in the German: `ܙܒܘܬܢܐ[?] -> ܫܥܘܬܢܝܐ`.
+- p. 94, ¶112: `Men. 9, 6`: 8:6 in Sefaria's count (translator's note).
+- p. 95, ¶115: `Jalk. Num. 710`: Sefaria has the word in section 709: only another count
+- p. 95, ¶119: `ܨܦܝܐ[?]`: Read on the scan. Corrected in the German: `ܨܦܝܐ[?] -> ܫܦܝܐ`.
+- p. 95, ¶119: `ܕܟܝܐ[?]`: Read on the scan. Corrected in the German: `ܕܟܝܐ[?] -> ܕܟܐ`.
+- p. 95, ¶119: `ܡܢܩܝܐ[?]`: Read on the scan. Corrected in the German: `ܡܢܩܝܐ[?] -> ܡܪܝܩܐ`.
+- p. 96, ¶123: `ܓܘܦܬܐ[?], ܓܘܦܬܐ[?]`: Read on the scan: two different words. Corrected in the German: `ܓܘܦܬܐ[?], ܓܘܦܬܐ[?] -> ܓܘܬܐ, ܓܬܪܐ`.
+- p. 96, ¶123: `דשא) دردىّ für TW. שמרים, τρύξ.`: The print has one closing bracket after דשא and no opening one. The English opens it before “vor dem Dental”, as the sense asks. No change of the German.
+- p. 97, ¶130: `ܙܘܪܓܐ[?]`: Read on the scan. Corrected in the German: `ܙܘܪܓܐ[?] -> ܙܪܓܐ`.
+- p. 97, ¶130: `ܫܥܘܬܢܐ[?]`: Read on the scan. Corrected in the German: `ܫܥܘܬܢܐ[?] -> ܫܥܘܬܢܝܐ`.
+- p. 97, ¶131: `ܪܫܝܚܬܐ[?]`: Read on the scan. Corrected in the German: `ܪܫܝܚܬܐ[?] -> ܪܝܚܬܢܐ`.
+- p. 98, ¶135: `ܒܬܘܡܐ[?]`: Read on the scan: “old”, as the passage asks. Corrected in the German: `ܒܬܘܡܐ[?] -> ܥܬܝܩܐ`.
+- p. 100, ¶158: `von קמם aus`: Final mem for samekh; Löw speaks of קוסס / קסס. Corrected in the German: `von קמם aus -> von קסס aus`.
+- p. 100, ¶158: `gegen קמם ὄξος`: Final mem for samekh, as above. Corrected in the German: `gegen קמם ὄξος -> gegen קסס ὄξος`.
+- p. 101, ¶159: `Windischˢ[?]`: Read on the scan: a raised 8, the 8th edition, as on p. 96. Corrected in the German: `</small>ˢ[?] -> </small>⁸`.
+- p. 102, ¶164: `יקמף`: Read on the scan; the Targum of Ezek 17:9 has it so. Corrected in the German: `(יקמף) -> (יקטף)`.
+- p. 102, ¶164: `כוסם`: Final mem for samekh. Corrected in the German: `כוסם -> כוסס`.
+- p. 102, ¶164: `גרוז[?]`: Read on the scan. Corrected in the German: `גרוז[?] -> גוזז`.
+- p. 102, ¶165: `קסם Mš. 4, 2`: Final mem for samekh; so R. Samson on the Mishnah. Corrected in the German: `קסם Mš. -> קסס Mš.`.
+- p. 102, ¶165: `LA. קיסם`: Final mem for samekh. Corrected in the German: `LA. קיסם -> LA. קיסס`.
+- p. 102, ¶165: `irrig תוסם`: Final mem for samekh; note 27 has tōsēs of the same author. Corrected in the German: `irrig תוסם -> irrig תוסס`.
+- p. 102, ¶169: `ܡܘܣܛܪ̈ܐ[?]`: Read on the scan: the letters are right; the print has only the dot of the r, no plural dots. Corrected in the German: `ܡܘܣܛܪ̈ܐ[?] -> ܡܘܣܛܪܐ`.
+- p. 102, ¶169: `ܡܘܣܛܪ̈ܝܢ[?]`: Read on the scan: the letters are right; the print has only the dot of the r, no plural dots. Corrected in the German: `ܡܘܣܛܪ̈ܝܢ[?] -> ܡܘܣܛܪܝܢ`.
+- p. 102, ¶169: `ܚܠܐ[?] ܚܡܘܨܬܐ[?]`: Read on the scan: strong vinegar; it is the parallel to תקף. Corrected in the German: `ܚܠܐ[?] ܚܡܘܨܬܐ[?] -> ܚܠܐ ܬܩܝܦܐ`.
+- p. 106, ¶185: `יעל׳ה[?]`: Read on the scan. Corrected in the German: `יעל׳ה[?] -> יעלה`.
+- p. 107, ¶190: `חמֶץ[?]`: The print has tsere: leavened dough. Corrected in the German: `חמֶץ[?] -> חמֵץ`.
+- p. 78, note 5: `ܒ̄ ܥܘܢܝܐ[?]`: Read on the scan: ܥ̄ is short for ܥܢܒܐ, berries (of the snake, the bramble, the fox). Corrected in the German: `ܒ̄ ܥܘܢܝܐ[?] -> ܥ̄ ܚܘܝܐ`.
+- p. 78, note 5: `ܒ̄ ܡܣܢܐ[?]`: Read on the scan: ܥ̄ is short for ܥܢܒܐ, berries (of the snake, the bramble, the fox). Corrected in the German: `ܒ̄ ܡܣܢܐ[?] -> ܥ̄ ܣܢܝܐ`.
+- p. 78, note 5: `ܒ̄ ܬܐܠܒܠܐ[?]`: Read on the scan: ܥ̄ is short for ܥܢܒܐ, berries (of the snake, the bramble, the fox). Corrected in the German: `ܒ̄ ܬܐܠܒܠܐ[?] -> ܥ̄ ܬܥܠܐ`.
+- p. 78–79, note 5: `Rubus- / […] beeren passen nicht`: False footnote: note 6 is the end of note 5, which runs over from p. 78 to p. 79. The print has no mark for it, neither at the note nor at “ein*) [p. 80]” (para 22, piece 2.1; that call needs its own fix). Corrected in the German: `Weinbeeren zu Rubus- -> Weinbeeren zu Rubusbeeren passen nicht (Pes. 49ᵃ). Eine Parallele zu Mt. 7, 16: „kann man auch Trauben lesen von Dornen und Feigen, von Disteln“ ist das trotz W<small>AHL</small> (das Sprichwort 1871, 156) nicht.`.
+- p. 83, note 16: `ܩܡܛ[?]`: Read on the scan; the reading is right. Corrected in the German: `Runzel; ܩܡܛ[?] -> Runzel; ܩܡܛ`.
+- p. 83, note 16: `ܐܬܩܡܛ[?]`: Read on the scan. Corrected in the German: `ܐܬܩܡܛ[?] -> ܩܪܡܛ`.
+- p. 84, note 18: `מסַבֵּם[?]`: Read on the scan: samekh. Corrected in the German: `מסַבֵּם[?] -> מסַבֵּס`.
+- p. 84, note 18: `ܡܣܦܠܛܐ[?]`: Read on the scan. Corrected in the German: `ܡܣܦܠܛܐ[?] -> ܛܘܛܠܝܬܐ`.
+- p. 85, note 20: `29ʿ`: Read on the scan of vol. 4, p. 488: fol. 29c. Corrected in the German: `29ʿ -> 29ᶜ`.
+- p. 82, note 14: `Oper Suamit`: So in the print of vol. 4, p. 488; Goldfaden’s opera is Sulamit. The English has Shulamit.
+- p. 89, note 24: `אשתא[?]`: Read on the scan of vol. 4, p. 589. Corrected in the German: `אשתא[?] -> אפשתא`.
+- p. 90, note 26: `ܩܦܠܝܣܐ[?]`: Read on the scan. Corrected in the German: `ܩܦܠܝܣܐ[?] -> ܩܦܠܝܕܐ`.
+- p. 91, note 27: `יוריט[?]`: Read on the scan. Corrected in the German: `יוריט[?] -> ייריט`.
+- p. 92, note 28: `תזוית[?]`: Read on the scan. Corrected in the German: `תזוית[?] -> תזזית`.
+- p. 93, note 30: `a̔gwe[?]`: Read on the scan: g with the accent (= j). Corrected in the German: `a̔gwe[?] -> a̔ǵwe`.
+- p. 95, note 34: `פרוזמא[?]`: Read on the scan. Corrected in the German: `פרוזמא[?] -> פרזומא`.
+- p. 99, note 39: `ܡܪܬܦܐ[?]`: Read on the scan: with plural dots. Corrected in the German: `ܡܪܬܦܐ[?] -> ܡܪ̈ܬܦܐ`.
+- p. 92, note 28: `ܬܣܝܣܘܬܐ`: Read on the scan: zayin twice, the root of תזזית. Corrected in the German: `ܬܣܝܣܘܬܐ -> ܬܙܝܙܘܬܐ`.
+- p. 101, note 42: `קו״ג`: Read on the scan: two vavs. Corrected in the German: `שקורין קו״ג -> שקורין קוו״ג`.
+- p. 104, ¶179: `b 43ᵇ`: So in the print; Edomite vinegar stands in Pesachim 42b and 43a (translator's note).
+- p. 104, ¶180: `Echa r. 11`: So in the print; Lamentations Rabbah has five chapters. The dream stands in 1:14; probably “1, 1 (14 Romm)” is meant (translator's note).
+- p. 105, ¶182: `Maas. 1, 1`: So in the print; vinegar and brine stand in Mishnah Maasrot 1:7 (translator's note).
+- p. 107, ¶190: `אסיטושום`: The last letter can be samekh (acetosus) or final mem (acetosum); the print does not decide. Left as it is.
+
+## Ampelidaceae (Vine Family), 3: Halakhah (pp. 107–131)
+
+- p. 109, ¶6: `S. unten 17 f.`: So in the print. Löw corrects it to 145 (vol. 4, p. 589); the English has p. 145.
+- p. 111, ¶20: `קומם`: Seen on the scan: both last letters are ס (the lower right corner is cut off; a final mem has a square corner). קוסס is the word for wine that begins to turn (Bava Batra 97b). Corrected in the German: `(קומם) -> (קוסס)`.
+- p. 111, ¶22: `eidolostyta`: So in the print. Löw corrects it to eidolothyta (vol. 4, p. 589); the English has the right form.
+- p. 112, ¶27: `הד'[?]`: The print is clear: הד׳, short for the reading with initial ה (הדרייני). Corrected in the German: `הד'[?] -> הד׳`.
+- p. 113, ¶31: `בקיאין*) in`: The print closes the bracket before the note mark; the transcription lost it. Corrected in the German: `בקיאין*) in -> בקיאין)*) in`.
+- p. 113, ¶33: `מוריים`: Seen on the scan: the last letter has the cut-off lower right corner of ס, not the square corner of ם (compare השלחים on the same page). מורייס, muria: Mishnah Avodah Zarah 2:4. Corrected in the German: `מוריים -> מורייס`.
+- p. 113, ¶36: `אבטא`: The right stroke of the second letter is broken, but its base does not stand out to the right as that of ב does (compare חביון, p. 112), so כ. The entry of the Arukh on disk is אכטא, and Löw’s own note to this place has אכטא. (Elsewhere in the Flora Löw names אבטא as a variant of the word.). Corrected in the German: `אבטא -> אכטא`.
+- p. 116, ¶49: `לְכלוך`: The print has one point under the ל (hiriq); the next word, לְטנף, has two. The English has the reading of the print. Corrected in the German: `לְכלוך -> לִכלוך`.
+- p. 117, ¶52: `התנות`: Seen on the scan: the left leg of the first letter begins close under the roof (worn print), as in the ח of חרס, p. 112; the ה of this type has a short left leg. The word is חתנות, intermarriage (Avodah Zarah 31b, 35b). Corrected in the German: `התנות -> חתנות`.
+- p. 117, ¶52: `בנותיהם`: So in the print. The Talmud (Avodah Zarah 36b) and Löw himself in paragraph 55 have בנותיהן.
+- p. 117, ¶56: `ביי [?]`: The print itself has a gap after ביי, then a full stop: letters are missing. Probably the abbreviation ביי״נ, “wine of libation” or “wine of non-Jews.” The [?] stands for the gap.
+- p. 118, ¶56: `vino casier`: So in the print. Löw’s addendum (vol. 4, p. 490) gives cascer; the English has it.
+- p. 120, ¶60: `„Die Juden, welche nebst Košerwein`: The quotation from Scari has no closing mark in the German; where it ends is not certain (perhaps before “Den Vorrat” or before “Man sieht”).
+- p. 121, ¶64: `1690 (J. Enc. sv.)`: The year stands alone after the full stop, so in the print. Its sense is not said: probably the date of the firm’s beginnings.
+- p. 122, ¶67: `RES. 53, 172`: So in the print; probably a misprint for REJ. The English has Revue des Études Juives.
+- p. 122, ¶67: `Hametargem`: Not identified (also at vol. III on pilatro); kept as a title, Ha-Metargem.
+- p. 123, ¶77: `ܫܡܘܪܐ[?] ܡܪ̈ܟܡ[?]`: The print has mzbn ḥmrʾ, seller of wine. Corrected in the German: `ܫܡܘܪܐ[?] ܡܪ̈ܟܡ[?] -> ܡܙܒܢ ܚܡܪܐ`.
+- p. 123, ¶77: `ܫܒܝܐ[?]`: The print has ḥnwyʾ, shopkeeper, from ḥanut. Corrected in the German: `ܫܒܝܐ[?] -> ܚܢܘܝܐ`.
+- p. 123, note 18: `אידתיקדימא`: The print has resh; so also Yerushalmi Demai 5:5 on disk. Corrected in the German: `אידתיקדימא -> אידתיקרימא`.
+- p. 124, ¶82: `Sirach 39, 31`: So in the print; the Hebrew words stand in 39:26. Translator's note.
+- p. 126, ¶91: `GA. RJ. Trani 7`: Taken as R. Joseph Trani, because the text speaks of the Turkish empire; Teshuvot Maharit is not on disk.
+- p. 127, ¶93: `כווא`: The print has zayin. Corrected in the German: `כווא -> כוזא`.
+- p. 127, ¶93: `חביתא حابية`: So in the print, with no dot; a misprint for خابية. The English has خابية.
+- p. 130, ¶114: `RJbŠ. 299`: So in the print; the responsum on agua ardiente is Rivash no. 255 on Sefaria. Translator's note.
+- p. 130, ¶112: `אגוואדיליאם`: So in the print; probably meant is אגוואדיליאס, agua de lias, spirit from lees. Pahad Yitzhak is not on disk. German and English keep the print.
+- p. 131, ¶118: `ṭiḳḳūn`: The print has no dot under the t. Corrected in the German: `ṭiḳḳūn -> tiḳḳūn`.
+- p. 131, ¶118: `kein Konfekt oder Honigkuchen, sondern nur Branntwein und Zucker und Honigkuchen`: So in the print; it contradicts itself. The Hildesheimer Jubilee volume is not on disk. Translator's note.
+
+## Ampelidaceae (Vine Family), 4: Ritual (pp. 131–154)
+
+- p. 138, ¶42: `ܐܩܪܛܘܣ[?]`: The print has a final nun, not a semkath; it transliterates ἄκρατον. Reviewer, enlarged: alaph, qoph, resh (dot above), ṭeth, waw, final nun. The footnote * of the same page (piece 4.2, note 6) has another order of the letters, ܐܩܛܪܘܢ. Corrected in the German: `ܐܩܪܛܘܣ[?] -> ܐܩܪܛܘܢ`.
+- p. 143, ¶77: `לפוּם תלמִידיהון[?]`: The print has the same letters without vowels; only a dot is seen below the vav. Corrected in the German: `לפוּם תלמִידיהון[?] -> לפום תלמידיהון`.
+- p. 138, ¶38: `Die Mišna und Tossefta schreiben מוהל`: So in the print (he). The Mishnah (Toharot 9:2-3, Mikvaot 7:3-4, Makhshirin 6:5) and the Tosefta on disk have ḥet, and the contrast with the Yerushalmi asks for ḥet: probably a printing error for מוחל. Text kept; translator's note. Seen again at 3x: a clear he. Tosafot Yom Tov on Eduyot 4:6 (Löw's Lipmann Heller) corrects מוהל to מוחל with ḥet from the Mishnah.
+- p. 138, ¶38: `jBb V 15ᵃ₂₆`: The number is so in the print. The word stands in Yerushalmi Bava Batra 5:1 on disk (עד מקום שהמוחל יורד), but there with ḥet; the parallel in Nazir 9:3 has he (שהמוהל). Löw counts both as he. Nothing changed.
+- p. 138, ¶38: `IX 35ᵈ₄₇`: So in the print; the leaf cannot be right (chapter 7 is on fol. 56). The word is in Yerushalmi Nazir 9:3. Translator's note.
+- p. 135, ¶20: `Sirach 31, 35`: Edition count: the verse number of the Vulgate; the usual modern number is 31:27. Kept, no note.
+- p. 142, ¶70: `T. Sab. VII 118₁₃`: Edition count: Zuckermandel's chapter 7 is Tosefta Shabbat 8:3 on Sefaria (7:7 f. in Lieberman). Kept, no note.
+- p. 144, ¶85: `TSabb. VII 118₂₇`: Edition count: Tosefta Shabbat 8:8 on Sefaria. Kept, no note.
+- p. 144, ¶82: `Šir r. 3, 6`: Edition count: Song of Songs Rabbah 3:7 on Sefaria. Kept, no note.
+- p. 138, ¶44: `TMen. IX 526₁₀`: The word מזוג does not stand in Tosefta Menachot 9 on disk (9:2 lists other wines). The number is so in the print. Kept.
+- p. 144, ¶89: `MsPar.`: So in the print, only here in the Flora; not in Löw's list. Given as “Ms. Paris” (as Löw writes MsM. for the Munich manuscript); which manuscript is meant is not clear.
+- p. 133, ¶8: `Die erste Segensformel nun ... der Becher der Beracha`: The print has these two sentences, as far as the Greek words, letterspaced (emphasis); the transcription does not mark it. The editor decides.
+- p. 135, ¶21: `nur vier`: “vier” is letterspaced (emphasis) in the print. Corrected in the German: `Joḥanan nur vier -> Joḥanan nur <i>vier</i>`.
+- p. 142, ¶70: `Unter diese`: “diese” is letterspaced (emphasis) in the print. Corrected in the German: `Unter diese verbotenen -> Unter <i>diese</i> verbotenen`.
+- p. 145, ¶93: `Rabban Gamliel`: The name is letterspaced (emphasis) in the print. Corrected in the German: `Rabban Gamliel hinzu -> <i>Rabban Gamliel</i> hinzu`.
+- p. 149, ¶123: `ישמה[?]`: The print has ישמה with a shin dot; the mark can go. Corrected in the German: `ישמה[?] -> ישׁמה`.
+- p. 151, ¶127: `Kalla ṛ.`: The print has a plain r. Corrected in the German: `Kalla ṛ. -> Kalla r.`.
+- p. 153, ¶142: `יצק [?]`: The transcription is wrong; the print has the word on the right. The sense agrees: the secret floats up on wine. Corrected in the German: `יצק [?] -> יצף`.
+- p. 138, note 6: `ܐܩܪܛܘܣ[?]`: The transcription is wrong. Reviewer, enlarged: alaph, qoph, ṭeth, resh (dot above), waw, final nun. The text of the same page (piece 4.1, para 42) has ṭeth after resh, ܐܩܪܛܘܢ; the print really differs. Corrected in the German: `ܐܩܪܛܘܣ[?] -> ܐܩܛܪܘܢ`.
+- p. 150, note 15: `ܓܓܪܘܬܐ[?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܓܓܪܘܬܐ[?] -> ܓܓܪܬܢܐ`.
+- p. 150, note 15: `ܪܘܝܐ[?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܪܘܝܐ[?] -> ܝܥܢܐ`.
+- p. 150, note 15: `ܠܒܒܐ[?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܠܒܒܐ[?] -> ܠܥܒܐ`.
+- p. 150, note 15: `ܫܪܝܢܐ[?]`: The transcription is wrong; the print has the word on the right. Corrected in the German: `ܫܪܝܢܐ[?] -> ܫܪܝܚܐ`.
+- p. 152, note 17: `מַחֲסַר [?]`: The print has the patah under the het and a dot in the samekh. Corrected in the German: `מַחֲסַר [?] -> מחַסּר`.
+- p. 146, ¶95: `23. II.`: So in the print. Purim 5509 fell on Tuesday, 4 March 1749 (computed again by the reviewer), in the old calendar 21 February. Translator's note.
+- p. 146, ¶96: `Trinkverbotes`: The sense seems to need “Trinkgebotes”: the paragraph speaks of the commandment to drink. The English keeps the print, with a translator's note.
+- p. 148, ¶114: `Pes. 117ᵇ`: The page has the Mishnah on the third and fourth cups; nothing was found there on wine before the meal. The English keeps the reference.
+- p. 149, ¶123: `Er. 76ᵇ`: So in the print. No word on wine on the page; compare Eruvin 65a. Translator's note.
+- p. 150, ¶125: `Sirach 31, 6`: So in the print. Verse 6 speaks of gold; גרגרן stands in 31:21 of the Hebrew text on disk (usual count 31:17). Translator's note.
+- p. 152, ¶140: `M. Sam. 16`: So in the print. The rule stands in Midrash Shmuel 2:10; chapter 16 and Leviticus Rabbah 36:2 have the saying on the shining face, which Löw gives in para 139. Translator's note.
+- p. 152, ¶142: `Tanḥ. achare 7`: The passage stands in Tanḥuma, ed. Buber, Shemini 7, which Löw cites in the same paragraph. Translator's note.
+- p. 153, ¶151: `Joma 85ᵃ`: So in the print. Probably a slip for 75a (whoever sets his eye on his cup). Translator's note.
+- p. 153, ¶151: `Snh. 108ᵃ`: The Ammonite wine stands in Sanhedrin 106a. Translator's note.
+- p. 153, ¶151: `Sota 6ᵃ`: The words הרבה יין עושה stand in Sotah 7a. Translator's note.
+- p. 153, ¶154: `P<small>ERLE</small> 4118`: So in the print, only here in the Flora; not in Löw's lists. It is not known which book is meant, or whether 4118 is a number of a proverb. The English keeps “Perle 4118”.
+- p. 149, ¶122: `Bem. r. 10, 3`: Edition count: the words stand in Numbers Rabbah 10:4 on Sefaria. Kept, no note.
+- p. 151, ¶127: `d) Kalla r. X`: So in the print. The Aramaic words (fol. 53c, before chapter 10 on fol. 55b) stand in Kallah Rabbati 4:3 on disk, there with the reading דגרגרוותא. Translator's note.
+- p. 151, ¶126: `gulosus, torkos, λαρυγγικός`: No sense in brackets: Löw's own words around them give it, and “gluttonous” for gulosus would go against his contrast.
+
+## Ampelidaceae (Vine Family), 5: Aggadah, Poetry, Medicine (pp. 154–189)
+
+- p. 155, ¶7: `Ostbäume`: So the print. Löw corrects it to Obstbäume (vol. IV, p. 589); the English has fruit trees, with a translator's note.
+- p. 157, ¶17: `תהוי רש`: The print has תהי רש. Corrected in the German: `תהוי רש -> תהי רש`.
+- p. 159, ¶27: `Tanḥ. ḥuḳḳ 16. 18. Tanḥ. B. 25. 27`: So the print. The story of the wine of Ammon stands in Tanḥuma, Balak 18, and in Tanḥuma, ed. Buber, Balak 27; ḥuḳḳ is probably a slip for Balak.
+- p. 162, ¶41: `סופרין על כל מלכות`: The sense of סופרין is not clear, and Löw asks whether it is סופדין; the English leaves it without a gloss.
+- p. 162, ¶42: `wäre סופרין על`: The print has סופדין על here, with a clear dalet; the first word of the quotation (סופרין) is right. The English already has the right word. Corrected in the German: `wäre סופרין על -> wäre סופדין על`.
+- p. 162, ¶42: `ܣܦ̈ܕܐ[?]`: The print has ܣܦܘ̈ܕܐ (the waw was compared with the same type on p. 94). Corrected in the German: `ܣܦ̈ܕܐ[?] -> ܣܦܘ̈ܕܐ`.
+- p. 162, ¶42: `ܡܘ̈ܬܒܐ[?]`: The print has ܩܪ̈ܡܐ: qoph, resh with the plural dots, mem, alaph. The English gloss (coverings) rests on the sense of the root (to cover, overlay), not on Löw. Corrected in the German: `ܡܘ̈ܬܒܐ[?] -> ܩܪ̈ܡܐ`.
+- p. 162, ¶42: `ספריתא[?]`: The print has ספדיתא. Corrected in the German: `ספריתא[?] -> ספדיתא`.
+- p. 162, ¶42: `ܣܦ̈ܕܢܐ[?]`: The print has ܣܦܘ̈ܕܢܐ. Corrected in the German: `ܣܦ̈ܕܢܐ[?] -> ܣܦܘ̈ܕܢܐ`.
+- p. 162, ¶43: `ܒܣ̈ܕܝܐ[?]`: The print has ܒܣܕܝܐ, without the plural dots. Corrected in the German: `ܒܣ̈ܕܝܐ[?] -> ܒܣܕܝܐ`.
+- p. 163, ¶53: `מסח״א[?]`: The print has מסתיא (it is enough), which fits Löw's rendering das genügt. Corrected in the German: `מסח״א[?] -> מסתיא`.
+- p. 164, ¶62: `KAUFMANN gS. 2, 17 n.`: Löw's list of corrections (vol. IV, p. 589) gives 1923 for p. 164, line 4 from below. The page has no footnotes; its fourth line from below is (KAUFMANN gS. 2, 17 n.)., which has no year. The next entry of the list gives 1923 for p. 166, line 5 from below, which is right (Leipzig 1823). The entry for p. 164 is probably a slip, a first form of that entry. Nothing was changed.
+- p. 165, ¶64: `MV. 7, 35`: So the print. The passage stands in the Maḥzor Vitry in the chapter on the Garden of Eden, section 532. Löw cites this book by page (p. 731 and p. 732 for Derekh Eretz), so p. 735 is probably meant; the page was not seen. The English keeps the numbers, with a translator's note.
+- p. 165, ¶66: `חמר מרת`: The gloss sweet wine follows the Targum, which has חמר מרת for עסיס (Joel 1:5; 4:18; Amos 9:13).
+- p. 166, ¶72: `IV 125`: So the print; probably IV 12, 5, as the other two places have three numbers. The English keeps 4.125.
+- p. 166, ¶73: `Leipzig 1823`: So the print. Löw corrects the year to 1923 (vol. IV, p. 589); the English has 1923, with a translator's note.
+- p. 167, ¶80: `כוס[?]`: The print has the misprint כיס, clear on the enlarged scan; the sense (Trostbecher) needs כוס. The German gets the printed form; the English has כוס, with a translator's note. Corrected in the German: `כוס[?] -> כיס`.
+- p. 169, ¶97: `Sie pressen den Wein`: So the print. Löw corrects it to: sie gießen den Wein aus (vol. IV, p. 589); the English follows the correction, with a translator's note.
+- p. 171, ¶139: `Auf's`: The print has no apostrophe. Corrected in the German: `Auf's Nichts -> Aufs Nichts`.
+- p. 172, ¶176: `Levi`: The word is spaced in the print (a play on the name Halevi); the English has it in italics. Corrected in the German: `den Levi sie -> den <i>Levi</i> sie`.
+- p. 176, ¶308: `לה חי`: The print has הי; Löw's own correction (note 20) quotes it so and reads חיץ. Corrected in the German: `לה חי -> לה הי`.
+- p. 178, ¶360: `Jizchak 1 (1845) 12:`: So in the print: the bracket is not closed. The English closes it.
+- p. 178, ¶370: `ההרד`: The print has ḥet: the fearful man. Corrected in the German: `ההרד -> החרד`.
+- p. 178, ¶372: `נום`: Samekh and final mem are alike here; the sense asks for נוס, to flee. Corrected in the German: `כי נום -> כי נוס`.
+- p. 178, ¶372: `הפצתי`: The print has ḥet. Corrected in the German: `הפצתי -> חפצתי`.
+- p. 181, ¶457: `בכבום`: Samekh and final mem are alike here; Löw's German has Bacchus. Corrected in the German: `בכבום -> בכבוס`.
+- p. 181, ¶457: `אֶל[?]`: The print has tsere: אֵל, god. Corrected in the German: `אֶל[?] -> אֵל`.
+- p. 184, ¶483: `חמּרא`: The print has no point in the mem. Corrected in the German: `חמּרא -> חמרא`.
+- p. 185, ¶488: `חמּרא`: The print has no point in the mem. Corrected in the German: `חמּרא -> חמרא`.
+- p. 186, ¶497: `Sultan von Rikka`: So in the print; probably al-Raqqa. See the translator's note.
+- p. 188, ¶504: `¹ܐܘܠܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `¹ܐܘܠܐ[?] -> ¹ܐܘܓܐ`.
+- p. 188, ¶504: `⁴ܒܡܝܠܬܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `⁴ܒܡܝܠܬܐ[?] -> ⁴ܒܥܝܠܬܐ`.
+- p. 188, ¶504: `⁵ܓܠܝܪܛܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `⁵ܓܠܝܪܛܐ[?] -> ⁵ܓܓܪܛܐ`.
+- p. 188, ¶504: `⁷ܕܒܫܫܐ[?] ܕܐܦܫ̈ܬܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `⁷ܕܒܫܫܐ[?] ܕܐܦܫ̈ܬܐ[?] -> ⁷ܕܒܫܐ ܕܐܦܫ̈ܬܐ`.
+- p. 188, ¶504: `⁹ܚܘܠܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `⁹ܚܘܠܐ[?] -> ⁹ܚܘܠܝܐ`.
+- p. 188, ¶504: `¹¹ܚܪܘܡܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `¹¹ܚܪܘܡܐ[?] -> ¹¹ܚܪܘܒܐ`.
+- p. 188, ¶504: `¹²ܛܘܦܛܝܬܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `¹²ܛܘܦܛܝܬܐ[?] -> ¹²ܛܘܛܝܬܐ`.
+- p. 188, ¶504: `¹³ܛܪܦܘܕܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `¹³ܛܪܦܘܕܐ[?] -> ¹³ܛܪܝܦܘܕܐ`.
+- p. 188, ¶504: `¹⁴ܟܪܝܢܬܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `¹⁴ܟܪܝܢܬܐ[?] -> ¹⁴ܡܪܝܬܐ`.
+- p. 188, ¶504: `¹⁵ܡܫܘ̈ܢܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `¹⁵ܡܫܘ̈ܢܐ[?] -> ¹⁵ܟܡܫܘ̈ܢܐ`.
+- p. 188, ¶504: `¹⁶ܡܘ̈ܝܢܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `¹⁶ܡܘ̈ܝܢܐ[?] -> ¹⁶ܟܣ̈ܢܐ`.
+- p. 188, ¶504: `¹⁷ܡܫܘܒܝ[?] ܡܪܒܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `¹⁷ܡܫܘܒܝ[?] ܡܪܒܐ[?] -> ¹⁷ܟܫܘܒܝ ܟܪܡܐ`.
+- p. 188, ¶504: `¹⁸ܡܪܝܓ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `¹⁸ܡܪܝܓ[?] -> ¹⁸ܡܙܝܓ`.
+- p. 188, ¶504: `¹⁹ܡܘܢܝܓ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `¹⁹ܡܘܢܝܓ[?] -> ¹⁹ܡܝܘܝܙܓ`.
+- p. 188, ¶504: `²⁰ܡܪ̈ܝܢܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `²⁰ܡܪ̈ܝܢܐ[?] -> ²⁰ܡܝ̈ܫܐ`.
+- p. 188, ¶504: `²²ܥܘܣܘ̈ܪܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `²²ܥܘܣܘ̈ܪܐ[?] -> ²²ܢܘܣܪܕܐ`.
+- p. 188, ¶504: `²³ܚܘܪܒܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `²³ܚܘܪܒܐ[?] -> ²³ܢܘܪܒܐ`.
+- p. 188, ¶504: `²⁶ܣܘܬܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `²⁶ܣܘܬܐ[?] -> ²⁶ܣܬܐ`.
+- p. 188, ¶504: `²⁷ܥܢܘܒܝܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `²⁷ܥܢܘܒܝܐ[?] -> ²⁷ܥܘܒܕܐ`.
+- p. 188, ¶504: `²⁸ܥܝܙܘܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `²⁸ܥܝܙܘܐ[?] -> ²⁸ܥܕܩܐ`.
+- p. 188, ¶504: `³⁰ܥܢܘ̈ܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `³⁰ܥܢܘ̈ܐ[?] -> ³⁰ܥܢ̈ܩܐ`.
+- p. 188, ¶504: `³¹ܥܢܒܘܪܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `³¹ܥܢܒܘܪܐ[?] -> ³¹ܥܢܩܘܕܐ`.
+- p. 188, ¶504: `³²ܥܒܘܓܝܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `³²ܥܒܘܓܝܐ[?] -> ³²ܥܘܨܪܐ`.
+- p. 188, ¶504: `³³ܦܘܟܝܪܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `³³ܦܘܟܝܪܐ[?] -> ³³ܦܘܥܪܐ`.
+- p. 188, ¶504: `³⁴ܦܪ̈ܝܓܝܬܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `³⁴ܦܪ̈ܝܓܝܬܐ[?] -> ³⁴ܦܪ̈ܨܢܬܐ`.
+- p. 188, ¶504: `³⁵ܦܫܝܫܝܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `³⁵ܦܫܝܫܝܐ[?] -> ³⁵ܦܫܝܫܐ`.
+- p. 188, ¶504: `³⁶ܡܓܠܠܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `³⁶ܡܓܠܠܐ[?] -> ³⁶ܡܨܠܠܐ`.
+- p. 188, ¶504: `³⁷ܡܦܠܘܫܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `³⁷ܡܦܠܘܫܐ[?] -> ³⁷ܩܦܠܘܫܐ`.
+- p. 188, ¶504: `⁴⁰ܫܒܘܬܢܝܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `⁴⁰ܫܒܘܬܢܝܐ[?] -> ⁴⁰ܫܥܘܬܢܝܐ`.
+- p. 188, ¶505: `⁴⁴ܓܐܘܫܬܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `⁴⁴ܓܐܘܫܬܐ[?] -> ⁴⁴ܓܒܘܫܬܐ`.
+- p. 188, ¶505: `⁴⁵ܓܘܠܢܡܘܪܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `⁴⁵ܓܘܠܢܡܘܪܐ[?] -> ⁴⁵ܓܘܓܢܩܘܪܐ`.
+- p. 188, ¶505: `⁴⁶ܕܝܠܬܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `⁴⁶ܕܝܠܬܐ[?] -> ⁴⁶ܕܠܝܬܐ`.
+- p. 188, ¶505: `⁵¹ܡܠܝܢܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `⁵¹ܡܠܝܢܐ[?] -> ⁵¹ܡܝܠܢܐ`.
+- p. 188, ¶505: `⁵²ܣܒܝܐ[?]`: The print has this word (enlarged cut of the scan). Corrected in the German: `⁵²ܣܒܝܐ[?] -> ⁵²ܣܒܙܐ`.
+- p. 188, ¶505: `ܠܠܒܝܕܢ`: The print has a waw after the second lamadh. Corrected in the German: `⁴⁹ܠܠܒܝܕܢ -> ⁴⁹ܠܠܘܒܝܕܢ`.
+- p. 188, ¶505: `ܠܥܠ ܟܒܟܐ[?]`: The print has beth twice; the two dots over the first beth are probably the vowel ā (bābā). Corrected in the German: `ܠܥܠ ܟܒܟܐ[?] -> ܠܥܠ ܒ̈ܒܐ`.
+- p. 188, ¶505: `ܣܘܠܛܢ[?]`: The print has a second form with taw and yodh. Corrected in the German: `ܣܘܠܛܢ[?] -> ܣܘܠܬܢܝ`.
+- p. 188, ¶506: `Gn. 40; 10`: So in the print; Gen 40:10 is meant, and the English has it.
+- p. 156, note 2: `ܫܘܬܦܐ[?]`: The print has semkath, teth, pe, alaph; the Hebrew word beside it has no shin dot. Corrected in the German: `שׁותף — ܫܘܬܦܐ[?] -> שותף — ܣܛܦܐ`.
+- p. vol. 4, p. 492, note 15: `ניר f. 12ʿ`: The print has gimel and dalet, and a raised c. Corrected in the German: `ניר f. 12ʿ -> גיד f. 12ᶜ`.
+- p. 172, note 17: `בכל חרשי`: The print has kaf. Corrected in the German: `בכל חרשי -> ככל חרשי`.
+- p. 172, note 17: `הרוה`: The print has ḥet. Corrected in the German: `מקום הרוה -> מקום הרוח`.
+- p. 172, note 17: `באפס`: Samekh and final mem are alike here; the sense asks for באפם, in their nostrils. Corrected in the German: `באפס -> באפם`.
+- p. vol. 4, p. 492, note 18: `1543 [?]`: So in the print: the question mark is Löw's own and stays.
+- p. 178, ¶374: `MS. 29. 31.`: Read on the scan. It can mean volumes 29 and 31 of the Monatsschrift, or volume 29, page 31. The English keeps the two numbers as they stand.
+- p. 184, ¶483: `jJeb. V 30ᵇ₇₃`: So in the print, but the saying stands in Yerushalmi Ketubot 5:11. See the translator's note.
+- p. 171, ¶152: `Wortspiel mit אשכל`: The translator's note (cluster / I am bereaved) is a guess; the Hebrew poem was not seen.
+- p. 172, ¶198: `Viermalzwanziger`: The translator's note (kad = 24) is a guess; the Hebrew poem was not seen.
+- p. 174, ¶254: `Muhme`: The place in Goethe's Faust in the translator's note is given from memory (Part One, Prologue in Heaven).
+- p. 159, note 3: `S. II. 925`: The figure is printed faintly and can be read S or 8; the same date of Epstein's letter stands on p. 162: 8. II. 925. Corrected in the German: `(S. II. 925) -> (8. II. 925)`.
 
 ## Anacardiaceae (Pistachio Family) (pp. 190–204)
 
