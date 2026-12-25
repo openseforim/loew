@@ -1,0 +1,77 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 337,
+   "para": 1,
+   "text": "Casuarinaceae. [p. 337]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 337,
+   "para": 2,
+   "text": "Die Casuarina ist erst in neuester Zeit nach Palästina gebracht worden (Hasade 3, 224. 4, 246)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 337,
+   "para": 2,
+   "text": "In den verschiedenen Hainen der Kolonie Ben Šemen hat sie eine beträchtliche Größe erreicht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 337,
+   "para": 2,
+   "text": "In Ḳirjat ʿAnawim entwickelt sie sich gut, ebenso in Kineret."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 337,
+   "para": 2,
+   "text": "In Merhawia ist sie auf der Anhöhe, anscheinend durch den kalkhaltigen Boden, minder gut gelungen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 337,
+   "para": 2,
+   "text": "(Bericht der Kontrollkommission des Keren Kajemeth Lejisrael. Jerusalem, Juli 1925 p. 78. R<small>UPPIN</small>, Landwirtschaftl. Kolon. Palästinas 1925 p. 26.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 337,
+   "para": 3,
+   "text": "Die englische Regierung stellt Versuche zur Bindung des Dünensandes bei Akko an und hat zu diesem Zwecke auch die Casuarina verwendet (Hasade 6, 360)."
+  }
+ ],
+ "notes": [],
+ "abbrevs": {
+  "Hasade": "Hebr. landwirtschaftliche Monatschrift. Tel-Aviv 1921 ff"
+ },
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 24,
+  "title": "Casuarinaceae",
+  "pages": [
+   337
+  ],
+  "itkin_srefs_count": 0,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+ }
+}

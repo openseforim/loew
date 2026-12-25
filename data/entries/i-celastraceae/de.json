@@ -1,0 +1,42 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 337,
+   "para": 1,
+   "text": "Celastraceae."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 337,
+   "para": 2,
+   "text": "Gymnosporia spinosa Fiori = G. montana Benth. nach P<small>HILBY</small>: <i>ṯarār</i>."
+  }
+ ],
+ "notes": [],
+ "abbrevs": {
+  "PHILBY": "H. St. J. B. Philby, The Heart of Arabia. A record of trapel of exploration by Philby. 1922. II. 309: Appendix II: Glossary of Arabic travel Terms used in this work"
+ },
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 25,
+  "title": "Celastraceae",
+  "pages": [
+   337
+  ],
+  "itkin_srefs_count": 0,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+ }
+}

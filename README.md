@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 32%: Vol. I, pp. 1–321; Vol. IV, chapters 1–40
+- **Status:** In progress · about 35%: Vol. I, pp. 1–404 and 2 later chapters; Vol. IV, chapters 1–40
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -53,6 +53,17 @@ printed paragraph. The translation stays close to the German; citations are inli
 | Buxaceae (Boxwood Family) | 316–319 | 84 | [folder](data/entries/i-buxaceae/) |
 | Cactaceae (Cactus Family) | 320–321 | 23 | [folder](data/entries/i-cactaceae/) |
 | Campanulaceae (Bellflower Family) | 321 | 6 | [folder](data/entries/i-campanulaceae/) |
+| Capparidaceae (Caper Family) | 322–331 | 200 | [folder](data/entries/i-capparidaceae/) |
+| Caprifoliaceae (Honeysuckle Family) | 332–333 | 39 | [folder](data/entries/i-caprifoliaceae/) |
+| Caryophyllaceae (Carnation Family) | 334–336 | 93 | [folder](data/entries/i-caryophyllaceae/) |
+| Casuarinaceae (She-Oak Family) | 337 | 7 | [folder](data/entries/i-casuarinaceae/) |
+| Celastraceae (Spindle Tree Family) | 337 | 2 | [folder](data/entries/i-celastraceae/) |
+| Ceratophyllaceae (Hornwort Family) | 337 | 3 | [folder](data/entries/i-ceratophyllaceae/) |
+| Chenopodiaceae (Beet, Saltbush, Amaranth, Dock) | 338–360 | 557 | [folder](data/entries/i-chenopodiaceae/) |
+| Cistaceae (Rockrose Family) | 361–366 | 116 | [folder](data/entries/i-cistaceae/) |
+| Compositae (Daisy Family), 1: Chamomile, Wormwood, Safflower | 367–404 | 786 | [folder](data/entries/i-compositae-1/) |
+| Cornaceae (Dogwood Family) | 464–465 | 27 | [folder](data/entries/i-cornaceae/) |
+| Crassulaceae (Stonecrop Family) | 466–467 | 45 | [folder](data/entries/i-crassulaceae/) |
 
 The German is Itkin's transcription with our corrections ([data/german-corrections.json](data/german-corrections.json)); every page
 was compared with the scans. The English is by Claude (Anthropic); a second Claude instance compared each piece with the German.

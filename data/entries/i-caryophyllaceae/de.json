@@ -1,0 +1,783 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 334,
+   "para": 1,
+   "text": "Caryophyllaceae. [p. 334]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 2,
+   "text": "E<small>IG</small> 15. 32 קרנופליים."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 3,
+   "text": "Alsineae + Paronychieae + Sileneae (und Frankeniaceae) P. 121. 147. 158. B<small>ORNM</small>. 19 ff. Jerus. Cat. p. 14. D. Nr. 215 ff. und p. 102. AS. 45 ff."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 4,
+   "text": "Im Gebiet nach P. und B<small>ORNM</small>.: (Die Zahl der Arten steht nach dem Namen, die Zahl der Varietäten in Klammern):"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 5,
+   "text": "Acantophyllum 1, Alsine*) 15 (11), Ankyropetalum 4, Arenaria**) 11 (1), Buffonia 4 (1), Cerastium***) 10, Cometes 1, Corrigiola 1, Dianthus 18 (15),†) Frankenia 2, Githago 2, Gymnospermum 1, Gypsophila 12 (7), Habrosia 1, Herniaria 5 (1), Holosteum 2 (1), Malachium 1, Melandrium 2, Paronychia 9 (5), Polycarpaea 1, Polycarpon 3, Pteranthus 1, Queria 1, Robbeira 1, Sagina 2, Saponaria 10, Scleranthus 1, Sclerocephalus 1, Silene 58 (18), Spergula 3, Spergularia 4, Stellaria 2 (2), Tunica 3 (1), Velezia 1."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 334,
+   "para": 6,
+   "text": "Arabisch und Palästinahebräisch:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "Alsine cineraria: עשבת אלגׄרח R<small>OUBINOV</small>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "A. picta (Sibth. et Sm.) Fenzl, Miere: P. <i>ḳuleiḳala</i>, AS. 47 S. 5 <i>ḳelēḳela</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "Arenaria: חולית Hasade 5, 335. A. Munbyi: F<small>OUREAU</small> <i>uzen el-fār</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "A. rubra: F<small>OUREAU</small> <i>gadam, ghadam, keraā el-haǵel</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "Dianthus: P AS. 45 S. 18. 164 <i>ḳurunful</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "Ursprünglich Caryoph. aromaticūs (siehe unten)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "B<small>ERGGREN</small> ms. daraus für œillet: <i>ḳurunful zabr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "D. Caryophyllus L. [D. <i>ḳurunful</i>] und D. pumilus V.: S. 137. 164 <i>zahr ez-zirr</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "Frankenia sp.: ZDMG. 65, 347 <i>mlēfa</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "F. hirsuta L.: S. 22 <i>nemēše</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "F. pallida B. R.: S. 201 <i>rukal, rukl</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "F. pulverulenta L.: S. 22 <i>gurmēl</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "F. thymifolia Df.: S. 201 <i>bahlūl el-kubb, bahlūl el-ḳūb</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "Gymnocarpus decander Forsk.: AS. 49. 792. 811. S. 23: <i>ǵarad, sirr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "F<small>OUREAU</small> <i>ǵarad, ǵefna</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 334,
+   "para": 7,
+   "text": "G. fruticosus Pers.: P. <i>sirr</i>, [p. 335]^{1})^{2})^{3}) <i>ǵerad, karad</i>, S. 201 <i>gifna, ḥármak</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Gypsophila compressa: F<small>OUREAU</small>: <i>adhem</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "G. Rokejeka Del.: P. D. <i>ruḳēḳa, kuzāma, barabiḥ, sirr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "AS. 46. 791 <i>roḳeiḳa, sirr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "S. 23 <i>roḳēḳa, rghejēgha</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "G. Struthium L.: G<small>UIGUES</small> 85 saponaire d’Orient: <i>kundus</i>; die Wurzel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "S. 23 <i>ʿerḳ el-ḥalawī</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Herniaria hemistemon I Gay: P. <i>umm-libbaida</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Paronychia, <i>Nagelheilkraut:</i> P. <i>ḥašīšet ed-dāḥis</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Eig 15. 32 <i>tr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "P. argentea Lam.: D. <i>iǵr el-ḥamām</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "P. Cossoniana: F<small>OUREAU</small> <i>ḥaǵna, neṣel el-abiaḍ?</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "P. desertorum Boiss.: P. <i>ruchaimah, libbeit</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "AS. 49. 187 <i>libbeit, šaʿarān</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "P. lenticulata ASf.: S. 34. 140 <i>šaʿarān, makr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "P. longiseta (Bertol.) Webb: AS. 7, 92 <i>nechāl</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Phytolacca decandra L.: S. 36 <i>ṣabbāgha</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Ph. dioeca L.: S. 36 <i>šumra</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Polycarpaea sp. P<small>HILBY</small>: <i>sulaika</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "P. fragilis Del. (= P. repens Asch. Schwf.): S. <i>makar</i> = P<small>HILBY</small>; B<small>URTON</small> 274 <i>makr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "AS. 49 <i>makkor, ḳameileh</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "P. <i>makkur, ḳumeileh</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Pteranthus echinatus Desf.: P. <i>basūma</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "F<small>OUREAU</small>: <i>dherset el-aǵūz</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Robbeira prostrata (Forsk.) Boiss. (= Polycarpon prostratum Pax: S. 37 <i>har, ḥarḥār, ḳileklāḳ</i>): AS. 48. 750 <i>ghobēra, ḥāraḥ, ḥar, ḥarḥāt, gileglag, (rīchā, reichā)</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "P. <i>ghobēra, simsum, ḥaraḥ, ḥarḥār, ḥār, ḳulēḳale</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "D. <i>ghabaši</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Sagina procumbens: F<small>OUREAU</small>: <i>mekrada</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Saponaria officinalis L.: D. <i>širš ḥalāwi</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "F<small>OUREAU</small>: <i>ṣābūnīja</i>. סבונית Hasade 5, 335. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Scleranthus: E<small>IG</small> 32 tr. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Silene: E<small>IG</small> 13 tr. דבקונית Hasade 5, 335. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "S. Atocion Murr D. 251 <i>aḥlēwa</i>, p. 100 <i>erḳēḳa</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "S. tripartita und S. inflata: F<small>OUREAU</small> <i>kahali, nuār ed-dib</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "S. colorata Poir. AS. 792 <i>ʿain el-bint</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "S. linearis Dcne: AS. 47 S. 43 <i>ʿabēse, aḥne, moswāk</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "S. muscipula: F<small>OUREAU</small>: <i>leska</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "S. rubella L.: AS. 46 S. 43 <i>naššaš ed-dubbān</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "F<small>OUREAU</small> <i>hameraras, mudina</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "S. succulenta Forsk.: AS. 792 <i>chubbeizet el-bahr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "S. 43 <i>sasā, sasāna</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "S. villosa Forsk.: P. D. <i>nimwār, aʿtāni, dunāba</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "B<small>URTON</small> 274 <i>ʾabaysá</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "F<small>OUREAU</small> <i>dessima</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Spergularia diandra (Guss.) Heldr. et Sarre: AS. 47 S. 44 <i>ḳelēḳela</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Diese und S. rubra Pers. ZDMG. 65, 342 f. خرطال الفار Mäusehafer. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "S. marina Willk. ZDMG. 65, 339 <i>bū ġläm</i> ابو غلام S. salina Presl. = S. media B.: S. 44 <i>girghēr, ḥorra</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Stellaria: כוכבית Hasade 5, 335. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Stellularia media (L.) Cir.: AS. 47 <i>ḳezāze</i>, S. 44 <i>ḥašīš el-ḳezāze</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Vaccaria segetalis (Neck) Gke.: AS. 46. 791. S. 47 <i>fūl el-ʿarab</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "F<small>OUREAU</small> <i>ḥamra er-rās</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "V. grandiflora Taub et Spach. = Saponaria Vaccaria L. var. β grandiflora Fisch: S<small>ARRE</small> H<small>ZFLD</small>. 157 <i>zuwān</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 7,
+   "text": "Velezia rigida L.: P. <i>dibbeiḳa</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 335,
+   "para": 8,
+   "text": "Zu dieser Familie gehörige Seifenpflanzen behandle ich unter Ficoideae bei Mesembryanthemum."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 335,
+   "para": 9,
+   "text": "<b><i>Dianthus.</i></b> [p. 336]^{1})"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 336,
+   "para": 10,
+   "text": "Nelke."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 11,
+   "text": "Die Nelke taucht erst zur Zeit der Kreuzzüge auf, wurde darum zu Unrecht in Kil. 5, 8 קיסום gesucht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 11,
+   "text": "Griech.-mišn. Glossar in der H<small>ARKAVY</small>-Festschrift 72. 80 καρεόφυλλο neben κρῖνον, קיסום, was aber zum folgenden πορφυροῦν gehört."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 12,
+   "text": "Ph. willkürlich נכאת Menora-WB. Nelke."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 12,
+   "text": "Richtiger nach dem arab. קרנפל = צפורן Hasade 5. 34. 335. Nach ZDPV. 30, 139 <i>ḳurunful</i> in Palästina Levkoje (?)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 12,
+   "text": "(Siehe oben 220.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 13,
+   "text": "T<small>SCHIRCH</small>, Entstehung der Pflanzennamen 511: Caryophyllus nach B<small>RANDSTETTER</small>: <i>kayu</i> (altjavan. Baum) + <i>pippali</i> (Pfeffer)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 14,
+   "text": "An den heißen Abhängen bei Jericho steht die Nelke in voller Blüte Ende März bis Anfang April; in der Küstenebene im Mai, am Libanon anfangs Juni, am Sannīn Mitte und Ende Juli (B<small>ORNMÜLLER</small> 20)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 15,
+   "text": "Nelken und Jasmin in den Gärten Aleppos, in Eden, im Hochlande der Maroniten (R<small>ITTER</small> 17, 654. 1728) und in der Ebene Saron (16, 587)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 16,
+   "text": "Githago*) segetum Desf. (= Agrostemma Githago L.) Kornraden, Rahl, des Diosk. I 450 Spr. λυχνὶς ἀγρία."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 16,
+   "text": "Honein <i>tr</i>. BB. 952."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 17,
+   "text": "In Palästina: D. 267 P. 146: Fields; common [dazu P.: G. gracilis Boiss.: Fields, Maraš and northward]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 17,
+   "text": "Ihre Blütenblätter sind in Palästina ganz verkümmert, so daß man eine besondere Abart annehmen sollte (D<small>ALMAN</small>, Orte und Wege 155)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 18,
+   "text": "Aus der jüdischen Literatur ist ראטן, Raden, Leḳeṭ jōšer 1, 72 anzuführen: schwarze Körner, die dem Weizen beigemischt sind. רטא hat eine Tanḥūmā-Handschrift als Erklärung zu <i>zōnīn</i> (Lolch, siehe Graminaceae) bei B<small>UBER</small>, Tanḥ. Bem. Note 179. Aber Kornraden K. 3, 306 ist zu streichen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 19,
+   "text": "Lychnis**) coronaria Lmck. (= Agrostemma coronaria L.) Kranzlichtnelke, ist des Diosk. I 450 Spr. λυχνὶς στεφανωματική."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 19,
+   "text": "BA. BB.: ܫܪܓܐ ܕܩܢܛܪܘܦܘܣ سِرَاج القطرب, irrtümlich auch zu λυσιμάχιον."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 336,
+   "para": 19,
+   "text": "Pf. 200. PSm. 1909. 1912. 4326 (zu <i>ḳuṭrub</i> K<small>RAUSS</small> LW. 2, 179). λαμπὰς κυνανθρώπου BB. 954. 2008; dazu ܦܩ̈ܘܥܐ. D<small>UVAL</small> JAs. 1892, 158."
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "A. hispanica Fenzl um Aleppo R<small>ITTER</small> 17, 1517.",
+   "page": 334
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "A. serpyllifolia L. var. tenuior bei Aleppo. A. umbellata am Salzsee v. Ǵibul R<small>ITTER</small> 17, 1721. 1698.",
+   "page": 334
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "***)",
+   "text": "C. dichotomum um Aleppo. R<small>ITTER</small> 17, 1713. C. gnaphaloides am Ǵebel Akra. 1142.",
+   "page": 334
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "†)",
+   "text": "Var. axilliflorus Boiss. Hasade 4, 199.",
+   "page": 334
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 589): <b>335</b> Z. 10: 792.",
+   "page": 335
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Nachtrag (Bd. IV, S. 501): <b>335</b> Z. 5 vu.: H<small>A</small>-R<small>EUBENI</small> behauptet in der Gegend von Ninive heiße Saponaria Vaccaria im dortigen Targum גדגדא, daher der Name: בן גדגׄדא (30. VII. 1929). Dort: סיסיניה npr. f. und m. Sisinius npr. PSm 2616. — l. Z.: Mesembrianthemum, 635 ff.",
+   "page": 335
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{3})",
+   "text": "Nachtrag (Bd. IV, S. 501): <b>335</b>: Silene atocion <i>ʾaḥlēwān</i>, <i>erḳēḳā</i> (D<small>ALMAN</small> AS 1, 370).",
+   "page": 335
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 501): <b>336</b> Z. 25: רטן J. P<small>ERLES</small>, Beiträge 152 zu קצח. Dianthus multipunctatus Ser.: <i>chaṭle</i> D<small>ALMAN</small> AS 1, 543.",
+   "page": 336
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Wörtlich: nigellaähnlich. Flora 3, 122: <i>gith</i>.",
+   "page": 336
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "L. chalcedonica L. heißt Jerusalemsblume (L<small>EUNIS</small> 286 n).",
+   "page": 336
+  }
+ ],
+ "abbrevs": {
+  "EIG": "A. Eig (Arbeiten zur Flora Palästinas)",
+  "P.": "George E. Post, Flora of Syria, Palestine, and Sinai (Beirut 1896)",
+  "BORNM.": "Jos. Bornmüller, Ein Beitrag zur Kenntnis der Flora von Syrien und Palästina (Zool.-Bot. Ges. Wien 1898)",
+  "AS.": "Ascherson und Schweinfurth, Illustration de la flore d’Égypte (Le Caire 1887, Supplément 1889)",
+  "RITTER": "C. Ritter, Die Erdkunde im Verhältnis zur Natur und zur Geschichte des Menschen (Bände zu Sinai, Palästina und Syrien)",
+  "Hasade": "Hebr. landwirtschaftliche Monatschrift. Tel-Aviv 1921 ff",
+  "ROUBINOV": "Ephraïm Roubinovitch, Dictionnaire latin-arabe-hébreu des plantes de Palestine, Fasc. I (Jerusalem 1917)",
+  "FOUREAU": "F. Foureau, Essai de catalogue des noms arabes et berbères de quelques plantes etc. cult. en Algérie (Paris 1896)",
+  "BERGGREN": "J. Berggren, Guide français-arabe vulgaire (Upsala 1844)",
+  "ZDMG.": "Zeitschrift der Deutschen Morgenländischen Gesellschaft",
+  "GUIGUES": "Guigues, Le livre de l’art du traitement de Najm ad-Dyn Mahmoud (Beyrouth 1903)",
+  "Eig": "Eig, ʿAl ha-ṣōmēaḥ. Tel-Aviv 1927",
+  "PHILBY": "H. St. J. B. Philby, The Heart of Arabia. A record of trapel of exploration by Philby. 1922. II. 309: Appendix II: Glossary of Arabic travel Terms used in this work",
+  "BURTON": "Richard F. Burton, The Land of Midian (revisited), London 1879. I. II. Vol. II. Appendix IV.: Botany and a list of insects p. 273. Section I. Prof. D. Olivers List of dried plants presented by Captain Burton to the Herbarium, Royal Gardens, Kew, September 1879",
+  "tr.": "transkribiert",
+  "PERLES": "Kalman Avigdor Perle, Sefer Oṣar lĕšōn ḥakkāmīm. Warschau 1900",
+  "LEUNIS": "J. Leunis, Synopsis der Pflanzenkunde",
+  "HARKAVY": "A. Harkavy, Responsen der Geonim",
+  "arab.": "arabisch",
+  "ZDPV.": "Zeitschrift des Deutschen Palästina-Vereins",
+  "TSCHIRCH": "A. Tschirch, Handbuch der Pharmakognosie",
+  "BORNMÜLLER": "Jos. Bornmüller, Ein Beitrag zur Kenntnis der Flora von Syrien und Palästina (Zool.-Bot. Ges. Wien 1898)",
+  "Diosk.": "Dioskurides, De materia medica",
+  "BB.": "Bar Bahlul (Lexicon Syriacum)",
+  "BUBER": "S. Buber (Herausgeber von Midrasch-Ausgaben)",
+  "K.": "Kohut, Aruch (completum)",
+  "BA.": "Bar Ali (syrisch-arabisches Lexikon)",
+  "Pf.": "I. Löw, Aramäische Pflanzennamen (Leipzig 1881)",
+  "PSm.": "Payne Smith, Thesaurus Syriacus",
+  "KRAUSS": "S. Krauss (LW. = Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum; Arch. = Talmudische Archäologie)",
+  "LW.": "S. Krauss, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum",
+  "DUVAL": "R. Duval (Herausgeber des Lexicon Syriacum des Bar Bahlul)"
+ },
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 23,
+  "title": "Caryophyllaceae",
+  "pages": [
+   334,
+   335,
+   336
+  ],
+  "itkin_srefs_count": 10,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+ }
+}
