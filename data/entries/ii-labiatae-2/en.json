@@ -1,0 +1,2479 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 84,
+   "para": 1,
+   "text": "<i>Origanum Maru</i> <span class=\"cit\">L.</span>"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 84,
+   "para": 2,
+   "text": "I. Linguistic matters."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 3,
+   "text": "<i>Etymology.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 3,
+   "text": "Gesenius tried in 1829, in the <i>Thesaurus</i>, to connect the rough-haired <i>’ēzōb</i> with أَزَبّ^{2}) <i>pilosus</i> [hairy]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 3,
+   "text": "He could [p. 85] also have pointed to ܐܙܒܐ = ازب <i>pilus pubis</i> [pubic hair] [Nöldeke: ܩܕܡ ܡܘܥܝܬܐ^{1}) ܕܐܙܒܐ πρὸ τῆς ἥβης [before puberty], <span class=\"cit\">Hippocrates, <i>Aphorisms</i> 5, 6, p. 20</span>] and to ܐܙܒܢܐ <i>pilosus</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 3,
+   "text": "<span class=\"cit\">Bar Ali, no. 426</span> [Nöldeke: also no. 5742, where this is to be read for ܐܪܒܐ, and no. 6737]: ܐܙ̈ܒܐ = العانة الشعرة [the pubic region, the hair]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 3,
+   "text": "Audo: hair of the armpit, and ܐܙܒܢܐ = ܛܠܝܐ ܕܐܝܬ ܠܗ ܐܙܒܐ [a youth who has ܐܙܒܐ]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 3,
+   "text": "Audo; Cardahi, who writes اسب."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 3,
+   "text": "E. Meier <span class=\"cit\">(<i>Wurzelwörterbuch</i>, p. 357)</span> tried in 1845 to get by way of أَزَى, to draw together, and أَزَمَ, to cling, to <i>ezov</i> = that which is drawn together, the rough, grape-like tuft of a plant, “tuft herb”!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 3,
+   "text": "Dietrich’s attempt with أُزَّب, small, dwarf, hence dwarf herb, held its ground stubbornly from the 5th edition of Gesenius’ dictionary onward, until Buhl at last removed it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 3,
+   "text": "Neither Buhl nor Siegfried-Stade enter into an etymological explanation of <i>ezov</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 3,
+   "text": "The proper name <i>’ezbay</i>, <span class=\"cit\">1 Chr 11:37</span>, is not connected with <i>ezov</i>; it is rightly held to be a miswriting of הארבי, <span class=\"cit\">2 Sam 23:35</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 4,
+   "text": "In one place name Bochart <span class=\"cit\">(<i>Hierozoicon</i>, vol. 1, p. 587; Reland, <i>Palaestina</i>, p. 640)</span> has rightly restored <i>ezov</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 4,
+   "text": "In <span class=\"cit\">Josephus, <i>Jewish War</i> 6, 3, 4</span> there stood Βαθεχωρ, translated by Josephus as οἶκος ὑσσώπου [house of hyssop] <span class=\"cit\">(Boettger, <i>Topographisch-historisches Lexicon</i>, p. 60)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 4,
+   "text": "From this Bochart restored Βηθεζωβ, just as Niese too has Βηθεζουβᾶ; <span class=\"cit\"><i>Orientalistische Literaturzeitung</i> 1914, p. 434</span>. Schlatter, too <span class=\"cit\">(<i>Die hebräischen Namen bei Josephus</i>, p. 25)</span>, decides for Bēthezōbā."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 4,
+   "text": "Reland <span class=\"cit\">(p. 417; p. 308 of the 1716 edition)</span> and Spanheim on the passage of Josephus — he refers to <span class=\"cit\"><i>Jewish War</i> 5, 4, 2</span> — draw attention to the variant Βαθεζωρ in Eusebius, just as Nestle too <span class=\"cit\">(<i>Zeitschrift für die neutestamentliche Wissenschaft</i> 14, p. 264)</span> appeals to the statement of Niese’s apparatus that the word had ρ instead of β at the end."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 4,
+   "text": "The Syriac translation has ܒܝܬ ܚܙܘܪ in Eusebius."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 4,
+   "text": "Now there may of course have been a <i>bēth ḥazzūr</i> [house of apples] in Transjordan just as well as a <i>beth tappūᵃḥ</i> [house of the apple] near Hebron <span class=\"cit\">(Kampffmeyer, <i>Alte Namen im heutigen Palästina und Syrien</i>, p. 111)</span>, but given Josephus’ knowledge of languages, which proves itself so well for example in the plant name ܫܟܪܘܢܐ [henbane] <span class=\"cit\">(<i>Jewish Encyclopedia</i>, vol. 10, p. 73b)</span>, it is completely out of the question that he read anything but <i>’ēzōb</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 5,
+   "text": "In the Jewish Middle Ages the city of <i>Orange</i> was called <i>ir ha-ezov</i> [city of hyssop], and Jews who came from there called themselves <i>Ezovi</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 5,
+   "text": "<i>Orange</i> [p. 86]^{1}), as Loeb has strikingly shown, sounded like <i>origan</i>, and this was taken for <i>ezov</i> <span class=\"cit\">(<i>Revue des Études Juives</i> 1, p. 79; Gross, <i>Gallia Judaica</i>, p. 19)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 6,
+   "text": "In Tannaitic texts אזוב stands without exception without <i>y</i>, with <i>v</i>. Without yod:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 6,
+   "text": "<span class=\"cit\">Sifrei Zuta, pp. 129, 151; <i>Monatsschrift für Geschichte und Wissenschaft des Judentums</i> 53, p. 196</span> (but Midrash HaGadol with <i>y</i>); <span class=\"cit\">Vatican Hebrew manuscript 364, no. 73</span>: <i>isopo</i> אזוב."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 6,
+   "text": "A vocalized Mishnah <span class=\"cit\">(<i>Revue des Études Juives</i> 14, p. 274)</span>: אְזַב כְחָלִית (= אֱ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 6,
+   "text": "[Barth, September 13, 1909: The spelling with <i>y</i> stands only as a <i>mater lectionis</i> [vowel letter], so that one should not read <i>ā</i>.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 6,
+   "text": "The spelling corresponds to the biblical one, for the word stands without <i>v</i> only in <span class=\"cit\">Lev 14:4, 6, 49, 51, 52</span>, and even here there is a variant with <i>v</i> for verses 6 and 49. In the other biblical passages <i>v</i> is transmitted unanimously <span class=\"cit\">(Exod 12:22; Num 19:6, 18; 1 Kgs 5:13; Ps 51:9; Norzi and Ginsburg on Lev 14; marginal Masorah on Exod 12:22, Num 19:18)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 7,
+   "text": "In Mishnaic usage: אזוב^{2}) <span class=\"cit\">Mishnah Maasrot 3:9 = Yerushalmi Demai 1, 21c, line 63; Tosefta Kilayim 3, p. 78, line 1; Mishnah Sheviit 8:1; Tosefta Sheviit 5, p. 68, line 22, note; Yerushalmi Sheviit 7, 37b, line 59; Tosefta Shabbat 14, p. 132, line 3; Shabbat 128a, edition and manuscripts; Sukkah 13a, also the manuscripts and R. Ḥananel; Chullin 62b, also the Munich manuscript and R. Gershom; Mishnah Negaim 14:6 (also Maimonides, ed. Derenbourg); Tosefta Negaim 8, p. 628, line 7 (8); Mishnah Parah 11:6–9; 12:1, 4, 6, 7, 12 (also Maimonides, ed. Derenbourg); Tosefta Parah 4, p. 633, last line (R. Samson of Sens on 4:3); 11, p. 639, last line (R. Samson of Sens on 11:7); 12, p. 641, line 12; Mishnah Oktzin 2:2, also Maimonides, ed. Derenbourg, and Hilkhot Parah Adumah 11; Mekhilta, ed. Friedmann, fol. 11b, line 9; Mekhilta DeRabbi Shimon ben Yochai, ed. Hoffmann, p. 20, last line; Sifra, fol. 70c, line 10; Sifrei Numbers 124, fol. 43a; 129, fol. 46a</span>. Plural:^{3}) אזובות <span class=\"cit\">Yerushalmi Berakhot 7, beginning, Serillo</span> (Krotoschin edition, <span class=\"cit\">11a, line 34</span>, wrongly איזובות, but in line 37 here too without <i>y</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 7,
+   "text": "<span class=\"cit\">Moed Katan 25b</span>, in a biblical reminiscence: אזובי קיר [hyssops of the wall], R. Ḥananel (the editions wrongly with <i>y</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 7,
+   "text": "Wrongly with <i>y</i>: <span class=\"cit\">Jastrow, p. 37; Tosefta Parah 12, p. 640, line 9 (R. Samson of Sens on 11:9 <i>without</i>); Tosefta Oktzin 2, p. 687, line 17 (R. Samson of Sens on 2:2 <i>without</i>)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 8,
+   "text": "אֶבוּס [manger], too, is written in Mishnaic Hebrew, in correct texts, throughout without <i>y</i>: <span class=\"cit\">Yerushalmi Demai 3, 23b, line 39; Shabbat 140b (R. Ḥananel and Rashi; edition and 1 manuscript אי'); Tosefta Shabbat 12, p. 128, lines 8, 9; Yerushalmi Shabbat 5, 7b, lines 37, 38; Shabbat 113a, Rashi (edition: <i>y</i>); Tosefta Shabbat 16, p. 13, line 3;{tn:a} Eruvin 21a, Munich manuscript and others (R. Ḥananel אי'); Tosefta Beitzah 3, p. 206, line 25, and note on the passage; Beitzah 33b (edition and R. Ḥananel); Mishnah Nedarim 4:4; Nedarim 41b; Tosefta Bava Metzia 8, p. 389, line 6 (with <i>y</i>, but ed. Romm without); Sanhedrin 63b; Yerushalmi Shevuot 7, 37d, line 10; 8, 38b, lines 46, 51; Mishnah Kelim 20:4; Tosefta Kelim Bava Metzia 8, p. 587, line 33; Tosefta Negaim 6, p. 625, line 25</span>. So too אזור [girdle], <span class=\"cit\">Tosefta Shevuot 5, p. 452, lines 21, 25, 28</span>. Now one could certainly assume that the current pronunciation with <i>ē</i> [p. 87] did not need the support of the <i>mater lectionis</i>; but the constant spelling without <i>y</i> gives the impression that in Tannaitic times one still said <i>’ĕzōb</i>, and that the transmitted vocalization with <i>ē</i> is influenced by Jewish Aramaic."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 8,
+   "text": "Brockelmann too <span class=\"cit\">(<i>Grundriß der vergleichenden Grammatik</i>, vol. 1, p. 102)</span> assumes for <i>’ēzōb</i> and its fellows “the influence of an Aramaic phonetic tendency of the punctators” — more correctly: of the official manner of recitation in the synagogue."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 8,
+   "text": "[Barth, September 13, 1909: The lengthening to <i>ē</i> is caused by the aleph; compare <i>’ēmūn</i>, faith, with <i>gᵉvūl</i> [border], <i>zᵉvūl</i> [dwelling], <i>rᵉkhūsh</i> [property]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 8,
+   "text": "In spite of Brockelmann this has nothing whatever to do with Aramaic influence.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 9,
+   "text": "Asaf <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 325)</span> and Hai Gaon already write the word with <i>y</i> <span class=\"cit\">(Pseudo-Hai on Mishnah Parah 11:9; 12:1; Negaim 14:6; Oktzin 2:2: איזוב, so according to the manuscript of the commentary on Tohorot)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 9,
+   "text": "In Jewish Palestinian Aramaic איזובא is given as the translation of Hebrew <i>ezov</i>, <span class=\"cit\">Yerushalmi Sheviit 7, 37b, line 62; R. Asher on Mishnah Oktzin 2:2</span>. (For אֵטוּן [yarn], it is true, Buxtorf — Dalman too in the dictionary — has אֲטונָא from the Targum!)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 9,
+   "text": "With <i>y</i>: <span class=\"cit\">Onkelos on Exod 12:22; Lev 14:4 ff.; Num 19:6, 18</span>. In <span class=\"cit\">Lev 14:6 ff.</span> the Targum Yerushalmi, ed. Ginsburger, also has it so."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 9,
+   "text": "Without <i>y</i>: <span class=\"cit\">Targum Yerushalmi on Exod 12:22; Lev 14:4; and Targum on Ps 51:9, Lagarde (Nestle)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 9,
+   "text": "The Samaritan has אזובה <span class=\"cit\">Lev 14:6, 51</span>; אזוב <span class=\"cit\">Exod 12:22; Lev 14:4, 49; Num 19:6</span>, but in verse 18 עזוב, variant אזוב."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 10,
+   "text": "The short vowel of the first syllable, which had drawn the accent to itself, explains according to A. Müller why the word has σσ in Greek."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 10,
+   "text": "<span class=\"cit\">H. Lewy, <i>Die semitischen Fremdwörter im Griechischen</i> (1895), p. 38</span>: “ὕσσωπος has its name without doubt from <i>’ēzōb</i>.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 10,
+   "text": "Lewy, however, disputes Müller’s claim, remarking: We shall meet with the representation of a <i>z</i> by σ instead of ζ several times more."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 11,
+   "text": "The first who compared for <i>ezov</i> all the Semitic languages accessible to him (Ethiopic, Aramaic, Arabic) is probably Bochart."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 11,
+   "text": "[Nöldeke: How the forms אזוב, ܙܘܦܐ, ὕσσωπος are related to one another is quite unclear to me."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 11,
+   "text": "The σσ for ז, the π for ב and really the υ as well are strange.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 11,
+   "text": "The υ goes back to a form like وزب."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 11,
+   "text": "The Semitic form to which ὕσσωπος goes back directly is not known to us."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 11,
+   "text": "<span class=\"cit\">Leunis, p. 608</span>, teaches that ὕσσωπος comes from ὗς, pig, and ὤψ, face!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 12,
+   "text": "Syriac: the Syrians took ܙܘܦܐ for a Greek loanword."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 12,
+   "text": "The pronunciation <i>zōπā</i> that they demand therefore rests, [p. 88] according to Nöldeke, on false Graecizing <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 423; compare Brockelmann, s.v.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 12,
+   "text": "Nöldeke: ܙܘܦܐ has, according to the Syriac tradition, the upper point of the ܘܿ; so the Old Testament of Urmia and the New Testament of New York; compare also Gwilliam’s <i>Tetraeuangelium</i>, <span class=\"cit\">John 23:29</span>;{tn:b} but the Jacobites of course say ܙܰܘܦ݁ܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 12,
+   "text": "The Greek π is attested by <span class=\"cit\">Barhebraeus, <i>Grammar</i>, vol. 2, p. 36, v. 328</span>. Certainly this <i>zōπā</i> is modeled on ὕσσωπος."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 12,
+   "text": "But I do doubt whether any Syrian said <i>zūfā</i> or <i>zūfō</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 12,
+   "text": "The borrowed زوفا of the Arabs proves nothing; the Arabs of course <i>had</i> to say it so."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 12,
+   "text": "The loanword has also made its way into Ethiopic <span class=\"cit\">(Nöldeke, <i>Neue Beiträge</i>, p. 43)</span>. The cause of the false Graecizing is that <i>zūπā</i> was put for οἴσυπος [wool grease] as well, and that the word ܙܘܦܐ, in both the meanings, which were distinguished by ܝܒܝܫܐ^{1}) [dry] and ܪܛܝܒܐ^{2}) [moist], was then held to be Greek, and people were told to pronounce it after ὕσσωπος."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 13,
+   "text": "Asaf: זופא רבא (to be read so for זיפא) = ὀρίγανον [marjoram], <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, p. 135</span>. ܙܘܿܦܐ <span class=\"cit\">Book of the Bee, p. 58, line 2; Audo, s.v.</span> An alleged Egyptian σοφο for sweet marjoram, <span class=\"cit\">Dioscorides, vol. 1, p. 387</span>, is brought in here by Sprengel <span class=\"cit\">(Dioscorides, vol. 2, p. 506)</span>. Armenian זיפא <span class=\"cit\">(Hübschmann, p. 303)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 14,
+   "text": "ܙܘܼܦܐ <i>zūpā</i> (not Neo-Syriac), <span class=\"cit\">Maclean</span>; according to Cardahi, of the form of ܠܘܼܥܐ, as a rhyme to ܓܘܼܦܐ, <span class=\"cit\">Payne Smith, col. 1111, line 9</span>; ζουφα^{3}) <span class=\"cit\">Pseudo-Galen, vol. 14, p. 563; Syriac translation of Galen, p. 361</span>, without a point; so too: [<span class=\"cit\">Geoponica, p. 119, line 14</span> = ὕσσωπος, Nöldeke] <span class=\"cit\">Barhebraeus, <i>List</i>, no. 109; Bar Bahlul, p. 72, line 2</span>: ܙܘܦܐ ܕܒܝܕ ܚܡܪܐ [hyssop with wine] <span class=\"cit\">(Dioscorides, vol. 1, p. 725, ed. Sprengel); Bar Bahlul, p. 78, lines 3, 4; p. 964, line 6; p. 919, line 7</span>, from the Syriac translation of Dioscorides, <span class=\"cit\">vol. 1, p. 545</span>: ἔχον κόμην [p. 89] κορυμβοειδῆ ὁμοίαν ὑσσώπῳ [having foliage in clusters like that of hyssop]: ܕܕܡܐ ܥܘܦܗ ܠܪ̈ܝܫܐ ܕܙܘܦܐ [whose foliage is like the heads of hyssop]. <span class=\"cit\">Bar Bahlul, p. 1755</span>, variant of codex P: ܙܘܦܐ on ܩܘܪܢܝܬܐ ܕܫܘܥܐ [thyme of the rock]. In Christian Palestinian Aramaic only the transcribed Greek ὕσσωπος, ܐܣܘܦܘܣ <span class=\"cit\">(Schulthess, p. 14)</span>, but also ܣܘܦ <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 61, p. 212)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 15,
+   "text": "The forms ܙܘܦܐ^{1}) and the Assyrian <i>zupu</i>, “a garden plant” <span class=\"cit\">(Delitzsch, <i>Assyrisches Handwörterbuch</i>, p. 251; Zimmern, <i>Akkadische Fremdwörter</i>, p. 56)</span>, which <i>perhaps</i> belongs here, suggest seeing in the א of Hebrew and of Ethiopic <span class=\"cit\">(Gesenius, 14th ed.)</span> a secondary syllable, as in <i>’ăzikkīm</i> [fetters] <span class=\"cit\">(Brockelmann, vol. 1, p. 215)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 16,
+   "text": "The Arabic form corresponding exactly to the Hebrew <i>ezov</i>, *אֱזוֹב, would be أزاب, if it is not perhaps a learned Hebraism."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 16,
+   "text": "Dozy knows it only from <span class=\"cit\">Saadia, Ps 51; Payne Smith, cols. 1110 f.; Bar Ali, no. 3467; Bar Bahlul, p. 683</span>, and 1 codex S.; ازب <span class=\"cit\">Bar Bahlul, p. 682, line 4 from the bottom; p. 683, line 7; Payne Smith, loc. cit.</span>; زوبا <span class=\"cit\">Dozy, vol. 1, p. 610</span>, from <span class=\"cit\">Payne Smith, col. 994</span>, <i>si ce n’est pas une faute</i> [if it is not a mistake]. زوفا is only the drug, the leaves of <i>Hyssopus officinalis</i> <span class=\"cit\">L.</span>, <i>zūfā</i> <span class=\"cit\">(Schweinfurth, p. 25)</span>, brought into Cairo from Europe or Asia Minor, <span class=\"cit\">Figari, <i>Studii scientifici sull’Egitto</i>, vol. 2, p. 365</span> (communicated by Ascherson). The word <span class=\"cit\">(Ma'aseh Tuviyyah, fol. 151c; Guigues, pp. 13, 48, 97: <i>zoūfa</i>, <i>Origanum aegyptiacum</i>; Forskål, <i>Descriptiones animalium</i>, pp. 146, 147; شراب زوفا <i>Syrupus hyssopi</i> [hyssop syrup], p. 160; Bar Ali, no. 3467; Bar Bahlul, p. 72, line 2; p. 78, lines 3, 4; الزُوْفاء Cardahi, s.v. ܙܘܦܐ; زوفى Brun, s.v.; زوبا^{2}) Bar Bahlul, p. 78, line 4; p. 964, line 6, Ḥunayn)</span> is borrowed from Syriac, <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, p. 134 n.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 17,
+   "text": "ܘܙܒ <span class=\"cit\">(Bar Bahlul, p. 616, last line; p. 664; p. 683, line 12; Payne Smith, col. 1110, from Bar Ali; col. 1111, line 4, from Bar Bahlul)</span> = ܙܘܦܐ ܝܒܝܫܐ [dry hyssop] is transcribed وزب, which Dozy knows only from <span class=\"cit\">Payne Smith, col. 1060</span>, and which shows in its first syllable the initial sound of the Greek ὕσσωπος."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 17,
+   "text": "<i>Uuzab</i>, according to Schweinfurth: <i>Ocimum sanctum</i> <span class=\"cit\">L.</span> and <i>O. menthaefolium</i> <span class=\"cit\">H.</span> [species of basil]. Joseph Kimḥi <span class=\"cit\">(ס' הגלוי, p. 69)</span> stresses that hyssop, like many other things, for example “Paradise,” bears the same name in many languages; in Arabic, he says, it is called אזזוב."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 89,
+   "para": 18,
+   "text": "II. The plant itself. [p. 90]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 19,
+   "text": "Parts of the <i>ezov</i> are, according to a Tannaitic report: יונקות and תמרות, <span class=\"cit\">Mishnah Parah 11:7; Tosefta Parah 11, p. 640, lines 1 ff.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 19,
+   "text": "A distinction was made between spikes (flower heads, גבעולין) that have not yet opened (שלא הניצו כל עיקר [which have not blossomed at all]) and faded ones whose seed is not yet ripe (שלא גמרו [which have not finished], variant גמלו, <span class=\"cit\">Pseudo-Hai and R. Samson of Sens on Mishnah Parah 11:7; Maimonides on 11:5</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 19,
+   "text": "When the heads are called יונקות and when תמרות is in dispute, although the practice was settled for the sprinkling bunches (לא נחלקו על הלכה אלא על הלשון [they did not differ about the law, but about the wording])."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 19,
+   "text": "<i>Ezov</i> may be used as a sprinkling bunch when the little flowers (more exactly: the corollas) have fallen off (משישיר את ניצו [once it has shed its blossom], <span class=\"cit\">Tosefta Parah 12, p. 640, line 4; R. Samson of Sens on 11:9</span>; less exactly <span class=\"cit\">Maimonides, Hilkhot Parah Adumah 11:5</span>, משינץ [once it blossoms]). תמרות^{1}) are young plant shoots^{2})."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 19,
+   "text": "The expression occurs with אתרוג [citron], <span class=\"cit\">Yerushalmi Kilayim 5, 30a, line 61</span>^{3}); דלועין, gourd, <span class=\"cit\">Mishnah Sheviit 2:10</span>; הדס וערבה, myrtle and willow, <span class=\"cit\">Tosefta Sukkah 2, p. 195, line 1; Sukkah 33a</span>; חזרת, lettuce, <span class=\"cit\">Tosefta Shabbat 6, p. 117, line 16</span>; חרדל, mustard, <span class=\"cit\">Mishnah Maasrot 4:6; Tosefta Maasrot 3, p. 84, line 30; Yerushalmi Maasrot 1, 48d, line 19</span>; לוף, arum, <span class=\"cit\">Yerushalmi Sheviit 2, p. 62, line 10</span>;{tn:c} פול הלבן [the white bean], <span class=\"cit\">Mishnah Maasrot 4:6; Yerushalmi Maasrot, loc. cit.</span>; צלף, caper, <span class=\"cit\">Mishnah Maasrot 4:6; Yerushalmi Maasrot 4, 51c, line 9</span>; and תלתן, fenugreek, <span class=\"cit\">Mishnah Maasrot 4:6; Yerushalmi Maasrot 1, 48d, lines 19, 23</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 20,
+   "text": "The stalk is called קלח (<span class=\"cit\">Maimonides on Mishnah Parah 11:9; Pseudo-Hai on the passage</span>: “Stalks that sprout from one root are called קלח, and we also explain the biblical כלח, <span class=\"cit\">Job 5:26</span>, thus: you will go down to the grave with stalks, that is, leaving children behind”)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 20,
+   "text": "What remains on the stalk when the heads crumble away in the course of time is called גרדמים, <i>stumps</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 20,
+   "text": "(<span class=\"cit\">Sifrei Numbers 115, fol. 34a; Sifrei Deuteronomy 234, fol. 117a; Menachot 38b, 39a; Mishnah Parah 11:9; Tosefta Parah 12, p. 640, line 11; bad variants: קרד' in R. Samson of Sens and R. Asher, and גיר' in <i>Dikdukei Soferim</i>, Sukkah 13a; Pseudo-Hai, loc. cit.</span>: כשיכלה הציצית ולא ישתייר ממנו אלא מקצת [when the fringe wears away and only a little of it is left].)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 21,
+   "text": "The heads mostly sit clustered in threes; therefore R. Judah demands that the bundle used as a sprinkling bunch must consist of three stalks with three heads each, while the decision that is binding for practice is satisfied with three stalks with one head each."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 21,
+   "text": "<span class=\"cit\">(Mishnah Parah 11:9; Yerushalmi Berakhot 7, 11a, line 34; Maimonides, Hilkhot Parah Adumah 11.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 22,
+   "text": "[p. 91]^{1}) <span class=\"cit\">Rashi, Exod 12:22</span>: שלשה קלחין נקראין אגודה [three stalks are called a bundle]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 22,
+   "text": "<span class=\"cit\">Rashi, Shabbat 109b</span>: דאגודה כתיב ואין אגודה פחות מג'. ובהן ג' גבעולין בכל קלח ג' גבעולין קנים דקים כעין של קנבוס [for “bundle” is written, and there is no bundle of less than three; and on them three <i>givolin</i>, on each stalk three <i>givolin</i>, thin stems like those of hemp]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 22,
+   "text": "The spaced words [בכל קלח ג' גבעולין] are, according to <i>Dikdukei Soferim</i>, to be struck out, and they contradict <span class=\"cit\">Rashi, Sukkah 13a</span>, where, moreover, the comparison with hemp is expressed more exactly: גבעול הוא קנה האמצעי שהזרע בראשו כקנבוס ופשתן [<i>givol</i> is the middle stem with the seed at its top, as in hemp and flax]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 22,
+   "text": "If <i>ezov</i> is dipped into a liquid, the liquid clings to the woolly leaves and spikes; hence the fitness of the plant for the sprinkling bunch."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 23,
+   "text": "The fulfillment of the biblical commandment led to the exact determination of the species that may be used."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 23,
+   "text": "In Tannaitic texts it is laid down that only the plant that is called <i>ezov</i> without qualification, without any epithet (שם לווי), may be used in the rite (תלוי בשמו [dependent on its name], <span class=\"cit\">Sifrei Zuta, p. 129</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 23,
+   "text": "<span class=\"cit\">(Mishnah Parah 11:7 ff.; 12:1; Tosefta Parah 11, p. 639, line 37; 12, p. 641, line 22; Mishnah Negaim 14:6; Tosefta Negaim 8, p. 628, line 7; Pseudo-Hai on Mishnah Negaim 14:6.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 23,
+   "text": "Besides this <i>ezov</i> the Tannaitic period knows the following kinds as well, which Bochart <span class=\"cit\">(<i>Hierozoicon</i>, vol. 1, pp. 587; 590, line 70)</span> was the first to treat."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 23,
+   "text": "Among other things he proposes for כוחלית, ingenious even in his blunder, כותלית, “<i>parietaria</i>” [wall plant]!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 23,
+   "text": "David Kimḥi and Solomon Parḥon speak of 7 kinds of <i>ezov</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 24,
+   "text": "1. אזוב יון, אזוביון."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 24,
+   "text": "<span class=\"cit\">Sifrei Zuta, pp. 129, 151, note 6; Pseudo-Hai and Maimonides on Mishnah Negaim 14:6 and Parah 11:7</span>: <i>two</i> words; but there are very good witnesses for אזוביון in one word: <span class=\"cit\">Mishnah Shabbat 14:3 (Solomon Adeni on the passage); Mishnah Negaim 14:6; Munich manuscript, Sukkah 13a; Chullin 62b; <i>Arukh</i></span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 24,
+   "text": "Since by analogy with the names that follow it would have to be יוני or יונית [Greek], the spelling in one word is to be preferred: אֵזִבְיוֹן <span class=\"cit\">(Berlin manuscript of Maimonides in Arabic; Löw, <i>Aramäische Pflanzennamen</i>, p. 135)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 25,
+   "text": "2. אזוב כוחלית <span class=\"cit\">Mishnah Parah 11:7 (also Maimonides); Sifrei Numbers 124, fol. 43a; 129, fol. 46a; Munich manuscript, Sukkah 13a and Chullin 62b; Lekaḥ Tov, vol. 2, p. 240</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 25,
+   "text": "כוחלי <span class=\"cit\">Maimonides on Mishnah Negaim 11:6</span>;{tn:d} כחלית <span class=\"cit\">Mekhilta, Bo, ed. Friedmann, fol. 11b, line 9; Mekhilta DeRabbi Shimon ben Yochai, ed. Hoffmann, p. 20, last line; Sifra, fol. 70c; Sifrei Zuta, pp. 129, 151; <i>Monatsschrift für Geschichte und Wissenschaft des Judentums</i> 53, p. 196; 64, p. 191; R. Gershom (who puts פֵּירְ״שְׁ = <i>pers</i> [blue] for it), Chullin 62b; Sukkah 13a, editions and manuscripts</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 25,
+   "text": "<span class=\"cit\">Maimonides, Hilkhot Parah Adumah 11:5</span>; כחלת <span class=\"cit\">Pseudo-Hai on Mishnah Negaim 14:6</span>: <i>koḥl</i>-colored <i>ezov</i>: שיש בו צבע כמין כוחל [in which there is a color like <i>koḥl</i>]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 26,
+   "text": "3. א' רומית [Roman <i>ezov</i>], <span class=\"cit\">Sifrei; Munich manuscript, Sukkah and Chullin, loc. cit.</span>; רומי <span class=\"cit\">Mishnah Parah 11:7; Negaim 14:6 (Pseudo-Hai both times, also Maimonides); Mekhilta and Sifrei, loc. cit.; Pseudo-Hai on Mishnah Negaim, loc. cit.; Sifrei Zuta, pp. 129, 151</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 27,
+   "text": "A زعتر رومىّ وفارسىّ [Roman and Persian <i>zaʿtar</i>] = ܨܬܪ̈ܐ ܗܘܙܝܐ [savory of Khuzistan] is known to <span class=\"cit\">Bar Bahlul, p. 1686, note</span>, from 2 manuscripts. فارسى is cited by <span class=\"cit\">Ben Yehuda, s.v.</span>, from Avicenna."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 28,
+   "text": "[p. 92] 4. מדברית [desert <i>ezov</i>], <span class=\"cit\">Sifrei; Munich manuscript; Mekhilta DeRabbi Shimon ben Yochai, ed. Hoffmann, loc. cit., p. 20, last line</span>; מדברי <span class=\"cit\">Mishnah Parah and Negaim (also Maimonides, who has it also in Hilkhot Parah Adumah 11:5); Mekhilta; Sifra, loc. cit.</span>^{1}); <span class=\"cit\">Sifrei Zuta, pp. 129, 151; <i>Monatsschrift für Geschichte und Wissenschaft des Judentums</i> 53, p. 196</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 29,
+   "text": "The nearest relatives of the <i>ezov</i>, kinds of <i>ezov</i> according to the commentators, are סיאה and קורנית, with which <i>ezov</i> forms a fixed series: <span class=\"cit\">Mishnah Sheviit 8:1; Tosefta Sheviit 5, p. 68, line 22; Yerushalmi Sheviit 7, 37b, line 59; Tosefta Kilayim 3, p. 78, line 1; Mishnah Maasrot 3:9; Tosefta Maasrot 1, p. 81, line 8; Tosefta Shabbat 14, p. 132, line 3; Shabbat 128a; Yerushalmi Shabbat 8, 11b, line 32; Mishnah Oktzin 2:2; Tosefta Oktzin 2, p. 687, line 17 (R. Samson of Sens); Löw, <i>Aramäische Pflanzennamen</i>, p. 135</span>. All three grow wild in the courtyard, but are also cultivated, <span class=\"cit\">Mishnah Maasrot 3:9; Maimonides on Mishnah Parah 11:7</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 30,
+   "text": "<i>Ezov</i> serves as <i>food</i> (אזוביון as a medicine^{2}), <span class=\"cit\">Mishnah Shabbat 14:3</span>), אוכל, <span class=\"cit\">Mishnah Parah 11:8; Mishnah Oktzin 2:2; Tosefta Oktzin 2, p. 687, line 17; Yerushalmi Sheviit 7, 37b, line 59</span> (the Tosefta has instead: <i>fodder</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 30,
+   "text": "It is rubbed (מולל) and eaten, <span class=\"cit\">Tosefta Shabbat 16, p. 132, line 3;{tn:e} Shabbat 128a</span>. [Dalman, September 22, 1909: It is rubbed and eaten, which is still quite usual today with <i>zaʿtar</i>.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 30,
+   "text": "For hyssop as food Nestle refers to <span class=\"cit\">Philo, <i>De vita contemplativa</i> 9 (ed. Mangey, vol. 2, p. 483)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 30,
+   "text": "Eusebius <span class=\"cit\">(<i>Historia ecclesiastica</i> 2, 17)</span> applies it to the Jewish Christians of Egypt <span class=\"cit\">(<i>Zeitschrift für die neutestamentliche Wissenschaft</i> 14, p. 265)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 30,
+   "text": "Properly speaking, <i>ezov</i> is a spice, an addition to foods, <span class=\"cit\">Maimonides on Mishnah Negaim 14:6</span>, but it can also be used as cattle fodder, <span class=\"cit\">Tosefta Sheviit 5, p. 68, line 22; Tosefta Shabbat 14, p. 132, line 3</span>. Given the perceptible lack of fuel from which Palestine suffers, the dry <i>ezov</i> plants were used as fuel, just like all shrubs, thistles and so on: לעצים [for wood], <span class=\"cit\">Mishnah Sheviit 8:1; Tosefta Sheviit 5, p. 68, line 22, note; Yerushalmi Sheviit 7, 37b, line 59; Tosefta Shabbat 14, p. 132, line 3; Mishnah Parah 11:8</span>. Dry bundles of <i>ezov</i>^{3}) gave fine ash in plenty (שאפרן יפה ומרובה [whose ash is fine and plentiful], <span class=\"cit\">Tosefta Parah 4, p. 633, last line; R. Samson of Sens on 4:3</span>) and were therefore, like אזוביון <span class=\"cit\">(Sifrei Numbers 124, fol. 43a; R. Samson of Sens, loc. cit.; Lekaḥ Tov</span>: מרבה הוא לה חבילי אזוב וחבילי אזוב יון כדי להרבות את האפר [he adds to it bundles of <i>ezov</i> and bundles of <i>ezov yavan</i> in order to increase the ash]), gladly used at the burning of the red heifer, in order to obtain as much ash for purification as possible."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 31,
+   "text": "Now although עצים in Mishnaic Hebrew means <i>wood</i>, but in the Bible mostly <i>tree</i> <span class=\"cit\">(Manes, <i>Über den Einfluß des Aramäischen</i>, vol. 1, p. 16 n.)</span>, it is in place, in connection with the use of <i>ezov</i> as fuel — to which <span class=\"cit\">Otho, <i>Lexicon rabbinico-philologicum</i> (Geneva, 1575), p. 248</span>, already points [p. 93] in order to explain the passage in John — to refer to the following remark of Fonck’s, who knows nothing of this use in Mishnaic times: “In the praise of Solomon’s wisdom it is said: And he knew how to speak about the <i>trees</i>, from the cedar on Lebanon to the hyssop that grows on the wall, <span class=\"cit\">1 Kgs 5:13</span>: to the cedar of Lebanon, as the mightiest and greatest tree, is opposed the hyssop, as one of the least of plants, which is to be found everywhere on old walls like a weed."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 93,
+   "para": 31,
+   "text": "Yet even this lowly plant is still counted among the woody plants (<i>ha-etzim</i>), by which, according to the usual use of this word, one cannot simply understand every common herb.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 93,
+   "para": 31,
+   "text": "I believe it will not be found that Fonck presses the biblical word all too hard with this view."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 93,
+   "para": 32,
+   "text": "III. Halakhic aspects and aggadic interpretations."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 93,
+   "para": 33,
+   "text": "<i>Ezov</i> occupies the Halakhah in several respects."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 93,
+   "para": 33,
+   "text": "First it is a matter of establishing the kind that may be used for sprinkling bunches <span class=\"cit\">(Mishnah Parah 11:9; Mishnah Negaim 14:6; Mekhilta, fol. 11b; Sifra, fol. 70c; Sifrei Numbers 124, fol. 43; 129, fol. 46a; Sukkah 13a; Chullin 62b)</span>; then of the special fitness for the sprinkling bunch, in view of the origin of the specimens to be used from categories otherwise forbidden (<span class=\"cit\">Mishnah Parah 11:7; Tosefta Parah 11, p. 639, line 37; p. 640, line 1</span>: אזוב של אשרה ושל ע״ז ושל עיר הנדחת ושל תרומה טהורה לא יזה ואם הזה כשר [with <i>ezov</i> of an <i>asherah</i>, of idolatry, of a condemned city or of pure <i>terumah</i> one shall not sprinkle, but if one has sprinkled, it is valid]) or of the use at a forbidden time (<span class=\"cit\">Tosefta Parah 12, p. 641, line 12</span>: טבל את אזוב בלילה [if he dipped the <i>ezov</i> at night]), in view of the condition of the plant or of the bundles that is suitable for sprinkling, or in view of the use of the same stalks for sprinkling different classes of impurity <span class=\"cit\">(Mishnah Parah 11:8; Tosefta Negaim 8, p. 628, line 7)</span>; finally of the conditions for the levitical impurity of the cut plant itself <span class=\"cit\">(Tosefta Oktzin 1, p. 687, line 17;{tn:f} Mishnah Parah 11:8)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 93,
+   "para": 33,
+   "text": "Further, the eating of <i>ezov</i> on the Sabbath <span class=\"cit\">(Tosefta Shabbat 14, p. 132, line 3)</span> is discussed, and its relation to liability to tithe, <i>terumah</i> [priestly offering] and the sabbatical year <span class=\"cit\">(Tosefta Maasrot 1, p. 81, line 8; Mishnah Parah 11:1;{tn:g} Mishnah Sheviit 8:1; Yerushalmi Sheviit 7, 37b, line 59)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 93,
+   "para": 34,
+   "text": "<i>Aggadic matters.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 93,
+   "para": 34,
+   "text": "An additional Targum on <span class=\"cit\">1 Kgs 5:13 (Geiger, <i>Wissenschaftliche Zeitschrift</i> 5, p. 133)</span>: He who exalts himself like the cedar is punished with leprosy; but if he humbles himself like the hyssop, he is healed at once."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 93,
+   "para": 34,
+   "text": "If Solomon spoke about cedar and <i>ezov</i>, these were attempts to give reasons for the biblical commandment about the ritual use of the two: so explains the most fruitful [p. 94] aggadist of Palestine, R. Isaac Nappaḥa <span class=\"cit\">(Bacher, <i>Palästinensische Amoräer</i>, vol. 2, p. 280 n.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 34,
+   "text": "From R. Judah b. Simon, whose Aggadah is adorned with numerous parables <span class=\"cit\">(Bacher, vol. 3, p. 165)</span>, comes this parable of naturalistic coloring: Someone seeks healing for his wound from physicians in vain."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 34,
+   "text": "A man of the people recommends to him a plaster of animal excrement as a humble but effective remedy."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 34,
+   "text": "So Moses speaks to Israel: If you want to be redeemed, I offer you a humble but effective remedy: take a bundle of <i>ezov</i>!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 34,
+   "text": "<span class=\"cit\">(Bacher, vol. 3, p. 216.)</span> Abba Arikha (Rav), the master of scriptural learning in Babylonia, had heard in the words of the Psalm, “purify me with <i>ezov</i>,” that David had been stricken with leprosy as a punishment for his sin, and wished to be purified of it by the <i>ezov</i> <span class=\"cit\">(Bacher, <i>Babylonische Amoräer</i>, p. 9; Sanhedrin 107a; Yalkut ha-Makhiri on Psalm 19, no. 59)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 34,
+   "text": "A synagogue poet takes up the thought: התחטאני באזוב תכבס ותדיח [purify me with <i>ezov</i>, wash and rinse] <span class=\"cit\">(<i>Seliḥah</i> for the eve of Rosh Hashanah, no. 32)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 34,
+   "text": "Without doubt the rite of levitical purification forms the background of the words of the Psalm."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 34,
+   "text": "Sin defiles, the soul must be purified by the <i>ezov</i> <span class=\"cit\">(Midrash Tehillim 51:2, ed. Buber)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 34,
+   "text": "The purification of the impure by cedar and hyssop, the highest and the lowest, is often interpreted symbolically."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 34,
+   "text": "He who is haughty like the cedar is brought low like the hyssop."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 34,
+   "text": "In the synagogue poem for the Sabbath of Parah these thoughts are varied."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 34,
+   "text": "They have remained familiar to the interpreters of Scripture too, the Karaites included <span class=\"cit\">(Pesikta DeRav Kahana, fol. 35a; Pesikta Rabbati, ed. Friedmann, fol. 60b; Yelammedenu, Chukat, ed. Grünhut, fol. 47a; Tanḥuma, Metzora 8, ed. Buber; Midrash Aggadah, ed. Buber, vol. 2, p. 122; Rashi on Lev 14:4; 1 Kgs 5:13; Ps 51:9; Baer, prayer book, p. 696; Baḥya, commentary, fol. 216c; <i>Adderet Eliyahu</i>, fol. 75a; <i>Gan Eden</i>, fol. 126d; <i>Mivḥar</i>, vol. 3, fol. 23a)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 35,
+   "text": "Samuel Tzartza, 14th century, keeps to the aggadic image, but gives a rationalist reason for the purifying effect: the antiseptic influence of hyssop."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 35,
+   "text": "(On <span class=\"cit\">Ibn Ezra, Exod 12:22</span>: כי יש סגולה באזוב לדחות העפוש [for there is a special power in hyssop to drive off putrefaction].)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 35,
+   "text": "At the beginning of Metzora he repeats that hyssop has an antiseptic effect: ומדרך הטבע טוב הוא להסיר כל עיפוש שבא אל האויר ולפיכך הוא טוב לטהרת טמא מת ולטומאת מצורע ובית המנוגע [and by nature it is good for removing every putrefaction that comes into the air, and therefore it is good for the purification of one defiled by a corpse and for the impurity of the leper and of the afflicted house]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 35,
+   "text": "Kaleb Afendopulo attaches philosophical reflections to hyssop <span class=\"cit\">(<i>Adderet Eliyahu</i>, fol. 81c)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 94,
+   "para": 35,
+   "text": "For the Zohar it is, besides its purifying power, effective against evil spirits as well <span class=\"cit\">(2:41a, 80b; 1:220a, last line)</span>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 94,
+   "para": 36,
+   "text": "<b>IV. Identification.</b> [p. 95]^{1})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 95,
+   "para": 37,
+   "text": "The uninterrupted practice of the purification ritual, reaching far down into the time <i>after</i> the destruction of the Temple, preserved the direct knowledge of the plant that corresponds to the biblical <i>ezov</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 95,
+   "para": 37,
+   "text": "What <i>ezov</i> is, we know from tradition, says <span class=\"cit\">Ibn Ezra, Lev 14:4</span>. Menaḥem b. Saruk, it is true, says: <i>ezov</i> is a plant whose identification is not certain, ולא עמדו אנשי סברא על פתרונו [and men of understanding have not established its meaning], <span class=\"cit\">p. 19</span>. The Talmudic tradition offers from the third century the following equations for <i>ezov</i>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 95,
+   "para": 38,
+   "text": "1. אזובא, Jewish Palestinian Aramaic, in the Yerushalmi."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 95,
+   "para": 38,
+   "text": "What is understood by it emerges from the testimony of the Palestinian Ulla that follows under no. 3."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 95,
+   "para": 39,
+   "text": "2. אברתא, Jewish Babylonian Aramaic."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 95,
+   "para": 39,
+   "text": "In the mouth of R. Joseph, unusually learned and well versed in Bible and Targum, more exactly: אברתא בר המג."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 95,
+   "para": 40,
+   "text": "3. מרוא חיורא [white <i>marva</i>]. Ulla, the Babylonian teacher who came from Palestine, at the house of Samuel ben Judah <span class=\"cit\">(Bacher, <i>Babylonische Amoräer</i>, p. 96)</span>, explains the מרוא חיורא shown to him as the biblical <i>ezov</i>. According to this, the same meaning is to be assumed without further ado for איזובא too."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 95,
+   "para": 41,
+   "text": "4. שומשוק: R. Pappi in Babylonia, with whom R. Jeremiah of Difti agrees, and this not on the basis of a tradition, but on the basis of the consideration that the spikes of the biblical <i>ezov</i>, as the Tannaitic rule shows, stand clustered in threes, which is true of שומשוק, sweet marjoram."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 95,
+   "para": 42,
+   "text": "I will now go through the individual identifications."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 95,
+   "para": 43,
+   "text": "אברתא is the Persian إِپار <span class=\"cit\">Vullers, vol. 1, p. 65 (after Castellus)</span>: <i>thymus</i> [thyme] <span class=\"cit\">(so also Angelus a St. Joseph, <i>Gazophylacium</i>, v. 409)</span>, <i>origani species, satureia</i> [a kind of marjoram, savory]; thyme, <i>wild marjoram</i>. [<span class=\"cit\">Muwaffaq, p. 27</span>, has more correctly أَبَارْ. Nöldeke.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 95,
+   "para": 44,
+   "text": "According to this, אברתא could mean the same as מרוא חיורא — but in the one passage it is set over against it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 95,
+   "para": 44,
+   "text": "R. Joseph gives for <i>ezov</i>: אברתא בר המג, for אזביון: אברתא בר הינג <span class=\"cit\">(variant הנג; Pseudo-Hai on Mishnah Negaim 14:6 corrupt, more correct in the <i>Arukh</i>; see above on Lavandula)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 95,
+   "para": 44,
+   "text": "The two paraphrasing expressions are unexplained."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 95,
+   "para": 44,
+   "text": "What Kohut says about them <span class=\"cit\">(vol. 1, p. 20, on המג and הנג)</span> is useless; پرهنج, too, <i>genus frumenti</i> [a kind of grain], <span class=\"cit\">Fleischer in Löw, <i>Aramäische Pflanzennamen</i>, loc. cit.</span>, leads no further."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 95,
+   "para": 44,
+   "text": "Nor can ܕܪܡܩ be combined with בר המג."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 96,
+   "para": 45,
+   "text": "[p. 96]^{1}) אברתא (Rashi אישנ׳א, אישנא, for which *אישפא, <i>īsope</i>, has been proposed) beside צתרי, <span class=\"cit\">Avodah Zarah 29a; <i>Arukh</i>, vol. 1, p. 20; Munich manuscript (editions ד׳; Löw, <i>Aramäische Pflanzennamen</i>, p. 136). אברתא Shabbat 128a, R. Ḥananel, R. Samson of Sens and R. Asher, only one manuscript איבר׳</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 96,
+   "para": 45,
+   "text": "<span class=\"cit\">Jastrow, p. 10</span>, connects it with הבראה, “used against indigestion” — which is a regrettable derailment."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 96,
+   "para": 45,
+   "text": "The word is of course not <i>abrotonum</i> [southernwood], an idea that Salmasius <span class=\"cit\">(<i>De homonymis hyles iatricae</i> 19)</span> hit upon, thus leading astray <span class=\"cit\">Sachs, vol. 1, p. 127; Wiesner, <i>Scholien zum babylonischen Talmud</i>, vol. 2, p. 206; Levy, s.v.</span>, and others. ابْرة <i>giroflée sauvage</i> [wild gillyflower], ابرة الراى <span class=\"cit\">Dozy</span>: <i>géranium, bec de grue</i> [cranesbill], does not belong here either, but to ابْرَة, <i>aiguille</i> [needle]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 96,
+   "para": 46,
+   "text": "שומשוק <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, pp. 41, 135</span>, سمسق <i>Origanum Majorana</i> <span class=\"cit\">L.</span>, sweet marjoram, in Egypt and <i>Syria</i> <i>sampsucum</i>, variant <i>samsucum</i>, <span class=\"cit\">Pliny 21, 35</span>; in Italy <i>samsuco</i> <span class=\"cit\">(Lenz, p. 515)</span>; cultivated in Egypt as <i>mardaqūsh, bardaqūsh</i>, <span class=\"cit\">Ascherson-Schweinfurth, p. 121; Woenig, p. 227; Sprengel, Dioscorides, vol. 2, p. 513; Fraas, p. 182</span>. ܙܘܦܐ is similar to sweet marjoram, ܡܪ̈ܕܓܘܫ, σάμψυχον, <span class=\"cit\">Bar Ali; Bar Bahlul; Payne Smith, col. 1110</span>. [سَمْسَق = مرزجوش <span class=\"cit\">Jawālīqī, <i>Muʿarrab</i>, p. 138, line 1</span>.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 96,
+   "para": 47,
+   "text": "מרוא חיורא (<span class=\"cit\">Hai on Mishnah Negaim 14:6</span> מ׳ חיווארא) = ܡܰܪܘܳܐ ܚܶܘܳܪܳܐ <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, pp. 135, 252</span> (مرو سفيد [white <i>marw</i>], <span class=\"cit\">Ibn al-Bayṭār</span>), <span class=\"cit\">Bar Bahlul, p. 595, line 8; p. 1154; Payne Smith, col. 953</span> = ܕܪܡܩ = a kind of مرو = خزامى [lavender]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 96,
+   "para": 48,
+   "text": "ܡܲܪܘܵܐ العبيتران = الخُزَامَى <span class=\"cit\">Elias of Nisibis, p. 47, line 28</span>; خزامى also <span class=\"cit\">Audo, Cardahi</span>. مرو <span class=\"cit\">Bar Ali</span>; <span class=\"cit\">Payne Smith, col. 220</span>:{tn:h} مرو برّىّ [wild <i>marw</i>]; and <span class=\"cit\">Bar Bahlul, p. 1154</span>, who, like Bar Ali, also has بزر مرو [<i>marw</i> seed] and مرو ريحان. بزر مرو <span class=\"cit\">Forskål, <i>Descriptiones animalium</i>, p. 156</span>. — مَرْو [Nöldeke: مَرْو so, <span class=\"cit\">Muwaffaq, pp. 254 f.</span> In Arabic مَرْو already in al-Aʿshā, in an enumeration of fragrant flowers and herbs; see <span class=\"cit\">Geyer, <i>Zwei Gedichte von Al-Aʿšā</i>, p. 58, v. 9</span>. The old poet — he died shortly before Muhammad’s death — shows off here, as elsewhere, with foreign words. <span class=\"cit\">Ibn Durayd, <i>Ishtiqāq</i>, p. 76, line 18</span>, says: الزبَعْر ضَرْب من الريْحان يقال له المَرْو [<i>zabaʿr</i> is a kind of fragrant herb that is called <i>marw</i>], where زبعر^{2}) is hardly a mere تصحيف [miswriting] of زعتر.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 96,
+   "para": 48,
+   "text": "<span class=\"cit\">Steinschneider, <i>Heilmittelnamen der Araber</i>, no. 1856</span>. Dozy only from <span class=\"cit\">Ibn al-Bayṭār</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 96,
+   "para": 48,
+   "text": "See above, Arabic names of Labiatae."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 96,
+   "para": 48,
+   "text": "Unexplained is <span class=\"cit\">Vullers, vol. 1, p. 101</span>: اسمسا, اشموسا = مرو, not σμύρνιον, as Vullers thinks. מרוא also Mandaic מארוא, <span class=\"cit\">Salmasius, <i>De homonymis hyles iatricae</i>, ch. 13, p. 12 D</span>. The meaning <i>lactuca</i> [lettuce], <span class=\"cit\">K. in Payne Smith, col. 2220</span>, rests on confusion with ܡܪ̈ܪܝܬܐ.^{3}) [p. 97] ܕܪܡܩ = مرو سفيد, <span class=\"cit\">Vullers</span>: دارمك, <span class=\"cit\">Ibn al-Bayṭār</span> دارما."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 97,
+   "para": 48,
+   "text": "The white <i>maru</i> is the property of the sun <span class=\"cit\">(Bundahishn; Windischmann, <i>Zoroastrische Studien</i>, p. 109)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 97,
+   "para": 48,
+   "text": "Was it for this reason that it was shown to Ulla in Babylonia?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 97,
+   "para": 49,
+   "text": "On خُزَامَى see <span class=\"cit\">Ibn al-Bayṭār in Payne Smith</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 97,
+   "para": 49,
+   "text": "<span class=\"cit\">Dozy</span>: <i>lavande</i> [lavender]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 97,
+   "para": 49,
+   "text": "As a woman’s name: <span class=\"cit\">Jacob, <i>Beduinenleben</i>, p. 234</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 97,
+   "para": 49,
+   "text": "מרוא, ܡܪ̈ܘܐ, مرو, has made its way into botanical nomenclature in <i>Origanum maru</i> <span class=\"cit\">L.</span>; the same word can be recognized in Greek μάρον and in <i>Teucrium marum</i> <span class=\"cit\">L.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 97,
+   "para": 49,
+   "text": "<span class=\"cit\">Leunis, p. 618</span>, wrongly derives <i>marum</i> from Hebrew <i>mar</i>, bitter; his statement that it comes from μάρον is more correct, but this too comes from מרוא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 97,
+   "para": 49,
+   "text": "According to the equation ܡܪ̈ܘܐ = عبيتران, <i>marva</i> is <i>Teucrium polium</i> <span class=\"cit\">L.</span>, <span class=\"cit\">Post, p. 664</span>, <i>buʿeiterân</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 97,
+   "para": 50,
+   "text": "מרוא חיורא [white <i>marva</i>] is <i>Origanum maru</i> <span class=\"cit\">L.</span> Tradition unanimously explains <i>ezov</i> as صعتر^{1}) (Saadia, also in <span class=\"cit\">Ibn Ezra on Exod 12:22</span>:{tn:i} זעת״ר), Ibn Janaḥ, Maimonides, David Kimḥi; <span class=\"cit\">Pinsker, <i>Likkutei Kadmoniyot</i>, p. 207</span>: אזוב ואזוב زعتر صعتر; <span class=\"cit\"><i>Ma'aseh Tuviyah</i>, fol. 151a</span>: זאטיר; most recently <span class=\"cit\">Saul Hornstein, גבעת שאול, 1893, p. 61</span>.) And that, according to Boissier <span class=\"cit\">(vol. 4, p. 553; Post, p. 617: <i>zaʿtar</i>)</span>, is <i>Origanum maru</i> <span class=\"cit\">L.</span>, for which Schweinfurth recorded زَوباع."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 97,
+   "para": 50,
+   "text": "For it Dozy has, from Ibn al-Bayṭār, ريحان الشيوخ [basil of the old men]; <span class=\"cit\">vol. 1, p. 367</span>: خَرَنْباش, Persian, from Ibn al-Bayṭār. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 97,
+   "para": 50,
+   "text": "Compare <span class=\"cit\">Sprengel, <i>Dioscorides</i>, vol. 2, p. 513; <i>Jewish Encyclopedia</i>, vol. 11, pp. 75, 78; Lenz, p. 518; Fraas, p. 182</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 97,
+   "para": 51,
+   "text": "Dalman reports <span class=\"cit\">(<i>Palästinajahrbuch</i> 8, p. 124)</span> that the Samaritan priest Iṣḥāq explained to him in 1912 that for the smearing of the blood at the feast of Passover the Samaritans use, as the prescribed bundle of hyssop, a bundle of the ordinary <i>zaʿtar</i>, that is, <i>Origanum maru</i>, [p. 98]^{1}) a marjoram similar to sweet marjoram."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 51,
+   "text": "Iṣḥāq says that for them the identity of hyssop and <i>zaʿtar</i> is certain, and that it also has its good reason, for this plant has a “secret”: as long as a bundle of it lies in the blood, the blood does not clot^{2})."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 51,
+   "text": "This probably does explain why hyssop is used in the Israelite ritual for sprinkling and smearing, and the explanation of hyssop as <i>O. maru</i> receives an important confirmation."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 52,
+   "text": "With this agrees what Geiger <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 20, p. 147)</span> cites from <span class=\"cit\">Abū l-Fatḥ, <i>Annales Samaritani</i>, ed. Vilmar, p. 155</span>: a nephew of the Samaritan high priest Akbun read aloud, in Exod 12:22, <i>ṣaʿtar</i> instead of <i>ezov</i>!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 53,
+   "text": "Maimonides, <span class=\"cit\">Laws of the Red Heifer 3:2, 11:5</span>, explains: <i>ezov</i> is the plant that people eat and use as a kitchen spice."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 54,
+   "text": "15. “<i>Origanum maru</i> <span class=\"cit\">L.</span> In habit similar to sweet marjoram."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 54,
+   "text": "Stem more or less woody at the base, erect to weakly ascending, with short, spreading, rough hairs, and with thin branches that stand out rather widely."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 54,
+   "text": "Leaves opposite, almost sessile, ovate, obtuse, entire, rather thick, with raised veins beneath."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 54,
+   "text": "Flowers small, in heads that are at first roundish to oblong and later lengthen until almost cylindrical."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 54,
+   "text": "The inflorescences arranged like panicles and, toward the top, mostly more or less clustered."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 54,
+   "text": "The bracts on the inflorescences arranged in four rows, small, densely overlapping like roof tiles, spatulate-ovate, obtuse, with felty hairs, about as long as the calyces."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 54,
+   "text": "Calyx ovate-spatulate, split open in front, one-lipped, very obtuse, entire or indistinctly truncate."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 54,
+   "text": "Corolla white, with the tube enclosed in the calyx."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 54,
+   "text": "Four stamens, somewhat distant from one another, spreading toward the top, with spreading anthers."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 54,
+   "text": "Style two-cleft.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 55,
+   "text": "Prof. Dr. Paul Gräbner."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 56,
+   "text": "“The drawing is made from several Syrian specimens, and so it certainly shows the plant whose identity with the <i>ezov</i> of the Bible Fonck has demonstrated convincingly, for me as well."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 56,
+   "text": "The color of the flowers is <i>white</i>, not red."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 98,
+   "para": 56,
+   "text": "Red flowers are found in the <i>O. maru</i> of the <i>Botanical Magazine</i>, but this is the plant that occurs only on Crete, listed by Boissier as <i>O. microphyllum</i> <span class=\"cit\">Sieber</span>,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 97,
+   "para": 57,
+   "text": "[p. 97] <img src=\"figures/5b471f81a2eb.png\">"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 97,
+   "para": 58,
+   "text": "<small><i>Origanum maru</i> of Boissier. Provisionally named <i>O. syriacum</i> <span class=\"cit\">Sieb.</span> ⟨= <span class=\"cit\">L.</span> ?⟩ by Ascherson. Drawing by Frau Prof. Erica Gräbner.</small>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 59,
+   "text": "[p. 99]^{1}) the <i>Maru creticum</i> of Prosper Alpinus."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 59,
+   "text": "But precisely this plant is the true <i>O. maru</i> <span class=\"cit\">L.</span>, since Linnaeus gives his plant only for Crete and clearly describes <i>O. microphyllum</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 59,
+   "text": "Halácsy, in his <i>Flora Graeca</i>, also calls it so."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 59,
+   "text": "Now what the <i>O. maru</i> of Boissier, Fonck and Löw must be called is not so easy to say."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 59,
+   "text": "It is indeed very probable that <i>O. syriacum</i> <span class=\"cit\">L.</span>, a species that presumably rests only on quotations from the literature, belongs here, but this is hard to prove, and perhaps cannot be proved at all."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 59,
+   "text": "On top of this, Boissier also lists <i>O. vestitum</i> <span class=\"cit\">Clarke</span> as a further uncertain synonym."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 59,
+   "text": "If need be, that is, if neither Linnaeus’s name nor Clarke’s can be made certain, one might form, after <i>Majorana crassifolia</i> <span class=\"cit\">Benth</span>, the name <i>O. crassifolium</i>, which down to 1890 does not yet seem to exist in the botanical literature."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 59,
+   "text": "I would advise you, if the matter is not settled by then, to call the plant <i>O. syriacum</i> <span class=\"cit\">Sieb</span> (= <span class=\"cit\">L.</span>?)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 59,
+   "text": "Gräbner’s description agrees with the one given by Boissier for this species, <i>his</i> <i>O. maru</i>.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 60,
+   "text": "P. Ascherson."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 61,
+   "text": "Post, without being influenced by the Jewish tradition, takes <i>Origanum maru</i> <span class=\"cit\">L.</span> to be the biblical <i>ezov</i>. He found the plant from May to October."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 61,
+   "text": "Habitat: Terrace walls and rocks; common throughout."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 61,
+   "text": "The variety <i>O. sinaicum</i> <span class=\"cit\">Boiss.</span> on Sinai; var. <i>capitatum</i> <span class=\"cit\">Post</span>: coast of Syria <span class=\"cit\">(Post, p. 617)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 61,
+   "text": "According to Bornmüller <span class=\"cit\">(<i>Ein Beitrag zur Kenntnis der Flora von Syrien und Palästina</i>, 1898, p. 73)</span>, the plant is very common in Lebanon near Brummana."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 61,
+   "text": "Bornmüller describes a hybrid of it under the name <i>O. Barbarae</i> <span class=\"cit\">Bornm.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 99,
+   "para": 62,
+   "text": "<span class=\"cit\">Fonck, p. 109</span>, also appeals to the view of some older rabbis who identify <i>ezov</i> with <i>Origanum</i>, and continues: “Of the various species of <i>Origanum</i>, only <i>O. maru</i> <span class=\"cit\">L.</span> meets all the requirements of Holy Scripture: it grows as a common weed on walls and rocky places in Palestine; with its stiff, hairy branches it is quite suitable for the purpose of sprinkling; because of its shrub-like, woody lower part it can rightly be counted among the woody plants (<i>ha-etzim</i>); it also has a straight and strong stem, 3–4 feet high, which can be called <i>kalamos</i>, and on which the soldiers could easily reach the sponge up to the cross [p. 100]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 100,
+   "para": 62,
+   "text": "Thus it meets the requirements of all the passages of Holy Scripture better than any other herb, and therefore rightly deserves to be called the biblical hyssop.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 100,
+   "para": 62,
+   "text": "Fonck renews the old attempt to present the Gospel accounts in John 19:29, ὑσσώπῳ περιθέντες [putting it around hyssop], and Matt 27:48, Mark 15:36, περιθεὶς καλάμῳ [putting it around a reed], in such a way that John mentions the hyssop specifically, while the other accounts say only quite generally that “the sponge was put around a reed or a reed-like plant stem, without their specifying the kind of plant.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 100,
+   "para": 62,
+   "text": "If one looks at the passages without prejudice, one will side with Riehm-Baethgen <span class=\"cit\">(vol. 2, p. 1801)</span>, who “give up this kind of harmonization of details of the Gospel tradition.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 100,
+   "para": 62,
+   "text": "Out of the superiority of his botanical knowledge, Fonck does reject this statement, because what comes into question for hyssop is not, as Riehm-Baethgen state, “nothing but small labiate herbs, one — sic — foot or a little more in height,” but <i>O. maru</i>, which reaches the height of a good meter <span class=\"cit\">(Fonck, p. 107)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 100,
+   "para": 63,
+   "text": "To me the hyssop, rich in associations, seems more in keeping with the spirit of the Gospel of John^{1}) than the plain reed, but I do not wish to doubt that hyssop is possible, since near the cross <i>Origanum</i> could be at hand more easily than reed."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 100,
+   "para": 63,
+   "text": "When Fonck, like <span class=\"cit\">Salmasius, <i>De homonymis hyles iatricae</i> 19</span>, before him, wishes to widen the meaning of <i>kalamos</i> in the service of harmonization, I cannot follow him in this."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 100,
+   "para": 63,
+   "text": "Bochart tried to save the hyssop with an ingenious but inadmissible conjecture, and Rosenmüller <span class=\"cit\">(vol. 1, p. 111)</span>, following the conjecture, translates outright: a stem surrounded with hyssop!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 100,
+   "para": 63,
+   "text": "Syriac commentators have postulated for ܙܘܦܐ [hyssop] in the passage of John the meaning sponge or vessel (gourd bottle) <span class=\"cit\">(Bar Bahlul, p. 682; Audo, p. 10)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 100,
+   "para": 63,
+   "text": "[Ascherson: As for the hyssop of the Gospel of John, I find the <i>kalamos</i> more acceptable, if <i>Arundo donax</i> is understood by it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 100,
+   "para": 63,
+   "text": "This reed, used for so many domestic purposes, [p. 101]^{1}) could very well have been at hand."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 101,
+   "para": 63,
+   "text": "<i>Perhaps, like the sponge, it belonged to the official equipment for executions.</i>]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 101,
+   "para": 64,
+   "text": "Of the false identifications I will point to only one."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 101,
+   "para": 64,
+   "text": "Royle <span class=\"cit\">(Nork, <i>Realwörterbuch</i>, s.v. Ysop)</span> in 1844, misled by the supposed similarity in sound between אזוב and اصف, identified the biblical <i>ezov</i> with the caper bush. أَصَّف, <i>el-asaf</i>, <i>Capparis spinosa</i> <span class=\"cit\">L.</span>, <span class=\"cit\">Post, p. 109 (Dozy, s.v., from Burckhardt, <i>Syria</i>, pp. 536 ff., undetermined)</span>, لصف <i>lasaf</i> (wrongly: “<i>pour el-’asaf</i>” [for <i>el-’asaf</i>]), <span class=\"cit\">Ascherson-Schweinfurth, p. 43</span>, Mishnaic צלף, נצפה, <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, p. 264</span>, is worlds apart from אזוב, and it is to be regretted that this gross error still found its way into the article “Hyssop” of the <i>Jewish Encyclopedia</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 101,
+   "para": 64,
+   "text": "<span class=\"cit\">Tristram, <i>Fauna and Flora of Palestine</i>, p. 234</span>, wrongly states: <i>Capparis spinosa</i> <span class=\"cit\">L.</span>, Hebrew אזוב, Arabic أزوف <i>Azuf</i>, The caper is the hyssop of Scripture, as is shown by the identity of the Hebrew and Arabic names."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 101,
+   "para": 65,
+   "text": "<span class=\"cit\">Ch. Ridley, <i>The Botany and Materia Medica of the Bible</i>, <i>Pharmaceutical Journal</i> (1900) 64, p. 527</span>, cited in <span class=\"cit\">Tschirch, <i>Pharmakognosie</i>, vol. 1, part 2, p. 492</span>, also still says: hyssop, perhaps <i>Capparis spinosa</i> or <i>Origanum aegyptiacum</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 101,
+   "para": 66,
+   "text": "Syriac ܡܪܘܐ = مرو = Mandaic מארוא; borrowed from it are Greek <i>maron</i>, <span class=\"cit\">Hesychius; Dioscorides, vol. 2, p. 54, ed. Wellmann</span>, and further <i>Marum</i> in the botanical system."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 101,
+   "para": 66,
+   "text": "The Syriac word is in <span class=\"cit\">Elias of Nisibis, p. 49, line 28</span> (Bar Ali: مرو برّىّ [wild <i>marw</i>]): خزامى [lavender] (from there Audo and Cardahi), عبيثران."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 101,
+   "para": 67,
+   "text": "<span class=\"cit\">Bar Bahlul, p. 1154</span>, distinguishes 4 kinds of <i>marva</i>: a) ܐܕܪܫܝܪܓ, b) ܕܡܝܙܐܘܕܘܢ, ܕܡܝܙܐܕܘܢ, c) ܡܪ̄ ܚܘܪܐ [white <i>marva</i>] = ܕܪܡܩ, d) ܡܪܡܐܗܘܙ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 101,
+   "para": 67,
+   "text": "The last of these is the rendering of Greek <i>maron</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 101,
+   "para": 68,
+   "text": "Guigues takes <i>marw</i> and <i>marmāḥūz</i> to be <i>Teucrium marum</i> <span class=\"cit\">L.</span>; Post knows 8 species of <i>Origanum</i> in Palestine and Syria."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 101,
+   "para": 69,
+   "text": "From European languages the following glosses are to be recorded for <i>Origanum</i> and its relatives: אוריגן <span class=\"cit\">(ס׳ הגלוי, p. 69; <i>Revue des Études Juives</i> 1, p. 79)</span>, אוריגני <span class=\"cit\">Ibn Ezra and David Kimḥi</span>, אורגנים <span class=\"cit\">Hebrew translation of Maimonides on Negaim 14:6</span>, אוריגאנום <span class=\"cit\"><i>Ma'aseh Tuviyah</i>, fol. 151a</span>, קונילא <span class=\"cit\">Parḥon, s.v. אזוב</span>, κονίλη = ὀρίγανος <span class=\"cit\">Dioscorides, vol. 1, pp. 374 f.</span>, <i>cunila</i> <span class=\"cit\">Pliny 21, 61 ff.</span>; <i>isopo</i> <span class=\"cit\">Kohut, vol. 6, p. 2b; Isaac of Siponto on Sheviit 8:1</span>; it was wrongly looked for in אישנא (so), <span class=\"cit\">Rashi on Shabbat 128a</span>, on אברתא, <span class=\"cit\">Löw, <i>Pflanzennamen bei Raschi</i>, no. 12</span>; <i>isope</i>: <span class=\"cit\">ס׳ הגלוי, p. 69</span>; היזופים <span class=\"cit\"><i>Ma'aseh Tuviyah</i>, fol. 151c</span>; <i>sadree</i> <span class=\"cit\">Löw, <i>Pflanzennamen bei Raschi</i>, no. 123</span>; <i>satureia</i> <span class=\"cit\">Kohut, vol. 3, p. 511a, vol. 5, p. 349b, vol. 6, pp. 2b, 173a</span>; <i>salvee</i> <span class=\"cit\">Löw, <i>Pflanzennamen bei Raschi</i>, no. 124</span>; <i>poulieul</i> <span class=\"cit\">no. 80</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 101,
+   "para": 70,
+   "text": "16. <i>Phlomis</i>: see under <i>Marrubium</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 71,
+   "text": "[p. 102]^{1}) 17. <i>Rosmarinus officinalis</i> <span class=\"cit\">L.</span>, rosemary. הילפא דימא [<i>ḥilfa</i> of the sea] was wrongly taken for rosemary, because <i>marin</i> recalled <i>yamma</i>, sea."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 71,
+   "text": "So, wrongly, <span class=\"cit\">Kohut, vol. 3, p. 410; <i>Halakhot Gedolot</i>, p. 70, line 31; Ravyah 103, 8; R. Yonah on the Rif, Berakhot, chap. 6, fol. 31b, ed. Romm</span>: רוזמרין."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 71,
+   "text": "Rosemary is mentioned in <span class=\"cit\">Steinschneider, <i>Die hebräischen Übersetzungen</i>, p. 823; <i>Monatsschrift</i> 42, p. 418; Responsa <i>Simlat Binyamin</i>, fol. 176b</span>: ראזמארין is a perennial plant."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 71,
+   "text": "There <i>Ma'aseh Tuviyah</i> is appealed to, which takes it to be הילפא די׳."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 72,
+   "text": "It was used as an addition to incense, and was therefore called <i>libanotis</i> by the Greeks and Romans <span class=\"cit\">(Fischer-Benzon, p. 136)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 72,
+   "text": "Wild rosemary, <i>libanochorton</i>, is in Modern Greek <i>Ajuga chamaepitys</i> <span class=\"cit\">L.</span>, <span class=\"cit\">Fraas, p. 172</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 73,
+   "text": "In Palestine and Syria it is probably only naturalized; it is cultivated there <span class=\"cit\">(Post, p. 634; Dinsmore, no. 1379)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 73,
+   "text": "For the Arabic name see above."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 74,
+   "text": "18. <i>Salvia</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 74,
+   "text": "An Aramaic name for <i>Salvia</i> is known only to <span class=\"cit\">Asaf, p. 153, ed. Venetianer</span>: מרייא (read <i>marva</i>)^{2}), Greek <i>elelisphakon</i>, Latin <i>selvia</i>, that is, the synonyms of <span class=\"cit\">Dioscorides, vol. 2, p. 44, ed. Wellmann</span>. Otherwise the Syrians transcribe <i>elelisphakos</i> <span class=\"cit\">(<i>Geoponica</i>; Syriac translation of Dioscorides; Bar Bahlul, p. 632)</span>, which, moreover, they also wrongly divide into <i>elelis</i> + <i>phakos</i>, lentil, and render by ܛܠܦܚܘܢܐ ܕܕܒܪܐ <span class=\"cit\">Syriac translation of Galen, p. 256 (<i>Geoponica</i>)</span>, or ܛܠܦܚܐ ܡܪ̈ܝܪܐ <span class=\"cit\">(Bar Seroshewai; Bar Bahlul, p. 172)</span>, wild or bitter lentils."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 74,
+   "text": "Likewise Gabriel has, from Dioscorides and Galen, عدس برّىّ [wild lentils]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 75,
+   "text": "The Greek word already appears among the synonyms of Dioscorides as <i>lisphakos</i>, and likewise in Bar Bahlul: ܠܣܦܐܩܘܣ; among the Arabs اسفاقوس."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 75,
+   "text": "The Arabic physicians also have the names لسان الايل [stag’s tongue], ناعمة, سواك النبى [the Prophet’s tooth-stick], سالمة and سلبية, <i>salvia</i>, for sage <span class=\"cit\">(Steinschneider, <i>Heilmittelnamen der Araber</i>, s.v.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 76,
+   "text": "For Greek <i>horminon</i>, <i>Salvia horminum</i> <span class=\"cit\">L.</span>, in German <i>Scharlachsalbei</i> [scarlet sage], Ḥunayn has no Syriac expression; he transcribes the word."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 76,
+   "text": "But Gabriel confuses <i>horminon</i> with <i>erysimon</i> and adds the translation of the latter to it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 77,
+   "text": "Among Jews I find sage first in France, in Rashi."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 77,
+   "text": "He puts שלויא, שלווייש, Old French <i>salvee</i> or *<i>selvie</i>, for Talmudic <i>marva chevvara</i> (<i>O. maru</i> <span class=\"cit\">L.</span>) and for כרשי שדה [field leeks] <span class=\"cit\">(Löw, <i>Pflanzennamen bei Raschi</i>, no. 124)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 77,
+   "text": "Later sage is mentioned in Germany."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 77,
+   "text": "In Germany, as <span class=\"cit\">Fischer-Benzon, p. 133</span>, says, sage was formerly found in almost every garden, and was highly valued as a seasoning and medicinal plant."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 102,
+   "para": 77,
+   "text": "In German it is called <i>selba</i> in St. Hildegard, <i>salvei</i> in Konrad von Megenberg."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 78,
+   "text": "[p. 103]^{1}) In the Book of the Pious <span class=\"cit\">(<i>Sefer Ḥasidim</i>, no. 317, ed. Wistinetzki)</span> it is prescribed that a person in the agony of death should be given nothing to eat, since he can no longer swallow."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 78,
+   "text": "But one should crush sage and put the decoction of it into his mouth, so that he can speak."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 78,
+   "text": "Sage is here called שלוויא, but Güdemann also cites from the earlier edition, <span class=\"cit\">no. 234</span>, שגא, French <i>sauge</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 78,
+   "text": "On the matter Güdemann cites from Konrad von Megenberg, who is almost of the same time: Sage is good against <i>paralis</i> (paralysis, <span class=\"cit\">[<i>Geschichte des Erziehungswesens</i>, 1880, p. 214]</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 79,
+   "text": "The <i>Kashf ar-rumūz</i> <span class=\"cit\">(Steinschneider, <i>Heilmittelnamen der Araber</i>, p. 97, line 8)</span> reports that the Jews in the Maghreb drink an infusion of sage as tea."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 80,
+   "text": "<i>Salvia</i> is also called — see above — <i>maryamīyye</i>, among other names."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 80,
+   "text": "Mary ate mint <span class=\"cit\">(Dähnhardt, vol. 2, p. 260)</span>: <i>Sᵗᵃᵉ Mariae herba</i> [St. Mary’s herb], <i>sanctae virginis</i> [of the holy virgin], <i>Mente de notre Dame</i> [Our Lady’s mint]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 81,
+   "text": "19. <i>Satureia</i>, savory, in German <i>Saturei</i>, <i>Pfefferkraut</i> [pepper herb]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 81,
+   "text": "<span class=\"cit\">Schrader, <i>Reallexikon</i>, p. 267</span>. Species of <i>Satureja</i> serve today only as a kitchen spice <span class=\"cit\">(Hager)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 81,
+   "text": "In Palestine and Syria: <i>S. cuneifolia</i> <span class=\"cit\">Tenn.</span>, <i>S. hortensis</i> <span class=\"cit\">L.</span> and <i>S. Thymbra</i> <span class=\"cit\">L.</span> Mishnaic: סיאה; for the passages see under <i>kornit</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 81,
+   "text": "Jewish Palestinian and Babylonian Aramaic צתרה Yerushalmi Sheviit 7 <span class=\"cit\">(37b, line 62)</span>, צתרי Yerushalmi Terumot 10 <span class=\"cit\">(47b, lines 4, 5)</span>, in the mouth of Babylonian teachers, = ܨܬܪ̈ܐ, plural; also Shabbat 128a <span class=\"cit\">(variant צעתירי, under the influence of Arabic)</span>; ציתרי Avodah Zarah 29a. Maimonides has <i>fūtanj</i>, that is, <i>Mentha pulegium</i> <span class=\"cit\">L.</span>; following him, <span class=\"cit\"><i>Ma'aseh Tuviyah</i>, fol. 152d</span>: סיאה = פיליסקון, <i>pulegium</i> [pennyroyal]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 81,
+   "text": "The Geonim keep to the Talmudic identification, <i>tzatre</i>, Arabic <i>ṣaʿtar</i> <span class=\"cit\">(Geonic responsa, ed. Cassel, fol. 42a; Epstein, <i>Der gaonäische Kommentar</i>, p. 82)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 81,
+   "text": "The Mishnaic word is to be identified accordingly."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 81,
+   "text": "In Aramaic the name was probably *צעתרי originally; the <i>ʿayn</i> was preserved in Arabic, but not in Aramaic. ܨܥܬܪ̈ܐ in Cardahi shows the influence of Arabic, like the Talmudic variant above. <span class=\"cit\">Fraenkel, p. 143</span>, takes the <i>ʿayn</i> to be inserted, since such an insertion can be observed elsewhere too."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 81,
+   "text": "Nöldeke would incline to Fraenkel’s assumption."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 81,
+   "text": "“It was connected with the root √صعتر,” from which comes صَعْتَرَةً, “in order to show off,” <span class=\"cit\"><i>Aghānī</i> 6, p. 194, line 8</span>. The classical form is held to be صعتر, the vulgar one سعتر, <span class=\"cit\"><i>Ḥamāsa</i>, p. 462, line 14</span>. The word occurs in a poet of the first century of the Hijra, <span class=\"cit\">Ibn Qutayba, <i>Shiʿr</i>, p. 465, line 4</span>. The form ܨܘܬܪ̈ܐ is a mere error."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 81,
+   "text": "The good tradition has <i>ṣaṯrē</i>, from which <i>ṣāṯrē</i>, by the eastern pronunciation, is in reality not different. <i>ṣeṯrā</i> hardly has any authority.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 103,
+   "para": 82,
+   "text": "<i>Satureia</i> comes, as Nöldeke recognized, from Syriac <i>ṣāṯrē</i>, a derivation that Ascherson too declared to be convincing. [p. 104] Pliny: <i>satureia a saturando</i> [<i>satureia</i>, from “satisfying”]!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 82,
+   "text": "In Italy it became <i>santoreggia</i>!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 82,
+   "text": "In Armenian it became <i>cotor</i> <span class=\"cit\">(Hübschmann, p. 306)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 82,
+   "text": "An Assyrian garden plant is <i>zassari</i> <span class=\"cit\">(Delitzsch, <i>Assyrisches Handwörterbuch</i>, p. 260)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 83,
+   "text": "Syriac: ܨܵܬܪ̈ܐ, <span class=\"cit\">Bar Ali</span> ܨܰ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 83,
+   "text": "In Isa 55:13{tn:j} it is wrongly connected, as by <span class=\"cit\">Pinsker, <i>Likkutei Kadmoniyot</i>, p. 211</span>, with סרפד."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 83,
+   "text": "It stands for <i>origanon</i> in <span class=\"cit\">Barhebraeus, <i>List</i>, no. 3</span>, and for <i>satureia</i>, <i>thymbra</i> and <i>thymos</i> in the <i>Geoponica</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 83,
+   "text": "Ḥunayn has it for <i>thymbra</i> in the <span class=\"cit\">Syriac translation of Dioscorides</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 83,
+   "text": "By their distribution, <i>Satureia Thymbra</i> <span class=\"cit\">L.</span> and <i>Thymbra spicata</i> <span class=\"cit\">L.</span> are the most suitable <span class=\"cit\">(Post, pp. 620, 622)</span>. Al-Muqaddasī says that the best honey is that from the <i>satureia</i> in Jerusalem and the mountains of <i>ʿĀmila</i> <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 7, p. 221)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 84,
+   "text": "On the Syriac also: <span class=\"cit\"><i>Lexicon Adlerianum</i> in Payne Smith</span>: زعتر زوباع ܨܘܬܪ̈ܐ. <span class=\"cit\">Bar Bahlul, p. 1686</span>: ܨ̄ ܗܘ̈ܙܝܐ, زعتر رومىّ وفارسىّ [Roman and Persian <i>zaʿtar</i>]; a kind of <i>ṣaʿtar</i>, <i>khūzī</i>, from Khuzistan, <span class=\"cit\">Dozy, s.v.</span> <i>Zaʿtar fārisī</i> [Persian <i>zaʿtar</i>]: <i>Thymus capitatus</i> <span class=\"cit\">Lk. et Hffm.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 84,
+   "text": "<span class=\"cit\">Post, p. 619</span>. Neo-Syriac ܨܬܪ̈ܐ a fragrant grass, <i>ṣatra</i> thyme or savory <span class=\"cit\">(Stoddard; Maclean)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 84,
+   "text": "But <span class=\"cit\">Duval, <i>Salamas</i>, 14, 15</span>: <i>márza</i> = <i>sarriettes</i> [savories]. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 84,
+   "text": "A place name ציתור? <span class=\"cit\"><i>Monatsschrift</i> 64, p. 196</span>. Boissier introduced the name <i>Zataria</i> into the botanical system."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 85,
+   "text": "20. <i>Teucrium chamaedrys</i> <span class=\"cit\">L.</span> Guigues takes this to be the transcribed <i>kamādriyūs</i> of the Arabic physicians <span class=\"cit\">(Steinschneider, <i>Heilmittelnamen der Araber</i>, no. 1740)</span>, which renders the <i>chamaidrys</i> of Dioscorides."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 85,
+   "text": "Fraas takes the plant of Dioscorides to be <i>T. lucidum</i> <span class=\"cit\">L.</span>, in German <i>Gamanderstrauch</i> [germander shrub]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 85,
+   "text": "Ḥunayn transcribes the word, but also puts for it the literal translation ܒܠܘܼܛ ܐܪܥܐ [earth oak], as do <span class=\"cit\">the Syriac translation of Galen and Barhebraeus, <i>List</i>, no. 110</span>, while elsewhere, also in <span class=\"cit\">the Syriac translation of Galen, p. 302</span>, it appears only transcribed, <span class=\"cit\">Bar Bahlul, pp. 395, 859, 900</span>. Greek <i>teukrion</i> is transcribed by Ḥunayn, <span class=\"cit\">Syriac translation of Dioscorides; Bar Bahlul, p. 788; Löw, <i>Aramäische Pflanzennamen</i>, p. 367; and Syriac translation of Galen, p. 299</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 86,
+   "text": "<i>Teucrium polium</i> <span class=\"cit\">L.</span>: <i>marva</i>, see <i>Origanum maru</i> <span class=\"cit\">L.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 87,
+   "text": "<i>T. scordium</i> <span class=\"cit\">L.</span>, garlic germander."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 87,
+   "text": "Ḥunayn, in the <span class=\"cit\">Syriac translation of Dioscorides</span>, says that Syrians and Arabs call the plant by its Greek name <i>skordion</i>, which he renders literally as ܬܘܡܢܝܐ [garlic-like], ثوم برّى [wild garlic]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 87,
+   "text": "<span class=\"cit\">Bar Bahlul, p. 1382</span>. Likewise <span class=\"cit\">Syriac translation of Galen, p. 296</span>: ܬܘܡܢܝܬܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 87,
+   "text": "In <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, p. 393</span>, it is wrongly given under garlic."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 88,
+   "text": "21. <i>Thymus</i> (<i>serpyllum</i> <span class=\"cit\">L.</span>), thyme."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 88,
+   "text": "<span class=\"cit\">Schrader, <i>Reallexikon</i>, p. 267</span>. Syriac: ܚܵܫܐ <span class=\"cit\">Budge, <i>Syriac Medicine</i>, vol. 1, p. 320</span>; Jewish Aramaic חאשא, put for <i>kornit</i> in Babylonia."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 88,
+   "text": "From it comes Arabic حاشا."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 88,
+   "text": "This Arabic word, <i>not</i> the Aramaic one, is given in <span class=\"cit\">Nathan, <i>Ein anonymes Wörterbuch</i>, p. 21</span>, for <i>kornit</i>, beside an otherwise unknown فوحية."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 104,
+   "para": 89,
+   "text": "A garden plant <i>khashū</i> in Assyrian: <span class=\"cit\">Delitzsch, <i>Assyrisches Handwörterbuch</i>; Holma, <i>Körperteile</i>, p.</span> [p. 105]^{1}) <span class=\"cit\">88; <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 74, p. 443; <i>Orientalistische Literaturzeitung</i> 1907, p. 641</span>. The commonest species in Palestine is the one named above; otherwise <i>T. vulgaris</i> <span class=\"cit\">L.</span> might also be considered."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 90,
+   "text": "Ḥunayn puts <i>ḥasha</i> for <i>thymos</i> in the <span class=\"cit\">Syriac translation of Dioscorides</span>, and so does the <span class=\"cit\">Syriac translation of Galen, p. 258</span>, while Sergius puts ܙܡܒܘܪ̈ܐ, ܙܒܘܪ̈ܐ, ܙܢܒܘܪ̈ܐ for <i>thymos</i> and <i>thymbra</i> <span class=\"cit\">(Bar Bahlul and <i>Geoponica</i>)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 90,
+   "text": "Barhebraeus too, <span class=\"cit\"><i>List</i>, no. 93</span>, has <i>thymos</i> = <i>zanbure</i> = <i>ḥasha</i>, but <span class=\"cit\"><i>Geoponica</i>, p. 103, line 31</span>, = <span class=\"cit\">Bar Seroshewai</span> has <i>tzatre</i> for <i>thymos</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 90,
+   "text": "Meissner compared a garden plant <i>zambūru</i> <span class=\"cit\">(Delitzsch, <i>Assyrisches Handwörterbuch</i>)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 91,
+   "text": "Did the similar sound of <i>thymbra</i> and <i>zambure</i> determine the translation of Sergius, or is the Greek word a loanword from Semitic?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 91,
+   "text": "For it can come from the Orient just as well as <i>satureia</i> and <i>hyssopos</i>, even if there should be a Pelasgian (?) <i>thrumb</i> <span class=\"cit\">(Langkavel, p. 57)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 91,
+   "text": "Nöldeke, March 28, 1922: “Your conjecture that <i>thymbra</i> comes from <i>zambure</i> sounds quite plausible, in spite of the questionable <i>th</i> for <i>zayin</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 91,
+   "text": "Could an assimilation to a genuinely Greek word beginning with <i>th</i> perhaps have played a part in it?”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 91,
+   "text": "Certainly!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 91,
+   "text": "Compare the analogy of <i>thymos</i>, which according to <span class=\"cit\">Tschirch, vol. 1, part 2, p. 470</span>, is said to come from Egyptian <i>thʿm</i>, probably of the same meaning."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 92,
+   "text": "The Babylonian school tradition explains the Jewish Palestinian Aramaic <i>kornita</i>, and thus the Mishnaic <i>kornit</i>, as <i>ḥasha</i>, thyme."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 92,
+   "text": "The fixed Mishnaic series, 1. סיאה, 2. אזוב, 3. קורנית, corresponds to the group <i>Origanum</i> (<i>ezov</i>), <i>Thymus</i> (<i>kornit</i>, <i>ḥasha</i>), <i>Satureia</i> (<i>seah</i>, <i>tzatre</i>) of the botanical system."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 92,
+   "text": "So the three plants follow one another in Post."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 92,
+   "text": "In <span class=\"cit\">Uphof, p. 55</span>, <i>Satureia</i> has no. 78, <i>Origanum</i> 86, <i>Thymus</i> 88. In this there is a confirmation of the Babylonian school tradition, which renders the group by 1. <i>Satureia</i>, savory, 2. <i>Origanum</i>, marjoram, 3. <i>Thymus</i>, thyme."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 92,
+   "text": "(The Syrians, however, understood by <i>kornita</i> not thyme, but very closely related species of <i>Calamintha</i>.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 92,
+   "text": "All three were cultivated in Mishnaic times, and of the species of thyme the one cultivated in Palestine at that time was probably the southern European <i>Thymus vulgaris</i> <span class=\"cit\">L.</span>, garden thyme, a widespread and popular seasoning plant."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 92,
+   "text": "Today it is not cultivated in Palestine."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 105,
+   "para": 92,
+   "text": "Growing wild in Palestine are <i>T. Serpyllum</i> <span class=\"cit\">L.</span> in five varieties, and also <i>T. capitatus</i> <span class=\"cit\">Link et Hoffm.</span> (<i>zaʿtar fārisī</i>); in Syria, in addition: <i>T. hirsutus</i> <span class=\"cit\">MB.</span>,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 106,
+   "para": 93,
+   "text": "[p. 106]^{1}) <i>T. decussatus</i> <span class=\"cit\">Bth. Lab.</span> (<i>zaʿterān</i>), <i>T. Syriacus</i> <span class=\"cit\">Boiss.</span> with var. <i>Trachoniticus</i> <span class=\"cit\">Post</span>, and <i>T. Alfredae</i> <span class=\"cit\">Post, p. 618</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 106,
+   "para": 94,
+   "text": "Thyme was used as a spice, for example for the ḥaroset <span class=\"cit\">(Maimonides on Pesachim 10:3)</span>.{tn:k}"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 106,
+   "para": 95,
+   "text": "Arabic: حاشا among the physicians, for example <span class=\"cit\">Abū l-Ṣalt, ed. Steinschneider, pp. 17, 59</span>: סנטוריאה, which means not <i>Centaurea</i> <span class=\"cit\">(Steinschneider, <i>Heilmittelnamen der Araber</i>, no. 503)</span>, but <i>Satureia</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 106,
+   "para": 95,
+   "text": "<i>T. vulgaris</i> <span class=\"cit\">L.</span>, <span class=\"cit\">Guigues; Berggren, p. 880</span> (wrongly, <span class=\"cit\">p. 830</span>, under <i>Apium</i>, <i>Ache</i>, because of the similar sound!)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 106,
+   "para": 95,
+   "text": "<span class=\"cit\">Ibn al-Bayṭār, vol. 1, p. 276</span>: it grows around Jerusalem."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 106,
+   "para": 96,
+   "text": "22. <i>Ziziphora capitata</i> <span class=\"cit\">L.</span> is said to be the <i>polyknemon</i> of Dioscorides."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 106,
+   "para": 96,
+   "text": "The <span class=\"cit\">Syriac translation of Galen, p. 294</span>, transcribes it; Ḥunayn translates literally ܣܓܝ ܩܘ̈ܨܬܐ [many-tufted], <span class=\"cit\">Bar Bahlul, p. 1512</span>."
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "Barth, September 13, 1909: “I consider it out of the question that <i>ezov</i> could be an <i>afʿal</i> form from أَزَبّ, or that it comes from זבב at all, because this form, if it should ever occur in Hebrew, would have to have the vowels of אַכְזָר—אַכְזָב, but not <i>i-a</i>. Since we do not know the etymology of numerous other plants either, for example <i>ḥittah</i>, <i>te’enah</i>, we probably need not be surprised at our ignorance here too.”",
+   "page": 84
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "[ܡܘܥܝܬ ܐܙܒܐ [the sprouting of the pubic hair] also in <span class=\"cit\">Barhebraeus, <i>Nomocanon</i>, p. 259, line 2</span>; Schulthess, September 12, 1909.] A verb √<i>’zb</i>, not attested elsewhere, is presented by the well-attested variant מתאזבת, <span class=\"cit\">Genesis Rabbah 45:4, p. 451, ed. Theodor</span>.",
+   "page": 85
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 524)</span>: <b>86</b>: <span class=\"cit\">Blondheim, <i>Parlers</i>, p. 85, and <i>Addit.</i>, § 102</span>: <i>origano</i>. In the same work, <span class=\"cit\">§ 66</span>, on <i>hyssopum</i> among Jews.",
+   "page": 86
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "Arabic plant names that belong here: <i>uuzab, lezāb, zūbāʿ, zubaʿa</i>. — There is an Arabic <i>zūfa</i>: <i>Adenocarpus</i>, <span class=\"cit\">Post, p. 213; Dinsmore, no. 416</span>.",
+   "page": 86
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{3})",
+   "text": "<span class=\"cit\">Ben-Yehuda, s.v.</span>, refers to Ibn Gabirol: אֱזובי קיר [hyssops of the wall], which confirms the assumption of R. David Kimḥi.",
+   "page": 86
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "ܙܘܦܐ ܝܒܝܫܐ [dry hyssop], on ܐܣܦܘܠ (ὕσσωπος?), brought from Mount Sinai, <span class=\"cit\">Bar Bahlul, p. 234, line 18</span>.",
+   "page": 88
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "<span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, p. 134</span>; presented unclearly in <span class=\"cit\">Steinschneider, <i>Heilmittelnamen der Araber</i>, nos. 963, 964</span>. زوفا رطب ܙܘܦܐ ܪܛܝܒܐ [moist <i>zufa</i>], <span class=\"cit\">Bar Bahlul, pp. 617, 683</span>, οἴσυπος, ܕܗܝܢܘܬܐ ܕܥܡܪ̈ܐ, τὸ … ἐρίων λίπος [the fat of wool], <span class=\"cit\">Dioscorides, vol. 1, p. 204</span>. <span class=\"cit\">Bar Bahlul, p. 77, line 21</span>: ܡܢ ܥܪ̈ܩܠܐ ܕܢܩܘ̈ܬܐ ܡܬܬܩܢ ܒܐܪܡܝܢ وسخ صوف النعاج بارمينيّة [dirt of the wool of ewes, in Armenia]. <span class=\"cit\">Muwaffaq, pp. 138 f.</span> The best, according to Galen, is the Attic, <span class=\"cit\">vol. 10, p. 963 (vol. 12, p. 309)</span>. <i>Lanolin</i> is a neutral fatty substance that is separated from the wool grease of sheep and in the pure state can be used medicinally and cosmetically. <span class=\"cit\">Ladenburg, <i>Handwörterbuch der Chemie</i>, vol. 6, p. 392</span>. Wool grease was valued already in antiquity for its healing effect. It was held in esteem until the end of the 17th century, but then seems to have been forgotten. Only in 1856 did Chevreul write on the compounds of cholesterol, and Liebreich introduced lanolin into the materia medica in 1885. <span class=\"cit\">Moeller, <i>Pharmakognosie</i>, p. 472</span>: <i>adeps lanae</i>, <i>lanolinum</i>, the purified fat of sheep’s wool.",
+   "page": 88
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{3})",
+   "text": "According to <span class=\"cit\">Payne Smith</span> ζοῦφα is Modern Greek; <span class=\"cit\">Langkavel, p. 56</span>, also has <i>zuffa</i>.",
+   "page": 88
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "ܠܰܘܦܐ, ܠܳܘܦܐ for <i>ezov</i>, 1 Kgs 5:13 <span class=\"cit\">(Rosenwasser, <i>Der lexikalische Stoff der Königsbücher der Peschitta</i>, 1905, p. 67)</span>, <span class=\"cit\">Brockelmann, p. 173b</span>, and wrongly ܠܠܘܦܐ, <span class=\"cit\">p. 502b, from Hoffmann, <i>Opuscula Nestoriana</i>, p. 97, line 22</span>, is an old error for ܙܘܦܐ. Since the right meaning of ܠܘܦܐ did not suit the plant that grows on walls, the meaning <i>Sempervivum</i> [houseleek] was invented for it specially. This fictitious meaning is also the origin of لوفا in <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, p. 135</span>.",
+   "page": 89
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "<span class=\"cit\">Payne Smith, col. 3450</span>, cites from the <span class=\"cit\"><i>Lexicon Adlerianum</i></span>: زعتر زوباع ܨܘܬܪ̈ܐ; but this is not miswritten from زوبا, for Schweinfurth recorded <i>zubaʿa</i> for <i>Origanum maru</i> <span class=\"cit\">L.</span> in Lebanon, <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, p. 428</span>, and the <span class=\"cit\"><i>Muḥīṭ al-Muḥīṭ</i> in Dozy</span> has: زوباع = الصعتر الدقيق [the fine <i>ṣaʿtar</i>].",
+   "page": 89
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "תמרה, <span class=\"cit\">Sifra, fol. 103c</span>, Menachot 86a, is still doubtful, in spite of the conjecture כומר in <span class=\"cit\">Goldmann, <i>Der Ölbau</i>, p. 34, note 8</span>.",
+   "page": 90
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "<span class=\"cit\">Kohut, vol. 8, p. 247b</span>, is inexact: The blossom, before it opens, looks like a date; and with reference to <i>ezov</i>: Small grains at the head of the <i>ezov</i> are called תמרות.",
+   "page": 90
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{3})",
+   "text": "תמורז; <span class=\"cit\">Elijah Fulda</span>: תמרות.",
+   "page": 90
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 524)</span>: <b>91</b>, line 27: כוהלית שבמדבר, <span class=\"cit\">S. Klein, <i>Ever ha-Yarden</i>, p. 7</span>.",
+   "page": 91
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "<span class=\"cit\">Ben-Yehuda, s.v.</span>, cites from Asaf: אזוב שׁבצורים [hyssop that is on the rocks].",
+   "page": 92
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "<i>Zaʿtar</i> eaten on an empty stomach, or rubbed on the forehead and on the region of the mastoid process, clears the memory. It is also used against snakebite <span class=\"cit\">(Canaan, <i>Aberglaube</i>, pp. 131 f.)</span>.",
+   "page": 92
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{3})",
+   "text": "חבילי א׳ [bundles of <i>ezov</i>] Tosefta Parah 4 <span class=\"cit\">(p. 633, line 7)</span>, חבילה <span class=\"cit\">Sifrei Zuta, p. 129, line 3</span>, חבילתו <span class=\"cit\">p. 104, line 4</span>, חבילות Yerushalmi Berakhot 7 <span class=\"cit\">(11a, line 34)</span>, <span class=\"cit\">Sifrei Numbers 124, fol. 43; R. Samson of Sens on Parah 4:3</span>, Tosefta Sheviit 5 <span class=\"cit\">(p. 68, line 22)</span>, Tosefta Shabbat 14 <span class=\"cit\">(p. 132, line 3)</span>, Bavli Shabbat 128, Tosefta Oktzin 2 <span class=\"cit\">(p. 687, line 17)</span>.",
+   "page": 92
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 524)</span>: <b>95</b>: <i>abār</i>, <span class=\"cit\">Telegdi, p. 37</span>. — Line 3 from the bottom: <span class=\"cit\">Ibn al-Bayṭār, vol. 1, p. 132</span>, ברהזאג[?], allegedly = צׄרן[?].",
+   "page": 95
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 524)</span>: <b>96</b>, line 1: <span class=\"cit\">Blondheim, <i>Parlers</i>, p. 55</span>: <i>es(e)be, is(e)be</i>. — <i>shumshuq</i>, <span class=\"cit\">Bochart, <i>Hierozoicon</i>, vol. 1, pp. 587, 589</span>. — שומשוק—מרדגוש in the Geonim. <span class=\"cit\">Asaf, pp. 167, 244</span>.",
+   "page": 96
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "زبعر recalls ܙ̇ܒܘܪ̈ܐ. See below, <i>Thymus</i>.",
+   "page": 96
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{3})",
+   "text": "Nestle: “Eusebius says that Philo’s description of the Therapeutae refers to the Jewish Christians of Egypt, and he adduces as proof of this that",
+   "page": 96
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "<span class=\"cit\">Geonic responsa, ed. Cassel, fol. 42a</span>, from Avodah Zarah 29a: סיאה — צתרי — صعتر. <span class=\"cit\">Maimonides on Negaim 14:6</span>: الصعتر الذى يستعمله الناس فى طعامهم [the <i>ṣaʿtar</i> that people use in their food]. <span class=\"cit\">Ibn Ezra on Exod 12:22</span>: והוא עשב נכבד במיני מטעמים [and it is a fine herb among the kinds of delicacies]. <span class=\"cit\">Baḥya, <i>Ḥukkat</i>, fol. 215d</span>: הוא האזוב שאוכלין בעלי בתים ומתבלין בו קדרות [it is the <i>ezov</i> that householders eat and with which they season pots of food]. To connect סרפד with סעתר, <span class=\"cit\">Pinsker, <i>Likkutei Kadmoniyot</i>, p. 211, last line</span>, is wrong. <span class=\"cit\">Langkavel, p. 56</span>, has σαταρ under sweet marjoram; λατερ there is also only miswritten from it. Ibn Ezra, who lets the identity of <i>ezov</i> rest on tradition, but on the other hand, as it seems, doubts the <i>ezov</i> on the wall.{tn:l} Dalman wrote to me from Jerusalem (September 22, 1909): That <i>zaʿtar</i> is to be found everywhere on old walls like a weed is a mistaken claim of Fonck’s. It belongs to the rocky wilderness, and can at most occur on the dry stone walls of the fields, but it is by no means a “wall herb.”",
+   "page": 97
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "[…] these abstain from eating anything with blood, and at Passover time drink only water καὶ προσόψημα μετ᾽ ἄρτου ἅλες καὶ ὕσσωπον [and as a relish with bread, salt and hyssop] <span class=\"cit\">(<i>Ecclesiastical History</i> 2.17)</span>. What is meant here by hyssop? One could think of the bitter herbs of Passover.” One must indeed think of the מרור of Passover, but there is a confusion here of מרוא, hyssop, and מרור, lettuce.",
+   "page": 97
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 524)</span>: <b>98</b>, line 3: Ha-Reubeni, on the basis of repeated experiments, denies this property of <i>zaʿtar</i> <span class=\"cit\">(<i>Kiryat Sefer</i> 5, p. 371)</span>.",
+   "page": 98
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "Similarly <span class=\"cit\">Dioscorides, vol. 1, p. 382, ed. Sprengel</span>: the curd of milk does not become firm as long as leaves of mint lie in it.",
+   "page": 98
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 524)</span>: <b>99</b>: Picture in <span class=\"cit\">Crowfoot and Baldensperger, plate 52</span>: <i>Origanum Maru</i> <span class=\"cit\">L.</span>, Probably the true Hyssop of the Israelites. <span class=\"cit\">Plate 12</span>: White Marjoram of Palestine. “The Hyssop that springeth out of the wall.”",
+   "page": 99
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "Nöldeke: About the hyssop in the Gospel of John your feeling is certainly right. That the author of the Fourth Gospel had a special tradition about such a detail before him is as good as unthinkable. He is certainly being mystical here. Given his great ignorance of conditions in Palestine and his inclination to invent names of places and persons, it is not at all necessary that the stalk of hyssop was practicable here.",
+   "page": 100
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 524)</span>: <b>101</b>, line 9: See <span class=\"cit\">vol. 2, p. 525</span>. — Line 10 from the bottom: <span class=\"cit\">Kohut, vol. 3, p. 240</span>, wrongly looked for <i>origanum</i> in הרגינין. — Line 2 from the bottom: <i>poliol</i> <span class=\"cit\">(Blondheim)</span>. — <i>Ezov</i> is not <i>Capparis spinosa</i> <span class=\"cit\">L.</span>, in spite of <span class=\"cit\">Augusta A. Temple, <i>Flowers and Trees of Palestine</i>, London, 1929, p. 17, in <i>Kiryat Sefer</i> 7, no. 378</span>.",
+   "page": 101
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 524)</span>: <b>102</b>, line 4: From there <span class=\"cit\"><i>Shibbolei ha-Leket</i>, fol. 131</span> <span class=\"cit\">(S. Krauss)</span>. — Rosemary: <span class=\"cit\">Vatican manuscript 298; Benjacob, letter ס׳, no. 23</span>: סגולות הרוזמריים [The Virtues of Rosemary]. — Line 7 from the bottom: <span class=\"cit\">Blondheim</span>: <i>salje</i> = <i>sauge</i> [sage].",
+   "page": 102
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "On the strength of this <span class=\"cit\">Edelstein, <i>Me'ammer</i>, pp. 57–96, passim</span>, puts <i>marva</i> for <i>Salvia</i>.",
+   "page": 102
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 524)</span>: <b>103</b>: עסוום וטורא[?] is not <i>satureia</i>, in spite of <span class=\"cit\">Brüll, vol. 1, p. 204, and Kohut, vol. 6, p. 229</span>.",
+   "page": 103
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 524)</span>: <b>105</b>: <span class=\"cit\">Dalman, <i>Arbeit und Sitte in Palästina</i>, vol. 1, p. 550</span>: <i>1) seah</i>, savory, <i>Satureia Thymbra</i> <span class=\"cit\">L.</span> <i>2) ezov</i>, marjoram, <i>Orig. maru</i> <span class=\"cit\">L.</span> <i>3) kornit</i>, thyme, <i>Thymus capitatus</i> <span class=\"cit\">(L.) Link et Hoffm.</span> In Arabic now <i>1) zaʿṭar, zaʿtar eḥmar, 2) zaʿtar, 3) zaʿtar fārisī.</i>",
+   "page": 105
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 524)</span>: <b>106</b>, line 6: <span class=\"cit\">Blondheim</span>: <i>santoreja</i>, a dialect form, related to <i>santoreggia</i> <span class=\"cit\">above, p. 104, line 2</span>.",
+   "page": 106
+  }
+ ],
+ "warnings": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "So in the print; a figure is missing. The word stands in Tosefta Shabbat 16, p. 135, line 3, of Zuckermandel’s edition."
+  },
+  {
+   "id": "b",
+   "text": "So in the print. The hyssop of the Gospel stands in John 19:29, the verse that Payne Smith cites for this word."
+  },
+  {
+   "id": "c",
+   "text": "The page and the line are those of the Tosefta, not of the Yerushalmi: Tosefta Sheviit 2, p. 62."
+  },
+  {
+   "id": "d",
+   "text": "So in the print. The epithets of <i>ezov</i> stand in Mishnah Negaim 14:6."
+  },
+  {
+   "id": "e",
+   "text": "So in the print. The passage stands in Tosefta Shabbat 14, as Löw cites it elsewhere in this chapter."
+  },
+  {
+   "id": "f",
+   "text": "So in the print. The passage stands in Tosefta Oktzin 2, as Löw cites it elsewhere in this chapter."
+  },
+  {
+   "id": "g",
+   "text": "So in the print. <i>Ezov</i> of <i>terumah</i> is treated in Mishnah Parah 11:7."
+  },
+  {
+   "id": "h",
+   "text": "So in the print. The word stands in col. 2220 of Payne Smith, which Löw cites correctly further on."
+  },
+  {
+   "id": "i",
+   "text": "The print has “Ez. 12, 22,” that is, Ezekiel; Ibn Ezra's remark, with the word זעת״ר, stands on Exodus 12:22."
+  },
+  {
+   "id": "j",
+   "text": "The print has “Jes. 55, 17,” but Isaiah 55 has only 13 verses; סרפד stands in 55:13."
+  },
+  {
+   "id": "k",
+   "text": "In the usual Hebrew translation of this passage Maimonides names spikenard or איזוב (<i>ezov</i>) for the ḥaroset, not thyme."
+  },
+  {
+   "id": "l",
+   "text": "On Exodus 12:22 Ibn Ezra in fact rejects the Gaon's identification with <i>zaʿtar</i>, because Scripture says that <i>ezov</i> grows out of the wall (1 Kings 5:13); he adds that he does not know what the plant is."
+  }
+ ],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "II",
+  "section": 5202,
+  "title": "Labiatae",
+  "pages": [
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106
+  ],
+  "itkin_srefs_count": 205,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}

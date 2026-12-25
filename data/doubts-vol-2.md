@@ -14,8 +14,9 @@ with the text cited, words without an explanation.
 | Iridaceae (Iris Family): Iris and Saffron | 1–28 | 60 | 23 |
 | Juglandaceae (Walnut Family), with Nutmeg | 29–64 | 74 | 67 |
 | Labiatae (Mint Family), 1: The Names | 65–84 | 134 | 26 |
+| Labiatae (Mint Family), 2: Hyssop | 84–106 | 90 | 40 |
 | Lauraceae (Laurel Family) | 107–124 | 68 | 32 |
-| Total | | 336 | 148 |
+| Total | | 426 | 188 |
 
 ## Iridaceae (Iris Family): Iris and Saffron (pp. 1–28)
 
@@ -357,6 +358,118 @@ with the text cited, words without an explanation.
 - p. 75, note 13: `אטרוגיא מהדא לבא דמעקא`: Bar Bahlul, col. 109, has ܡܚܕܐ ܠܒܐ ܕܡܥܩܐ, with ḥet: gladdens the heart of the distressed. The page IV 523 is not on disk. The head word there is ܐܛܪܘܓܢܐ (variant ܐܛܪܘܓܝܐ). Corrected in the German: `מהדא -> מחדא`.
 - p. 80, note 20: `Siehe 53, 25`: It is not clear what 53, 25 refers to; left as it stands.
 - p. 83, ¶191: `والة`: The print has a final he without dots. Corrected in the German: `والة -> واله`.
+
+## Labiatae (Mint Family), 2: Hyssop (pp. 84–106)
+
+- p. 85, ¶3: `ܡܦܩܬܐ`: The print has ܡܘܥܝܬܐ (sprouting), as in the note. Corrected in the German: `ܡܦܩܬܐ -> ܡܘܥܝܬܐ`.
+- p. 85, ¶3: `ܐܪܒܐ`: the print has ܐܪܒܐ. Corrected in the German: `ܐܘܙܒܐ[?] -> ܐܪܒܐ`.
+- p. 85, ¶3: `ܛܠܝܐ`: the print has ܛܠܝܐ (a youth). Corrected in the German: `ܓܒܪܐ[?] -> ܛܠܝܐ`.
+- p. 85, ¶4: `ܫܟܪܘܢܐ`: first letter shin; beth and kaph look alike in the print, the sense (henbane) decides. Corrected in the German: `ܣܒܪܘܢܐ[?] -> ܫܟܪܘܢܐ`.
+- p. 86, ¶6: `אְזַב`: the print has a sheva under the alef, so that '= אֱ' has a sense. Corrected in the German: `אִזַב -> אְזַב`.
+- p. 87, ¶9: `אֲטונָא`: the second word has a hataf patah and no dagesh in the print. Corrected in the German: `אֵטוּנָא -> אֲטונָא`.
+- p. 87, ¶9: `עזוב`: first letter damaged in the print; decided by the sense. Corrected in the German: `צזוב[?] -> עזוב`.
+- p. 88, ¶12: `ܙܰܘܦ݁ܐ`: vowel over the zayn and dot over the pe in the print; the same vowel in Payne Smith, col. 1110. Corrected in the German: `ܙܘܿܦܳܐ[?] -> ܙܰܘܦ݁ܐ`.
+- p. 88, ¶12: `Joh. 23, 29`: so in the print; John has only 21 chapters, meant is 19:29 (so Payne Smith); note 1a
+- p. 88, ¶12: `ܝܒܝܫܐ`: the print has ܝܒܝܫܐ (dry). Corrected in the German: `ܚܡܥܐ[?] -> ܝܒܝܫܐ`.
+- p. 88, ¶12: `ܪܛܝܒܐ`: the print has a yod. Corrected in the German: `ܪܛܒܐ -> ܪܛܝܒܐ`.
+- p. 88, ¶14: `ܠܘܼܥܐ`: the print has ܠܘܼܥܐ. Corrected in the German: `ܓܘܼܒܐ[?] -> ܠܘܼܥܐ`.
+- p. 88, ¶14: `ܓܘܼܦܐ`: the print has ܓܘܼܦܐ. Corrected in the German: `ܛܘܼܦܐ[?] -> ܓܘܼܦܐ`.
+- p. 88, ¶14: `ܕܒܝܕ`: the print has ܕܒܝܕ ܚܡܪܐ (by means of wine). Corrected in the German: `ܕܚܡܝ[?] -> ܕܒܝܕ`.
+- p. 88, ¶14: `ܚܡܪܐ`: the print has ܕܒܝܕ ܚܡܪܐ (by means of wine). Corrected in the German: `ܡܥܙܢܐ[?] -> ܚܡܪܐ`.
+- p. 89, ¶14: `ܕܕܡܐ`: the print has ܕܕܡܐ. Corrected in the German: `ܕܡܝܐ[?] -> ܕܕܡܐ`.
+- p. 89, ¶14: `ܥܘܦܗ`: the print has ܥܘܦܗ (its foliage). Corrected in the German: `ܒܥܘܦܝܗ[?] -> ܥܘܦܗ`.
+- p. 89, ¶14: `ܠܪ̈ܝܫܐ`: the print has ܠܪ̈ܝܫܐ (the heads). Corrected in the German: `ܠܟܢܫܐ[?] -> ܠܪ̈ܝܫܐ`.
+- p. 89, ¶14: `ܩܘܪܢܝܬܐ`: the print has ܩܘܪܢܝܬܐ. Corrected in the German: `ܩܘܪܡܝܢܐ[?] -> ܩܘܪܢܝܬܐ`.
+- p. 89, ¶14: `ܕܫܘܥܐ`: the print has ܕܫܘܥܐ (of the rock). Corrected in the German: `ܕܥܡܪܐ[?] -> ܕܫܘܥܐ`.
+- p. 89, ¶14: `ܐܣܘܦܘܣ`: no waw after the alaph in the print. Corrected in the German: `ܐܘܣܘܦܘܣ[?] -> ܐܣܘܦܘܣ`.
+- p. 89, ¶16: `الزُوْفاء`: no shadda visible in the print. Corrected in the German: `الزُّوْفاء[?] -> الزُوْفاء`.
+- p. 89, ¶17: `ܘܙܒ`: the print has ܘܙܒ; so also Payne Smith, col. 1110. Corrected in the German: `ܐܘܙܒ[?] -> ܘܙܒ`.
+- p. 89, ¶17: `ܝܒܝܫܐ`: the print has ܝܒܝܫܐ (dry). Corrected in the German: `ܚܡܥܐ[?] -> ܝܒܝܫܐ`.
+- p. 89, ¶17: `אזזוב`: the print has אזזוב. Corrected in the German: `אזזרב[?] -> אזזוב`.
+- p. 90, ¶19: `j. Švi. II 62 ₁₀`: so in the print; page and line are of the Tosefta (Sheviit 2, p. 62), not of the Yerushalmi; note 1c
+- p. 91, ¶22: `בכל קלח ג' גבעולין`: these words are spaced in the print, and Löw refers to them as the spaced words; the transcription does not mark the spacing. The English names them in brackets
+- p. 91, ¶24: `אֵזִבְיוֹן`: the print has tsere, hiriq, sheva. Corrected in the German: `אֱזֹבְיוֹן[?] -> אֵזִבְיוֹן`.
+- p. 91, ¶25: `Maim. Neg. 11, 6`: so in the print; the epithets stand in Negaim 14:6; note 1d
+- p. 91, ¶25: `פֵּירְ״שְׁ`: a sheva also under the resh in the print. Corrected in the German: `פֵּיר״שְׁ[?] -> פֵּירְ״שְׁ`.
+- p. 91, ¶27: `ܨܬܪ̈ܐ`: the print has ܨܬܪ̈ܐ (savory). Corrected in the German: `ܙܘܬܪܐ[?] -> ܨܬܪ̈ܐ`.
+- p. 91, ¶27: `ܗܘܙܝܐ`: the print has ܗܘܙܝܐ (of Khuzistan); so also Bar Bahlul, col. 1686, note 2, from the manuscripts P and S. Corrected in the German: `ܪܗܘܡܝܐ[?] -> ܗܘܙܝܐ`.
+- p. 92, ¶30: `T. Sabb. XVI 132 ₃`: so in the print; the passage is in chapter 14; note 1e
+- p. 93, ¶33: `T. Ukz. I 687 ₁₇`: so in the print; the passage is in chapter 2; note 1f
+- p. 93, ¶33: `Para 11, 1`: so in the print; terumah is treated in 11:7; note 1g
+- p. 86, ¶8: `T. Sabb. XVI 13 ₃`: so in the print, a figure is missing; the word stands in ed. Zuckermandel, p. 135, line 3; note 1b
+- p. 95, ¶44: `ܕܪܡܩ`: the print has ܕܪܡܩ; compare Persian دارمك on p. 97. Corrected in the German: `ܦܪܗܡ[?] -> ܕܪܡܩ`.
+- p. 96, ¶46: `ܙܘܦܐ`: the print has ܙܘܦܐ, not ܡܪܘܐ. Corrected in the German: `ܡܪܘܐ ist dem Majoran -> ܙܘܦܐ ist dem Majoran`.
+- p. 96, ¶46: `ܡܪ̈ܕܓܘܫ`: the print has ܡܪ̈ܕܓܘܫ (marjoram). Corrected in the German: `ܫܡܦܣܘܩ[?] -> ܡܪ̈ܕܓܘܫ`.
+- p. 96, ¶47: `ܡܰܪܘܳܐ ܚܶܘܳܪܳܐ`: vocalized in the print. Corrected in the German: `ܡܪܘܐ ܚܘܪܐ[?] -> ܡܰܪܘܳܐ ܚܶܘܳܪܳܐ`.
+- p. 96, ¶47: `ܕܪܡܩ`: the print has ܕܪܡܩ. Corrected in the German: `ܦܪܗܡ[?] -> ܕܪܡܩ`.
+- p. 96, ¶48: `ܡܲܪܘܵܐ`: vocalized in the print. Corrected in the German: `ܡܪܘܐ[?] -> ܡܲܪܘܵܐ`.
+- p. 96, ¶48: `العبيتران`: two dots in the print. Corrected in the German: `العبيثران -> العبيتران`.
+- p. 96, ¶45: `ابرة الراى`: so in the print; the usual word is ابرة الراعى (shepherd's needle)
+- p. 96, ¶48: `ܡܪ̈ܪܝܬܐ`: the print has ܡܪ̈ܪܝܬܐ. Corrected in the German: `ܡܪܘܬܐ[?] -> ܡܪ̈ܪܝܬܐ`.
+- p. 97, ¶48: `ܕܪܡܩ`: the print has ܕܪܡܩ. Corrected in the German: `ܡܪܘ̈ܪ[?] -> ܕܪܡܩ`.
+- p. 86, ¶5: `[p. 86]^{1})`: addendum of vol. IV p. 524: not compared
+- p. 91, ¶22: `[p. 91]^{1})`: addendum of vol. IV p. 524: not compared
+- p. 95, ¶36: `[p. 95]^{1})`: addendum of vol. IV p. 524: not compared
+- p. 96, ¶45: `[p. 96]^{1})`: addendum of vol. IV p. 524: not compared
+- p. 94, ¶34: `Selicha Erew R. H. Nr. 32`: the line was not found in the texts on disk
+- p. 92, ¶31: `Genf 1575`: so in the print; from general knowledge the lexicon of J. H. Otho appeared at Geneva in 1675, so probably a slip
+- p. 96, ¶48: `PSm. 220`: so in the print; ܡܪܘܐ stands in col. 2220; note 1h
+- p. 96, ¶48: `EN. 47 ₂₈`: clear in the print; on p. 101 (paragraph 66) the print has as clearly EN. 49 ₂₈ for the same words. One of the two is a slip; Elias of Nisibis (Lagarde, Praetermissa) is not on disk
+- p. 93, ¶33: `Para 11, 9`: so in the print; the kinds that may be used are treated in Mishnah Parah 11:7, 11:9 has the bundle
+- p. 97, ¶50: `Ez. 12, 22`: So in the print; Exod 12:22 is meant (Ibn Ezra there has זעת״ר; seen on disk). English corrected, translator's note.
+- p. 97, ¶50: `p. 61.)`: The closing bracket without an opening one is so in the print.
+- p. 97, ¶51: `Origanum Maru,*)`: The print has no footnote mark here, and there is no such note. Corrected in the German: `Origanum Maru,*) -> Origanum Maru,`.
+- p. 97, ¶57: `[p. 97] <img>`: The page mark is out of order (an error of the transcription; left as it is). The figure is the plate between p. 98 and p. 99, without a page number. The caption (para 58) was compared with the scan of the plate: it agrees.
+- p. 101, ¶67: `ܐܘܪܝܓܢܘܢ[?]`: Read on the scan and compared with Bar Bahlul (Duval), col. 1154. Corrected in the German: `ܐܘܪܝܓܢܘܢ[?] -> ܐܕܪܫܝܪܓ`.
+- p. 101, ¶67: `ܘܡܪܐܘܢ[?], ܘܡܪܐܘܢ[?]`: Read on the scan and compared with Bar Bahlul (Duval), col. 1154. Duval's text has the second form. Corrected in the German: `ܘܡܪܐܘܢ[?], ܘܡܪܐܘܢ[?] -> ܕܡܝܙܐܘܕܘܢ, ܕܡܝܙܐܕܘܢ`.
+- p. 101, ¶67: `ܣܘܣܢ[?] ܡܪ = ܘܪܘܡܐ[?]`: Read on the scan and compared with Bar Bahlul (Duval), col. 1154. ܕܪܡܩ is also a headword, col. 595. Corrected in the German: `ܣܘܣܢ[?] ܡܪ = ܘܪܘܡܐ[?] -> ܡܪ̄ ܚܘܪܐ = ܕܪܡܩ`.
+- p. 101, ¶67: `ܡܪܡܐܪܘܢ[?]`: Read on the scan and compared with Bar Bahlul (Duval), col. 1154. Corrected in the German: `ܡܪܡܐܪܘܢ[?] -> ܡܪܡܐܗܘܙ`.
+- p. 102, ¶74: `ܛܠܘܦܩܐ[?] ܒܪܝܐ[?]`: Read on the scan. Corrected in the German: `ܛܠܘܦܩܐ[?] ܒܪܝܐ[?] -> ܛܠܦܚܘܢܐ ܕܕܒܪܐ`.
+- p. 102, ¶74: `ܛܠܘܦܩܐ[?] ܡܪܝܪܐ[?]`: Read on the scan; the two points of the plural stand above the first resh. Corrected in the German: `ܛܠܘܦܩܐ[?] ܡܪܝܪܐ[?] -> ܛܠܦܚܐ ܡܪ̈ܝܪܐ`.
+- p. 102, ¶77: `שלדיא[?]`: Read on the scan. Rashi on Shabbat 109b has שלוי״א. Corrected in the German: `שלדיא[?] -> שלויא`.
+- p. 102, ¶77: `שלוויש`: Read on the scan. Probably two yods. Corrected in the German: `שלוויש -> שלווייש`.
+- p. 104, ¶83: `ܨܬܪ̈ܐ[?]`: The print has a vowel sign of two slanting points above the first letter. Corrected in the German: `ܨܬܪ̈ܐ[?] -> ܨܵܬܪ̈ܐ`.
+- p. 104, ¶83: `BA. ܨ[?]`: The print has a small sign above the letter: a hook with a cross stroke, the same pthaha as in note 9. Corrected in the German: `BA. ܨ[?] -> BA. ܨܰ`.
+- p. 104, ¶83: `Jes. 55 ₁₇`: So in the print; Isaiah 55 has only 13 verses, סרפד stands in 55:13 (seen on disk). English corrected, translator's note.
+- p. 104, ¶84: `ܨ̄[?] ܗܘܙܝܐ[?]`: Read on the scan. Corrected in the German: `ܨ̄[?] ܗܘܙܝܐ[?] -> ܨ̄ ܗܘ̈ܙܝܐ`.
+- p. 104, ¶84: `márza`: The print has two dots under the first a. Duval, Salamas, is not on disk.
+- p. 104, ¶85: `ܒܠܘܛܐ[?] ܐܪܥܐ[?]`: Read on the scan. Corrected in the German: `ܒܠܘܛܐ[?] ܐܪܥܐ[?] -> ܒܠܘܼܛ ܐܪܥܐ`.
+- p. 104, ¶87: `ܬܘܡܐ ܒܪܝܐ[?], ثوم`: The print has one word; Bar Bahlul (Duval), col. 1382, has it too. Corrected in the German: `ܬܘܡܐ ܒܪܝܐ[?], ثوم -> ܬܘܡܢܝܐ, ثوم`.
+- p. 104, ¶87: `296 ܬܘܡܐ ܒܪܝܐ[?]`: The print has one word. Corrected in the German: `296 ܬܘܡܐ ܒܪܝܐ[?] -> 296 ܬܘܡܢܝܬܐ`.
+- p. 104, ¶88: `ܚܫܐ[?]`: The print has a vowel sign above the first letter. Corrected in the German: `ܚܫܐ[?] -> ܚܵܫܐ`.
+- p. 105, ¶90: `ܙܡܒܘܪܐ [?]`: Read on the scan. Corrected in the German: `ܙܡܒܘܪܐ [?] -> ܙܡܒܘܪ̈ܐ`.
+- p. 105, ¶90: `ܙܡܘܪܐ [?]`: Read on the scan. Corrected in the German: `ܙܡܘܪܐ [?] -> ܙܒܘܪ̈ܐ`.
+- p. 105, ¶90: `ܙܢܡܘܪܐ [?]`: Read on the scan. Corrected in the German: `ܙܢܡܘܪܐ [?] -> ܙܢܒܘܪ̈ܐ`.
+- p. 106, ¶94: `Maim. zu Pes. 10, 3`: The Hebrew translation on disk names spikenard or איזוב, not thyme; translator's note.
+- p. 106, ¶96: `ܣܓܝ [?] ܩܛܪ̈ܐ [?]`: Read on the scan; Bar Bahlul (Duval), col. 1512, has the same. Payne Smith, col. 3556, gives ܩܘܨܬܐ as cincinnus, also folia, frondes, and names the plant πυκνόκομον (not polyknemon) with these words. Corrected in the German: `ܣܓܝ [?] ܩܛܪ̈ܐ [?] -> ܣܓܝ ܩܘ̈ܨܬܐ`.
+- p. 84, note 1: `vor أَزَبّ`: So in the print of p. 84 (the rest of the note agrees with the scan); "von" is meant. The English has the sense.
+- p. 88, note 6: `ܙܘܦܐ ܚܡܥܐ[?]`: Read on the scan. Corrected in the German: `ܙܘܦܐ ܚܡܥܐ[?] -> ܙܘܦܐ ܝܒܝܫܐ`.
+- p. 88, note 6: `ܐܘܣܘܦܘܣ[?]`: Read on the scan; it is the headword in Bar Bahlul (Duval), col. 234. Corrected in the German: `ܐܘܣܘܦܘܣ[?] -> ܐܣܦܘܠ`.
+- p. 88, note 7: `ܪܛܒܐ [?]`: Read on the scan. Corrected in the German: `ܪܛܒܐ [?] -> ܪܛܝܒܐ`.
+- p. 88, note 7: `ܕܙܘܗܡܬܐ[?] ܕܥܡܪܐ[?]`: Clear on the enlarged scan; it gives the sense of the Greek words that follow (the fat of wool). Corrected in the German: `ܕܙܘܗܡܬܐ[?] ܕܥܡܪܐ[?] -> ܕܗܝܢܘܬܐ ܕܥܡܪ̈ܐ`.
+- p. 88, note 7: `ܗܘ[?] ܕܥܡܪܐ[?] ܕܢܩܘܬܐ[?] ܡܫܚܐ[?] ܕܐܘܣܡ[?]`: Read on the scan and compared with Bar Bahlul (Duval), col. 77. Corrected in the German: `ܗܘ[?] ܕܥܡܪܐ[?] ܕܢܩܘܬܐ[?] ܡܫܚܐ[?] ܕܐܘܣܡ[?] -> ܡܢ ܥܪ̈ܩܠܐ ܕܢܩܘ̈ܬܐ ܡܬܬܩܢ ܒܐܪܡܝܢ`.
+- p. 89, note 9: `ܠܘܦܐ[?], ܠܘܿܦܐ[?]`: Read on the enlarged scan: pthaha above the first word's first letter, zqapa above the second's. Corrected in the German: `ܠܘܦܐ[?], ܠܘܿܦܐ[?] -> ܠܰܘܦܐ, ܠܳܘܦܐ`.
+- p. 89, note 10: `ܙܘܬܪܐ[?]`: Read on the scan. Corrected in the German: `ܙܘܬܪܐ[?] -> ܨܘܬܪ̈ܐ`.
+- p. 91, note 13: `תמורז`: So in the print; the Yerushalmi on disk (Kilayim 5) has התמורה.
+- p. 96, note 20: `ܙܘܦܐ[?]`: Read on the scan; one point, not a vowel sign of two points, above the first letter. Corrected in the German: `ܙܘܦܐ[?] -> ܙ̇ܒܘܪ̈ܐ`.
+- p. 97, note 22: `p. 211 1Z.[?]`: The print has l Z. = letzte Zeile, last line. Corrected in the German: `1Z.[?] -> l Z.`.
+- p. 97, note 22: `Ibn Ezra, der die Identität`: No main verb in the print. Ibn Ezra's text (on disk) says something else; translator's note.
+- p. 98, note 23: `προσόφημα`: The print has προσόψημα (relish). Corrected in the German: `προσόφημα -> προσόψημα`.
+- p. 98, note 23: `ἄλες[?]`: Read on the scan. Corrected in the German: `ἄλες[?] -> ἅλες`.
+- p. 97-98, note 23: `daß […] diese`: Notes 21 and 23 are one note, cut by the page break.
+- p. IV p. 524, note 3: `Nachtrag`: Addendum of vol. IV: not compared.
+- p. IV p. 524, note 14: `Nachtrag`: Addendum of vol. IV: not compared. כוהלית is probably כוחלית.
+- p. IV p. 524, note 18: `Nachtrag`: Addendum of vol. IV: not compared. The two words with [?] stay open.
+- p. IV p. 524, note 19: `Nachtrag`: Addendum of vol. IV: not compared.
+- p. IV p. 524, note 24: `Nachtrag`: Addendum of vol. IV: not compared.
+- p. IV p. 524, note 26: `Nachtrag`: Addendum of vol. IV: not compared.
+- p. IV p. 524, note 28: `Nachtrag`: Addendum of vol. IV: not compared.
+- p. IV p. 524, note 29: `Nachtrag`: Addendum of vol. IV: not compared.
+- p. IV p. 524, note 31: `Nachtrag`: Addendum of vol. IV: not compared. The word with [?] stays open.
+- p. IV p. 524, note 32: `Nachtrag`: Addendum of vol. IV: not compared.
+- p. IV p. 524, note 33: `Nachtrag`: Addendum of vol. IV: not compared.
+- p. 101, ¶66: `EN. 49 ₂₈`: So in the print; p. 96 (para 47) has "EN. 47 ₂₈" for the same words, also so in the print. Elias of Nisibis is not on disk, so it is open which page is right.
+- p. 85, note 2: `ܡܦܩܬ`: Read on the enlarged scan; ܡܘܥܝܬܐ is sprouting, growth. The text of p. 85 (first half, Nöldeke's quotation from Hippocrates) has the same word, ܡܘܥܝܬܐ, in the print. Corrected in the German: `ܡܦܩܬ ܐܙܒܐ -> ܡܘܥܝܬ ܐܙܒܐ`.
 
 ## Lauraceae (Laurel Family) (pp. 107–124)
 
