@@ -249,6 +249,45 @@ VOL2_DOCS = [
     {"slug": "ii-lauraceae", "kind": "entry", "entry": "ii-lauraceae", "vol": "II",
      "pages": list(range(107, 125)), "source": "itkin", "title": "Lauraceae (Laurel Family)",
      "short": "Vol. II: Lauraceae", "sub": "Volume II, pp. 107–124"},
+    {"slug": "ii-liliaceae-1", "kind": "entry", "entry": "ii-liliaceae-1", "vol": "II",
+     "pages": list(range(125, 139)), "source": "itkin", "title": "Liliaceae (Lily Family), 1: Onion and Leek",
+     "short": "Vol. II: Lily Family, 1", "sub": "Volume II, pp. 125–138"},
+    {"slug": "ii-liliaceae-2", "kind": "entry", "entry": "ii-liliaceae-2", "vol": "II",
+     "pages": list(range(138, 153)), "source": "itkin", "title": "Liliaceae (Lily Family), 2: Garlic and Aloe",
+     "short": "Vol. II: Lily Family, 2", "sub": "Volume II, pp. 138–152"},
+    {"slug": "ii-liliaceae-3", "kind": "entry", "entry": "ii-liliaceae-3", "vol": "II",
+     "pages": list(range(152, 161)), "source": "itkin", "title": "Liliaceae (Lily Family), 3: Asphodel and Autumn Crocus",
+     "short": "Vol. II: Lily Family, 3", "sub": "Volume II, pp. 152–160"},
+    {"slug": "ii-liliaceae-4", "kind": "entry", "entry": "ii-liliaceae-4", "vol": "II",
+     "pages": list(range(160, 185)), "source": "itkin", "title": "Liliaceae (Lily Family), 4: The Lily",
+     "short": "Vol. II: Lily Family, 4", "sub": "Volume II, pp. 160–184"},
+    {"slug": "ii-liliaceae-5", "kind": "entry", "entry": "ii-liliaceae-5", "vol": "II",
+     "pages": list(range(184, 195)), "source": "itkin", "title": "Liliaceae (Lily Family), 5: Grape Hyacinth, Star-of-Bethlehem, Squill",
+     "short": "Vol. II: Lily Family, 5", "sub": "Volume II, pp. 184–194"},
+    {"slug": "ii-liliaceae-6", "kind": "entry", "entry": "ii-liliaceae-6", "vol": "II",
+     "pages": list(range(195, 208)), "source": "itkin", "title": "Liliaceae (Lily Family), 6: Asparagus, Butcher’s Broom, Narcissus",
+     "short": "Vol. II: Lily Family, 6", "sub": "Volume II, pp. 195–207"},
+    {"slug": "ii-linaceae", "kind": "entry", "entry": "ii-linaceae", "vol": "II",
+     "pages": list(range(208, 217)), "source": "itkin", "title": "Linaceae (Flax Family)",
+     "short": "Vol. II: Linaceae", "sub": "Volume II, pp. 208–216"},
+    {"slug": "ii-loranthaceae", "kind": "entry", "entry": "ii-loranthaceae", "vol": "II",
+     "pages": list(range(217, 218)), "source": "itkin", "title": "Loranthaceae (Mistletoe Family)",
+     "short": "Vol. II: Loranthaceae", "sub": "Volume II, p. 217"},
+    {"slug": "ii-lythrariaceae", "kind": "entry", "entry": "ii-lythrariaceae", "vol": "II",
+     "pages": list(range(218, 226)), "source": "itkin", "title": "Lythrariaceae (Loosestrife Family): Henna",
+     "short": "Vol. II: Lythrariaceae", "sub": "Volume II, pp. 218–225"},
+    {"slug": "ii-malvaceae", "kind": "entry", "entry": "ii-malvaceae", "vol": "II",
+     "pages": list(range(226, 251)), "source": "itkin", "title": "Malvaceae (Mallow Family): Cotton and Mallow",
+     "short": "Vol. II: Malvaceae", "sub": "Volume II, pp. 226–250"},
+    {"slug": "ii-meliaceae", "kind": "entry", "entry": "ii-meliaceae", "vol": "II",
+     "pages": list(range(251, 252)), "source": "itkin", "title": "Meliaceae (Mahogany Family)",
+     "short": "Vol. II: Meliaceae", "sub": "Volume II, p. 251"},
+    {"slug": "ii-menispermaceae", "kind": "entry", "entry": "ii-menispermaceae", "vol": "II",
+     "pages": list(range(252, 253)), "source": "itkin", "title": "Menispermaceae (Moonseed Family)",
+     "short": "Vol. II: Menispermaceae", "sub": "Volume II, p. 252"},
+    {"slug": "ii-musaceae", "kind": "entry", "entry": "ii-musaceae", "vol": "II",
+     "pages": list(range(253, 257)), "source": "itkin", "title": "Musaceae (Banana Family)",
+     "short": "Vol. II: Musaceae", "sub": "Volume II, pp. 253–256"},
 ]
 VOL4_DOCS = [
     {"slug": "iv-vorwort", "kind": "entry", "entry": "iv-vorwort", "vol": "IV", "pages": [],
@@ -471,6 +510,9 @@ def scan_img_url(vol: str, page_key: str, img_id: str) -> str:
     return f"{IIIF}/{img_id}/full/1000,/0/default.jpg"
 
 
+FIGURE = re.compile(r'(?:\[p\. \d+\] )?<img src="figures/(\w+)\.png">')
+
+
 def inline(text: str, page: int, ctx: dict) -> str:
     """One paragraph of text -> HTML. ctx: vol, ids (page -> image id), notes ((page, mark) -> n)."""
     s = html.escape(text, quote=False)
@@ -478,6 +520,10 @@ def inline(text: str, page: int, ctx: dict) -> str:
         s = s.replace(f"&lt;{tag}&gt;", f"<{tag}>").replace(f"&lt;/{tag}&gt;", f"</{tag}>")
     s = s.replace("&lt;br&gt;", "<br>").replace("&lt;br/&gt;", "<br>").replace("&lt;br /&gt;", "<br>")
     s = s.replace('&lt;span class="cit"&gt;', '<span class="cit">').replace("&lt;/span&gt;", "</span>")
+    if "&lt;table&gt;" in s:  # a small table of the print; spans, because a table may not stand inside a <p>
+        s = re.sub(r"\s*(&lt;/?(?:table|tr|th|td)&gt;)\s*", r"\1", s)
+        for tag, cls in (("table", "t-tab"), ("tr", "t-row"), ("th", "t-cell t-head"), ("td", "t-cell")):
+            s = s.replace(f"&lt;{tag}&gt;", f'<span class="{cls}">').replace(f"&lt;/{tag}&gt;", "</span>")
     s = re.sub(r"\^\{(.+?)\}", r"<sup>\1</sup>", s)
     s = re.sub(r"_\{(.+?)\}", r"<sub>\1</sub>", s)
     # printed line breaks: re-join words split at a line end ("Te-\nrebinthus"), but keep the
@@ -801,6 +847,11 @@ def doc_html(doc: dict) -> str:
             end_pg = cur["de"]
             pages_lbl = f"p. {row_pg}" if str(end_pg) == str(row_pg) else f"pp. {row_pg}–{end_pg}"
             lbl = html.escape(f"row {row_idx}, {pages_lbl}", quote=True)
+            fig = FIGURE.fullmatch(de["text"])
+            if fig:  # a drawing or a plate of the print: once, over both columns; its caption is the next row
+                row_cls += " fig"
+                alt = html.escape(re.sub(r"<[^>]+>", "", d["en"][grp[0] + 1]["text"]), quote=True)
+                cells = [f'<p class="figure"><img src="figures/{fig.group(1)}.png" alt="{alt}" loading="lazy"></p>']
             row_html = f'<div class="{row_cls}" id="u{row_idx}" data-label="{lbl}"><a class="ln" href="#u{row_idx}">{row_idx}</a>{"".join(cells)}</div>'
             subhead = en.get("subhead")
             if en.get("group") == "botlist":
@@ -1009,6 +1060,7 @@ SECTION_WORDS = {1: 420, 2: 18040, 3: 833, 4: 228, 501: 12118, 502: 13139, 503: 
                  21: 4386, 22: 522, 23: 1256, 24: 101, 25: 14, 26: 22, 27: 8626, 28: 1984, 2901: 15044, 2902: 7966, 2903: 10068, 30: 5822, 31: 516, 32: 631, 3301: 14368, 3302: 9052, 34: 10835, 35: 11964,
                  36: 164, 37: 656, 38: 604, 39: 174, 40: 1008, 41: 7176, 42: 8825, 43: 6171, 44: 287, 45: 369, 46: 424, 47: 1037, 4801: 11521, 4802: 8569, 4803: 9108, 4804: 7127, 4805: 7496, 4806: 13941, 4807: 4150,
                  50: 10340, 51: 13771, 5201: 7539, 5202: 8842, 53: 6561,
+                 5401: 5480, 5402: 5564, 5403: 3122, 5404: 9146, 5405: 3758, 5406: 4435, 55: 3881, 56: 258, 57: 2819, 58: 9034, 59: 321, 60: 120, 61: 1380,
                  115: 539, 116: 2873, 117: 6439, 118: 4247, 119: 1161, 120: 4245, 121: 2924, 122: 372, 123: 261, 124: 458, 125: 1239, 126: 888, 127: 2453, 128: 2857,
                  129: 14869, 130: 7143, 131: 2540, 132: 7281, 133: 4407, 134: 9690, 135: 9175, 136: 3706, 137: 2355,
                  138: 3407, 139: 13162, 140: 5027, 141: 4341, 142: 940, 143: 484, 144: 4986, 145: 3144, 146: 3453,
@@ -1213,6 +1265,13 @@ main.prose .row>p.he.src,main.prose .row .os-pair>p.he.src{margin-bottom:0!impor
 html.os-sent main.prose .row.segd .os-pair+.os-pair{margin-top:1.15em!important;padding-top:1.05em!important}}
 main.flora-entry .row .cit{color:var(--os-muted,var(--muted,#706b62));font-size:.83em}
 main.flora-entry .row>*{min-width:0;overflow-wrap:anywhere}
+.t-tab{display:table;border-collapse:collapse;margin:.3em 0;font-size:.86em;line-height:1.4}
+.t-row{display:table-row}
+.t-cell{display:table-cell;border:1px solid var(--rule,rgba(128,128,128,.4));padding:.2em .45em;overflow-wrap:normal}
+.t-head{font-weight:600}
+main.flora-entry .row.fig>p.figure{grid-column:2/-1;margin:.3em 0;text-align:center}
+main.flora-entry .row.fig img{max-width:min(100%,26rem);max-height:80vh;height:auto;background:#fff;padding:.5rem;border-radius:3px}
+@media (max-width:720px){main.flora-entry .row.fig>p.figure{grid-column:1/-1}}
 main.flora-entry .row{scroll-margin-top:6rem}
 .credit{margin:2.5rem 0 0;padding-top:.6rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
 details.about{background:var(--panel);padding:.6rem .9rem;border-radius:6px;margin:.8rem 0}
