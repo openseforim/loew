@@ -1,0 +1,2490 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 635,
+   "para": 1,
+   "text": "Ficoideae. [p. 635]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 2,
+   "text": "T<small>SCHIRCH</small> 2, 1520 ff."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 2,
+   "text": "F<small>ONCK</small> 29 ff."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 2,
+   "text": "P<small>OST</small> 326. Flora 1, 340. 346. E<small>IG</small> 10. 12. 32 und B<small>ODENHEIMER</small>, Kĕnīmat hamāgēn 13 <i>tr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 3,
+   "text": "Abbildungen: F<small>ORSKÅL</small>, Pl. Tafel VIII: Anab. art., Salsola inermis Forsk., S. imbricata Moq."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 635,
+   "para": 4,
+   "text": "Arabische Ficoideen und andere Seifenpflanzen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 5,
+   "text": "Aizoon canariense L.: AS. 78, S. 4, P. <i>kušjet el-belād, ḥadāḳ.</i> B<small>URTON</small> 275 <i>daʿáʿa.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 6,
+   "text": "— hispanicum L.: S. 199 <i>rokl, rukl.</i> P. <i>ġasūl, jašenīd.</i> Beide dienen zur Sodagewinnung (F<small>OUREAU</small>. R<small>ITTER</small> 14, 454)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 7,
+   "text": "Anabasis articulata Mq.T.: S. 5. 199. AS. 131. 813. P. <i>ʿaǵram, ṭarṭīr, belbel, ḏamarān, baḳel, remeh, rimṯ.</i> Dazu P. <i>ʾušnān.</i> — Abbild. F<small>ORSK</small>. Tafel VIII."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 8,
+   "text": "Arthrocnemum glaucum Ung. St.: AS. 127. 131. 813. S. 7 <i>ḥamd</i> [Anabasis setifera Mq.T., Traganum nudatum Del.: AS. 128], <i>šinān, šimām, ḥatab šachāch.</i> P. <i>ʿušnān, chureise.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 9,
+   "text": "Atriplex Halimus L.: S. 9. 199 <i>ḳaṭaf, raghat.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 10,
+   "text": "— leucocladum Boiss.: <i>roghl, burghul.</i> P. dazu: <i>šaǵaret el-baijāḍīn, ruḏl.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 11,
+   "text": "Bassia (Kochia) muricata L.: S. 9, AS. 86. 803. 813 <i>ʿareim, ʿerejām, ḥaiṯām, ġobeirā.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 12,
+   "text": "Glinus dictamnoides L.: D. 718! E<small>IG</small> <i>tr.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 13,
+   "text": "— lotoides L.: P. <i>ghubeira.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 14,
+   "text": "Gypsophila Rokejeka Del.: S. 23. AS. 791 <i>roḳēḳa, roḳejēḳa,</i> dazu <i>ghobeira.</i> AS. 46 <i>sirr.</i> Oben 335."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 15,
+   "text": "— Struthium L., Wurzel: S. 23 <i>erḳ el-ḥalāwi.</i> Oben 335."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 16,
+   "text": "Inula viscosa Ait.: S. 221 <i>ṣābūn el-ʿarāʾiš.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 17,
+   "text": "Iphione mucronata A. u. Schwf. und I. scabra DC.: AS. 86, S. 26 <i>ḍaffera</i> (R<small>ITTER</small> 14, 453. 502), <i>záfara, dafrā.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 18,
+   "text": "Leontice Leontopetalum L.: AS. 36 M<small>EYERHOF</small> 165 = 501ᵃ <i>raḳaf, ṭaḳtija.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 19,
+   "text": "Limoniastrum monopetalum Boiss.: AS. 813 <i>ʿaǵram el-ḥalūs.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 635,
+   "para": 20,
+   "text": "Mesembrianthemum L., Zaserblume: P. <i>ġasūl.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 21,
+   "text": "[p. 636]^{1}) Mesembrianthemum crystallinum L.: AS. 78. P. <i>ġasūl,</i> S. 30 <i>ġasūl frenǵī</i> (R<small>ITTER</small> 15, 532)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 22,
+   "text": "— Forskalii Hochst.: AS. 78. 758. 812. S. 30. P. <i>semeḥ, samḥ, semḥ, ṭartīr, ḥamd</i> (W<small>ETZSTEIN</small> bei D<small>ELITZSCH</small>, Hiob 30, 4 Brei aus den Körnern. Das eigentliche Wüstenbrot. J<small>ACOB</small>, Beduinenleben 263. O<small>KEN</small> 1676. P. 327)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 23,
+   "text": "— nodiflorum L.: AS. 78. 796. S. 30. P. <i>ġasūl, mullēḥ.</i> D. p. 101: <i>toʿm.</i> Alle zur Sodabereitung. S<small>ARRE</small>-H<small>ZFLD</small>. 112: frisch sind Blätter und Blüten stark wasserhältig."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 24,
+   "text": "— tortuosum L. und — expansum L.: Die narkotische Wurzel ist die channa, ein Genußmittel der Hottentotten (T<small>SCHIRCH</small> 3, 729)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 25,
+   "text": "Mollugo hirta Thbg.: U<small>PHOF</small> 165. S. 147 <i>daḥi, ḥašfe.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 26,
+   "text": "— glinus A. Rich.: P<small>HILBY</small> <i>chubbaiz.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 27,
+   "text": "Salicornia fruticosa L.: AS. 127. S. 41. 204. D. <i>ġassūl, ḥamḍ, chrēs, chrēsi, chorēš, ḳrēna.</i> AS. dazu: <i>ḥaṭab haddāde, abu-sāḳ, bu-sāḳ, bawwāl.</i> D. dazu: <i>ʿaǵram, chureise.</i> S<small>EETZEN</small> 3, 45: Eine Art Glasschmalz, Salicornia, <i>öddué,</i> wovon man glaubt, es bringe die Kamelkrätze entweder hervor oder es heile sie."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 28,
+   "text": "— herbacea L.: P. <i>ḳali.</i> F<small>ONCK</small> 31."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 29,
+   "text": "Salsola: AS. 128 ff. 183. Flora 1, 340. D. <i>ḥandrūṯ? ǵūmīle.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 30,
+   "text": "— foetida Del.: S. 41 <i>chrēt.</i> AS. 130 <i>mullēḥ, tartīr, ḥād, woḳēd, kriš.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 31,
+   "text": "— Forskalii Schwf.: S. 152. 171 <i>harm.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 32,
+   "text": "— inermis F.: S. 41. P. <i>gummēli, nadāwa.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 33,
+   "text": "— Kali L.: S. 41 <i>šōḳ aḥmar.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 34,
+   "text": "— rigida Pall. var. tenuifolia Boiss.: P. <i>churait.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 35,
+   "text": "— spissa MB.: S<small>ARRE</small>-H<small>ZFLD</small>. 152 <i>rimmath.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 36,
+   "text": "— tetragona Del.: S. 204 <i>gill, ḥármak.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 37,
+   "text": "— tetrandra Forsk.: AS. 129. S. 41. P. <i>ḏamrān (zamrān).</i> P. dazu: <i>ṯulaijiṯ, ʿarād, ġill.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 38,
+   "text": "— vermiculata: S. 204 <i>uūsra, serīf.</i> AS. 130!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 39,
+   "text": "— Volkensii Sf. A.: S. 41 <i>arémbe.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 40,
+   "text": "Sapindus trifoliatus L., Frucht: S. 41 <i>rīte</i> (Sapotaceae)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 41,
+   "text": "Saponaria officinalis L., Wurzel: M<small>EYERHOF</small> 501ᶜ <i>ṣābūnija.</i> Oben 335."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 42,
+   "text": "— vaccaria L.: AS. 46 <i>fūl-el-arab.</i> Oben 335."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 43,
+   "text": "Schanginia baccata: AS. 128 <i>mullēḥ, tahama, tartīr.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 44,
+   "text": "— hortensis Mq.T.: <i>tartīr (ḳaṭaf).</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 45,
+   "text": "Statice Bonduellii Lest.: S. 204 <i>ḥarša, ḥarsa.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 46,
+   "text": "— Limonium L.: S 204 <i>teselġa, teselḳa,</i> 44 <i>ʿorḳ angibār.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 636,
+   "para": 47,
+   "text": "— pruinosa Vahl.: AS. 813 <i>ḥalajūn, fušfāš.</i> S. 44. 205 <i>chorēš, girš, kušāʿl.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 48,
+   "text": "[p. 637] Statice Thouini Viv.: S. 205 <i>chadda, rīš el-cholār.</i> ZDMG. 65, 340 <i>ḥarša.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 49,
+   "text": "— tubiflora Del.: S. 44 <i>zēta.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 50,
+   "text": "Trianthema monogyna L.: S. 172 <i>ruḳma, riḳma.</i> B<small>URTON</small> 275 <i>rumaiḥ.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 51,
+   "text": "— pentandra L.: S. 156 <i>roḳama.</i> Socotra 160 <i>ḫédis, haddihss.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 52,
+   "text": "— sp. <i>ḳuwaifa.</i> P<small>HILBY</small>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 637,
+   "para": 53,
+   "text": "Seife."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 54,
+   "text": "Es ist nicht begründet, wenn das M<small>EYER</small>sche KL. sagt: vielleicht haben die Phöniker die Seife erfunden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 54,
+   "text": "Die Erfindung wurde dem Hermes Trismegistus zugeschrieben (E. W<small>IEDEMANN</small> LIV 317. v. L<small>IPPMANN</small>, Alchemie 670)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 55,
+   "text": "Die Wanderung des Wortes Seife, σαπώνιον (B<small>ECKMANN</small> 4, 4. v. L<small>IPPMANN</small>, Alchemie 86. 117) bis zu arab. <i>ṣābūn</i>*) zeigt, daß Plinius**) im Rechte ist, wenn er die Erfindung den Galliern zuschreibt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 55,
+   "text": "Der persische Pharmakologe Mowaffaḳ sagt: Aus Fetten wird auch Seife bereitet, doch sind die in Persien wachsenden Seifenpflanzen ebenfalls zum Waschen und Reinigen von Kleidern und Teppichen gebräuchlich (v. L<small>IPPMANN</small> 2, 92)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 55,
+   "text": "Der Orient ist den Seifenkräutern trotz der Verbreitung der Seife bis heute treugeblieben."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 55,
+   "text": "Jedenfalls war dem orientalischen Altertum unsere harte, trockene Waschseife unbekannt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 55,
+   "text": "Schon der alte K<small>NAPP</small> (I 333) hat bemerkt, daß L<small>UTHER</small> Seife ungenau statt Laugensalz gebraucht, und daß der von ihm so wiedergegebene biblische Ausdruck <i>bōrīt</i> vegetabilisches, <i>neter</i> mineralisches Laugensalz bedeutet (Jer. 2, 22. Mal. 3, 2). <i>bōr</i> dient zum Waschen als Seife (Hiob 9, 30) und zum Schmelzen der Metalle (Jes. 1, 25)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 55,
+   "text": "An letzterer Stelle hat man dafür <i>kur,</i> Schmelzofen, vorgeschlagen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 56,
+   "text": "„Es werden bei den Arabern sehr verschiedene Pflanzen zur Sodagewinnung und Seifenbereitung verwendet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 56,
+   "text": "Man erhält diese Soda oder das Laugensalz (<i>al-ḳali,</i> das aber auch Salicornia herbacea L. bezeichnet) aus der Asche dieser Pflanzen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 56,
+   "text": "Es wird mit Olivenöl vermischt und in sehr einfachen Seifensiedereien ganz nach der ererbten alten Weise verarbeitet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 637,
+   "para": 56,
+   "text": "Überall im Heiligen Lande werden daher diese Seifenkräuter geschätzt und gesammelt [p. 638] und besonders in Gaza, Jerusalem, Nābulus und Damaskus den Seifenfabrikanten verkauft“ (F<small>ONCK</small> 30)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 57,
+   "text": "<i>Arabisch</i> <i>ḳali</i> Salicornia herbacea L. Glasschmalz: P. D. F<small>ONCK</small> 31. Dies arabische Wort entspricht syr. ᵃ) ܩܠܝܐ (B<small>UDGE</small>, Syr. Med. 2, 243 falsch: frictio tritici), ᵇ) قلى Bṭ. 2, 316. BA. BB. Ἰστρ + ικον Pf. 306 ff., ᶜ) ܐܢܝܩܘܢ BB. 210—271. 298, richtig <i>tr.</i> ܐܣܛܪܝܩܘܢ. ᵃ) D<small>UVAL</small>-B<small>ERTHELOT</small> II 101. Üb. 197. Jüd.-aram. קוליא Er. 28ᵃ. Aruch = ᵇ). Pf. 43. Ph. קלי Kali, potasse (E<small>INHORN</small>, Ab. haad. 204)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 58,
+   "text": "<i>Neusyrisch</i>: ܩܠܝܫ, ܩܠܝܕܫ Pflanzenasche (M<small>ACLEAN</small>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 59,
+   "text": "v. L<small>IPPMANN</small> 2, 329: „Die älteste persische Pharmakopoe des Mowaffaḳ (975 n. Chr.) führt verschiedene Alkalikräuter und <i>ḳalja</i> als Produkt ihrer Verbrennung schon als etwas Gewöhnliches an."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 59,
+   "text": "Der spanische Araber Abul-Ḳasim (936—1016) schildert sehr eingehend, wie man Herba alkali verbrennt und extrahiert, die Lauge zum Trocknen bringt und das Salz weiterreinigt, wie die natürliche Soda."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 59,
+   "text": "Auch Ibn Awwām gedenkt der Pflanze Kali (III 173. 186)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 59,
+   "text": "In den unter arabischem Einfluß stehenden Ländern faßten Anbau und Verarbeitung der Alkalikräuter schon sehr frühzeitig und dauernd Boden.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 60,
+   "text": "Zu den letzten am Toten Meere sich behauptenden Pflanzen gehört neben dem Retemstrauche das Seifenkraut <i>ʿaǵram</i> (R<small>ITTER</small> 15, 643)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 60,
+   "text": "Eine Salicornia am Toten Meere (726)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 60,
+   "text": "Bei Chanzīre am Toten Meere <i>kölly</i> (lies <i>ḳali</i>), eine korallenförmige Salicornia (592)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 60,
+   "text": "An der Arnon-Mündung: <i>asba</i>: Salicornia (586)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 60,
+   "text": "Am unteren Jordan bis zum Einfluß ins Tote Meer nur einzelne Salz- und Kalikräuter: <i>ḥubeibe</i> der Araber, Salicornien nach S<small>CHUBERT</small> (552)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 60,
+   "text": "Bei Jericho <i>addeb,</i> eine Salsola? (514)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 60,
+   "text": "Auf der Sinai-Halbinsel Sodapflanzen, z. B. Kochia eriophora (14, 344) Salicornia (<i>öddue</i>) (14, 838) in der Wüste et-tih recht einheimisch."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 60,
+   "text": "Auch ein <i>aǵrim</i>-Kraut, vielleicht eine Art Soda, da es die Beduinen sammeln, trocken und zerrieben zur Wäsche gebrauchen (778)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 61,
+   "text": "Anabasis articulata Forsk.: P. 692, R<small>ITTER</small> 9, 70 zu Seifenlauge."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 61,
+   "text": "Arthrocnemum glaucum Del. und Salicornia fruticosa L. P. 326. 686. R<small>ITTER</small> 17, 1561."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 62,
+   "text": "Sodaasche zur Seifenbereitung aus verbrannten Salzkräutern hergestellt, wird auf Kamelen nach Nablus gebracht (R<small>ITTER</small> 370)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 62,
+   "text": "Die Araber bringen die Seifenasche und ihr Kali aus der Belḳa."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 638,
+   "para": 62,
+   "text": "Die Asche des Krautes Schiraan [lies: <i>šinān</i>] gilt als die beste der südlich von Damaskus gelegenen Gegend, während man die [p. 639]^{1}) von Palmyra für die beste im nördlichen Syrien hält."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 62,
+   "text": "Über die Art des Einkaufs der Seifenasche in eṣ-ṣalt bietet R<small>ITTER</small> interessante Einzelheiten (1130)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 63,
+   "text": "Acht Stunden von Aleppo am See <i>Ǵibul</i> reichlich Salsola oder Salzkräuter, Barille nach G<small>UYS</small>, die eigentliche Salsola sativa, wahrscheinlich hier nur wilde Salzkräuter (R<small>ITTER</small> 17, 1696), aus denen das gute Kali zu den syrischen Seifenfabriken durch Verbrennen in der Grube gewonnen wird."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 64,
+   "text": "Kali wird in der Wüste um Damaskus für dessen Markt und Fabriken viel bereitet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 64,
+   "text": "Selebi-Araber brennen aus Kräutern, die sie <i>chuddraife, ruggot</i> und <i>kultaff</i> nennen, Asche, die sie den Seifenfabriken verkaufen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 64,
+   "text": "Die beste Asche wird aus dem Kraute <i>šinon</i> gebrannt, das wie eine Koralle wachsen soll: eine Kalipflanze (R<small>ITTER</small> 17, 1391)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 64,
+   "text": "Er führt aus S<small>EETZEN</small> 1, 279 an: Man haut die Pflanze mit der Hacke ab, braucht die Blüten als Seife, bringt sie aber auch nach Damaskus."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 64,
+   "text": "Vom ersten September an dauert der Schnitt 32—44 Tage."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 64,
+   "text": "Um Palmyra erntet man durchs ganze Jahr."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 64,
+   "text": "Die grüne Pflanze wird in einer Vertiefung zu <i>kali ḥaǵar</i> gebrannt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 64,
+   "text": "Dies wird zerschlagen und zu 80—120 Piaster der Zentner verkauft."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 64,
+   "text": "Getrocknete Pflanzen geben <i>kali naǵim,</i> ein unreines Kali, zu 25 Piaster der Zentner."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 64,
+   "text": "Die festen Stücke darunter heißen <i>charrs,</i> zu 50—60 Piaster."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 64,
+   "text": "Die trockenen werden ohne Vertiefung verbrannt, die frischen aber in einer Vertiefung und dabei stets umgerührt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 65,
+   "text": "Direktor J<small>ÁVORKA</small> 5. I. 1927: „<i>Ibn Baiṭār</i> gibt die Beschreibung einer Seifenpflanze <i>šaǵara abi-malik</i> nach <i>Ġafeḳī</i> (M<small>EYER</small> 3, 214)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 65,
+   "text": "L<small>ECLERC</small> sucht darin eine Saponaria oder Scrophularia, ebenso in <i>kundus.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 65,
+   "text": "Saponaria geht aber nicht, denn sie hat keine ‚sägeförmig eingeschnittenen Blätter‘."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 65,
+   "text": "Scrophularia hat solche, ist in Palästina vielfach vertreten, aber von ihrem Saponingehalt ist nichts bekannt.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 66,
+   "text": "„Des Plinius struthion (radicula, herba lanaria), als dessen Heimat Asien angegeben wird, ist eine Gypsophila, obwohl des Plinius Beschreibung auf diese nicht sehr paßt.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 67,
+   "text": "„Gypsophila-Arten mit dicker Wurzel aus dem Gebiet sind: G. damascena Boiss., auch aus den Steppen am Euphrat (H<small>ANDEL</small>-M<small>AZZETTI</small>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 67,
+   "text": "G. ruscifolia Boiss.: von den Libanon- und Antilibanon-Tälern bis Persien und Kurdistan."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 67,
+   "text": "G. pallida Stapf in Mesopotamien."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 67,
+   "text": "G. Rokejeka Del. im Gebiet, in Mesopotamien häufig, die Wurzel dick genug."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 639,
+   "para": 67,
+   "text": "G. trichotoma var. anatolica (Boiss. et Heldr.) Bornm. [p. 640] in Mesopotamien; arabisch <i>wdena.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 67,
+   "text": "G. ortegioides (Fisch. et Mey.) Boiss.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 68,
+   "text": "„Saponaria officinalis L. wächst wild nur in Europa und im Norden von Kleinasien, im Kaukasus und in Westsibirien, sonst nur als Zierpflanze oder dem Saponin zuliebe gebaut."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 68,
+   "text": "Sie ist das struthion der Griechen.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 69,
+   "text": "„Aus Syrien und Mesopotamien ist sonst keine Seifenpflanze bekannt, man müßte denn an das schwach saponinhaltige, im Libanon seltene Melendryum oder an die in Egypten nicht vorkommende Gypsophila paniculata ‚radix aegyptiaca‘ denken.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 70,
+   "text": "Plin. 19, 18: Das sogenannte Waschkraut — radicula — enthält einen zum Waschen der Wolle dienlichen Saft ..."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 70,
+   "text": "Angepflanzt wächst es überall, vorzügliches aber und von selbst in [Klein-] Asien und Syrien, jenseits des Euphrats indessen das geschätzteste ..."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 70,
+   "text": "Es heißt bei den Griechen struthion ..."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 71,
+   "text": "K<small>ÜLB</small> z. St: Es kann hier wohl nur Gypsophila Struthium L., das seifenartige Gipskraut, oder Saponaria off. L., das gemeine Seifenkraut, gemeint sein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 71,
+   "text": "Nach J<small>ÁVORKA</small> ist struthion der Griechen Saponaria off. L., struthium des Plinius aber eine Gypsophila."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 71,
+   "text": "Struthion der Griechen halten auch F<small>RAAS</small> 107 und ihm folgend L<small>ENZ</small> 633 für Saponaria."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 71,
+   "text": "Nach ersterem verwechselt es Plinius mit einer andern aus Syrien kommenden Färberwurzel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 71,
+   "text": "Er bemerkt 108: Daß man auch Gypsophila Struthium L. verwenden kann, hat man neuerlich erfahren; allein diese Pflanze hat sich in Griechenland nicht gefunden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 71,
+   "text": "Er fragt: ob nicht G. dianthoides ebenso gebraucht werden kann und vielleicht des Theophrast Wurzel aus Syrien ist?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 72,
+   "text": "Struthium, sagt N<small>EUBURGER</small> (Technik des Altertums ² 179), dürfte Gypsophila Struthium sein, deren Wurzel heute noch im Orient zum Waschen der Schals dient und unter dem Namen Seifenwurz zu uns eingeführt wird."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 72,
+   "text": "In Indien benutzte man die Wurzel verschiedener Sapindus-Arten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 73,
+   "text": "Seifenkraut heißen sehr verschiedene Gewächse, z. B. Soapwort: Saponaria off. L. (T<small>SCHIRCH</small> 1, 542. P. 132), <i>šerš ḥalāwi</i>, wegen der Seifenwurzel zur Wollwäsche kultiviert."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 73,
+   "text": "Nach L<small>EUNIS</small> ist es die Seifenwurzel der Alten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 74,
+   "text": "Spanische oder egyptische Seifenwurzel (L<small>EUNIS</small> p. 282): Gypsophila Struthium L., seifenartiges Gipskraut."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 640,
+   "para": 74,
+   "text": "Ungarisch heißt nach J<small>ÁVORKAS</small> Flora Seifenkraut, szappanfű: Saponaria off. L. und Vaccaria pyramidalis Medic. (344. 334); Seifenwurzel, szappangyökér: Gypsophila paniculata L. (333) [Természettudományi [p. 641]^{1}) Közlöny 48 — 1916 — 412: weiße ungarische Seifenwurz, während Saponaria off. L. die rote ungarische Seifenwurz ist]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 74,
+   "text": "Seifenblume, szappanvirág: Melandrium album (Mill.) Garcke (331). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 74,
+   "text": "Wildes Seifenkraut, vad szappanfű: Silene vulgaris (Mnch.) Garcke (323)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 75,
+   "text": "<i>Syrer</i>: ᵃ) Στρούθιον = ᵇ) كُنْدُس BB. 139. 226. Diosk. I 302 Spr. Pf. 305. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 75,
+   "text": "BB. 1330 ᵃ) <i>tr.</i> = ᶜ) ܩܢܕܘܫ = ᵈ) ܥܕܪܝܐ, dazu ein scharfes Nieskraut ᵉ) πταρμικόν = ᵇ). Diosk. I 303 Spr. δριμεῖα."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 75,
+   "text": "BB. 1333: ᵃ) <i>tr.</i> = ᵈ) ᵇ). 1334: ᵃ) <i>tr.</i> = BS. ᵈ) ᵇ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 75,
+   "text": "Dazu bemerkt aber BB. oder BS.: ᵃ) sei nicht = ᵇ), sondern ᵉ) <i>ʿarṭānītā</i> und dafür spricht, was Diosk. über dieses Mittel sagt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 75,
+   "text": "Ähnlich Gabriel im Namen Galens: ein Kraut zur Wollwäsche, wozu ja <i>ʿarṭānīta</i> wirklich taugt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 76,
+   "text": "BB. 1804 (in ܩܢܢܘܫ verschrieben 1811 n. 12) ᶜ) = ᵈ) ᵇ): die Araber halten es für خربق الابيض — das geht auf die <i>Nieswurz</i>, ᵉ). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 76,
+   "text": "Gal.-Üb. 297. List 158 (Gal. XII 131) ᵃ) = ᵈ) = ᵇ). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 76,
+   "text": "BB. meint: Wenn Honein <i>kundus</i> für struthion setzt, meine er, wie Gabriel ܦܛܪܢܝܩܘܢ, d. h. ᵉ), was bei Diosk. vorhergeht [beide verursachen Niesen, wie der weiße Helleborus Diosk. I 627 Spr.], d. i. Achillea ptarmica L. Das sei aber falsch, denn struthion sei Saponaria."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 77,
+   "text": "H<small>OFFMANN</small>, Auszüge 208 Beth Edkroi = Seifenkrauthausen: ᵈ) = ᵇ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 77,
+   "text": "Ein Struthionteich (K<small>RAFFT</small>, Topogr. Jerus. 177. R<small>ITTER</small> 16, 397)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 77,
+   "text": "Fraglich ist ܦܩܘܪܕܩܐ BB. 1600 n. 2. PSm. 3224. 3500."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 78,
+   "text": "<i>Araber</i>: ᵇ) Sha 1738 = ᵃ). Herbe aux foullons. Pf. 306. K<small>RONER</small>, Maim. passim."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 78,
+   "text": "G<small>UIGUES</small>: Gypsophila Str. L., saponaire d’Orient."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 78,
+   "text": "Struthium = radix lanaria = Gypsophila: Scribonius Largus bei T<small>SCHIRCH</small> 1, 578. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 78,
+   "text": "J. J. H<small>ESS</small>: „L<small>ECLERC</small>, Bṭ. no. 1179: Ḥonein hat ᵇ) bei Galen zu Unrecht für ᵃ) gesetzt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 78,
+   "text": "Danach ist es nicht Saponaria."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 78,
+   "text": "In der Scala des Šems er-Rijāse p. 11 steht πταρμική (so) = ᵇ).“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 78,
+   "text": "Das ist der Nachhall der obigen Glossen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 79,
+   "text": "Ich komme hier auf Flora 2, 160 Veratrum album zurück, das Aßaf קינדוש nennt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 79,
+   "text": "B<small>ERGGREN</small> ms.: <i>charbaḳ ʾabjaḍ</i> und كندس, قندس: Veratrum flore subviridi (d. h. die blaßgrünen Blüten des Veratrum album!) Tournef. = Helleborus albus."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 79,
+   "text": "Man findet jetzt bei T<small>SCHIRCH</small> 3, 728 die Geschichte des „weißen“ und „schwarzen“ Helleborus in gründlicher Darstellung."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 641,
+   "para": 80,
+   "text": "Gal.-Üb. 294 πταρμική <i>tr.</i> Wörtlich ܕܡܥܛܫ oder ܡܥܛܫܢܐ *), Diosk. I 302. BB. „ähnlich dem abrotonon“ شبيه بالقيصوم (PSm. 2605. 2865)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 81,
+   "text": "[p. 642] Aßaf 110 V<small>ENETIANER</small>: struthion = קונדוש המעטיש der niesenerregende <i>ḳunduš</i>, 153 zum weißen helleboros: קונדוש ... עשב המעטיש und 158 צִררא = struthion = herba lanaria."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 81,
+   "text": "Da die Gal.-Üb. List 158 (Gal. XII 131) für كندس syrisch ܥܕܪܝܐ setzt, kann das rätselhafte Wort des Aßaf nur aus עדריא entstellt sein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 81,
+   "text": "V<small>ENETIANER</small> wollte nach dem Synonym des Diosk. I 302 Spr. I 227 W. <i>tr.</i> κέδρον [LA. κερδον, καρδον] עדרא lesen; aber dies Synonym beweist für das aramäische Wort des Aßaf nichts."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 81,
+   "text": "Auch persich συρις hilft nicht weiter."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 81,
+   "text": "Einmal hat übrigens auch BB. den Fehler ܥܪܕܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 82,
+   "text": "Hier ist noch eine Glosse (BB. 1858) zu erledigen: ܩܬܪܝܣܘܘܢ ᵃ) فراسيون ᵇ) ܒܨ̄ ܥ̄ ܕܡܐ ܒܚܝܠܗ ܠܣܦܘܢܐ [ܝܘܢ ... ܘܢ]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 82,
+   "text": "Für prasion und Seife ist kein Zusammenhang zu finden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 82,
+   "text": "Da die Glosse aus einem alten Kodex herrührt, dessen Lesarten gewöhnlich sehr entstellt sind, muß man sich die Glossen arabisch ohne diakritische Zeichen umschreiben: ᵃ) ڡمرسون, ᵇ) ڡراسمون."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 82,
+   "text": "Das ist aus ستروتيون verlesen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 82,
+   "text": "Ich habe für diese Vermutung die Zustimmung N<small>ÖLDEKES</small>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 83,
+   "text": "<i>bōrīt</i> bh. und mišnisch: Auf die Frage, wie lange Quellwasser als vom Regen herrührend zu betrachten sei, sagt R. Joḥanan jMk. I 80ᵇ₁. ₃: bis die <i>bōrīt</i> aufblüht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 83,
+   "text": "Diese LA. Gzbgr.s, <i>ha-bōrīt</i>, ist die richtige, nicht die der edd: <i>ḥbrit.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 84,
+   "text": "Dieser Ausspruch bietet uns die Handhabe, festzustellen, welche Pflanze R. Joḥanan, für Realien ausschlaggebende Autorität, unter <i>bōrīt</i> verstand."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 84,
+   "text": "Es ist die nach dem Regen erscheinende Mesembrianthemum Forskalii Hochst., eine Zaserblume."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 84,
+   "text": "M<small>USIL</small> (3, 152) berichtet: „Die größte Wohltat für die Wüste ist die <i>semḥ</i>-Pflanze."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 84,
+   "text": "Nach <i>ṯrajja</i>-Regen zeigt sich diese zarte Pflanze in großen Mengen auf den Hammade-Flächen und reift nach acht Wochen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 84,
+   "text": "Sie wird in Säcke gesammelt, mit Wasser begossen und ihre schießpulvergroßen Körner werden aufbewahrt, um wie Getreide verwendet zu werden.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 84,
+   "text": "Die Pflanze wächst nach P<small>OST</small> 527 in Palästina im Frühling: sandy places; south of Dead Sea."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 642,
+   "para": 85,
+   "text": "Die Nahrung der ʾAtarwe besteht aus <i>semḥ</i>, Milch, Heuschrecken, Wüstenhonig und nur selten aus Weizen, Gerste oder <i>dura</i> (M<small>USIL</small> 123)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 86,
+   "text": "[p. 643]^{1}) In den Oasen besteht die Süßspeise, <i>ḥalawa</i>, aus Milch, Dattelhonig und <i>semḥ</i>-Mehl (M<small>USIL</small> bei H<small>ROZNY</small>, Das Getreide im alten Babylonien 1914, 138)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 87,
+   "text": "Ungenau bei R<small>ITTER</small> 15, 532 <i>semm</i>, lies <i>semḥ</i>, Brotzusatz der Beduinen am Sinai."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 88,
+   "text": "M. Forskalii Hochst. heißt nach AS. 78, D. 713, S. 30. 81 <i>samḥ. semḥ.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 89,
+   "text": "M. nodiflorum L. heißt <i>ġāsūl</i>, nach 30. 61. 71 auch <i>mulleḥ</i> *)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 90,
+   "text": "M. crystallinum L. nach AS. 78 <i>ġāsūl</i>, nach S. 30. 61 <i>ġāsūl frenǵi.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 91,
+   "text": "Maimuni, der Sabb. 9, 5 <i>bōrīt</i> durch <i>ġāsūl</i> erklärt, folgt der Ansicht R. Joḥanans, obwohl er den allgemeineren Ausdruck <i>ġāsūl</i> statt des speziellen <i>semḥ</i> gebraucht (H. Zizit 2, 2. Nidda 9, 6. N<small>ATAN</small>, Anon. WB. 38)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 92,
+   "text": "S<small>EETZEN</small> beschreibt 3, 115 unsere Pflanze als kaum handbreithohes, blaßgrünes Gewächs aus kurzen, zylindrisch-ovalen Gelenken von der Dicke eines kleinen Fingers."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 92,
+   "text": "Die Beduinen verwenden ihre Körner mit dem Getreide zu Brot."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 92,
+   "text": "Auch E<small>UTING</small>, Tagebuch 1, 96, bei J<small>ACOB</small>, Beduinenleben 263 angeführt, beschreibt die Pflanze."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 92,
+   "text": "R. Joḥanan erklärt also, als Regenwasser sei das Wasser zu betrachten, sobald nach dem Regen die Zaserblume (Mesembr.) aufblüht (<i>tifraḥ</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 92,
+   "text": "Diesem Termin fügt R. Tanḥum b. Ḥijja hinzu: Die Bestimmung gilt, bis [die Zaserblumen] wie Gänsefüße werden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 92,
+   "text": "Das wird auf die Entwicklung der halbrunden, warzigen Blätter — folia teretia ... tuberculata — infima connata — gehen (F<small>ORSK</small>. p. 98)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 93,
+   "text": "Ich habe OLZ. 1918, 190 für biblisch und mišnisch <i>ʾāhāl</i> die Bedeutung Mesembrianthemum nodiflorum L., Eiskraut, festgestellt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 93,
+   "text": "Auch für Num. 24, 6 <i>ʿāhālīm</i> gilt diese Bedeutung: das weitausgebreitete Lager wird mit der nach dem Regen erscheinenden Eiskrautdecke des Bodens treffend verglichen. <i>ʾāhāl</i> steht für <i>bōrīt</i> Targ. Hiob 9, 30. Falsches hierüber MZs. 40, 139. Unten 646."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 94,
+   "text": "Die wörtliche Übersetzung von Mesembrianthemum — <i>peraḥ ha-ṣohorajīm</i> bei H<small>A</small>-R<small>EUBĒNĪ</small>, Dict. lat. ar. hébreu 13, ist ebenso überflüssig, wie die moderne paläst.-hebräische Nachbildung des arabischen Wortes durch <i>ʿaššūl.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 643,
+   "para": 95,
+   "text": "J. J. H<small>ESS</small> 25. IX. 1925: „Auch ich habe <i>bōrīt</i> als <i>ġāsūl</i> angesehen, und zwar auf Grund von der Scala magna des Šams ar-Rijāsah (vor 1319), Ausgabe von L<small>ORET</small> p. 15: <i>bourthos</i> und <i>bouritha</i> beides; <i>ġāsule.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 96,
+   "text": "[p. 644]^{1}) Das mišnische <i>bōrīt karšinnā</i> siehe Flora 2, 482. Über Borit und Borax siehe v. L<small>IPPMANN</small> 1, 85. 129."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 97,
+   "text": "<i>Pflanzenrohsoda</i> gewinnt man am Mittelmeer durch Verbrennung von Salsola-, Salicornia-, Kochia-, Statice- und Atriplex- und Mesembrianthemum-Arten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 97,
+   "text": "Sie kommt als grauer oder graubrauner, an der Luft zerfallender und zerreibbarer Stoff in den Handel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 97,
+   "text": "Am meisten Soda enthält unter den Mesembrianthemum-Arten M. crystallinum."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 97,
+   "text": "Es wurde darum vom Kaplande nach den Kanarischen Inseln gebracht und früher kultiviert."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 97,
+   "text": "In Egypten wurde M. copticum und M. nodiflorum verwendet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 97,
+   "text": "Nach Griechenland verpflanzten die Türken M. crystallinum und bereiteten aus diesem und aus dem dort einheimischen M. nodiflorum durch Verbrennen Soda."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 97,
+   "text": "[A. v. D<small>EGEN</small> 29. VIII. 1917.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 98,
+   "text": "Das alte Kaufmännische Lexikon (1843) läßt vegetabilische Soda bereiten: ᵃ) Spanische Barilla aus der Asche von Salsola. ᵇ) In Frankreich aus Salicornia und Salsola-Arten sowie aus Atriplex portulacoides und Statice Limonium. ᶜ) Kapsoda aus Fucus buccinalis. ᵈ) In der Normandie aus Seetangarten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 98,
+   "text": "Endlich verzeichnet es auch chemisch erzeugte, künstliche rohe Soda."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 99,
+   "text": "J. J. H<small>ESS</small> 9. VIII. 1924 schrieb mir zu Flora 3, 69: „ريتة, bei N<small>IEBUHR</small>, Beschreibung Arabiens p. XLVII ist richtig geschrieben, denn N<small>IEBUHR</small> sagt, es laute ähnlich wie bo<i>rīt</i> und sei fructum plantae siccum ... quae spumam dat saponis instar."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 99,
+   "text": "Es ist die Frucht von Sapindus emarginatus Vahl, auch S. trifoliatus L., S. mucorossi Gärt. und der Name stammt aus dem Hindustānī ريتها <i>rīthā</i>, skr. <i>riṣṭa</i>: F<small>ALLON</small>, New hindust.-engl. Dict. p. 721ᵇ. Diese Seifenbeeren werden in Jemen eingeführt. <i>zēta</i> ist in Midjan und Arabien Lavendula coronopifolia Poir."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 99,
+   "text": "(B<small>URTON</small>, Midian revisited 2, 277. V<small>ELENOWSKI</small> p. 5).“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 100,
+   "text": "Auch nach M<small>EYERHOF</small> 501ᵇ ist <i>rītā</i> die Frucht von Sapindus trifoliatus L. D<small>OZY</small> ريتة, in Jemen eine getrocknete Frucht, die in kaltem Wasser einen Schaum wie Seife gibt: man wäscht damit Kleider und Metalle (aus N<small>IEBUHR</small>, Beschr. Arab. p. XXXI)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 101,
+   "text": "Über talm. <i>bōrīt</i> = <i>zātā</i> siehe Flora 3, 69."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 102,
+   "text": "ᵃ) אהל ᵇ) ܐܚܠܐ von ܚܠܠ חלל Pa. Af. waschen, ܡܚܠܠ يغسل BA. ܚܘܠܠܐ lotura; also: Waschkraut."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 102,
+   "text": "(Ph. bei E<small>INHORN</small>, Ab. haad. 203 Salsola.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 103,
+   "text": "Assyrisch <i>uḫulu</i>, Kalipflanze (K<small>ÜCHLER</small>, Ass.-bab. Med. 106. ZDMG. 69, 95)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 103,
+   "text": "Lauge, Soda (H<small>ROZNY</small>, Bier p. 6 n. 4)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 644,
+   "para": 103,
+   "text": "Seifenpflanze (D<small>EL</small>., HWB. 43)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 104,
+   "text": "[p. 645]^{1})^{2}) B<small>EZOLD</small> verdanke ich folgende Auskunft [22. VII. 1915]: „J<small>ASTROW</small>, Transactions 378 erkennt die Identität von <i>uḫulu</i> und syr. <i>ʾaḥlā</i> an, will aber auch alkali als Korruption dieses Wortes ansehen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 104,
+   "text": "Die Liste hat <i>mangu</i>, <i>ḳaḳulu</i> (cardamom) und <i>šamēṭu</i>. ‚Are these perhaps all to be regarded as names of different varieties of <i>uḫūlu</i>, which word thus turn out to be a generic designation?‘“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 105,
+   "text": "<i>Syrer</i>: ᵇ) = شنانة G<small>OTTHEIL</small>, Folk.-Med. 39 „lye“. اشنان BA. BB. EN. ᶜ) ܐܚܠܐ, ᵈ) ܐܚܠܐ KDg. 77₁₄ Bickell."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 105,
+   "text": "BHebr. Zeph. 2, 9 L<small>ANGE</small>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 105,
+   "text": "Audo: ein Kraut, womit man Kleider wäscht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 105,
+   "text": "Cardahi hat ᵈ) und ᵉ) ܐܘܚܠܐ: حُرُض, أشنان."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 105,
+   "text": "ZfS. 5, 139: <i>ʾišnān</i>, Kalipflanze, schon von R<small>AUWOLFF</small> abgebildet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 106,
+   "text": "ᵉ) Gal.-Üb. 256. List 68 = δορύκνιον, ebenso Honein. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 106,
+   "text": "Gabriel ᶠ) ܒܪܬ ܐܘܚܠܐ — ᵍ) اشنان دانه Diosk. I 569 Spr."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 107,
+   "text": "ʰ) ܐܚܠܐ ܕܩܨܪ̈ܐ = ܐܙܓܙܘܪܝܘܢ BB. 99₁₀. 104₂₄: ᵈ) D<small>UVAL</small>: αἰγίλωψ?? BB. 28. اشنان القصّارين BB. 43 رمث القصّارين."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 107,
+   "text": "Dazu mss. راثا, LA. زاتا."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 108,
+   "text": "ⁱ) ܐܦܘܣܘܣ BB. 255??"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 109,
+   "text": "ᵏ) ܐܚܠܐ ܕܒܪܐ, ˡ) ܐܚܠܐ ܣܘܪܝܝܐ زاتا, اشنان, ᵐ) ܐܚܠܐ ܦܪܣܝܐ — فارسى."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 110,
+   "text": "Mišnisch <i>ʾāhāl</i> und jüd.-aram. <i>ʾuhlā</i> oder <i>ʾahlā</i> habe ich OLZ. 1918, 190 behandelt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 110,
+   "text": "Hiob 25, 5 יאהיל, parallel zu זכו sehe ich als Denom. von <i>ʾāhāl</i>: läutern, reinigen an*)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 110,
+   "text": "Mišnisch <i>ʾāhāl</i> TŠvi. V 68₅ (LA. האהל Z<small>UCKERM</small>., Toß. p. 104); Ps.-Haj Nidda 9, 6 אוהיל, Gaon. C<small>ASSEL</small> 41ᵇ אוהל, jVII 37ᵇ₂₇ (im ms. Leyden zwischen den Zeilen ergänzt, R<small>ATNER</small> 61), Sabb. 90ᵃ. Neben נתר bei Aruch aus Taan. 13ᵃ. Mk. 17ᵇ. Zeb. 88ᵃ. Nidda 66ᵇ, wo vielfach die irrige LA. חול dafür auftritt (Jos. Kara zu Jer. 2, 22. K<small>RAUSS</small>, Arch. 1, 577)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 111,
+   "text": "Aram. אהלה Sabb. 90ᵃ. Nidda 62ᵃ. 66ᵇ Maim. H. Cicit 2, 2. N<small>ATAN</small>, Anon. WB. 10. 25, aber p. 38 אוהלה."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 111,
+   "text": "Sabb. 50ᵇ (Hg. 87₁₁). 110ᵇ. Git. 69ᵇ, wo nicht Aloë, sondern unsere Pflanze gemeint ist."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 111,
+   "text": "Targ. Hiob 9, 30 (Tor. šelrīš. 1, 61) bei Aruch אוהלה."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 112,
+   "text": "Das mišn., talm. und syr. Wort ist wie غاسول Mesembrianthemum nodiflorum L., Eiskraut S. 30. 61. AS. 78. P. 327. D. 714: die Pflanze und die aus ihr bereitete Soda."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 645,
+   "para": 113,
+   "text": "Wenn es im Bileam-Segen heißt: „wie אהלים, die Gott gepflanzt“ Num. 24, 6, so ist das weder in <i>ʾēlīm</i> noch in <i>ʾallōnīm</i> zu ändern [p. 646] (beides bei K<small>ITTEL</small>; G.¹⁶: „Palmen“ statt „Eichen“), denn das weitausgebreitete Lager wird sehr anschaulich mit einem üppigen Eiskrautrasen verglichen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 113,
+   "text": "M. crystallinum L. z. B. bedeckt am Kap und in Alicante ganze Felspartien."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 113,
+   "text": "Das Wort bedeutet hier genau dasselbe, wie in der Mišna!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 113,
+   "text": "Oben 643."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 114,
+   "text": "Wo das Wort mit Myrrhe beisammen genannt wird Spr. 7, 17, auch אהלות Ps. 45, 9. HL. 4, 14, ist das ausländische Aloëholz gemeint, dessen Sanskritname <i>aghal</i> durch das einheimische אהל wiedergegeben wurde."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 115,
+   "text": "J<small>ACOB</small>, Beduinenleben 52: Die Verführerin im Salomonischen Spruchbuch rühmt sich, „ihr Lager mit Myrrhe, Aloë und Zimt durchduftet zu haben.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 115,
+   "text": "Aber Aloë ist kein Parfum, sondern ein Purgativ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 115,
+   "text": "Es muß auch bei F<small>RANZ</small> D<small>ELITZSCH</small> sowie in der K<small>AUTZSCH</small>-Bibel und bei S<small>TRACK</small> an der Stelle Aloëholz heißen!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 116,
+   "text": "S<small>CHWEINFURTH</small> (29. IV. 1923): „Es hat mich ungemein interessiert, daß Sie für das in der egyptischen Wüste so allverbreitete Mesembrianthemum Forskalii H. so viele Namensnachweise boten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 116,
+   "text": "Ich nehme an, daß die nach jedem Regen sich in unabsehbaren Massen ausbreitende Pflanze schon nach 14 Tagen Blüten treiben kann."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 116,
+   "text": "Ich dachte bisher, ich sei der Einzige, der von Verwendung der Samen zum Brotbacken gehört hätte und finde bei Ihnen Nachweise von S<small>EETZEN</small>, R<small>ITTER</small> und M<small>USIL</small>!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 116,
+   "text": "In meinem Herbar liegt bei der Pflanze ein Zettel von 1864, Küste bei Kosser: Nach der Versicherung meines Ababde-Führers kochen seine Stammesgenossen die Pflanze im knöchernen Rückenschilde der Riesenschildkröte (!), um die sich auf dem Boden von der durchgerührten Masse des Breis ansammelnden feinen Samen zu sammeln, aus denen sie dann Brot bereiten!“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 117,
+   "text": "„Daß <i>ġasūl</i> der allgemeine Name aller drei Mesembr. ist, scheint mir sehr wahrscheinlich."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 117,
+   "text": "Salicornia fruticosa L., die ein den Mesembr. habituell gleiches Aussehen hat, nur als Salzpflanze an ganz anderen Stellen, habe ich als <i>ghasūl</i> mit ! bezeichnet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 117,
+   "text": "Die Namenverwendung muß also in Egypten (Alexandrien) sehr allgemein sein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 117,
+   "text": "M. crystallinum ist eine Art vom Kapland, die auf dem Wege über Italien*) nach Unteregypten gelangte und sich in allen Küstenländern des Mittelmeeres massenhaft ausbreitet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 117,
+   "text": "Es gibt kilometerweite Strecken, die fast ausschließlich mit dieser Art bedeckt sind."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 646,
+   "para": 117,
+   "text": "Daher der arabische Name <i>ġasūl frenǵi</i>“."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 118,
+   "text": "[p. 647]^{1}) <i>ġasūl</i> (B<small>OCHART</small>, Hieroz. I 874) bezeichnet heutzutage nach F<small>ONCK</small> 30 besonders ᵃ) Salicornia fruticosa L., ferner ᵇ) Mesembrianthemum crystallinum L., ᶜ) M. nodiflorum L. und ᵈ) Aizoon hispanicum L., Immergrün (P. 327)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 119,
+   "text": "Ebenso für ᵃ) AS. 78. S. 41. 61. D. 1486, für ᵇ) S. 30 <i>ġ. frenǵī</i>, für ᵇ) und ᶜ) D. 713, 714, für ᵈ) D. 716. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 119,
+   "text": "D. 359 hat es noch zu Zygophyllum coccineum L. = AS. 56."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 120,
+   "text": "D<small>OZY</small> ازرار الغاسول Kali crassulae minoris foliis."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 121,
+   "text": "<i>Juden</i>: Maim. zu Nidda 9, 6. Sabb. 9, 5. Abudr. 38ᵇ. N<small>ATAN</small>, Anon. WB. 10. 25. 38. RDK. Hiob 30, 4 und sonst."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 122,
+   "text": "<i>ʾušnān</i> p. Herba Alkali; cineres, qui inde conficiuntur."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 123,
+   "text": "<i>Araber</i>. <i>Botaniker</i>: P. D. S. 7 <i>ʾišnān</i>, <i>šinān</i>, <i>šimām</i> Arthrocnemum glaucum (Del.) Ung. Sternb. — Anabasis articulata Mq. T. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 123,
+   "text": "ZDMG. 50, 636 <i>šnān</i>*), <i>ʾušnān</i> a kind of alkali."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 123,
+   "text": "E. W<small>IEDEMANN</small> XXIV 82. 104 eine Alkalipflanze."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 123,
+   "text": "B<small>ERGGREN</small> ms.: Salsola Kali L., dazu قلى الصابون. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 123,
+   "text": "R<small>ITTER</small> 17, 1391 <i>šinon</i>, Kalikraut."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 124,
+   "text": "B<small>ERGGREN</small> ms.: <i>ʾušnān eš-šauk</i> Tragum Matth., Kali spinosum foliis longioribus et angustioribus Tournef. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 124,
+   "text": "Salm. hyl. 220: <i>ḳalī</i> cineres herbae <i>ʾušnān</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 124,
+   "text": "Nach Avic. dies die Pflanze, jenes das Präparat, daher <i>ʾušnān</i> = <i>ḥašīš ul-ḳalī</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 125,
+   "text": "<i>Juden</i>: Ps.-Haj Nidda 9, 6 p. 114 E<small>PSTEIN</small> = Wehizhir 1, 17ᵃ Tor. šelrīš. 2, 63 S<small>ACHS</small> 2, 26. Abulwalīd 74 B<small>ACHER</small>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 125,
+   "text": "K<small>RONER</small>, Maim. 77. Maim. zu Nidda: <i>ṣābūn</i> (R<small>IEGER</small> 43)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 126,
+   "text": "Die syrischen Glossographen setzen <i>ʾušnān</i> zu:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 127,
+   "text": "ᵃ) ἀδάρκης."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 127,
+   "text": "Das ist Diosk. I 803 Spr. III 88 W. II 652 Spr. spuma salium, quibus lacus quidam abundant et stagna."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 127,
+   "text": "L<small>ENZ</small>, Mineralien 76 übergeht dies Kapitel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 127,
+   "text": "Gal. XII 370. BB. 28. 43. 94. 99. 255 ܐܙܕܩܘܣ, ܐܙܓܙܘܪܘܢ (?), ܐܝܓܝܠܘܩܘܣ, ܗܙܠܘܦܘܣ, ܐܦܘܣܘܣ (aus ἀδάρκης entstellt; jedenfalls nicht orobos, wie D<small>UVAL</small> will): ܐܘܚܠܐ, ܒܪܬ ܐܘܚܠܐ, ܐܚܠܐ ܕܩܨܪ̈ܐ اشنان, اشنان القصّارين, اشناندانه**), اشنان اصفر, auch رمث القصّارين (cod. S. auch قلى); راثا (l. زاتا). BB. 104 ܐܚܠܐ ܕܒܪܐ اشنان برّى. — ܐܚܠܐ ܣܘܪܝܝܐ, اشنان زاتا. — ܐܚܠܐ ܦܪܣܝܐ اشنان فارسى ولونه اخضر."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 128,
+   "text": "ᵇ) δορύκνιον siehe oben Convolvulus Dorycnium."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 128,
+   "text": "Gal.-Üb. 256 <i>tr.</i>, aber mit dem irrigen Zusatz: vielleicht <i>ʾuḥlā</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 647,
+   "para": 128,
+   "text": "Daraus BB. 56 <i>ʾuḥlā</i>, <i>ʾāḥlā</i> اوخلا (Gabriel), ܒܪܬ ܐܘܚܠܐ. Diosk. I 569 Spr. II 233 W."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 129,
+   "text": "[p. 648]^{1}) ᶜ) BB. 43. 1088 ܡܠܘܚܐ, Sergius: ܙܬܐ, ܕܘܬܐ, ܐܝܠܢܐ ܕܐܚܠܐ, قاقلى."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 129,
+   "text": "Das arabische Wort ist nicht aus dem aramäischen שונאנא entlehnt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 129,
+   "text": "Es gibt einen solchen aramäischen Namen einer Seifenpflanze gar nicht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 129,
+   "text": "Das Wort ist Sabb. 90ᵃ erst in die neueren Talmudausgaben hineinkorrigiert worden, ist aus den WB., auch Dn.² (<i>šunnānā</i> vegetabilisches Alkali) zu streichen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 129,
+   "text": "Es stand früher, wie mss. Mußafia und Adeni bezeugen, <i>šunāgā</i> und dies war Korruptel des von MsM., Ps.-Haj, Nidda 9, 6 u. a. bezeugten שולגא, אשלאגא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 129,
+   "text": "Die irrige LA. ist wahrscheinlich durch <i>ʾušnān</i> beeinflußt (J. N. E<small>PSTEIN</small>, Ps.-Haj 115)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 130,
+   "text": "مجمع الاشنان BA. BB. 1584 zu ܦܣܓܕܐ (LA. ܪܐ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 130,
+   "text": "PSm. B<small>ROCK</small>.: alcali??"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 130,
+   "text": "Jak. v. Edessa cod. Leyd. 58ʳ ܦܪܣܘܥܐ ܐܘܟܝܬ ܦܘܣܓܕܐ ܕܠܐ ܦܠܝܓ B<small>ROCK</small>. ungula equi. Hex. Ex. 10, 26."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 131,
+   "text": "מַלּוּחַ hält J. J. H<small>ESS</small> (14. VIII. 1925) für Mesembrianthemum Forskalii."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 131,
+   "text": "Ebenso RDK.: salzig schmeckende Kräuter, arabisch <i>ġāsūl</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 132,
+   "text": "Arabisch <i>mullāḥ</i>, <i>mullēḥ</i>, <i>mellāḥ</i>, <i>mellūḥa</i>*) bezeichnet Atriplex-, Salsola-, Schanginia-, Suaeda-Arten (Flora 1, 341. 345). <i>mullāḥ</i> ist nach Bṭ. 2, 532 dem <i>ʾušnān</i> ähnlich."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 132,
+   "text": "S<small>CHWEINFURTH</small> 29. IV. 1923: „Der Name <i>mullēḥ</i> wurde von F<small>ORSKÅL</small> auch für Schanginia angegeben, einer auf Salzboden wachsenden Pflanze mit auch fleischigen, zylindrischen Blättern.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 133,
+   "text": "<i>Syrer</i>: ᵃ) ܡܠܘܚܐ Peš. irrig für מלח Ri. 9, 45 und Zeph. 2, 9 für חרול."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 133,
+   "text": "Richtig für ἄλιμον Jer. 17, 6. [Irrig Hex. Hiob 30, 4 ܡܫ̈ܚܐ ἀλείματα für ἄλιμα. M<small>IDDELDORPF</small> z. St.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 134,
+   "text": "Es wird B<small>UDGE</small>, Syr. Med. 1, 606. 2, 721 durch ᵇ) <i>ʾušnān</i> und <i>ḳāḳilā</i> wiedergegeben ᶜ) قاقلى."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 134,
+   "text": "Bei den Glossographen: für ᵃ): ᵈ) ܪܘܬܐ — راتا, (Sergius ᵉ) ܕܘܬܐ, ᶠ) ܙܬܐ) = ᶜ) = ᵇ) = ᵍ) ܚܪܕܠܐ (!) und ʰ) ܒܪܓܝܬܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 134,
+   "text": "Auch Raši setzt קאקלי Kidd. 66ᵃ zu מלוחים."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 135,
+   "text": "Honein gibt BB. 172 die Beschreibung von ملوح Diosk. I 115 Spr.: نبات يشبه العوسج وليس له شوك ورقه كورق الزيتون ينبت فى سواحل البحر والسباخات."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 136,
+   "text": "ᵉ) = ᵃ) Audo 1, 187ᵇ; ᶠ) = ᵃ) 1, 297ᵇ; ᶠ) = ܙܘܬܐ 2, 58ᵇ, ᶠ) = ᵉ) BB. 1088. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 136,
+   "text": "Card.: ᵉ) ܕܘܬܐ = ᶜ). — ᶠ) ist auch jüdisch-aramäisch."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 136,
+   "text": "Nidda 62ᵃ bei Aruch זיתא, MsM. ראתא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 137,
+   "text": "במו שלג Hiob, parallel <i>bōr,</i> ist ein Seifenkraut, wie P<small>REUSS</small> 431 festgestellt hat = mišnisch אשלג, jüd.-aram. שלגא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 137,
+   "text": "Es könnte von der <i>weißen</i> Asche benannt sein: Schnee."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 648,
+   "para": 137,
+   "text": "T<small>ORCZYNER</small>, Hiob² 82 [p. 649] vergleicht assyr. <i>ašlaku</i> „Wäscher“, das aber zu √שלק gehört (OLZ. 1912, 556. 1914, 179)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 138,
+   "text": "Mišnisch אשלג (<i>ʾešlag</i>, <i>ʾašlāg</i> oder <i>ʾešlāg</i>?) Sabb. 9, 5. j IX 12ᵇ₅. b 49ᵇ. Nidda 9, 6. T. VIII 650₉. b 62ᵃ. Ps.-Haj z. St. מימי השלגים?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 138,
+   "text": "Sifre z. MS. 53, 198. Jüd.-aram. אשלג, שלגא, שולגא, שלאגא? j erklärt: אצרות רוח Kohen de Lara bei R<small>ATNER</small> 120 στρούθιον."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 138,
+   "text": "G<small>ZBRG</small>. j 88₅. J<small>ASTROW</small>: Stones of wind, name of the cavity in the pearl-shell in which the pearls are seated and which contain a kali. (??)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 139,
+   "text": "J. J. H<small>ESS</small>, 20. V. 1827: Eine Pflanze غَسْلَج gibt es wohl nicht, wohl aber eine Seifenpflanze <i>ġaslaǵ</i> Tāǵ II 81₁₃ = Muḫaṣṣaṣ XI 175, 8, die an letzter Stelle von Abū Ḥanīfa wie folgt definiert wird: <i>al-ġaslaǵ</i> ist wie <i>al-ḳafʿā</i>, d. i. Astragalus mareoticus Del., holzig, wird ungefähr eine Spanne hoch, hat kleine, runde, klebrige Blätter und eine Blüte, wie die von <i>al-marw al-ǵabalī</i>; die Hemden (<i>ṯijāb</i>) werden damit gewaschen und gereinigt. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 139,
+   "text": "Mit dem hebr. <i>šeleg</i> dürfte der arabische سُلَّج (wenn ich Tāǵ recht verstehe, vielleicht auch سُلَج) zusammenzustellen sein, das Tāǵ II 60₄ und Muḫaṣṣaṣ XI 174, 11 als eine <i>ḥamḍ</i>-Pflanze definiert ist. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 139,
+   "text": "<i>ušnān</i> Arthrocnemum glaucum Ung. P<small>HILBY</small> II 312 ist = neupers. <i>ušnān</i> = avest. *<i>usnāna</i> von <i>us-sna</i>, aus-, abwaschen, bedeutet also „Waschmittel“."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 139,
+   "text": "H<small>ÜBSCHMANN</small>, Persische Studien, Straßburg 1895 p. 15 n. 253. Für <i>ušnān</i> sagt man heute <i>išnan</i> und <i>šnān</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 140,
+   "text": "Dies in Palästina am Leben gebliebene Wort ist عسلج*)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 140,
+   "text": "M<small>EYER</small> 3, 214 übersetzt Bṭ. 2, 84 über شجرة ابى مالك, in Damaskus صابون الثياب [2, 120 القاق, ms. القلى] und sucht die Pflanze in <i>ʿaslaǵ</i>, dessen Beschreibung er aus Alpago Bellunensis — Anhang zu Avicenna ed. Ven. — anführt: <i>ʿaslaǵ</i> ist eine Art <i>ʿarṭanītā</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 140,
+   "text": "Die Walker verwenden ihren Wurzelabsud."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 140,
+   "text": "Die Wurzel ist in Damaskus sehr bekannt und Rauwolf kennt ihren reinigenden Gebrauch bei Kleidern (Flora 1, 288)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 140,
+   "text": "D<small>ALMAN</small> sagt in der Abhandlung über <i>sōlet</i> 66: Sap. off. L. <i>širš ḥalāwī</i>, <i>ʿirḳ ḥalāwī</i>, <i>ʿaslaǵ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 140,
+   "text": "Der mit Zucker versüßte Schaum, <i>nāṭif</i>, dient zum Übergießen des fertigen Gebäcks <i>karbuǵ ḥalab</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 140,
+   "text": "Dies Surrogat vertritt Schlagsahne oder Eierschnee."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 140,
+   "text": "Übrigens schmeckt die Wurzel süßlich und bitterlich."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 649,
+   "para": 141,
+   "text": "Raši Hiob 30, 4 TW. ᵃ) מלוח, aram. ᵇ) קקולין**) (nicht קולין W<small>ERTHEIMER</small>, Ginzē Jerušalajim II 10ᵃ), auch Raši Er. 28ᵃ für פעפועין [p. 650] (Pf. b. Raši 56), franz. ייטליש, LA. רוטליש, יוטליט alles aus מושא (W<small>ERTHEIMER</small> a. O.) mousse, Moos entstellt (REJ. 56, 85) nicht „malve“ Pf. b. Raši 72. B<small>OCHART</small>, Hieroz. 1, 873 hat diese Glosse Rašis behandelt und dazu arabische Stellen angeführt, in denen ᶜ) قاقلى als dem ᵈ) <i>ušnan</i> ähnlich bezeichnet wird."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 650,
+   "para": 141,
+   "text": "Ebenso Sha 1519 Bṭ. 2, 532."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 650,
+   "para": 142,
+   "text": "ᶜ) <i>ḳāḳullā</i> Bṭ. 1, 492. 2, 274 in Irāḳ, Hopfen <i>ḳullām</i>, aber bei den Nabatäern heißt ᵉ) <i>ḳullām</i> so."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 650,
+   "para": 142,
+   "text": "(Dies Sha 1592. Bṭ. = ᶜ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 650,
+   "para": 143,
+   "text": "ᵉ) Bṭ. 1, 90. 2, 532 = ᶠ) مُلّاح."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 650,
+   "para": 144,
+   "text": "BA. BB setzen ᶜ) zu ܡܠܘܚܐ — مليح."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 650,
+   "para": 144,
+   "text": "Wenn Gal.-Üb. 250 für ἅλιμον Gal. XI 821 zu <i>tr.</i> ܐܠܝܡܘܢ: ܩܐܘܠܝ ܥܡܠܘܚ gesetzt wird, so ist das قاقلّى الملوح. (Diosk. I 115 Spr. I 84 W.)"
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 512): <b>636</b>: Mesembr. Forsk. Hochst., <i>semḥ, semeḥ</i> D<small>ALMAN</small> AS 1, 342. C<small>ROWFOOT</small>-B<small>ALDENSPERGER</small> p. 47. Nach dem neuesten Bericht A. K<small>AISERS</small> ist der <i>semḥ</i> infolge vieljähriger Dürre auf der Sinai Halbinsel im Aussterben begriffen.",
+   "page": 636
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "E. W<small>IEDEMANN</small> XXIII 313 ff. LIV 314. 316. v. L<small>IPPMANN</small>, Alchemie 411 <i>rās eṣ-ṣabūn.</i> M<small>EYERHOF</small> 639 <i>ṣābūn nābulsi</i> und <i>ṭarabúlsī,</i> syrische Seife aus Nablūs und Tripolis, sehr beliebt und gut.",
+   "page": 637
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "Plin. 19, 18. 24, 58. 28, 52. B<small>ECKMANN</small>, 4, 2. v. L<small>IPPMANN</small> 1, 31.",
+   "page": 637
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 512): <b>639</b>: J. J. H<small>ESS</small> 16. IV. 1928: Die bei der Kalibereitung der <i>Ṣlêb</i> oder <i>Ṣlúbā</i> genannten Kräuter sind: 1. <i>chudraf</i> Salsola incanescens Cam. (M<small>USIL</small>, Arabia Deserta, New-York, 1927 p. 605). 2. <i>ruggot</i> lies <i>ruggol</i> d. i. beduin. <i>ruġŭl</i> (so in Ägypten) klassisch <i>ruǵl</i> Atriplex leucocladum Boiss. Wie in <i>chuddraife</i> ist durch Verdoppelung des Konsonanten die Kürze des vorhergehenden Vokals angedeutet. 3. <i>kultaff</i> ist Druck- oder Schreibfehler für <i>kuttaff</i>, in dem die Doppelkonsonanten kurze Vokale andeuten. Es ist <i>ḳuṭaf</i> resp. <i>ḳyṭaf</i> und <i>ḳaṭaf</i>, Atriplex halimus L., A. tataricum L. — Z. 19: <i>ḳali naǵim</i> lies <i>naʿim</i>, weiches, feines Kali. Statt <i>charrs</i>. Z. 21: lies <i>ḥarš, ḥariš</i>, grob, fest. J. J. H<small>ESS</small>.",
+   "page": 639
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 590): <b>641</b> Z. 22: foulons.",
+   "page": 641
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "معطّش heißt BB. 1759 die Wurzel von ܩܚܨܪ̈ܐ. Die Glosse erklärt „Halmknoten“, d. h. nach F<small>RAENKEL</small> ܩܨܪܐ (m. Fischnamen n. 27, Lurchnamen, Schildkröten n. 1). Cardahi und ihm folgend B<small>RUN</small>, beziehen die Glosse irrig auf ܩܚܡܬܐ. Cardahi: man macht daraus عاطوس, ein Niesmittel; B<small>RUN</small>: palea ad sternutamentum adhibita. Ist vielleicht vom Schnupfen (Niesen) des Heufiebers die Rede ? ? — Prof. M<small>ITTWOCH</small> 24. V. 1927: „عاطوس ‚Erreger des Niesens‘, in der modernen Sprache auch ‚Schnupftabak‘. Ob mit <i>muʿaṭṭis</i> ein Niesmittel gemeint ist, oder, wie Sie sehr ansprechend vermuten, vom Heuschnupfen die Rede ist, vermag ich nicht zu entscheiden.“",
+   "page": 641
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 590): <b>643</b> Z. 27: <i>ăhālīm</i>.",
+   "page": 643
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "R. D. Kimḥi kombiniert zu <i>malluaḥ</i> sv. diese Pflanze mit <i>ġāsūl.</i>",
+   "page": 643
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 513): <b>644</b>: אהלא ZfS 7, 172.",
+   "page": 644
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 590): <b>645</b> Z. 24 = 648 Z. 12: Leiden.",
+   "page": 645
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Nachtrag (Bd. IV, S. 513): <b>645</b>: אהלא תולנא: es gibt <i>ʾahlā</i> von verschiedener Farbe (Festschrift Seminar-Budapest 83). Aschenlauge = <i>uchulu</i>: v. L<small>IPPMANN</small>, Alchemie 2, 182. 188.",
+   "page": 645
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Hiob 9, 30 והזכתי parallel התרחצתי, Ps. 73, 13 זכיתי par. ארחץ; Jes. 1, 16 nebeneinander: רחצו הזכו. Daher ist auch an der oben behandelten Hiobstelle ein Ausdruck für „waschen“ zu erwarten.",
+   "page": 645
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "„Ich vermute, daß diese Art seit hundert Jahren gelegentlich der Überführung der dort eigenartig gewordenen Weinrebe nach Italien gelangte.“",
+   "page": 646
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 513): <b>647</b> Z. 19: hippofaës? D<small>ARMSTÄDTER</small>, Geber 183 f, wo <i>sosa</i> des Avicenna und <i>sōs</i> verwechselt wird. — Z. 29: Bt: hippophaës <i>ʾušnān, ġāsūl, el-ġāsūl er-rūmī</i>. — <i>šauk ul-ḳaṣṣār</i> hyl. 80ᵇ.",
+   "page": 647
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "<i>šenān</i> Pflanzenasche zum Waschen. Aus <i>ʾušnān</i> in etwas abweichender Bedeutung: D<small>OZY</small>.",
+   "page": 647
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "Was ist اشنان داود zu ܗܒܐܪܩܘܢ neben ambra?",
+   "page": 647
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 513): <b>648</b>: Randglosse zu אשלג: arab. חבּום, das ich sonst nicht nachweisen kann. Ozar hageōnīm 2, 47. קימוניא והשלג Frankfurter Jahrb. 18, 281.",
+   "page": 648
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "D. 1492: Suaeda maris mortui Post; <i>mellūch</i> bei Jericho R<small>ITTER</small> 15, 514.",
+   "page": 648
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Sonst: Zweige. Maim. Ohol. 8, 1 عسلوج Zweige, welche der Esel frißt.",
+   "page": 649
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "קקולי irrig zu אקקיא Gitt. 69ᵇ Raši. Unrichtig werden auch die Glossen ܩܩܘܠ, ܩܩܠ für acacia sein: BB. 1830 n. 19. PSm. 3710.",
+   "page": 649
+  }
+ ],
+ "abbrevs": {
+  "TSCHIRCH": "A. Tschirch, Handbuch der Pharmakognosie",
+  "FONCK": "L. Fonck, Streifzüge durch die biblische Flora",
+  "POST": "G. E. Post, Flora of Syria, Palestine and Sinai",
+  "EIG": "A. Eig (Arbeiten zur Flora Palästinas)",
+  "BODENHEIMER": "Bodenheimer, Kĕnīmat hamāgēn",
+  "FORSKÅL": "P. Forskål, Flora Aegyptiaco-Arabica",
+  "AS.": "Ascherson und Schweinfurth, Illustration de la flore d’Égypte (Le Caire 1887, Supplément 1889)",
+  "BURTON": "Richard F. Burton, The Land of Midian (revisited), London 1879. I. II. Vol. II. Appendix IV.: Botany and a list of insects p. 273. Section I. Prof. D. Olivers List of dried plants presented by Captain Burton to the Herbarium, Royal Gardens, Kew, September 1879",
+  "FOUREAU": "F. Foureau, Essai de catalogue des noms arabes et berbères de quelques plantes etc. cult. en Algérie (Paris 1896)",
+  "RITTER": "C. Ritter, Die Erdkunde im Verhältnis zur Natur und zur Geschichte des Menschen (Bände zu Sinai, Palästina und Syrien)",
+  "FORSK": "P. Forskål, Flora Aegyptiaco-Arabica",
+  "tr.": "transkribiert",
+  "MEYERHOF": "M. Meyerhof, Der Bazar der Drogen und Wohlgerüche in Kairo",
+  "CROWFOOT-BALDENSPERGER": "Grace M. Crowfoot-Baldensperger and Louise Crowfoot-Baldensperger, From Cedar to Hyssop. London 1932",
+  "JACOB": "G. Jacob, Altarabisches Beduinenleben",
+  "OKEN": "L. Oken, Allgemeine Naturgeschichte für alle Stände",
+  "P.": "George E. Post, Flora of Syria, Palestine, and Sinai (Beirut 1896)",
+  "SARRE-HZFLD": "Sarre–Herzfeld, Archäologische Reise IV, Anhang: Herbaraufnahme; E. Herzfeld, Herbaraufnahmen aus Ḳalʿat Šerḳaṭ-Assur (OLZ-Beiheft, Berlin 1908)",
+  "PHILBY": "H. St. J. B. Philby, The Heart of Arabia. A record of trapel of exploration by Philby. 1922. II. 309: Appendix II: Glossary of Arabic travel Terms used in this work",
+  "SEETZEN": "U. J. Seetzen, Reisen durch Syrien, Palästina, Phönicien, die Transjordan-Länder, Arabia Petraea und Unter-Aegypten",
+  "ZDMG.": "Zeitschrift der Deutschen Morgenländischen Gesellschaft",
+  "MEYER": "E. H. F. Meyer, Geschichte der Botanik",
+  "WIEDEMANN": "E. Wiedemann, Beiträge zur Geschichte der Naturwissenschaften",
+  "LIPPMANN": "E. O. von Lippmann (u. a. Geschichte des Zuckers; Abhandlungen und Vorträge zur Geschichte der Naturwissenschaften)",
+  "Plin.": "Plinius, Naturalis historia",
+  "BECKMANN": "Johann Beckmann, Beyträge z. Gesch. der Erfindungen 1-4. Leipzig 1782-1799",
+  "arab.": "arabisch",
+  "syr.": "syrisch",
+  "BUDGE": "E. A. W. Budge, Syrian Anatomy, Pathology and Therapeutics or The Book of Medicines",
+  "Bṭ.": "Ibn al-Baiṭār, Heil- und Nahrungsmittel",
+  "BA.": "Bar Ali (syrisch-arabisches Lexikon)",
+  "BB.": "Bar Bahlul (Lexicon Syriacum)",
+  "Pf.": "I. Löw, Aramäische Pflanzennamen (Leipzig 1881)",
+  "DUVAL-BERTHELOT": "M. Berthelot und R. Duval, La chimie au moyen âge II: L’alchimie syriaque",
+  "Üb.": "Übersetzung",
+  "MACLEAN": "A. J. Maclean, A Dictionary of the Dialects of Vernacular Syriac",
+  "Ibn Awwām": "Ibn Awwām, ed. Clement-Mullet",
+  "MUSIL": "A. Musil, Arabia Petraea III",
+  "FRAAS": "C. Fraas, Synopsis plantarum florae classicae (Berlin 1870)",
+  "LENZ": "H. O. Lenz, Botanik der alten Griechen und Römer",
+  "LEUNIS": "J. Leunis, Synopsis der Pflanzenkunde",
+  "Diosk.": "Dioskurides, De materia medica",
+  "BS.": "Bar Serošewai (syrischer Lexikograph)",
+  "Gal.": "Galen",
+  "PSm.": "Payne Smith, Thesaurus Syriacus",
+  "Sha": "M. Steinschneider, Heilmittelnamen der Araber (WZKM XI–XII)",
+  "KRONER": "H. Kroner (Ausgaben und Übersetzungen der medizinischen Schriften des Maimonides)",
+  "Maim.": "Maimonides",
+  "GUIGUES": "Guigues, Le livre de l’art du traitement de Najm ad-Dyn Mahmoud (Beyrouth 1903)",
+  "BERGGREN": "J. Berggren, Guide français-arabe vulgaire (Upsala 1844)",
+  "FRAENKEL": "S. Fraenkel, Die aramäischen Fremdwörter im Arabischen",
+  "VENETIANER": "L. Venetianer, Asaf Judaeus, der aelteste medizinische Schriftsteller in hebraeischer Sprache",
+  "LA.": "Lesart",
+  "NÖLDEKES": "Th. Nöldeke",
+  "Gzbgr.": "L. Ginzberg",
+  "Cardahi": "Al-lobab. Beirut 1887. Syr.-arab. WB",
+  "BRUN": "J. Brun, Dictionarium Syriaco-Latinum",
+  "HROZNY": "F. Hrozný, Das Getreide im alten Babylonien",
+  "sv.": "sub voce (unter dem Stichwort)",
+  "FORSK.": "P. Forskål, Flora Aegyptiaco-Arabica",
+  "Targ.": "Targum",
+  "MZs.": "Magyar Zsidó Szemle (Ungarisch-jüdische Rundschau)",
+  "DOZY": "R. Dozy, Supplément aux dictionnaires arabes",
+  "KÜCHLER": "Küchler, Assyrisch-babylonische Medizin 1904",
+  "JASTROW": "M. Jastrow, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature",
+  "GOTTHEIL": "R. J. H. Gottheil (A list of plants … from the mĕnārat ḳudšē of Bar ‘Ebraya, Berlin 1886; Contributions to Syriac Folk-Medicine, JAOS XX, 1899)",
+  "EN.": "Elias Nisibenus, in: Lagarde, Praetermissorum libri duo (Göttingen 1879)",
+  "BHebr.": "Barhebraeus",
+  "Audo": "Syr.-arab. WB. Mossoul I. II. 1897",
+  "ZfS.": "Zeitschrift für Semitistik und verwandte Gebiete",
+  "DUVAL": "R. Duval (Herausgeber des Lexicon Syriacum des Bar Bahlul)",
+  "jüd.-aram.": "jüdisch-aramäisch",
+  "Ps.-Haj": "Epstein, Der gaonäische Kommentar zur Mischnaordnung Teharoth, zugeschrieben R. Hai Gaon (Berlin 1921/23)",
+  "Gaon.": "Responsen der Gaonen",
+  "RATNER": "B. Ratner, Ahawath Zion we-Jeruscholaim (Varianten und Ergänzungen zum Jerusalemer Talmud)",
+  "KRAUSS": "S. Krauss (LW. = Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum; Arch. = Talmudische Archäologie)",
+  "Arch.": "S. Krauss, Talmudische Archäologie",
+  "Hg.": "Halachot gedolot",
+  "mišn.": "mischnisch",
+  "KAUTZSCH": "E. Kautzsch, Die Apokryphen und Pseudepigraphen des Alten Testaments",
+  "SCHWEINFURTH": "G. Schweinfurth, Arabische Pflanzennamen aus Aegypten, Algerien und Jemen (auch: Im Herzen von Afrika)",
+  "BOCHART": "S. Bochart, Hierozoicon",
+  "RDK.": "R. David Kimchi",
+  "SACHS": "M. Sachs, Beiträge zur Sprach- und Alterthumsforschung",
+  "BACHER": "W. Bacher (T. = Die Agada der Tannaiten; P. = Die Agada der palästinensischen Amoräer)",
+  "BROCK.": "C. Brockelmann, Lexicon Syriacum",
+  "z. St.": "zur Stelle",
+  "PREUSS": "Julius Preuss, Biblisch-talmudische Medizin (Berlin 1911)",
+  "assyr.": "assyrisch",
+  "MS.": "Monatsschrift für Geschichte und Wissenschaft des Judentums",
+  "hebr.": "hebräisch",
+  "HÜBSCHMANN": "H. Hübschmann, Armenische Grammatik",
+  "TW.": "J. Levy, Chaldäisches Wörterbuch über die Targumim",
+  "a. O.": "am angeführten Ort",
+  "REJ.": "Revue des Études Juives"
+ },
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 43,
+  "title": "Ficoideae und andere Seifenpflanzen",
+  "pages": [
+   635,
+   636,
+   637,
+   638,
+   639,
+   640,
+   641,
+   642,
+   643,
+   644,
+   645,
+   646,
+   647,
+   648,
+   649,
+   650
+  ],
+  "itkin_srefs_count": 81,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+ }
+}

@@ -313,7 +313,7 @@
    "marker": "",
    "page": 215,
    "para": 26,
-   "text": "For cultivation it is transplanted underground — into גומות [holes] ¹³) — (טמן [to hide, to bury] ¹. ⁴. ⁷), like the onion, and halakhically it is to be treated like the latter ¹⁰)."
+   "text": "For cultivation it is transplanted underground — into גומות [holes] ¹³){tn:b} — (טמן [to hide, to bury] ¹. ⁴. ⁷), like the onion, and halakhically it is to be treated like the latter ¹⁰)."
   },
   {
    "type": "body",
@@ -621,7 +621,7 @@
    "marker": "",
    "page": 217,
    "para": 42,
-   "text": "A passage reckoned here, Mishnah Maasrot 5:8, Tosefta Maasrot 3 <span class=\"cit\">(p. 85, line 32)</span>, Yerushalmi Maasrot 5 <span class=\"cit\">(52a, lines 39, 41)</span>: קרקס, קירקס (כרכמין, <span class=\"cit\">Ratner, p. 128</span>), is only a confusion of taro with the root of <i>Nelumbium</i>, the <i>kolokasia</i> of Dioscorides <span class=\"cit\">(vol. 1, p. 248; vol. 2, p. 459, ed. Sprengel; vol. 2, p. 180, ed. Wellmann)</span>.{tn:b} On the confusion of <i>Colocasia antiquorum</i> and the <i>kolokasia</i> as root of <i>Nelumbium</i> see <span class=\"cit\">Salmasius, <i>Plinianae exercitationes</i>, pp. 681, 688, 924</span>. The Mishnah passage is explained in <span class=\"cit\"><i>Flora</i>, vol. 2, p. 282</span>."
+   "text": "A passage reckoned here, Mishnah Maasrot 5:8, Tosefta Maasrot 3 <span class=\"cit\">(p. 85, line 32)</span>, Yerushalmi Maasrot 5 <span class=\"cit\">(52a, lines 39, 41)</span>: קרקס, קירקס (כרכמין, <span class=\"cit\">Ratner, p. 128</span>), is only a confusion of taro with the root of <i>Nelumbium</i>, the <i>kolokasia</i> of Dioscorides <span class=\"cit\">(vol. 1, p. 248; vol. 2, p. 459, ed. Sprengel; vol. 2, p. 180, ed. Wellmann)</span>.{tn:c} On the confusion of <i>Colocasia antiquorum</i> and the <i>kolokasia</i> as root of <i>Nelumbium</i> see <span class=\"cit\">Salmasius, <i>Plinianae exercitationes</i>, pp. 681, 688, 924</span>. The Mishnah passage is explained in <span class=\"cit\"><i>Flora</i>, vol. 2, p. 282</span>."
   },
   {
    "type": "body",
@@ -747,7 +747,7 @@
    "marker": "",
    "page": 218,
    "para": 50,
-   "text": "As possible writing material leek and onion leaves are mentioned in Mishnaic sources; <i>luf</i> leaves can be subsumed under עלי ירקות [leaves of vegetables] (Tosefta Gittin 2 <span class=\"cit\">(p. 325, line 3)</span>; Tosefta Shabbat 11 <span class=\"cit\">(p. 125, line 22)</span>).{tn:c}"
+   "text": "As possible writing material leek and onion leaves are mentioned in Mishnaic sources; <i>luf</i> leaves can be subsumed under עלי ירקות [leaves of vegetables] (Tosefta Gittin 2 <span class=\"cit\">(p. 325, line 3)</span>; Tosefta Shabbat 11 <span class=\"cit\">(p. 125, line 22)</span>).{tn:d}"
   },
   {
    "type": "body",
@@ -874,7 +874,7 @@
    "type": "footnote",
    "kind": "correction",
    "marker": "^{1})",
-   "text": "Correction <span class=\"cit\">(vol. 4, p. 589)</span>: <b>215</b>, line 26: <i>habe</i> [has].{tn:d}",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 589)</span>: <b>215</b>, line 26: <i>habe</i> [has].{tn:e}",
    "page": 215
   },
   {
@@ -902,7 +902,7 @@
    "type": "footnote",
    "kind": "footnote",
    "marker": "*)",
-   "text": "Does not belong here: Yerushalmi Beitzah 4 <span class=\"cit\">(62c, line 42)</span> מפספסין בקלקים = Yerushalmi Shekalim 3 <span class=\"cit\">(47c, line 38)</span>, in <span class=\"cit\">Ginzberg, p. 127, line 21</span>, מפשפשים בקלקים = Yerushalmi Nazir 4 <span class=\"cit\">(55b, line 12)</span> קליקן.{tn:e}",
+   "text": "Does not belong here: Yerushalmi Beitzah 4 <span class=\"cit\">(62c, line 42)</span> מפספסין בקלקים = Yerushalmi Shekalim 3 <span class=\"cit\">(47c, line 38)</span>, in <span class=\"cit\">Ginzberg, p. 127, line 21</span>, מפשפשים בקלקים = Yerushalmi Nazir 4 <span class=\"cit\">(55b, line 12)</span> קליקן.{tn:f}",
    "page": 217
   }
  ],
@@ -914,18 +914,22 @@
   },
   {
    "id": "b",
-   "text": "Sefaria’s text of Yerushalmi Maasrot 5:3 has הקריקם; its text of the Mishnah has הקרקס."
+   "text": "The raised numbers in this paragraph and the next two go back to the numbered references in the paragraph before."
   },
   {
    "id": "c",
-   "text": "Tosefta Shabbat 12:6 in Sefaria’s count."
+   "text": "Sefaria’s text of Yerushalmi Maasrot 5:3 has הקריקם; its text of the Mishnah has הקרקס."
   },
   {
    "id": "d",
-   "text": "The correction puts the German subjunctive “habe” for “hat” in the report of the geonic explanation; the English is not affected."
+   "text": "Tosefta Shabbat 12:6 in Sefaria’s count."
   },
   {
    "id": "e",
+   "text": "The correction puts the German subjunctive “habe” for “hat” in the report of the geonic explanation; the English is not affected."
+  },
+  {
+   "id": "f",
    "text": "So Löw prints the chapter; fol. 55b belongs to chapter 6 (Yerushalmi Nazir 6:3 in Sefaria’s text)."
   }
  ],

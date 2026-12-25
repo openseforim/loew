@@ -75,7 +75,7 @@
    "marker": "",
    "page": 302,
    "para": 6,
-   "text": "To the watch night [the night before the circumcision] belong boiled beans <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 8)</span>, and peas to the <i>zakhor</i> [the celebration on the Friday evening after the birth of a boy] <span class=\"cit\">(vol. 2, p. 242)</span>."
+   "text": "To the watch night [the night before the circumcision] belong boiled beans <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 8)</span>, and peas to the <i>zakhor</i> [the celebration on the Friday evening after the birth of a boy] <span class=\"cit\">(vol. 2, p. 242)</span>{tn:a}."
   },
   {
    "type": "body",
@@ -166,7 +166,7 @@
    "marker": "",
    "page": 303,
    "para": 10,
-   "text": "<span class=\"cit\">(<i>Maḥzor Vitry</i>, p. 583; <i>Revue des Études Juives</i> 91, p. 29; Davidson, <i>Parody</i>, 1907, p. 15; 12th or 13th century.)</span>{tn:a}"
+   "text": "<span class=\"cit\">(<i>Maḥzor Vitry</i>, p. 583; <i>Revue des Études Juives</i> 91, p. 29; Davidson, <i>Parody</i>, 1907, p. 15; 12th or 13th century.)</span>{tn:b}"
   },
   {
    "type": "body",
@@ -565,7 +565,7 @@
    "marker": "",
    "page": 304,
    "para": 65,
-   "text": "Margaritha <span class=\"cit\">(p. 31)</span> says of the 15th of Shevat, the New Year of the trees: “Let a man, about 8 or 10 days before this day, cut open an apple or a pear, and let him look closely how the pips lie in this fruit, and let him also after this 15th day of December cut open another apple or pear; then he will see that the pips have turned quite around, do not lie in this fruit as in that one, and are making ready for growth and increase. On account of this miracle, and to praise the kindness of God, they began this festival of the New Year of the trees and fruits on this above-named day . . . but they take great pains to eat all kinds of fine fruits on that same day.”"
+   "text": "Margaritha <span class=\"cit\">(p. 31)</span> says of the 15th of Shevat, the New Year of the trees: “Let a man, about 8 or 10 days before this day, cut open an apple or a pear, and let him look closely how the pips lie in this fruit, and let him also after this 15th day of December{tn:c} cut open another apple or pear; then he will see that the pips have turned quite around, do not lie in this fruit as in that one, and are making ready for growth and increase. On account of this miracle, and to praise the kindness of God, they began this festival of the New Year of the trees and fruits on this above-named day . . . but they take great pains to eat all kinds of fine fruits on that same day.”"
   },
   {
    "type": "body",
@@ -1307,7 +1307,7 @@
    "marker": "",
    "page": 307,
    "para": 75,
-   "text": "In memory of the pious youths in Daniel 1:5{tn:b} one should eat seeds <span class=\"cit\">(Beit Yosef, Orach Chayim 695)</span>."
+   "text": "In memory of the pious youths in Daniel 1:5{tn:d} one should eat seeds <span class=\"cit\">(Beit Yosef, Orach Chayim 695)</span>."
   },
   {
    "type": "body",
@@ -1433,7 +1433,7 @@
    "marker": "",
    "page": 308,
    "para": 84,
-   "text": "To illustrate the importance of the potato for the Jewish Passover household, let the following be reported from <span class=\"cit\"><i>Sefer Mei Be’er Yeshaya</i>, 1928, p. 29</span>: On the eve of Passover R. Shayele sits sadly at the window: he has no potatoes."
+   "text": "To illustrate the importance of the potato for the Jewish Passover household, let the following be reported from <span class=\"cit\"><i>Sefer Mei Be’er Yeshaya</i>, 1928, p. 29</span>: On the eve of Passover R. Shayele{tn:e} sits sadly at the window: he has no potatoes."
   },
   {
    "type": "body",
@@ -1853,7 +1853,7 @@
    "marker": "",
    "page": 311,
    "para": 105,
-   "text": "It is [p. 312] the last day of the use of the <i>etrog</i>; therefore pregnant women should bite into it, or bite off its stem <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 111; Grunwald, <i>Mitteilungen</i> 1, pp. 90, 92)</span>."
+   "text": "It is [p. 312] the last day of the use of the <i>etrog</i>; therefore pregnant women should bite into it, or bite off its stem <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 111{tn:f}; Grunwald, <i>Mitteilungen</i> 1, pp. 90, 92)</span>."
   },
   {
    "type": "body",
@@ -2000,7 +2000,7 @@
    "marker": "",
    "page": 313,
    "para": 110,
-   "text": "Bodenschatz reports in 1728 <span class=\"cit\">(vol. 2, p. 247)</span>: After the Musaf prayer they bring gingerbread, mead, fruit or else other eatables into the synagogue, “fling the fruit out among the children, and let these scuffle for it.”"
+   "text": "Bodenschatz reports in 1728{tn:g} <span class=\"cit\">(vol. 2, p. 247)</span>: After the Musaf prayer they bring gingerbread, mead, fruit or else other eatables into the synagogue, “fling the fruit out among the children, and let these scuffle for it.”"
   },
   {
    "type": "body",
@@ -2072,11 +2072,31 @@
  "trans_notes": [
   {
    "id": "a",
-   "text": "The Hebrew original stands in Machzor Vitry, section 465, as an evening prayer for Purim. The curses on those who eat lentils and pounded beans are at its end."
+   "text": "So Löw prints the two references; vol. 3, p. 8 is on sesame oil and vol. 2, p. 242 on cotton, and neither page speaks of beans or peas."
   },
   {
    "id": "b",
+   "text": "The Hebrew original stands in Machzor Vitry, section 465, as an evening prayer for Purim. The curses on those who eat lentils and pounded beans are at its end."
+  },
+  {
+   "id": "c",
+   "text": "So in the print (<i>XV. tag Decembris</i>). The day meant is the 15th of Shevat, which falls in January or February."
+  },
+  {
+   "id": "d",
    "text": "So Löw prints it; the young men ask for the seeds in Daniel 1:12 (compare 1:16)."
+  },
+  {
+   "id": "e",
+   "text": "Probably the Hasidic rabbi Shayele Steiner, whom Löw names from the same book in the chapter on halakhah (p. 300). Below (p. 310) he calls him R. Shayele Keresztúr."
+  },
+  {
+   "id": "f",
+   "text": "So Löw prints it; that page is on the pomegranate. Probably p. 311 is meant, where this custom with the <i>etrog</i> is described."
+  },
+  {
+   "id": "g",
+   "text": "So Löw prints it; probably 1748 is meant, the date that he gives for this book in volume 3 (pp. 305, 429)."
   }
  ],
  "meta": {

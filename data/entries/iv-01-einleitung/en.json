@@ -278,7 +278,7 @@
    "marker": "",
    "page": 3,
    "para": 13,
-   "text": "The third center, the hearth of the Mediterranean region, comprises the whole coast of the Mediterranean with Syria, Palestine, Greece and its islands, the Iberian and Apennine peninsulas, and the western and southwestern regions of Asia Minor together with Egypt."
+   "text": "The third center{tn:a}, the hearth of the Mediterranean region, comprises the whole coast of the Mediterranean with Syria, Palestine, Greece and its islands, the Iberian and Apennine peninsulas, and the western and southwestern regions of Asia Minor together with Egypt."
   },
   {
    "type": "body",
@@ -313,7 +313,7 @@
    "marker": "",
    "page": 4,
    "para": 16,
-   "text": "The biblical praise of Palestine as a land where milk and honey flow is explained by Nahmanides in his commentary on Ex 2:8{tn:a} <span class=\"cit\">(fol. 46c)</span>: The land is praised as a region of good air, offering good pasture and abundant water."
+   "text": "The biblical praise of Palestine as a land where milk and honey flow is explained by Nahmanides in his commentary on Ex 2:8{tn:b} <span class=\"cit\">(fol. 46c)</span>: The land is praised as a region of good air, offering good pasture and abundant water."
   },
   {
    "type": "body",
@@ -355,7 +355,7 @@
    "marker": "",
    "page": 4,
    "para": 16,
-   "text": "Its fruits are the most digestible, and their yield exceeds the land’s own needs (Sifre Deuteronomy 316 <span class=\"cit\">(p. 135b)</span>; Yalkut Shimoni, Isaiah 268{tn:b})."
+   "text": "Its fruits are the most digestible, and their yield exceeds the land’s own needs (Sifre Deuteronomy 316 <span class=\"cit\">(p. 135b)</span>; Yalkut Shimoni, Isaiah 268{tn:c})."
   },
   {
    "type": "body",
@@ -439,14 +439,14 @@
    "marker": "",
    "page": 5,
    "para": 23,
-   "text": "On the day of sowing the fruit will ripen; indeed, even the wood of the fruit trees will become edible{tn:c} (Midrash Tehillim 23:4 <span class=\"cit\">(ed. Buber, p. 200)</span>; Song of Songs Rabbah 4:11 <span class=\"cit\">(ed. Romm, fol. 28b)</span>; Numbers Rabbah 19:26 <span class=\"cit\">(ed. Romm, fol. 82b)</span>; <span class=\"cit\">see Ginzberg, <i>Legends</i>, vol. 6, p. 21</span>)."
+   "text": "On the day of sowing the fruit will ripen; indeed, even the wood of the fruit trees will become edible{tn:d} (Midrash Tehillim 23:4 <span class=\"cit\">(ed. Buber, p. 200)</span>; Song of Songs Rabbah 4:11 <span class=\"cit\">(ed. Romm, fol. 28b)</span>; Numbers Rabbah 19:26 <span class=\"cit\">(ed. Romm, fol. 82b)</span>; <span class=\"cit\">see Ginzberg, <i>Legends</i>, vol. 6, p. 21</span>)."
   },
   {
    "type": "body",
    "marker": "",
    "page": 5,
    "para": 23,
-   "text": "Wonderful, too, was the yield in the time of Queen Salome: wheat as large as kidneys, barley as large as olives, peas as large as gold denars!{tn:d}"
+   "text": "Wonderful, too, was the yield in the time of Queen Salome: wheat as large as kidneys, barley as large as olives, peas as large as gold denars!{tn:e}"
   },
   {
    "type": "body",
@@ -691,7 +691,7 @@
    "marker": "",
    "page": 7,
    "para": 33,
-   "text": "See, for example, what is said in <span class=\"cit\">vol. 1, pp. 697, 708</span> about the carob on Luke 15:6{tn:e}."
+   "text": "See, for example, what is said in <span class=\"cit\">vol. 1, pp. 697, 708</span> about the carob on Luke 15:6{tn:f}."
   },
   {
    "type": "body",
@@ -1028,22 +1028,26 @@
  "trans_notes": [
   {
    "id": "a",
-   "text": "So Löw prints it; Nahmanides gives this explanation on Exodus 3:8."
+   "text": "So in the print: Löw describes only the first and the third of the five centers."
   },
   {
    "id": "b",
-   "text": "So Löw prints it; the words stand in Yalkut Shimoni on the Prophets, section 271, on Jer 3:19."
+   "text": "So Löw prints it; Nahmanides gives this explanation on Exodus 3:8."
   },
   {
    "id": "c",
-   "text": "The three midrashim that Löw cites here speak of the plants that Miriam’s well brought forth in the wilderness. That in time to come the seed will bear fruit on the day of sowing, and that the wood of the tree will be eaten, stands in Sifra, Bechukotai, chapter 1:3–5."
+   "text": "So Löw prints it; the words stand in Yalkut Shimoni on the Prophets, section 271, on Jer 3:19."
   },
   {
    "id": "d",
-   "text": "So Löw writes; the sources have lentils (Sifra, Bechukotai, chapter 1:1; Taanit 23a; Leviticus Rabbah 35:10)."
+   "text": "The three midrashim that Löw cites here speak of the plants that Miriam’s well brought forth in the wilderness. That in time to come the seed will bear fruit on the day of sowing, and that the wood of the tree will be eaten, stands in Sifra, Bechukotai, chapter 1:3–5."
   },
   {
    "id": "e",
+   "text": "So Löw writes; the sources have lentils (Sifra, Bechukotai, chapter 1:1; Taanit 23a; Leviticus Rabbah 35:10)."
+  },
+  {
+   "id": "f",
    "text": "So Löw prints it; the carob pods are mentioned in Luke 15:16."
   }
  ],

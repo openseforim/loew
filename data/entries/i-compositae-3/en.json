@@ -747,7 +747,7 @@
    "marker": "",
    "page": 429,
    "para": 53,
-   "text": "It was the tenth day [!] of the month of Nisan of the year 1098 … The evening had come, all the members of the family were dressed as if for a journey … They stood around the laid table, on which the roast lamb [!] was steaming in the dish wreathed with bitter lettuce."
+   "text": "It was the tenth day [!]{tn:d} of the month of Nisan of the year 1098 … The evening had come, all the members of the family were dressed as if for a journey … They stood around the laid table, on which the roast lamb [!] was steaming in the dish wreathed with bitter lettuce."
   },
   {
    "type": "body",
@@ -803,7 +803,7 @@
    "marker": "",
    "page": 430,
    "para": 59,
-   "text": "זערזיך, Polish: <span class=\"cit\">Steinschneider, <i>Fremdsprachliche Elemente</i>, p. 31; <i>Levush</i> and <i>Magen Avraham</i>, Oraḥ Ḥayyim 473; Responsa of Maharam Ash, vol. 2, no. 110</span>. —"
+   "text": "זערזיך, Polish: <span class=\"cit\">Steinschneider, <i>Fremdsprachliche Elemente</i>, p. 31; <i>Levush</i> and <i>Magen Avraham</i>, Oraḥ Ḥayyim 473; Responsa of Maharam Ash, vol. 2, no. 110{tn:e}</span>. —"
   },
   {
    "type": "body",
@@ -1111,7 +1111,7 @@
    "marker": "",
    "page": 432,
    "para": 74,
-   "text": "ᵃ) <i>murrēr</i>, ᵇ) <i>murrēre</i>, ᶜ) <i>murrār</i>, ᵈ) <i>marrār</i>, ᵉ) <i>merēr</i>, ᶠ) <i>merār</i>, ᵍ) <i>merāra</i>, ʰ) <i>murār</i>, ⁱ) <i>murāra</i>, ʲ) <i>morāra</i>, ᵏ) <i>marūra</i>, ˡ) <i>murr</i> — ᵐ) <i>amrūr</i>, ⁿ) <i>yamrūr</i>, ᵒ) <i>murēr</i>."
+   "text": "ᵃ) <i>murrēr</i>, ᵇ) <i>murrēre</i>, ᶜ) <i>murrār</i>, ᵈ) <i>marrār</i>, ᵉ) <i>merēr</i>, ᶠ) <i>merār</i>, ᵍ) <i>merāra</i>, ʰ) <i>murār</i>, ⁱ) <i>murāra</i>, ʲ) <i>morāra</i>, ᵏ) <i>marūra</i>, ˡ) <i>murr</i> — ᵐ) <i>amrūr</i>, ⁿ) <i>yamrūr</i>, ᵒ) <i>murēr</i>{tn:f}."
   },
   {
    "type": "body",
@@ -1916,7 +1916,7 @@
    "marker": "",
    "page": 437,
    "para": 123,
-   "text": "For <i>ḥazeret gallim</i> Yerushalmi Kilayim 2{tn:d} <span class=\"cit\">(27a, line 23)</span> puts יסחלי, which Yerushalmi Pesachim 2 <span class=\"cit\">(29c, line 8)</span> puts for <i>ḥarḥabinna</i> <span class=\"cit\">(Azulai, <i>Kikkar la-Aden</i>, fol. 165b)</span>; יסא חלי, ים׳ חלי <span class=\"cit\">(fragment in Ginzberg, p. 104; the Rome manuscript in Ginzberg, on Yerushalmi Kilayim)</span>; manuscript S. in Luncz: סיח לי."
+   "text": "For <i>ḥazeret gallim</i> Yerushalmi Kilayim 2{tn:g} <span class=\"cit\">(27a, line 23)</span> puts יסחלי, which Yerushalmi Pesachim 2 <span class=\"cit\">(29c, line 8)</span> puts for <i>ḥarḥabinna</i> <span class=\"cit\">(Azulai, <i>Kikkar la-Aden</i>, fol. 165b)</span>; יסא חלי, ים׳ חלי <span class=\"cit\">(fragment in Ginzberg, p. 104; the Rome manuscript in Ginzberg, on Yerushalmi Kilayim)</span>; manuscript S. in Luncz: סיח לי."
   },
   {
    "type": "body",
@@ -1951,7 +1951,7 @@
    "marker": "",
    "page": 437,
    "para": 124,
-   "text": "⁸–¹⁰) The meaning cannot be determined. ¹¹) ¹²) הרגינין = ח׳ <span class=\"cit\">(<i>Arukh</i>; Kohut, <i>Aruch completum</i>, vol. 3, p. 240)</span>: it is not <i>Origanum</i> (see <i>Eryngium</i>, p. 439)."
+   "text": "⁸–¹⁰){tn:h} The meaning cannot be determined. ¹¹) ¹²) הרגינין = ח׳ <span class=\"cit\">(<i>Arukh</i>; Kohut, <i>Aruch completum</i>, vol. 3, p. 240)</span>: it is not <i>Origanum</i> (see <i>Eryngium</i>, p. 439)."
   },
   {
    "type": "body",
@@ -4590,7 +4590,23 @@
   },
   {
    "id": "d",
+   "text": "The exclamation marks are Löw’s. In Exodus 12:3–6 the lamb is chosen on the tenth of the month, but slaughtered on the fourteenth, toward evening."
+  },
+  {
+   "id": "e",
+   "text": "R. Meir of Eisenstadt, <i>Panim Me’irot</i>. In the text that was checked, the responsum on the bitter herbs is no. 111; there he objects to the <i>Levush</i>, which explains <i>ḥazeret</i> as זערזיך."
+  },
+  {
+   "id": "f",
+   "text": "The letters ᵃ) to ᵒ) that stand behind the plants in the next paragraphs go back to this list: they show which of these names each plant has."
+  },
+  {
+   "id": "g",
    "text": "So Löw prints it. The words stand in Yerushalmi Kilayim 1:2 (27a)."
+  },
+  {
+   "id": "h",
+   "text": "The numbers in this paragraph and the next go back to the list of the bitter herbs, ¹) to ¹⁷), on p. 426."
   }
  ],
  "meta": {

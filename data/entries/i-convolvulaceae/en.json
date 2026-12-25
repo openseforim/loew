@@ -1314,7 +1314,7 @@
    "marker": "",
    "page": 461,
    "para": 68,
-   "text": "If different baraitot are not concerned after all, the Babylonian tradition with <i>r</i> would be an argument for an original <i>r</i> in פרגיא, as in baraita variants of talmudic tradents it is a matter not of <i>misreading</i> but of <i>mishearing</i>. 5. Against a combination with ἀπραγία [idleness], of which one could think because of the Babylonian parallel <i>pragmateia</i>, it must be urged that the baraita follows on the diseases of the grain, blight and rust, and must mean some <i>damage to the flax</i>."
+   "text": "If different baraitot are not concerned after all, the Babylonian tradition with <i>r</i> would be an argument for an original <i>r</i> in פרגיא, as in baraita variants of talmudic tradents it is a matter not of <i>misreading</i> but of <i>mishearing</i>. 5.{tn:a} Against a combination with ἀπραγία [idleness], of which one could think because of the Babylonian parallel <i>pragmateia</i>, it must be urged that the baraita follows on the diseases of the grain, blight and rust, and must mean some <i>damage to the flax</i>."
   },
   {
    "type": "body",
@@ -1356,7 +1356,7 @@
    "marker": "",
    "page": 461,
    "para": 70,
-   "text": "Chajes <span class=\"cit\">(July 7, 1913)</span>: For the independence of Bava Batra 91b{tn:a} from Yerushalmi Taanit <span class=\"cit\">(66d)</span> there speaks the fact that שלפשתן is missing in the Bavli, which could, after all, be explained as כלי פשתן [linen goods] even beside the erroneous פרקמטיא."
+   "text": "Chajes <span class=\"cit\">(July 7, 1913)</span>: For the independence of Bava Batra 91b{tn:b} from Yerushalmi Taanit <span class=\"cit\">(66d)</span> there speaks the fact that שלפשתן is missing in the Bavli, which could, after all, be explained as כלי פשתן [linen goods] even beside the erroneous פרקמטיא."
   },
   {
    "type": "heading",
@@ -1973,7 +1973,7 @@
    "type": "footnote",
    "kind": "footnote",
    "marker": "†)",
-   "text": "<span class=\"cit\">Jastrow, p. 287</span>: דופקנין “knockers, name of a parasite plant growing on thorns. Comp. כשות.” The entry is to be deleted, for with R. Elijah of Vilna, on Tosefta Eruvin 11 <span class=\"cit\">(p. 153, line 15)</span>, דוקרנים{tn:b} is to be read <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, vol. 2, p. 193)</span>.",
+   "text": "<span class=\"cit\">Jastrow, p. 287</span>: דופקנין “knockers, name of a parasite plant growing on thorns. Comp. כשות.” The entry is to be deleted, for with R. Elijah of Vilna, on Tosefta Eruvin 11 <span class=\"cit\">(p. 153, line 15)</span>, דוקרנים{tn:c} is to be read <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, vol. 2, p. 193)</span>.",
    "page": 455
   },
   {
@@ -2058,10 +2058,14 @@
  "trans_notes": [
   {
    "id": "a",
-   "text": "So in the print; the saying מתריעין על פרקמטיא is on Bava Batra 91a, as Löw himself cites it above."
+   "text": "So in the print: the points go from 3 to 5, and there is no 4."
   },
   {
    "id": "b",
+   "text": "So in the print; the saying מתריעין על פרקמטיא is on Bava Batra 91a, as Löw himself cites it above."
+  },
+  {
+   "id": "c",
    "text": "So Löw cites it, with the chapter of his edition; in the usual count the words stand in Tosefta Eruvin 8:6, where the text has ודופקנין."
   }
  ],

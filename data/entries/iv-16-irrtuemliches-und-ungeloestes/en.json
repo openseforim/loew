@@ -166,14 +166,14 @@
    "marker": "",
    "page": 143,
    "para": 3,
-   "text": "דופקנין is not, as <span class=\"cit\">Jastrow, p. 287</span>, has it: name of a parasite plant growing on thorns, Tosefta Eruvin 11 <span class=\"cit\">(p. 153, line 17)</span>, but is corrupted from דוקרן. <span class=\"cit\">Krauss, <i>Lehnwörter</i>, vol. 2, p. 194.</span> Tosefta Kilayim 4 <span class=\"cit\">(p. 78, lines 19, 26)</span>. —"
+   "text": "דופקנין is not, as <span class=\"cit\">Jastrow, p. 287</span>, has it: name of a parasite plant growing on thorns, Tosefta Eruvin 11 <span class=\"cit\">(p. 153, line 17)</span>{tn:a}, but is corrupted from דוקרן. <span class=\"cit\">Krauss, <i>Lehnwörter</i>, vol. 2, p. 194.</span> Tosefta Kilayim 4 <span class=\"cit\">(p. 78, lines 19, 26)</span>. —"
   },
   {
    "type": "body",
    "marker": "",
    "page": 143,
    "para": 3,
-   "text": "דין ובצר: Tosefta Sheviit 5 <span class=\"cit\">(p. 68, line 7)</span>; דן וצד: Yerushalmi 5 <span class=\"cit\">(37b, line 18)</span>{tn:a}. Elia Fulda נצר, R. Elijah of Vilna אוצר. <i>Minḥat Bikkurim</i> ורדין ונצר."
+   "text": "דין ובצר: Tosefta Sheviit 5 <span class=\"cit\">(p. 68, line 7)</span>; דן וצד: Yerushalmi 5 <span class=\"cit\">(37b, line 18)</span>{tn:b}. Elia Fulda נצר, R. Elijah of Vilna אוצר. <i>Minḥat Bikkurim</i> ורדין ונצר."
   },
   {
    "type": "body",
@@ -362,7 +362,7 @@
    "marker": "",
    "page": 144,
    "para": 4,
-   "text": "Maimonides, <i>Hilkhot Tumat Met</i> 8:5, passes over the unknown words מלין וטובלין. —"
+   "text": "Maimonides, <i>Hilkhot Tumat Met</i> 8:5{tn:c}, passes over the unknown words מלין וטובלין. —"
   },
   {
    "type": "body",
@@ -845,7 +845,7 @@
    "marker": "",
    "page": 146,
    "para": 5,
-   "text": "פרחלבן: Tosefta Kilayim 5 <span class=\"cit\">(p. 68, line 6)</span>. Yerushalmi 7 <span class=\"cit\">(37b, line 28)</span>{tn:b}, variants פרחבלין, פרחביל, פרחבינ׳, פרח לבין. Different from it are פרח לבן, Deuteronomy Rabbah 6, beginning, and פרח לבנון, Ben Sira 50:8. Targum Yerushalmi, Genesis 30:37 <span class=\"cit\">(ed. Ginsburger)</span>: חטר דפרח לבן (TW מקל לבנה), perhaps חטר לבן דפרח. —"
+   "text": "פרחלבן: Tosefta Kilayim 5 <span class=\"cit\">(p. 68, line 6)</span>. Yerushalmi 7 <span class=\"cit\">(37b, line 28)</span>{tn:d}, variants פרחבלין, פרחביל, פרחבינ׳, פרח לבין. Different from it are פרח לבן, Deuteronomy Rabbah 6, beginning, and פרח לבנון, Ben Sira 50:8. Targum Yerushalmi, Genesis 30:37 <span class=\"cit\">(ed. Ginsburger)</span>: חטר דפרח לבן (TW מקל לבנה), perhaps חטר לבן דפרח. —"
   },
   {
    "type": "body",
@@ -1134,10 +1134,18 @@
  "trans_notes": [
   {
    "id": "a",
-   "text": "So Löw prints it, but folio 37b belongs to Yerushalmi Sheviit 7, where the word stands."
+   "text": "Löw cites Zuckermandel’s edition. In the text on Sefaria the passage is Tosefta Eruvin 8:6."
   },
   {
    "id": "b",
+   "text": "So Löw prints it, but folio 37b belongs to Yerushalmi Sheviit 7, where the word stands."
+  },
+  {
+   "id": "c",
+   "text": "In the current numbering the rule on what may be sown in such a field is 8:3."
+  },
+  {
+   "id": "d",
    "text": "So Löw prints it. The word stands in Tosefta Sheviit 5 and Yerushalmi Sheviit 7; “Kil.” (Kilayim) is probably a slip for “Švi.” (Sheviit)."
   }
  ],

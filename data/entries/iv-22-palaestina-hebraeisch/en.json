@@ -656,7 +656,7 @@
    "marker": "",
    "page": 239,
    "para": 74,
-   "text": "<i>Tamarix</i> אשל, <i>Taraxacum</i> שנן, <i>Tetradiclis</i> אבי־ארבע, <i>Tetragonia</i> רבועה, <i>Tetragonolobus</i> ארבע כנפות !, <i>Tetrapogon</i> ארבען, <i>Teucrium</i> געדה, <i>Thesium</i> חלוקה, <i>Thlaspi</i> חפנים, <i>Thymelaea</i> מתנן, <i>Thymus</i> קורנית, <i>Tordylium</i> דרכמונית, <i>Torularia</i> שנסית, <i>Traganum</i> זיזיים, <i>Tragopogon</i> זקן תיש, <i>Trianthema</i> שלש נץ, <i>Tribulus</i> קטב, <i>Trichodesma</i> צמרורה, <i>Tricholaena</i> בן דחן, <i>Trifolium</i> תלתן, <i>Triglochin</i> שלושן, <i>Trigonella</i> חנדקוק, <i>Trisetum</i> [p. 240] שלש זיף, <i>Triticum</i> חטה, <i>Trixago</i> עלוק, <i>Tuberaria</i> שמשונית, <i>Tulipa</i> צבעוני, <i>Tunica</i> כתנית, <i>Typha</i> חשיפה."
+   "text": "<i>Tamarix</i> אשל, <i>Taraxacum</i> שנן, <i>Tetradiclis</i> אבי־ארבע, <i>Tetragonia</i> רבועה, <i>Tetragonolobus</i> ארבע כנפות !{tn:c}, <i>Tetrapogon</i> ארבען, <i>Teucrium</i> געדה, <i>Thesium</i> חלוקה, <i>Thlaspi</i> חפנים, <i>Thymelaea</i> מתנן, <i>Thymus</i> קורנית, <i>Tordylium</i> דרכמונית, <i>Torularia</i> שנסית, <i>Traganum</i> זיזיים, <i>Tragopogon</i> זקן תיש, <i>Trianthema</i> שלש נץ, <i>Tribulus</i> קטב, <i>Trichodesma</i> צמרורה, <i>Tricholaena</i> בן דחן, <i>Trifolium</i> תלתן, <i>Triglochin</i> שלושן, <i>Trigonella</i> חנדקוק, <i>Trisetum</i> [p. 240] שלש זיף, <i>Triticum</i> חטה, <i>Trixago</i> עלוק, <i>Tuberaria</i> שמשונית, <i>Tulipa</i> צבעוני, <i>Tunica</i> כתנית, <i>Typha</i> חשיפה."
   },
   {
    "type": "body",
@@ -704,6 +704,10 @@
   {
    "id": "b",
    "text": "<i>Darkemonit</i> is formed from <i>darkemon</i>, the drachma: apparently <i>Minze</i> (mint) was again confused with <i>Münze</i> (coin). In the <i>Magdir</i> (list below) the name belongs to <i>Tordylium</i>."
+  },
+  {
+   "id": "c",
+   "text": "The new name means “four corners” or “four wings.” These are the words of Deuteronomy 22:12 on the four corners of the garment that must have fringes; hence probably Löw’s exclamation mark."
   }
  ],
  "meta": {

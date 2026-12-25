@@ -173,7 +173,7 @@
    "marker": "",
    "page": 288,
    "para": 12,
-   "text": "4. <i>B. rauwolfii</i> <span class=\"cit\">C. A. Mey.</span>: illustration in Engler–Prantl <span class=\"cit\">(vol. 3, part 2, p. 76)</span>. The tuberous rhizome and the leaves are eaten."
+   "text": "4. <i>B. rauwolfii</i>{tn:a} <span class=\"cit\">C. A. Mey.</span>: illustration in Engler–Prantl <span class=\"cit\">(vol. 3, part 2, p. 76)</span>. The tuberous rhizome and the leaves are eaten."
   },
   {
    "type": "body",
@@ -341,7 +341,7 @@
    "marker": "",
    "page": 289,
    "para": 17,
-   "text": "b) Arabic: <i>Leontice leontopetalon</i> <span class=\"cit\">L.</span> Guigues, p. 80*."
+   "text": "b) Arabic{tn:b}: <i>Leontice leontopetalon</i> <span class=\"cit\">L.</span> Guigues, p. 80*."
   },
   {
    "type": "body",
@@ -473,7 +473,16 @@
   }
  ],
  "warnings": [],
- "trans_notes": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "“B.” here is probably <i>Bongardia</i>, not <i>Berberis</i>, and the plant the same as no. 5. Berendes, in his translation of Dioscorides, also takes the <i>chrysogonon</i> for that plant, under the name <i>Leontice chrysogonum</i>."
+  },
+  {
+   "id": "b",
+   "text": "The letters b) to e) in this and the following paragraphs take up again the names marked ᵇ) to ᵉ) in the paragraph before."
+  }
+ ],
  "meta": {
   "source": "itkin",
   "itkin_editor": "Igor Mendel Itkin",

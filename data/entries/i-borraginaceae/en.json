@@ -586,7 +586,7 @@
    "marker": "",
    "page": 294,
    "para": 58,
-   "text": "Ḥunayn <span class=\"cit\">(Bar Bahlul, pp. 126, 202)</span> translates ἄγχουσα by ᵃ) ܚܠܡܬܐ (e.g., the Syriac translation of Dioscorides on <i>onosma</i>, <i>onokleia</i>, <i>onocheiles</i> and <i>lykopsis</i>, <span class=\"cit\">vol. 1, pp. 477, 519, 523, ed. Sprengel</span>; but the Syriac translation of Galen, <span class=\"cit\">pp. 249, 268</span>, transcribes) and explains it by ᵇ) شنجار."
+   "text": "Ḥunayn <span class=\"cit\">(Bar Bahlul, pp. 126, 202)</span> translates ἄγχουσα by ᵃ){tn:b} ܚܠܡܬܐ (e.g., the Syriac translation of Dioscorides on <i>onosma</i>, <i>onokleia</i>, <i>onocheiles</i> and <i>lykopsis</i>, <span class=\"cit\">vol. 1, pp. 477, 519, 523, ed. Sprengel</span>; but the Syriac translation of Galen, <span class=\"cit\">pp. 249, 268</span>, transcribes) and explains it by ᵇ) شنجار."
   },
   {
    "type": "body",
@@ -1331,6 +1331,10 @@
   {
    "id": "a",
    "text": "So Löw prints the chapter; fol. 10b belongs to chapter 6 (Yerushalmi Berakhot 6:1 in Sefaria’s text)."
+  },
+  {
+   "id": "b",
+   "text": "From here on the raised letters number the names of the plant. Where a letter stands alone, it stands for the name that it marks: ᵃ) is <i>ḥalmta</i>, ᵇ) is <i>shinjār</i>."
   }
  ],
  "meta": {

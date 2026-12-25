@@ -40,7 +40,7 @@
    "marker": "",
    "page": 47,
    "para": 4,
-   "text": "<i>Allophylus</i> <span class=\"cit\">(Socotra 106, 138:</span> <i>sirki, zirgin</i>) <i>rubiafolius</i> <span class=\"cit\">(H.) Engl. (Schweinfurth, p. 160)</span>: <i>nishēm.</i> —"
+   "text": "<i>Allophylus</i> <span class=\"cit\">(Socotra 106, 138{tn:a}:</span> <i>sirki, zirgin</i>) <i>rubiafolius</i> <span class=\"cit\">(H.) Engl. (Schweinfurth, p. 160)</span>: <i>nishēm.</i> —"
   },
   {
    "type": "body",
@@ -75,7 +75,7 @@
    "marker": "",
    "page": 47,
    "para": 5,
-   "text": "In the Syriac <i>Geoponica</i> only transcribed <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, pp. 59, 273, 291)</span>. As a foreign word in the Midrash אספינדמון for Hebrew תדהר: Yelammedenu in the <i>Arukh</i>, and Midrash Tanchuma, Terumah 9, also ed. Buber."
+   "text": "In the Syriac <i>Geoponica</i> only transcribed <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, pp. 59, 273, 291)</span>. As a foreign word in the Midrash אספינדמון for Hebrew תדהר{tn:b}: Yelammedenu in the <i>Arukh</i>, and Midrash Tanchuma, Terumah 9, also ed. Buber."
   },
   {
    "type": "body",
@@ -108,7 +108,16 @@
  ],
  "notes": [],
  "warnings": [],
- "trans_notes": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "The numbers are those of a collection of slips with plant names from Socotra, kept in the Oriental Institute of the University of Vienna; they are not page numbers."
+  },
+  {
+   "id": "b",
+   "text": "A tree named in Isaiah 41:19 and 60:13. In his list of the plants of the Bible Löw puts two question marks after the sense “maple” (vol. 4, p. 33)."
+  }
+ ],
  "meta": {
   "source": "itkin",
   "itkin_editor": "Igor Mendel Itkin",

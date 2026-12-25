@@ -1,0 +1,165 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 590,
+   "para": 1,
+   "text": "Elaeagnaceae. [p. 590]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 2,
+   "text": "E<small>IG</small> <i>tr.</i>"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 590,
+   "para": 3,
+   "text": "Elaeagnus hortensis M. B."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 4,
+   "text": "β. orientalis (L.) Schld."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 5,
+   "text": "AS. 136: <i>neǵd</i>, <i>ḳureis</i>; Frucht: <i>tamr el-fuʿād.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 5,
+   "text": "S. 19: <i>belle</i>; in Syrien: <i>zēzefūn.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 5,
+   "text": "P. <i>zaizafūn</i>, D. <i>zēzāfōn.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 5,
+   "text": "Das Wort auch nach Bṭ. 1, 556 in Damaskus gebräuchlich für den keine Frucht tragenden <i>ġubeirā.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 5,
+   "text": "Ngr. ἄγρια τζιτζυφυιά, die Früchte τζίτζιφα (F<small>RAAS</small> 227. Flora 3, 139)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 5,
+   "text": "Pers. سنجد; Frucht im Orient häufig gegessen (ZDMG. 28, 703)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 6,
+   "text": "Abbildung S<small>CHLECHTENDAL</small>⁵ 10, 168."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 7,
+   "text": "Dieser Baum, der Oleaster, die Ölweide, ist der biblische עץ שמן (Flora 3, 46)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 7,
+   "text": "Er wächst im Gebiet wild und kultiviert, hat Früchte bis zur Olivengröße (S<small>CHLECHTENDAL</small>: fast zollgroß), die süßlich, mehlig und eßbar sind (E<small>NGLER</small>-P<small>RANTL</small>, Erg. Heft III 212)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 7,
+   "text": "Nach T<small>RISTRAM</small>, FaF. 404: Jordantal, am Tabor."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 7,
+   "text": "Das Öl minderwertig (Hasade 4, 473)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 8,
+   "text": "Mit dem <i>zaḳḳūm</i> hat Elaeagnus nichts zu tun, denn das ist Balanites aegyptiaca Del."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 8,
+   "text": "F<small>ONCK</small> 45 hat die Sache richtiggestellt (Flora 3, 513)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 590,
+   "para": 8,
+   "text": "Danach ist auch S<small>CHLECHTENDAL</small> a. O. 169 zu berichtigen."
+  }
+ ],
+ "notes": [],
+ "abbrevs": {
+  "EIG": "A. Eig (Arbeiten zur Flora Palästinas)",
+  "tr.": "transkribiert",
+  "AS.": "Ascherson und Schweinfurth, Illustration de la flore d’Égypte (Le Caire 1887, Supplément 1889)",
+  "Bṭ.": "Ibn al-Baiṭār, Heil- und Nahrungsmittel",
+  "FRAAS": "C. Fraas, Synopsis plantarum florae classicae (Berlin 1870)",
+  "ZDMG.": "Zeitschrift der Deutschen Morgenländischen Gesellschaft",
+  "SCHLECHTENDAL": "D. F. L. von Schlechtendal und E. Hallier, Flora von Deutschland",
+  "ENGLER-PRANTL": "A. Engler und K. Prantl, Die natürlichen Pflanzenfamilien",
+  "TRISTRAM": "H. B. Tristram, The Natural History of the Bible (auch: The Fauna and Flora of Palestine)",
+  "Hasade": "Hebr. landwirtschaftliche Monatschrift. Tel-Aviv 1921 ff",
+  "FONCK": "L. Fonck, Streifzüge durch die biblische Flora",
+  "a. O.": "am angeführten Ort"
+ },
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 39,
+  "title": "Elaeagnaceae",
+  "pages": [
+   590
+  ],
+  "itkin_srefs_count": 3,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+ }
+}

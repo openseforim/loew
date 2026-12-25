@@ -68,7 +68,7 @@
    "marker": "",
    "page": 123,
    "para": 5,
-   "text": "P. 50: <i>agnos</i> has nothing whatever to do with <i>aguna</i>, —"
+   "text": "P. 50:{tn:a} <i>agnos</i> has nothing whatever to do with <i>aguna</i>, —"
   },
   {
    "type": "body",
@@ -915,7 +915,7 @@
    "marker": "",
    "page": 127,
    "para": 11,
-   "text": "<i>iris</i> <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 42)</span>, from the genitive <i>ireos</i>: אריוס <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 2)</span>. —"
+   "text": "<i>iris</i> <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, p. 42)</span>, from the genitive <i>ireos</i>: אריוס <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 2)</span>{tn:b}. —"
   },
   {
    "type": "body",
@@ -1216,7 +1216,7 @@
    "marker": "",
    "page": 127,
    "para": 11,
-   "text": "<i>sagalina</i> <span class=\"cit\">(vol. 3, p. 16)</span>. —"
+   "text": "<i>sagalina</i> <span class=\"cit\">(vol. 3, p. 16)</span>{tn:c}. —"
   },
   {
    "type": "body",
@@ -1475,7 +1475,7 @@
    "marker": "",
    "page": 129,
    "para": 22,
-   "text": "<i>chydaei</i>, foreign word! <span class=\"cit\">(vol. 2, p. 230)</span>. —"
+   "text": "<i>chydaei</i>, foreign word! <span class=\"cit\">(vol. 2, p. 230)</span>{tn:d}. —"
   },
   {
    "type": "body",
@@ -3001,7 +3001,7 @@
    "marker": "",
    "page": 138,
    "para": 75,
-   "text": "בצל: <i>bison</i>? <span class=\"cit\">(vol. 2, p. 216; Holma, p. 66)</span>. —"
+   "text": "בצל: <i>bison</i>? <span class=\"cit\">(vol. 2, p. 216; Holma, p. 66)</span>{tn:e}. —"
   },
   {
    "type": "body",
@@ -3078,7 +3078,7 @@
    "marker": "",
    "page": 138,
    "para": 77,
-   "text": "דשא: <i>dishu</i> <span class=\"cit\">(HB 68)</span>. —"
+   "text": "דשא: <i>dishu</i> <span class=\"cit\">(HB 68)</span>{tn:f}. —"
   },
   {
    "type": "body",
@@ -3302,7 +3302,7 @@
    "marker": "",
    "page": 139,
    "para": 82,
-   "text": "כפתר: <i>kaptaru</i> <span class=\"cit\">(vol. 3, p. 229; Holma, p. 73)</span>. —"
+   "text": "כפתר: <i>kaptaru</i> <span class=\"cit\">(vol. 3, p. 229; Holma, p. 73)</span>{tn:g}. —"
   },
   {
    "type": "body",
@@ -3533,7 +3533,7 @@
    "marker": "",
    "page": 139,
    "para": 87,
-   "text": "ערמון: <i>irmānu</i> <span class=\"cit\">(vol. 3, p. 81)</span>. —"
+   "text": "ערמון: <i>irmānu</i> <span class=\"cit\">(vol. 3, p. 81)</span>{tn:h}. —"
   },
   {
    "type": "body",
@@ -3841,7 +3841,7 @@
    "marker": "",
    "page": 140,
    "para": 93,
-   "text": "תיאה: <i>tiyatu</i> <span class=\"cit\">(vol. 3, p. 14)</span>."
+   "text": "תיאה: <i>tiyatu</i> <span class=\"cit\">(vol. 3, p. 14)</span>{tn:i}."
   },
   {
    "type": "heading",
@@ -4386,7 +4386,44 @@
   }
  ],
  "warnings": [],
- "trans_notes": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "In this paragraph the numbers before the plant names are the pages of Lewy’s book."
+  },
+  {
+   "id": "b",
+   "text": "The page meant is vol. 2, p. 2, in the article on the iris."
+  },
+  {
+   "id": "c",
+   "text": "The word is treated in vol. 3, p. 490, on teak, as Löw himself cites it in the next list."
+  },
+  {
+   "id": "d",
+   "text": "The page meant is vol. 2, p. 320, on a kind of date."
+  },
+  {
+   "id": "e",
+   "text": "The page meant is vol. 2, p. 126, where Löw gives the Assyrian word for onion as <i>biṣru</i>."
+  },
+  {
+   "id": "f",
+   "text": "Löw does not explain “HB.” Probably Holma’s <i>Kleine Beiträge</i> is meant, whose p. 68 is cited in the next entry."
+  },
+  {
+   "id": "g",
+   "text": "The page meant is vol. 3, p. 239."
+  },
+  {
+   "id": "h",
+   "text": "Vol. 3, p. 81, is about the pomegranate; the plane tree (<i>armon</i>) is treated in vol. 3, p. 65."
+  },
+  {
+   "id": "i",
+   "text": "The page meant is vol. 3, p. 126. The figure 14 is probably repeated from the entries just before."
+  }
+ ],
  "meta": {
   "source": "itkin",
   "itkin_editor": "Igor Mendel Itkin",

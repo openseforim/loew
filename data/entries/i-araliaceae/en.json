@@ -124,7 +124,7 @@
    "marker": "",
    "page": 220,
    "para": 8,
-   "text": "In ¹ and ² it stands beside iris and lily <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 170)</span>, but nevertheless does not belong to <i>nar-kissos</i> <span class=\"cit\">(Mussafia)</span>."
+   "text": "In ¹ and ²{tn:a} it stands beside iris and lily <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 170)</span>, but nevertheless does not belong to <i>nar-kissos</i> <span class=\"cit\">(Mussafia)</span>."
   },
   {
    "type": "body",
@@ -285,7 +285,7 @@
    "marker": "",
    "page": 221,
    "para": 17,
-   "text": "If the Syriac translator of Ben Sira 40:16 puts <i>ḥebalbala</i> for קרמית (so it is to be read for קרדמות!), he read <i>kissos</i>. קרמים{tn:a} does not, despite Ryssel’s etymological attempt on the passage, mean field bindweed."
+   "text": "If the Syriac translator of Ben Sira 40:16 puts <i>ḥebalbala</i> for קרמית (so it is to be read for קרדמות!), he read <i>kissos</i>. קרמים{tn:b} does not, despite Ryssel’s etymological attempt on the passage, mean field bindweed."
   },
   {
    "type": "body",
@@ -434,6 +434,10 @@
  "trans_notes": [
   {
    "id": "a",
+   "text": "These raised numbers, and those farther on in the chapter, go back to the numbered sources in the paragraph before."
+  },
+  {
+   "id": "b",
    "text": "So Löw prints the word; קרמית, as in the sentence before, must be meant."
   }
  ],

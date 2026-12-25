@@ -26,7 +26,7 @@
    "marker": "",
    "page": 76,
    "para": 3,
-   "text": "The following may be claimed as such: אגמונה; איזובא; אורנא; אלמוגין Isaiah 40:20, 44:10. בוטנין; ברקנא; גדא?; גמא; דרדרא; הדס; לענתא; נטופא; נעצוצא; ימא דיסוף Jonah 2:6; עכוביתא, if this emendation for ערעריתא <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 411)</span> is correct; עולשין for עולתיא, Song of Songs 2:9, as a quotation from the Mishnah, like תמכה in the same place; פולא? פקעי חקלא 2 Kings 4:39 (TW פקעת); קיצחא, instead of שבובנא; <i>rimmona</i> for <i>rummana</i> is probably only a wrong vocalization; תפוחא instead of חזורא <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 234)</span>."
+   "text": "The following may be claimed as such: אגמונה; איזובא; אורנא; אלמוגין Isaiah 40:20, 44:10.{tn:a} בוטנין; ברקנא; גדא?; גמא; דרדרא; הדס; לענתא; נטופא; נעצוצא; ימא דיסוף Jonah 2:6; עכוביתא, if this emendation for ערעריתא <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 411)</span> is correct; עולשין for עולתיא, Song of Songs 2:9, as a quotation from the Mishnah, like תמכה in the same place; פולא? פקעי חקלא 2 Kings 4:39 (TW פקעת); קיצחא, instead of שבובנא; <i>rimmona</i> for <i>rummana</i> is probably only a wrong vocalization; תפוחא instead of חזורא <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 234)</span>."
   },
   {
    "type": "body",
@@ -229,7 +229,7 @@
    "marker": "",
    "page": 76,
    "para": 4,
-   "text": "בוצלא: Leviticus 11:5, Numbers 11:4, 6. —"
+   "text": "בוצלא: Leviticus 11:5, Numbers 11:4, 6.{tn:b} —"
   },
   {
    "type": "body",
@@ -257,7 +257,7 @@
    "marker": "",
    "page": 76,
    "para": 4,
-   "text": "גידא: Exodus 16:31, Numbers 11:17 = גד?. —"
+   "text": "גידא: Exodus 16:31, Numbers 11:17{tn:c} = גד?. —"
   },
   {
    "type": "body",
@@ -425,7 +425,7 @@
    "marker": "",
    "page": 77,
    "para": 4,
-   "text": "כובא, <i>kubba</i>, plural <i>kubbin</i>: Genesis 3:18, 4:16, Exodus 22:5, Judges 8:7, 16, 2 Samuel 23:6, Isaiah 32:13, 33:12, Jeremiah 4:3, 12:13, Ezekiel 24:24, Hosea 10:8, Psalms 118:12, Proverbs 26:9 (15:9 קרצובי וכובי). —"
+   "text": "כובא, <i>kubba</i>, plural <i>kubbin</i>: Genesis 3:18, 4:16, Exodus 22:5, Judges 8:7, 16, 2 Samuel 23:6, Isaiah 32:13, 33:12, Jeremiah 4:3, 12:13, Ezekiel 24:24, Hosea 10:8, Psalms 118:12, Proverbs 26:9 (15:9 קרצובי וכובי){tn:d}. —"
   },
   {
    "type": "body",
@@ -635,7 +635,7 @@
    "marker": "",
    "page": 77,
    "para": 4,
-   "text": "קניא: Genesis 41:5, Psalms 68:3 = קנה <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 665)</span>. —"
+   "text": "קניא: Genesis 41:5, Psalms 68:3{tn:e} = קנה <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 665)</span>. —"
   },
   {
    "type": "body",
@@ -719,7 +719,7 @@
    "marker": "",
    "page": 77,
    "para": 4,
-   "text": "שושנתא: 1 Kings 7:26, Zechariah 14:6 = שושנה <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 166)</span>. —"
+   "text": "שושנתא: 1 Kings 7:26, Zechariah 14:6{tn:f} = שושנה <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 166)</span>. —"
   },
   {
    "type": "body",
@@ -2545,7 +2545,32 @@
   }
  ],
  "warnings": [],
- "trans_notes": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "Probably Isaiah 44:14, and the two verses belong to the word before, אורנא (<i>orna</i>), which the list below cites from them."
+  },
+  {
+   "id": "b",
+   "text": "So in the print; the onions of Egypt, and this word in the Targum, stand in Numbers 11:5."
+  },
+  {
+   "id": "c",
+   "text": "So in the print; the verse on the manna, with this word in the Targum, is Numbers 11:7."
+  },
+  {
+   "id": "d",
+   "text": "So in the print; the two words stand in the Targum to Proverbs 15:19."
+  },
+  {
+   "id": "e",
+   "text": "So in the print; the reed stands in Psalms 68:31."
+  },
+  {
+   "id": "f",
+   "text": "So in the print; Hosea 14:6 is meant (“he shall blossom as the lily”)."
+  }
+ ],
  "meta": {
   "source": "itkin",
   "itkin_editor": "Igor Mendel Itkin",

@@ -460,7 +460,7 @@
    "marker": "",
    "page": 44,
    "para": 15,
-   "text": "כלידא, Exodus 25:23 (Targumic) for גביע: cup, not specifically calyx. —"
+   "text": "כלידא, Exodus 25:23{tn:a} (Targumic) for גביע: cup, not specifically calyx. —"
   },
   {
    "type": "body",
@@ -502,7 +502,7 @@
    "marker": "",
    "page": 44,
    "para": 15,
-   "text": "כפתר (Biblical) <span class=\"cit\">(vol. 2, p. 239)</span> <i>not</i> = Syriac כמתרא, pear."
+   "text": "כפתר (Biblical) <span class=\"cit\">(vol. 2, p. 239)</span>{tn:b} <i>not</i> = Syriac כמתרא, pear."
   },
   {
    "type": "body",
@@ -600,7 +600,7 @@
    "marker": "",
    "page": 45,
    "para": 18,
-   "text": "Wrongly Tosefta Terumot 3 <span class=\"cit\">(p. 30, line 9)</span>, where, with Zuckermann and Schwarz <span class=\"cit\">(p. 255)</span>, ערימה is to be read."
+   "text": "Wrongly Tosefta Terumot 3 <span class=\"cit\">(p. 30, line 9)</span>, where, with Zuckermann{tn:c} and Schwarz <span class=\"cit\">(p. 255)</span>, ערימה is to be read."
   },
   {
    "type": "body",
@@ -838,7 +838,7 @@
    "marker": "",
    "page": 46,
    "para": 20,
-   "text": "The nonsense that arose from the miswriting כוכבי, and that Payne Smith fell for with his <i>stellae viae lactucae</i>, is delicious."
+   "text": "The nonsense that arose from the miswriting כוכבי, and that Payne Smith fell for with his <i>stellae viae lactucae</i>{tn:d}, is delicious."
   },
   {
    "type": "body",
@@ -1055,7 +1055,7 @@
    "marker": "",
    "page": 46,
    "para": 21,
-   "text": "עבופיא, עבופא, <i>abbufa</i> (Talmudic): densely branched, Targum on TW רענן."
+   "text": "עבופיא, עבופא, <i>abbufa</i> (Talmudic): densely branched, Targum on TW{tn:e} רענן."
   },
   {
    "type": "body",
@@ -1503,7 +1503,7 @@
    "marker": "",
    "page": 48,
    "para": 24,
-   "text": "Beside nuts and dates, Berakhot 50b, Tosefta Shabbat 17 <span class=\"cit\">(p. 137, line 5)</span>, Tosefta Pesachim 10 <span class=\"cit\">(p. 173, line 8)</span>, Yerushalmi 10 <span class=\"cit\">(37b, second line from the bottom)</span>, Bavli 19a, Tosefta Beitzah 4 <span class=\"cit\">(p. 208, line 13)</span>, Bavli 30a, Mishnah Bava Metzia 4:12, Yerushalmi Ketubot 2 <span class=\"cit\">(26d, line 70)</span>, Yerushalmi Kiddushin 1 <span class=\"cit\">(60c, lines 25, 29)</span>, Semachot 8, Genesis Rabbah 60:11 <span class=\"cit\">(ed. Theodor, p. 652)</span>."
+   "text": "Beside nuts and dates, Berakhot 50b, Tosefta Shabbat 17 <span class=\"cit\">(p. 137, line 5)</span>, Tosefta Pesachim 10 <span class=\"cit\">(p. 173, line 8)</span>, Yerushalmi 10 <span class=\"cit\">(37b, second line from the bottom)</span>, Bavli 19a{tn:f}, Tosefta Beitzah 4 <span class=\"cit\">(p. 208, line 13)</span>, Bavli 30a, Mishnah Bava Metzia 4:12, Yerushalmi Ketubot 2 <span class=\"cit\">(26d, line 70)</span>, Yerushalmi Kiddushin 1 <span class=\"cit\">(60c, lines 25, 29)</span>, Semachot 8, Genesis Rabbah 60:11 <span class=\"cit\">(ed. Theodor, p. 652)</span>."
   },
   {
    "type": "body",
@@ -1965,7 +1965,7 @@
    "marker": "",
    "page": 50,
    "para": 27,
-   "text": "Maimonides, Hilkhot Nizkei Mamon 1:2, 13, 14. —"
+   "text": "Maimonides, Hilkhot Nizkei Mamon 1:2, 13, 14{tn:g}. —"
   },
   {
    "type": "body",
@@ -2370,7 +2370,36 @@
   }
  ],
  "warnings": [],
- "trans_notes": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "So Löw prints it; the cups of the lampstand, for which the Targum has this word, are in Exodus 25:31–34."
+  },
+  {
+   "id": "b",
+   "text": "So in the print. Vol. 3, p. 239, is meant, on the names of the pear; there Löw rejects the comparison with כפתר."
+  },
+  {
+   "id": "c",
+   "text": "So in the print; probably M. S. Zuckermandel is meant, the editor of the Tosefta that Löw cites."
+  },
+  {
+   "id": "d",
+   "text": "The miswritten word means “stars.” With it, a gloss on the awn of an ear of grain became “stars of the Milky Way.”"
+  },
+  {
+   "id": "e",
+   "text": "TW here and below probably stands for <i>Textwort</i>, the word of the Hebrew Bible that the Targum translates."
+  },
+  {
+   "id": "f",
+   "text": "So in the print. In Bavli Pesachim roasted grain and nuts are named on 109a and 119b."
+  },
+  {
+   "id": "g",
+   "text": "Probably 1:2 and 13:14 are meant; both speak of straw."
+  }
+ ],
  "meta": {
   "source": "itkin",
   "itkin_editor": "Igor Mendel Itkin",

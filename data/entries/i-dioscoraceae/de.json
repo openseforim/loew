@@ -1,0 +1,140 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 585,
+   "para": 1,
+   "text": "Dioscoraceae. [p. 585]"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 585,
+   "para": 2,
+   "text": "<i>Yamswurzelgewächse.</i>"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 585,
+   "para": 3,
+   "text": "Tamus communis L."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 585,
+   "para": 4,
+   "text": "Schmeerwurz, Schwarze Zaunrübe, Black Bryony."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 585,
+   "para": 5,
+   "text": "Syn. III 437."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 585,
+   "para": 6,
+   "text": "<i>Gebiet</i>: Vorderasien bis Persien."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 585,
+   "para": 7,
+   "text": "Tam. com. wird in Diosk. I 672. II 641 Spr. II 329 W. ἄμπελος ἀγρία und in tamnus*) des Plinius gesucht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 585,
+   "para": 8,
+   "text": "Die Syrer wörtlich ܓܘܦܢܐ ܕܕܒܪܐ, كرم برّى oder ܣܬܐ ܕܕܒܪܐ Gal.-Üb. 251 (Galen XI 826)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 585,
+   "para": 8,
+   "text": "Honeins Diosk.-Üb. BB. 191 die Zweige στρύχνῳ κηπαίῳ ähnlich: ܥܢܒ̈ܝ ܬܥܠܐ ܓܢܬܢܝܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 585,
+   "para": 9,
+   "text": "<i>Arabisch</i>: S. 224 <i>bel-mēmūn</i>, <i>ben-mēmūn</i>, F<small>OUREAU</small>: <i>bū-mīmūne</i>, <i>tsemimūne</i>, <i>tsemmūne</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 585,
+   "para": 10,
+   "text": "Die jungen Sprossen eßbar: Diosk., Plin., Synopsis."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 585,
+   "para": 11,
+   "text": "Dioscorea alāta L., geflügelte Yamswurzel, und D. batatas Decaisne, Bataten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 585,
+   "para": 11,
+   "text": "Yams werden in der jüdischen Literatur erst von dem Geographen S. B<small>LOCH</small> (2, 5ᵃ שרשי יאמם) und H. K<small>AHANE</small> (Gelil. haareṣ 248) erwähnt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 585,
+   "para": 11,
+   "text": "S<small>CHWEINFURTH</small>, Im Herzen 133 (auch 270. 494) berichtet über die Yams-Knollen."
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Plin. 21, 50. Col. 10, 373. 12, 7 ed. Bip. thamnus. M<small>EYER</small> 2, 79. Uva taminea σταφὶς ἀγρία Celsus (M<small>EYER</small> 2, 20).",
+   "page": 585
+  }
+ ],
+ "abbrevs": {
+  "Plin.": "Plinius, Naturalis historia",
+  "MEYER": "E. H. F. Meyer, Geschichte der Botanik",
+  "Diosk.": "Dioskurides, De materia medica",
+  "Gal.": "Galen",
+  "BB.": "Bar Bahlul (Lexicon Syriacum)",
+  "FOUREAU": "F. Foureau, Essai de catalogue des noms arabes et berbères de quelques plantes etc. cult. en Algérie (Paris 1896)",
+  "SCHWEINFURTH": "G. Schweinfurth, Arabische Pflanzennamen aus Aegypten, Algerien und Jemen (auch: Im Herzen von Afrika)"
+ },
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 36,
+  "title": "Dioscoraceae",
+  "pages": [
+   585
+  ],
+  "itkin_srefs_count": 0,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+ }
+}

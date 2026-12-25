@@ -19,7 +19,7 @@
    "marker": "",
    "page": 60,
    "para": 2,
-   "text": "He calls it <i>shakrona</i> [henbane] and describes it from his own observation <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 93; vol. 3, p. 359)</span>."
+   "text": "He calls it <i>shakrona</i> [henbane] and describes it from his own observation <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 93; vol. 3, p. 359)</span>{tn:a}."
   },
   {
    "type": "body",
@@ -33,7 +33,7 @@
    "marker": "",
    "page": 60,
    "para": 2,
-   "text": "He is also the first to name chickpeas <span class=\"cit\">(vol. 2, p. 430)</span>, also fenugreek <span class=\"cit\">(vol. 2, p. 479)</span>, oleander <span class=\"cit\">(vol. 1, p. 206)</span> and amomum, which grew near Carrhae <span class=\"cit\">(<i>Antiquities</i> 20.2.3; to be added at <i>Flora</i>, vol. 3, p. 498)</span>."
+   "text": "He is also the first to name chickpeas <span class=\"cit\">(vol. 2, p. 430)</span>, also fenugreek <span class=\"cit\">(vol. 2, p. 479)</span>, oleander <span class=\"cit\">(vol. 1, p. 206)</span> and amomum, which grew near Carrhae <span class=\"cit\">(<i>Antiquities</i> 20.2.3; to be added at <i>Flora</i>, vol. 3, p. 498)</span>{tn:b}."
   },
   {
    "type": "body",
@@ -61,7 +61,7 @@
    "marker": "",
    "page": 60,
    "para": 3,
-   "text": "The palms and their dates <span class=\"cit\">(vol. 2, pp. 308, 317, 348)</span>, the <i>lulav</i> [palm branch] <span class=\"cit\">(vol. 3, p. 288)</span>, the olive tree, vineyard and grapevine, pomegranate <span class=\"cit\">(<i>Antiquities</i> 3.7.1; <i>Flora</i>, vol. 3, p. 215)</span> are mentioned."
+   "text": "The palms and their dates <span class=\"cit\">(vol. 2, pp. 308, 317, 348)</span>, the <i>lulav</i> [palm branch] <span class=\"cit\">(vol. 3, p. 288)</span>, the olive tree, vineyard and grapevine, pomegranate <span class=\"cit\">(<i>Antiquities</i> 3.7.1; <i>Flora</i>, vol. 3, p. 215)</span>{tn:c} are mentioned."
   },
   {
    "type": "body",
@@ -124,7 +124,7 @@
    "marker": "",
    "page": 60,
    "para": 5,
-   "text": "Barley alone: <span class=\"cit\"><i>Antiquities</i> 3.10.6</span>."
+   "text": "Barley alone: <span class=\"cit\"><i>Antiquities</i> 3.10.6</span>{tn:d}."
   },
   {
    "type": "body",
@@ -192,7 +192,24 @@
  ],
  "notes": [],
  "warnings": [],
- "trans_notes": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "Henbane is treated in vol. 3, p. 359; vol. 2, p. 93, is on hyssop."
+  },
+  {
+   "id": "b",
+   "text": "In Whiston’s translation the passage is 20.2.2."
+  },
+  {
+   "id": "c",
+   "text": "In Whiston’s translation the pomegranates on the high priest’s robe are in 3.7.4, and the comparison of his headdress with a pomegranate is in 3.7.6."
+  },
+  {
+   "id": "d",
+   "text": "In Whiston’s translation the offering of the first barley is in 3.10.5."
+  }
+ ],
  "meta": {
   "source": "itkin",
   "itkin_editor": "Igor Mendel Itkin",

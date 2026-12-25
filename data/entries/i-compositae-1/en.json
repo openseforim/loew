@@ -481,7 +481,7 @@
    "marker": "",
    "page": 370,
    "para": 31,
-   "text": "Species of <i>Achillea</i> in the region: *<i>A. Aleppica</i> <span class=\"cit\">DC.</span>, *<i>A. conferta</i> <span class=\"cit\">DC.</span>, *<i>A. falcata</i> <span class=\"cit\">L.</span> and v. <i>breviradicata</i> <span class=\"cit\">Boiss.</span>, *<i>A. fragrantissima</i> <span class=\"cit\">Forsk.</span>, <i>A. Ligustica</i> <span class=\"cit\">All.</span>, *<i>A. membranacea</i>, <i>A. Millefolium</i> <span class=\"cit\">L.</span>, *<i>A. micrantha</i> <span class=\"cit\">MB.</span>, <i>A. odorata</i> <span class=\"cit\">Kerch.</span> v. <i>grata</i> <span class=\"cit\">Fenzl.</span>, *<i>A. Santolina</i> <span class=\"cit\">L.</span>, <i>A. setacea</i> <span class=\"cit\">MK.</span>, *<i>A. tomentosa</i> <span class=\"cit\">L.</span>? <span class=\"cit\">(Bornmüller, p. 57)</span>."
+   "text": "Species of <i>Achillea</i> in the region: *<i>A. Aleppica</i> <span class=\"cit\">DC.</span>{tn:a}, *<i>A. conferta</i> <span class=\"cit\">DC.</span>, *<i>A. falcata</i> <span class=\"cit\">L.</span> and v. <i>breviradicata</i> <span class=\"cit\">Boiss.</span>, *<i>A. fragrantissima</i> <span class=\"cit\">Forsk.</span>, <i>A. Ligustica</i> <span class=\"cit\">All.</span>, *<i>A. membranacea</i>, <i>A. Millefolium</i> <span class=\"cit\">L.</span>, *<i>A. micrantha</i> <span class=\"cit\">MB.</span>, <i>A. odorata</i> <span class=\"cit\">Kerch.</span> v. <i>grata</i> <span class=\"cit\">Fenzl.</span>, *<i>A. Santolina</i> <span class=\"cit\">L.</span>, <i>A. setacea</i> <span class=\"cit\">MK.</span>, *<i>A. tomentosa</i> <span class=\"cit\">L.</span>? <span class=\"cit\">(Bornmüller, p. 57)</span>."
   },
   {
    "type": "body",
@@ -1125,7 +1125,7 @@
    "marker": "",
    "page": 373,
    "para": 87,
-   "text": "<i>Aster alpinus</i>: כוכבית אלפית <span class=\"cit\">(1, 5, pp. 9, 32)</span>."
+   "text": "<i>Aster alpinus</i>: כוכבית אלפית <span class=\"cit\">(1, 5, pp. 9, 32)</span>{tn:b}."
   },
   {
    "type": "body",
@@ -2854,7 +2854,7 @@
    "marker": "",
    "page": 384,
    "para": 226,
-   "text": "ᵃ) שְׁוָצְרָא, Sanhedrin 12b{tn:a}**), R. Ḥananel on the passage: according to a Talmudic statement and a geonic one that supplements it, an ill-smelling***) herb in Babylonia, growing 2—3 ells [p. 385] high, which is used for heating but, because of its bad smell, may not be used for roofing the sukkah <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 379; <i>Siddur Rashi</i>, p. 114; <i>Maḥzor Vitry</i>, p. 400; R. Isaac ibn Ghiyyat, vol. 1, p. 76; Kohut, <i>Aruch completum</i>, vol. 8, p. 43)</span>."
+   "text": "ᵃ) שְׁוָצְרָא, Sanhedrin 12b{tn:c}**), R. Ḥananel on the passage: according to a Talmudic statement and a geonic one that supplements it, an ill-smelling***) herb in Babylonia, growing 2—3 ells [p. 385] high, which is used for heating but, because of its bad smell, may not be used for roofing the sukkah <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 379; <i>Siddur Rashi</i>, p. 114; <i>Maḥzor Vitry</i>, p. 400; R. Isaac ibn Ghiyyat, vol. 1, p. 76; Kohut, <i>Aruch completum</i>, vol. 8, p. 43)</span>."
   },
   {
    "type": "body",
@@ -2938,7 +2938,7 @@
    "marker": "",
    "page": 385,
    "para": 233,
-   "text": "This ʰ) ܫܘܘܝܠܐ (ܫܘ̇ܝܠܐ, ܫܘܝ̣ܠܐ, ܫܘܝ̈ܠܐ): <span class=\"cit\">Bar Bahlul, p. 2069 (p. 1946, manuscript H., سقيلا, read شويلاء); Payne Smith, cols. 1901, 4095; Löw, <i>Aramäische Pflanzennamen</i>, p. 79</span>."
+   "text": "This ʰ){tn:d} ܫܘܘܝܠܐ (ܫܘ̇ܝܠܐ, ܫܘܝ̣ܠܐ, ܫܘܝ̈ܠܐ): <span class=\"cit\">Bar Bahlul, p. 2069 (p. 1946, manuscript H., سقيلا, read شويلاء); Payne Smith, cols. 1901, 4095; Löw, <i>Aramäische Pflanzennamen</i>, p. 79</span>."
   },
   {
    "type": "body",
@@ -3246,7 +3246,7 @@
    "marker": "",
    "page": 388,
    "para": 255,
-   "text": "Hebraized גֵד <span class=\"cit\">(Ben Yehuda, s.v.)</span>: for example, tautologically, גד ולענה, Tanḥuma Beshallaḥ <span class=\"cit\">(ed. Buber, 20)</span>{tn:b}; plural <i>giddin</i>, <span class=\"cit\">loc. cit., 22</span>; Shabbat 87a."
+   "text": "Hebraized גֵד <span class=\"cit\">(Ben Yehuda, s.v.)</span>: for example, tautologically, גד ולענה, Tanḥuma Beshallaḥ <span class=\"cit\">(ed. Buber, 20)</span>{tn:e}; plural <i>giddin</i>, <span class=\"cit\">loc. cit., 22</span>; Shabbat 87a."
   },
   {
    "type": "body",
@@ -3701,7 +3701,7 @@
    "marker": "",
    "page": 390,
    "para": 273,
-   "text": "Wormwood. ווירמט, <span class=\"cit\">Maharil, 20</span>; from it <i>Kolbo</i>; <i>Beit Yosef</i>, <i>Darkhei Moshe</i>, <i>Levush</i>, Oraḥ Ḥayyim 473. ווערמט, <span class=\"cit\">Isaac Tyrnau, <i>Minhagim</i>, 20</span>, וורמוטא, <span class=\"cit\"><i>Aguddah</i>, 122</span>, recommended as <i>maror</i>, bitter herb: <i>Magen Avraham</i>, Oraḥ Ḥayyim 473:23{tn:c} (וירמידא)."
+   "text": "Wormwood. ווירמט, <span class=\"cit\">Maharil, 20</span>; from it <i>Kolbo</i>; <i>Beit Yosef</i>, <i>Darkhei Moshe</i>, <i>Levush</i>, Oraḥ Ḥayyim 473. ווערמט, <span class=\"cit\">Isaac Tyrnau, <i>Minhagim</i>, 20</span>, וורמוטא, <span class=\"cit\"><i>Aguddah</i>, 122</span>, recommended as <i>maror</i>, bitter herb: <i>Magen Avraham</i>, Oraḥ Ḥayyim 473:23{tn:f} (וירמידא)."
   },
   {
    "type": "body",
@@ -4240,7 +4240,7 @@
    "marker": "",
    "page": 394,
    "para": 297,
-   "text": "The fingers of the priest should not be dyed with these substances when he pronounces the priestly blessing, but here only woad is well attested, while madder is less well attested; safflower is offered by only one manuscript <span class=\"cit\">(Mishnah Megillah 4:7, Yerushalmi and Bavli 24b; Rabbinowicz on the passage; Tanḥuma Naso 8; ed. Buber, 24{tn:d})</span>."
+   "text": "The fingers of the priest should not be dyed with these substances when he pronounces the priestly blessing, but here only woad is well attested, while madder is less well attested; safflower is offered by only one manuscript <span class=\"cit\">(Mishnah Megillah 4:7, Yerushalmi and Bavli 24b; Rabbinowicz on the passage; Tanḥuma Naso 8; ed. Buber, 24{tn:g})</span>."
   },
   {
    "type": "body",
@@ -4254,7 +4254,7 @@
    "marker": "",
    "page": 395,
    "para": 297,
-   "text": "The root of both sprouts again in the second year (Mishnah Sheviit 7:1 = Pesachim 56b; Bava Batra 101b{tn:e}; Niddah 50a)."
+   "text": "The root of both sprouts again in the second year (Mishnah Sheviit 7:1 = Pesachim 56b; Bava Batra 101b{tn:h}; Niddah 50a)."
   },
   {
    "type": "body",
@@ -4422,7 +4422,7 @@
    "marker": "",
    "page": 396,
    "para": 302,
-   "text": "It was planted, like mustard, on the edges of fields, as a border of smaller beds, especially of kinds of leek (Tosefta Kilayim 2 <span class=\"cit\">(p. 75, lines 16–18)</span>; Yerushalmi Kilayim 2 <span class=\"cit\">(28a, line 36)</span>; Maimonides, Mishneh Torah, Diverse Species 3:18; Yoreh De'ah 296:24{tn:f})."
+   "text": "It was planted, like mustard, on the edges of fields, as a border of smaller beds, especially of kinds of leek (Tosefta Kilayim 2 <span class=\"cit\">(p. 75, lines 16–18)</span>; Yerushalmi Kilayim 2 <span class=\"cit\">(28a, line 36)</span>; Maimonides, Mishneh Torah, Diverse Species 3:18; Yoreh De'ah 296:24{tn:i})."
   },
   {
    "type": "body",
@@ -4457,7 +4457,7 @@
    "marker": "",
    "page": 396,
    "para": 303,
-   "text": "The little safflower cakes had a definite, generally known shape (<i>kemin ḥallot ḥaria</i> [like a kind of safflower cakes], variant <i>keḥallot</i> [like the cakes], Yerushalmi Pesachim 3 <span class=\"cit\">(19d,{tn:g} line 47; Ginzberg, <i>Yerushalmi Fragments</i>, p. 106, line 16; Ratner, p. 42)</span>) and were called <i>ḥallot ḥaria</i> [safflower cakes] (Mishnah Oktzin 3:5; Yerushalmi Chagigah 3 <span class=\"cit\">(79c, line 24)</span>)."
+   "text": "The little safflower cakes had a definite, generally known shape (<i>kemin ḥallot ḥaria</i> [like a kind of safflower cakes], variant <i>keḥallot</i> [like the cakes], Yerushalmi Pesachim 3 <span class=\"cit\">(19d,{tn:j} line 47; Ginzberg, <i>Yerushalmi Fragments</i>, p. 106, line 16; Ratner, p. 42)</span>) and were called <i>ḥallot ḥaria</i> [safflower cakes] (Mishnah Oktzin 3:5; Yerushalmi Chagigah 3 <span class=\"cit\">(79c, line 24)</span>)."
   },
   {
    "type": "body",
@@ -5101,7 +5101,7 @@
    "marker": "",
    "page": 401,
    "para": 325,
-   "text": "In the Talmud <i>kurteme</i>, plural,**) occurs as a component of a dish (Greek <i>trimma</i>, Berakhot 28a;{tn:h} <span class=\"cit\">Krauss, <i>Talmudische Archäologie</i>, vol. 1, pp. 95, 450 and 267, read safflower!</span>), as an ingredient of the Egyptian <i>zythos</i> (Pesachim 42b, Shabbat 110a), which passed for a remedy for bile <span class=\"cit\">(Preuss, p. 215)</span>, and as an aphrodisiac [p. 402]^{1}) <span class=\"cit\">(Preuss, p. 538)</span>."
+   "text": "In the Talmud <i>kurteme</i>, plural,**) occurs as a component of a dish (Greek <i>trimma</i>, Berakhot 28a;{tn:k} <span class=\"cit\">Krauss, <i>Talmudische Archäologie</i>, vol. 1, pp. 95, 450 and 267, read safflower!</span>), as an ingredient of the Egyptian <i>zythos</i> (Pesachim 42b, Shabbat 110a), which passed for a remedy for bile <span class=\"cit\">(Preuss, p. 215)</span>, and as an aphrodisiac [p. 402]^{1}) <span class=\"cit\">(Preuss, p. 538)</span>."
   },
   {
    "type": "body",
@@ -5269,7 +5269,7 @@
    "marker": "",
    "page": 403,
    "para": 332,
-   "text": "Likewise Ibn al-Bayṭār. <span class=\"cit\">Bar Bahlul, p. 722</span> puts <i>qurṭum</i> for <i>ḥarru'a</i>; <span class=\"cit\">Elias of Nisibis</span> on <i>kashshube</i>; <span class=\"cit\">Bar Bahlul, p. 926 and Cod. Huntington in Payne Smith</span> on <i>kashshube de-shayna</i>; <span class=\"cit\">Bar Ali 4889</span> القرطم الاهلىّ [the cultivated safflower]."
+   "text": "Likewise Ibn al-Bayṭār. <span class=\"cit\">Bar Bahlul, p. 722</span>{tn:l} puts <i>qurṭum</i> for <i>ḥarru'a</i>; <span class=\"cit\">Elias of Nisibis</span> on <i>kashshube</i>; <span class=\"cit\">Bar Bahlul, p. 926 and Cod. Huntington in Payne Smith</span> on <i>kashshube de-shayna</i>; <span class=\"cit\">Bar Ali 4889</span> القرطم الاهلىّ [the cultivated safflower]."
   },
   {
    "type": "body",
@@ -5571,7 +5571,7 @@
    "type": "footnote",
    "kind": "footnote",
    "marker": "*)",
-   "text": "ܩܘܒ̈ܠܐ ܕܘܪܕܐ κάλικες ῥόδων [rosebuds], Ben Sira 2:8,{tn:i} Hexapla, is not κύπελλον [cup], as Brockelmann believes, but miswritten from ܩܘܒܥܐ, calyx (قبعة קובעת), and to be deleted in Payne Smith <span class=\"cit\">(S. Fraenkel, <i>Beiträge</i>, p. 90)</span>. On the other hand ܩܘܒܠܐ κόρυμβος, cluster of blossoms, of the Syriac translation of Galen, in Payne Smith, s.v., probably belongs to our plant name.",
+   "text": "ܩܘܒ̈ܠܐ ܕܘܪܕܐ κάλικες ῥόδων [rosebuds], Ben Sira 2:8,{tn:m} Hexapla, is not κύπελλον [cup], as Brockelmann believes, but miswritten from ܩܘܒܥܐ, calyx (قبعة קובעת), and to be deleted in Payne Smith <span class=\"cit\">(S. Fraenkel, <i>Beiträge</i>, p. 90)</span>. On the other hand ܩܘܒܠܐ κόρυμβος, cluster of blossoms, of the Syriac translation of Galen, in Payne Smith, s.v., probably belongs to our plant name.",
    "page": 377
   },
   {
@@ -5648,7 +5648,7 @@
    "type": "footnote",
    "kind": "addendum",
    "marker": "^{1})",
-   "text": "Addendum <span class=\"cit\">(vol. 4, p. 503)</span>: — <b>384</b>, line 8: mugwort: The poem on plants that Meyer <span class=\"cit\">(vol. 2, p. 336)</span> discusses, and that M. Haupt edited anew in the lecture catalogue of the University of Berlin for 1873, has <i>Artemisia</i> called <i>lysikopon</i> [releasing from weariness]: <i>lyei gar kopon andros hodoiporu ho k’eni chersin monoklōnon echē…</i>: From the wayworn it takes away weariness, when in the hand they carry a sprig that grew singly…. — Second-last line: <span class=\"cit\">Assaf, <i>Teshuvot ha-Geonim</i>, p. 109</span> שואצׄרי, שווצרי. — David Gans, year 4446 [685/6]:{tn:j} Artemisia the queen, wife of Mausolus, performed miraculous cures with the herb “Beifuß” [mugwort], maintained that it was the best of all herbs, and named it <i>Artemisia</i>. In Latin, in the pharmacies, it is still called so today <span class=\"cit\">(<i>Tzemaḥ David</i>, vol. 2, p. 9a, ed. Fürth)</span>. — <span class=\"cit\"><i>Handwörterbuch des deutschen Aberglaubens</i>, s.v.</span>, etymology.",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 503)</span>: — <b>384</b>, line 8: mugwort: The poem on plants that Meyer <span class=\"cit\">(vol. 2, p. 336)</span> discusses, and that M. Haupt edited anew in the lecture catalogue of the University of Berlin for 1873, has <i>Artemisia</i> called <i>lysikopon</i> [releasing from weariness]: <i>lyei gar kopon andros hodoiporu ho k’eni chersin monoklōnon echē…</i>: From the wayworn it takes away weariness, when in the hand they carry a sprig that grew singly…. — Second-last line: <span class=\"cit\">Assaf, <i>Teshuvot ha-Geonim</i>, p. 109</span> שואצׄרי, שווצרי. — David Gans, year 4446 [685/6]:{tn:n} Artemisia the queen, wife of Mausolus, performed miraculous cures with the herb “Beifuß” [mugwort], maintained that it was the best of all herbs, and named it <i>Artemisia</i>. In Latin, in the pharmacies, it is still called so today <span class=\"cit\">(<i>Tzemaḥ David</i>, vol. 2, p. 9a, ed. Fürth)</span>. — <span class=\"cit\"><i>Handwörterbuch des deutschen Aberglaubens</i>, s.v.</span>, etymology.",
    "page": 384
   },
   {
@@ -5732,7 +5732,7 @@
    "type": "footnote",
    "kind": "addendum",
    "marker": "^{2})",
-   "text": "Addendum <span class=\"cit\">(vol. 4, p. 504)</span>: — <b>388</b>: Shabbat 87b{tn:k} גידין <span class=\"cit\">(Kohut, <i>Aruch completum</i>, vol. 4, p. 256a; <i>Nerot ha-Ma'arakhah</i>, p. 34)</span>. R. Ḥananel הרזקלאלי or ח׳. — Last line: Because of the well-known legal measures, oil of wormwood is hardly distilled any more in Germany <span class=\"cit\">(Schimmel and Co., <i>Bericht</i> 1926, p. 128)</span>.",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 504)</span>: — <b>388</b>: Shabbat 87b{tn:o} גידין <span class=\"cit\">(Kohut, <i>Aruch completum</i>, vol. 4, p. 256a; <i>Nerot ha-Ma'arakhah</i>, p. 34)</span>. R. Ḥananel הרזקלאלי or ח׳. — Last line: Because of the well-known legal measures, oil of wormwood is hardly distilled any more in Germany <span class=\"cit\">(Schimmel and Co., <i>Bericht</i> 1926, p. 128)</span>.",
    "page": 388
   },
   {
@@ -5887,46 +5887,62 @@
  "trans_notes": [
   {
    "id": "a",
-   "text": "So Löw prints it; the word stands in Sukkah 12b, where R. Ḥananel explains it."
+   "text": "The star before the name of a species, here and in the later lists, probably marks those that also grow in Palestine; Löw explains it so for other lists in this volume."
   },
   {
    "id": "b",
-   "text": "In Buber’s edition the words גד ולענה stand in Beshallaḥ 21."
+   "text": "Numbers without a title, here and in the following paragraphs, refer to the periodical <i>Ha-Sadeh</i>, named in the paragraph before: volume, sometimes number, and page."
   },
   {
    "id": "c",
-   "text": "So Löw prints it; in the text on Sefaria the passage on wormwood stands in Magen Avraham 473:15."
+   "text": "So Löw prints it; the word stands in Sukkah 12b, where R. Ḥananel explains it."
   },
   {
    "id": "d",
-   "text": "In Buber’s edition the passage stands in Naso 14."
+   "text": "So in the print. Probably ⁱ) is meant, <i>shuwaylāʾ</i>, the last word of the paragraph before; ʰ) is <i>qayṣūm</i>."
   },
   {
    "id": "e",
-   "text": "So Löw prints it; the passage on woad and safflower stands in Bava Kamma 101b."
+   "text": "In Buber’s edition the words גד ולענה stand in Beshallaḥ 21."
   },
   {
    "id": "f",
-   "text": "So Löw prints it. In the printed <i>Shulḥan Arukh</i> the rule on mustard and safflower between two fields stands in Yoreh De'ah 297:24; section 296 deals with the vineyard."
+   "text": "So Löw prints it; in the text on Sefaria the passage on wormwood stands in Magen Avraham 473:15."
   },
   {
    "id": "g",
-   "text": "So Löw prints it. The words stand in Yerushalmi Pesachim 3:1, which is folio 29d."
+   "text": "In Buber’s edition the passage stands in Naso 14."
   },
   {
    "id": "h",
-   "text": "So Löw prints it. The question about טרימא [<i>trimma</i>] stands in Berakhot 38a."
+   "text": "So Löw prints it; the passage on woad and safflower stands in Bava Kamma 101b."
   },
   {
    "id": "i",
-   "text": "So Löw prints it (“Sir.”). The words κάλυκες ῥόδων [rosebuds] belong to Wisdom of Solomon 2:8."
+   "text": "So Löw prints it. In the printed <i>Shulḥan Arukh</i> the rule on mustard and safflower between two fields stands in Yoreh De'ah 297:24; section 296 deals with the vineyard."
   },
   {
    "id": "j",
-   "text": "So Löw prints it. The year 4446 of the creation is 685/6 <small>CE</small>, but Mausolus and Artemisia lived in the fourth century <small>BCE</small>, so the number cannot be right."
+   "text": "So Löw prints it. The words stand in Yerushalmi Pesachim 3:1, which is folio 29d."
   },
   {
    "id": "k",
+   "text": "So Löw prints it. The question about טרימא [<i>trimma</i>] stands in Berakhot 38a."
+  },
+  {
+   "id": "l",
+   "text": "Read: 772. There Bar Bahlul explains the seed of <i>ḥarru'a</i> as <i>qurṭum</i>."
+  },
+  {
+   "id": "m",
+   "text": "So Löw prints it (“Sir.”). The words κάλυκες ῥόδων [rosebuds] belong to Wisdom of Solomon 2:8."
+  },
+  {
+   "id": "n",
+   "text": "So Löw prints it. The year 4446 of the creation is 685/6 <small>CE</small>, but Mausolus and Artemisia lived in the fourth century <small>BCE</small>, so the number cannot be right."
+  },
+  {
+   "id": "o",
    "text": "So Löw prints it. The word stands in Shabbat 87a, the leaf that he gives in the text of this chapter: דברים שקשין לאדם כגידין."
   }
  ],

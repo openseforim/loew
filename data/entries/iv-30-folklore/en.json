@@ -607,7 +607,7 @@
    "marker": "",
    "page": 336,
    "para": 22,
-   "text": "20 or 15 days before Rosh Hashanah, palm baskets are made, one for each child; they are filled with earth and manure, sown with wheat, barley, broad beans, Egyptian beans or other pulses, and called פרפיסא."
+   "text": "20 or 15 days before Rosh Hashanah{tn:c}, palm baskets are made, one for each child; they are filled with earth and manure, sown with wheat, barley, broad beans, Egyptian beans or other pulses, and called פרפיסא."
   },
   {
    "type": "body",
@@ -1068,6 +1068,10 @@
   {
    "id": "b",
    "text": "A quotation from Schiller’s ballad “Die Kraniche des Ibykus,” which Löw names in the next sentence. In it a flight of cranes brings the murderers of the poet Ibycus to betray themselves."
+  },
+  {
+   "id": "c",
+   "text": "So Löw prints it; Rashi on Shabbat 81b, whom he cites, has 22 or 15 days."
   }
  ],
  "meta": {

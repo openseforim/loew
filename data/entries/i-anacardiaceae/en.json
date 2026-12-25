@@ -1216,7 +1216,7 @@
    "marker": "",
    "page": 198,
    "para": 70,
-   "text": "The Syrian pistachios are first mentioned by Posidonius (about 135–150 BCE), from Apamea in Syria, as “so-called” pistachios (βιστάκιον)."
+   "text": "The Syrian pistachios are first mentioned by Posidonius (about 135–150 BCE){tn:d}, from Apamea in Syria, as “so-called” pistachios (βιστάκιον)."
   },
   {
    "type": "body",
@@ -2036,7 +2036,7 @@
    "type": "footnote",
    "kind": "footnote",
    "marker": "*)",
-   "text": "<i>elon moreh</i>, terebinth of instruction, Gen 35:4:{tn:d} <i>elon me'onenim</i>, terebinth of those who consult the oracle, Judg 9:37. <span class=\"cit\">Jeremias, <i>Das Alte Testament im Lichte des alten Orients</i>, 3rd ed., p. 263</span>.",
+   "text": "<i>elon moreh</i>, terebinth of instruction, Gen 35:4:{tn:e} <i>elon me'onenim</i>, terebinth of those who consult the oracle, Judg 9:37. <span class=\"cit\">Jeremias, <i>Das Alte Testament im Lichte des alten Orients</i>, 3rd ed., p. 263</span>.",
    "page": 192
   },
   {
@@ -2176,7 +2176,7 @@
    "type": "footnote",
    "kind": "correction",
    "marker": "^{1})",
-   "text": "Correction <span class=\"cit\">(vol. 4, p. 589)</span>: <b>199</b>, line 3:{tn:e} <i>pishtah</i>.",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 589)</span>: <b>199</b>, line 3:{tn:f} <i>pishtah</i>.",
    "page": 199
   },
   {
@@ -2231,10 +2231,14 @@
   },
   {
    "id": "d",
-   "text": "So Löw prints it; <i>elon moreh</i> stands in Gen 12:6 (and in the plural in Deut 11:30). Gen 35:4 has <i>elah</i>."
+   "text": "So in the print. The years run the wrong way for a date before the common era; probably 135–50 BCE is meant."
   },
   {
    "id": "e",
+   "text": "So Löw prints it; <i>elon moreh</i> stands in Gen 12:6 (and in the plural in Deut 11:30). Gen 35:4 has <i>elah</i>."
+  },
+  {
+   "id": "f",
    "text": "So Löw prints it; the word is on p. 199 in line 3 from below, where the text has <i>pishteh</i>."
   }
  ],

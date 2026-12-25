@@ -1286,7 +1286,7 @@
    "marker": "",
    "page": 229,
    "para": 10,
-   "text": "The Talmudic report lists six hybrids: 1. <i>chrysolachanon</i> [orache] arises from תריד [chard] + ירבוז [amaranth]; 2. <i>karyopersika</i> [“nut-peaches”] from אגוז [walnut] + פרסק [peach]; 3. <i>petroselinon</i> [parsley] from שומר [fennel] + כרפס [celery]; 4. <i>staphylinon</i> [carrot] from זרגון [grapevine] + לפת [turnip]; 5. pistachios from בוטמים, terebinths, + לוזים, almonds; 6. שיזפין [jujubes] from זתים [olives] + רימין [fruits of Christ’s thorn]."
+   "text": "The Talmudic report lists six hybrids{tn:d}: 1. <i>chrysolachanon</i> [orache] arises from תריד [chard] + ירבוז [amaranth]; 2. <i>karyopersika</i> [“nut-peaches”] from אגוז [walnut] + פרסק [peach]; 3. <i>petroselinon</i> [parsley] from שומר [fennel] + כרפס [celery]; 4. <i>staphylinon</i> [carrot] from זרגון [grapevine] + לפת [turnip]; 5. pistachios from בוטמים, terebinths, + לוזים, almonds; 6. שיזפין [jujubes] from זתים [olives] + רימין [fruits of Christ’s thorn]."
   },
   {
    "type": "body",
@@ -1493,6 +1493,10 @@
   {
    "id": "c",
    "text": "The three foreign words look like names of the orange and its relatives, not of the cherry: טרונזיש like Spanish <i>toronja</i>, נרזייא like Greek <i>nerantzi</i>, and טרגז perhaps for טרנג, Arabic <i>turunj</i>. The explanation <i>kerasia</i>, cherry, is Löw’s."
+  },
+  {
+   "id": "d",
+   "text": "The printed text of Yerushalmi Kilayim 1:4 names only five: there grapevine and turnip give parsley, and fennel, celery and carrot are not mentioned. For the last hybrid it has pomegranate instead of Christ’s thorn."
   }
  ],
  "meta": {

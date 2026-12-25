@@ -26,7 +26,7 @@
    "marker": "",
    "page": 62,
    "para": 2,
-   "text": "The praise of Palestine (Deuteronomy 8:8) is proclaimed by the Letter of Aristeas 112 <span class=\"cit\">(p. 15)</span>."
+   "text": "The praise of Palestine (Deuteronomy 8:8) is proclaimed by the Letter of Aristeas 112 <span class=\"cit\">(p. 15)</span>{tn:a}."
   },
   {
    "type": "body",
@@ -369,7 +369,7 @@
    "marker": "",
    "page": 64,
    "para": 12,
-   "text": "Angels with baskets of flowers: the virtues of the righteous (Apocalypse of Baruch 12) <span class=\"cit\">(p. 456)</span>."
+   "text": "Angels with baskets of flowers: the virtues of the righteous (Apocalypse of Baruch 12) <span class=\"cit\">(p. 456)</span>{tn:b}."
   },
   {
    "type": "body",
@@ -437,7 +437,16 @@
  ],
  "notes": [],
  "warnings": [],
- "trans_notes": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "The page numbers in parentheses in this chapter are those of the second volume of Kautzsch’s collection, <i>Die Apokryphen und Pseudepigraphen des Alten Testaments</i>."
+  },
+  {
+   "id": "b",
+   "text": "The page shows that the Greek Apocalypse of Baruch is meant, as in the passage on Noah’s vine above (p. 450), and not the Syriac one."
+  }
+ ],
  "meta": {
   "source": "itkin",
   "itkin_editor": "Igor Mendel Itkin",

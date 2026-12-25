@@ -551,7 +551,7 @@
    "marker": "",
    "page": 54,
    "para": 9,
-   "text": "זלף [to sprinkle] <span class=\"cit\">(<i>Flora</i>, 16, 144; Goldmann, <i>Ölbau</i>, p. 55)</span>. —"
+   "text": "זלף [to sprinkle] <span class=\"cit\">(<i>Flora</i>, 16, 144; Goldmann, <i>Ölbau</i>, p. 55)</span>{tn:b}. —"
   },
   {
    "type": "body",
@@ -1615,7 +1615,7 @@
    "marker": "",
    "page": 55,
    "para": 9,
-   "text": "קשקש [to loosen the earth round a tree] <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 66; vol. 2, pp. 38, 280; Goldmann, <i>Ölbau</i>, p. 15)</span>. —"
+   "text": "קשקש [to loosen the earth round a tree] <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 66; vol. 2, pp. 38, 280; Goldmann, <i>Ölbau</i>, p. 15)</span>{tn:c}. —"
   },
   {
    "type": "body",
@@ -1853,7 +1853,7 @@
    "marker": "",
    "page": 56,
    "para": 10,
-   "text": "Those that occur in our list are printed in spaced type."
+   "text": "Those that occur in our list are printed in spaced type{tn:d}."
   },
   {
    "type": "body",
@@ -2395,6 +2395,18 @@
   {
    "id": "a",
    "text": "In the text on Sefaria the saying stands in Song of Songs Rabbah 5:16."
+  },
+  {
+   "id": "b",
+   "text": "So in the print, without a volume number; the verb is on p. 144 of vol. 1."
+  },
+  {
+   "id": "c",
+   "text": "Read p. 289 for p. 280; so Löw cites it in vol. 1, p. 66, and in his index."
+  },
+  {
+   "id": "d",
+   "text": "In this edition these words are in italics."
   }
  ],
  "meta": {

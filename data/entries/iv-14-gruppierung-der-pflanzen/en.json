@@ -677,7 +677,7 @@
    "marker": "",
    "page": 83,
    "para": 9,
-   "text": "Carnation <span class=\"cit\">(vol. 1, pp. 220, 336; vol. 2, pp. 80, 118, 275 f.)</span>. —"
+   "text": "Carnation <span class=\"cit\">(vol. 1, pp. 220, 336; vol. 2, pp. 80, 118, 275 f.)</span>{tn:a}. —"
   },
   {
    "type": "body",
@@ -768,7 +768,7 @@
    "marker": "",
    "page": 84,
    "para": 9,
-   "text": "Turk’s cap <span class=\"cit\">(vol. 1, p. 544)</span>. —"
+   "text": "Turk’s cap <span class=\"cit\">(vol. 1, p. 544)</span>{tn:b}. —"
   },
   {
    "type": "body",
@@ -1153,7 +1153,7 @@
    "marker": "",
    "page": 84,
    "para": 12,
-   "text": "Wreath of glory: Testament of Benjamin 16:30."
+   "text": "Wreath of glory: Testament of Benjamin 16:30{tn:c}."
   },
   {
    "type": "body",
@@ -1237,7 +1237,7 @@
    "marker": "",
    "page": 85,
    "para": 14,
-   "text": "This wreath is called in German צפילו, in Bohemian קויטני ויצץ, ויניץ קביטני, <i>kwetny wenec</i>, <i>wenec zkwjtj</i>, wreath of flowers <span class=\"cit\">(<i>Or Zarua</i>, vol. 2, 18; <i>Sefer Ḥasidim</i>, ed. Wistinetzki, 128)</span>."
+   "text": "This wreath is called in German צפילו, in Bohemian קויטני ויצץ, ויניץ קביטני, <i>kwetny wenec</i>, <i>wenec zkwjtj</i>, wreath of flowers <span class=\"cit\">(<i>Or Zarua</i>, vol. 2, 18{tn:d}; <i>Sefer Ḥasidim</i>, ed. Wistinetzki, 128)</span>."
   },
   {
    "type": "body",
@@ -1496,7 +1496,7 @@
    "marker": "",
    "page": 87,
    "para": 30,
-   "text": "<i>Astragalus boeticus</i> <span class=\"cit\">L.</span>, <i>-macrocarpus</i> <span class=\"cit\">DC.</span> —"
+   "text": "<i>Astragalus boeticus</i> <span class=\"cit\">L.</span>, <i>-macrocarpus</i> <span class=\"cit\">DC.</span>{tn:e} —"
   },
   {
    "type": "body",
@@ -2532,7 +2532,7 @@
    "marker": "",
    "page": 91,
    "para": 46,
-   "text": "Acajou nut, amarelle, pineapple, apple, sweet orange, apricot, azarole, banana, betel nut, pear, blackberry, jujube, damson, date, dried fig, <i>duracina</i> [a hard-fleshed peach or grape], acorn, elephant nut, strawberry, etrog, fig, pine cone, pomegranate, cucumber, rose hips, bilberry, hazelnut, raspberry, currant, carob, chestnut, cherry, coconut, bullace, gourd, filbert, lemon, mahaleb cherry, Malacca nut, mandarin, almond, almond-peach, marille, mulberry, sycamore fig, melon, medlar, nectarine, olive, orange, prickly pear, peach, plum, stone-pine cone, pine nut, pisang, pistachio, [p. 92] bitter orange, quetsch, quince, raisin, sloe, service berry, whortleberry, gooseberry, walnut, morello cherry, grape, juniper berry, watermelon, lemon, cembra pine nut, sugar melon, zwetschge, cypress cone."
+   "text": "Acajou nut, amarelle, pineapple, apple, sweet orange, apricot, azarole, banana, betel nut, pear, blackberry, jujube, damson, date, dried fig, <i>duracina</i> [a hard-fleshed peach or grape], acorn, elephant nut{tn:f}, strawberry, etrog, fig, pine cone, pomegranate, cucumber, rose hips, bilberry, hazelnut, raspberry, currant, carob, chestnut, cherry, coconut, bullace, gourd, filbert, lemon, mahaleb cherry, Malacca nut, mandarin, almond, almond-peach, marille, mulberry, sycamore fig, melon, medlar, nectarine, olive, orange, prickly pear, peach, plum, stone-pine cone, pine nut, pisang, pistachio, [p. 92] bitter orange, quetsch, quince, raisin, sloe, service berry, whortleberry, gooseberry, walnut, morello cherry, grape, juniper berry, watermelon, lemon, cembra pine nut, sugar melon, zwetschge, cypress cone."
   },
   {
    "type": "body",
@@ -2861,7 +2861,7 @@
    "marker": "",
    "page": 96,
    "para": 80,
-   "text": "It is said to be a synonym of sagapenum <span class=\"cit\">(Flückiger, <i>Frankfurter Liste</i>, Halle, 1873, under Seraphinum, Serapinum, from <i>Ferula persica</i> Willd. and <i>Ferula Scuntziana</i> D.C.; H. Fischer, p. 269)</span>."
+   "text": "It is said to be a synonym of sagapenum <span class=\"cit\">(Flückiger, <i>Frankfurter Liste</i>, Halle, 1873, under Seraphinum, Serapinum, from <i>Ferula persica</i> Willd. and <i>Ferula Scuntziana</i>{tn:g} D.C.; H. Fischer, p. 269)</span>."
   },
   {
    "type": "body",
@@ -2924,7 +2924,7 @@
    "marker": "",
    "page": 96,
    "para": 83,
-   "text": "Tosefta 6 <span class=\"cit\">(p. 658, line 25)</span>, plural <span class=\"cit\">(line 26)</span> <span class=\"cit\">(Shabbat 23d)</span>. <span class=\"cit\">(p. 659, line 22)</span> שורפה בש׳ (variant סירפה). Maimonides, Hilkhot Mikvaot 2:1.{tn:a} —"
+   "text": "Tosefta 6 <span class=\"cit\">(p. 658, line 25)</span>, plural <span class=\"cit\">(line 26)</span> <span class=\"cit\">(Shabbat 23d)</span>{tn:h}. <span class=\"cit\">(p. 659, line 22)</span> שורפה בש׳ (variant סירפה). Maimonides, Hilkhot Mikvaot 2:1.{tn:i} —"
   },
   {
    "type": "body",
@@ -3022,7 +3022,7 @@
    "marker": "",
    "page": 97,
    "para": 89,
-   "text": "An authentic recipe for the preparation of the holy incense, from the last period of the Temple in Jerusalem, has been preserved for us in a baraita (Bekhorot 6a.{tn:b} Yerushalmi Yoma 4 <span class=\"cit\">(41d, line 27)</span>)."
+   "text": "An authentic recipe for the preparation of the holy incense, from the last period of the Temple in Jerusalem, has been preserved for us in a baraita (Bekhorot 6a.{tn:j} Yerushalmi Yoma 4 <span class=\"cit\">(41d, line 27)</span>)."
   },
   {
    "type": "body",
@@ -3113,7 +3113,7 @@
    "marker": "",
    "page": 98,
    "para": 92,
-   "text": "The most widespread is the Arabic rendering of it by Maimonides in the commentary on the Mishnah (Mishnah Keritot 1:1) and in the code of law (Hilkhot Kelei ha-Mikdash 2:2),{tn:c} repeated in <span class=\"cit\"><i>Toratan shel Rishonim</i>, vol. 2, p. 63; <i>Nūr ez-zulm</i>, p. 76, ed. Kohut</span>."
+   "text": "The most widespread is the Arabic rendering of it by Maimonides in the commentary on the Mishnah (Mishnah Keritot 1:1) and in the code of law (Hilkhot Kelei ha-Mikdash 2:2),{tn:k} repeated in <span class=\"cit\"><i>Toratan shel Rishonim</i>, vol. 2, p. 63; <i>Nūr ez-zulm</i>, p. 76, ed. Kohut</span>."
   },
   {
    "type": "body",
@@ -3225,7 +3225,7 @@
    "marker": "",
    "page": 99,
    "para": 99,
-   "text": "If the mina of the sanctuary weighed 717 g and the baraita means this mina, the weight of the whole incense amounted to 263.856 kg, of which 50.19 each fell to 1–4, 4.302 each to 5–8, 8.604 to 9, 2.151 to 10, 6.453 kg to 11."
+   "text": "If the mina of the sanctuary weighed 717 g and the baraita means this mina, the weight of the whole incense amounted to 263.856 kg, of which 50.19 each fell to 1–4, 4.302 each to 5–8{tn:l}, 8.604 to 9, 2.151 to 10, 6.453 kg to 11."
   },
   {
    "type": "body",
@@ -3414,7 +3414,7 @@
    "marker": "",
    "page": 100,
    "para": 114,
-   "text": "12. Cyclamen tuber: <span class=\"cit\"><i>Flora</i>, vol. 2, pp. 78, 197</span>. Jávorka, 23 April 1932: For the incense only <i>Cyclamen persicum</i> <span class=\"cit\">Mill.</span> comes into consideration, which is attested not from Persia, but from Mount Athos by way of the Greek islands and Cilicia as far as Syria and Palestine — including Jerusalem."
+   "text": "12. Cyclamen tuber: <span class=\"cit\"><i>Flora</i>, vol. 2, pp. 78, 197</span>{tn:m}. Jávorka, 23 April 1932: For the incense only <i>Cyclamen persicum</i> <span class=\"cit\">Mill.</span> comes into consideration, which is attested not from Persia, but from Mount Athos by way of the Greek islands and Cilicia as far as Syria and Palestine — including Jerusalem."
   },
   {
    "type": "body",
@@ -3484,7 +3484,7 @@
    "marker": "",
    "page": 101,
    "para": 118,
-   "text": "13. <i>Leptadenia pyrotechnica</i> <span class=\"cit\">(Forsk.) Dcne</span>: The tradition had died out with the priestly family Euthyinos, and at the end of the second century it was no longer known what <i>ma'ale ashan</i> of the baraita meant <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 78)</span>."
+   "text": "13. <i>Leptadenia pyrotechnica</i> <span class=\"cit\">(Forsk.) Dcne</span>: The tradition had died out with the priestly family Euthyinos, and at the end of the second century it was no longer known what <i>ma'ale ashan</i> of the baraita meant <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 78)</span>{tn:n}."
   },
   {
    "type": "body",
@@ -4170,7 +4170,7 @@
    "marker": "",
    "page": 106,
    "para": 161,
-   "text": "פשיטנא, variant פשישנא, Shabbat 110a.{tn:d} (Not parsnip! <span class=\"cit\">L. Eisler, <i>Beiträge</i>, vol. 4, p. 139</span>). —"
+   "text": "פשיטנא, variant פשישנא, Shabbat 110a.{tn:o} (Not parsnip! <span class=\"cit\">L. Eisler, <i>Beiträge</i>, vol. 4, p. 139</span>). —"
   },
   {
    "type": "body",
@@ -4646,7 +4646,7 @@
    "marker": "",
    "page": 107,
    "para": 167,
-   "text": "Henbane <span class=\"cit\">(<i>Flora</i>, vol. 2, pp. 361, 365; vol. 3, pp. 93, 354, 360)</span>. —"
+   "text": "Henbane <span class=\"cit\">(<i>Flora</i>, vol. 2, pp. 361, 365;{tn:p} vol. 3, pp. 93, 354, 360)</span>. —"
   },
   {
    "type": "body",
@@ -4772,7 +4772,7 @@
    "marker": "",
    "page": 107,
    "para": 167,
-   "text": "Deadly nightshade <span class=\"cit\">(vol. 3, pp. 356, 366)</span>."
+   "text": "Deadly nightshade <span class=\"cit\">(vol. 3, pp. 356, 366)</span>{tn:q}."
   },
   {
    "type": "body",
@@ -5031,7 +5031,7 @@
    "marker": "",
    "page": 109,
    "para": 178,
-   "text": "The cells are on average 5 mm. in size and were in part in the process of budding."
+   "text": "The cells are on average 5 mm.{tn:r} in size and were in part in the process of budding."
   },
   {
    "type": "body",
@@ -5164,7 +5164,7 @@
    "marker": "",
    "page": 110,
    "para": 189,
-   "text": "On the occasion of North American Prohibition <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 114)</span> there appeared: <i>Midrash Yain Veshechor.</i>"
+   "text": "On the occasion of North American Prohibition <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 114)</span>{tn:s} there appeared: <i>Midrash Yain Veshechor.</i>"
   },
   {
    "type": "body",
@@ -6488,7 +6488,7 @@
    "type": "footnote",
    "kind": "addendum",
    "marker": "^{1})",
-   "text": "Addendum <span class=\"cit\">(vol. 4, p. 575)</span>: <b>93</b>, line 19: F. Perles: Among the evidence for the popularity of ginger among the Jews one could also cite the name Zangwill, which is nothing other than the transcription of זנגביל. Above, <span class=\"cit\">pp. 427, 502</span>. — G. A. Kohut: “The name Zangwill, A Study in Lexicography.” <span class=\"cit\"><i>American Hebrew</i> (New York), vol. 66, p. 511 (1900)</span>. A philological travesty on the name of the famous Anglo-Jewish novelist Israel Zangwill.",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 575)</span>: <b>93</b>, line 19: F. Perles: Among the evidence for the popularity of ginger among the Jews one could also cite the name Zangwill, which is nothing other than the transcription of זנגביל. Above, <span class=\"cit\">pp. 427, 502</span>{tn:t}. — G. A. Kohut: “The name Zangwill, A Study in Lexicography.” <span class=\"cit\"><i>American Hebrew</i> (New York), vol. 66, p. 511 (1900)</span>. A philological travesty on the name of the famous Anglo-Jewish novelist Israel Zangwill.",
    "page": 93
   },
   {
@@ -6573,19 +6573,83 @@
  "trans_notes": [
   {
    "id": "a",
-   "text": "So Löw prints it. On Sefaria the word stands in Hilkhot Mikvaot 2:2."
+   "text": "German <i>Nelke</i> means both the carnation and the clove. Some of these pages, such as vol. 1, p. 220, and vol. 2, p. 118, are about the clove."
   },
   {
    "id": "b",
-   "text": "So Löw prints it, but the baraita on the incense stands in Bavli Keritot 6a; “Bech.” (Bekhorot) is probably a slip for “Ker.” (Keritot)."
+   "text": "On the page cited, <i>Türkenbund</i> is not a flower but the turban squash, which Löw calls <i>Cucurbita melopepo</i>."
   },
   {
    "id": "c",
-   "text": "So Löw prints it. On Sefaria the list of the spices stands in Hilkhot Kelei ha-Mikdash 2:4."
+   "text": "So in the print, but this Testament has only twelve chapters. The figure is probably repeated by mistake from Jubilees 16:30 just before."
   },
   {
    "id": "d",
+   "text": "In the current numbering the story stands in vol. 2, no. 42."
+  },
+  {
+   "id": "e",
+   "text": "In these lists a dash before a name repeats the genus named just before: here <i>Astragalus macrocarpus</i>."
+  },
+  {
+   "id": "f",
+   "text": "Löw’s list also counts synonyms. According to vol. 1, p. 202, acajou nut, elephant nut and Malacca nut are all names of the marking nut, <i>Semecarpus anacardium</i>."
+  },
+  {
+   "id": "g",
+   "text": "So in the print; probably <i>Ferula Szowitziana</i>, which is named in vol. 3, p. 459, as a possible source of sagapenum."
+  },
+  {
+   "id": "h",
+   "text": "So in the print. The plural, “all saps are good for ink,” stands in Bavli Shabbat 23a."
+  },
+  {
+   "id": "i",
+   "text": "So Löw prints it. On Sefaria the word stands in Hilkhot Mikvaot 2:2."
+  },
+  {
+   "id": "j",
+   "text": "So Löw prints it, but the baraita on the incense stands in Bavli Keritot 6a; “Bech.” (Bekhorot) is probably a slip for “Ker.” (Keritot)."
+  },
+  {
+   "id": "k",
+   "text": "So Löw prints it. On Sefaria the list of the spices stands in Hilkhot Kelei ha-Mikdash 2:4."
+  },
+  {
+   "id": "l",
+   "text": "So in the print, but 16 <i>mane</i> of 717 g are 11.472 kg; 4.302 kg would be 6 <i>mane</i>. The total of 263.856 kg is reckoned with the right figure."
+  },
+  {
+   "id": "m",
+   "text": "The page meant is vol. 3, p. 78, where Löw treats the cyclamen as an ingredient of the incense."
+  },
+  {
+   "id": "n",
+   "text": "Here too vol. 3, p. 78, is meant."
+  },
+  {
+   "id": "o",
    "text": "So Löw prints it. The word stands on the next page, Shabbat 110b."
+  },
+  {
+   "id": "p",
+   "text": "The article on henbane is in vol. 3, pp. 360 f.; vol. 2, p. 361, is about the date palm."
+  },
+  {
+   "id": "q",
+   "text": "The article on deadly nightshade is in vol. 3, p. 358."
+  },
+  {
+   "id": "r",
+   "text": "So in the print; micrometers must be meant, since yeast cells can be seen only under the microscope."
+  },
+  {
+   "id": "s",
+   "text": "Prohibition is treated in vol. 1, pp. 86 f.; p. 114 is about forbidden wine in Jewish law."
+  },
+  {
+   "id": "t",
+   "text": "Page 427 is in this volume, in the chapter on names; p. 502 is that of vol. 3, on ginger."
   }
  ],
  "meta": {

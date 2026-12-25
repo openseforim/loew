@@ -733,7 +733,7 @@
    "marker": "",
    "page": 152,
    "para": 36,
-   "text": "Distribution according to Post: Hebron to Dead Sea and southword and Sinai."
+   "text": "Distribution according to Post: Hebron to Dead Sea and southward and Sinai."
   },
   {
    "type": "body",
@@ -1020,7 +1020,7 @@
    "marker": "",
    "page": 154,
    "para": 55,
-   "text": "One piece of technical botanical information is found in him: cedar wood becomes moist in water, fig wood becomes dry in it <span class=\"cit\">(<i>Daat Zekenim</i>, Chukat, beginning)</span>."
+   "text": "One piece of technical botanical information is found in him: cedar wood{tn:a} becomes moist in water, fig wood becomes dry in it <span class=\"cit\">(<i>Daat Zekenim</i>, Chukat, beginning)</span>."
   },
   {
    "type": "body",
@@ -1139,7 +1139,7 @@
    "marker": "",
    "page": 155,
    "para": 58,
-   "text": "<i>oren</i>: <i>sindiyan</i> <span class=\"cit\">(Dalman, <i>Arbeit und Sitte</i>, vol. 1, p. 259)</span>{tn:a}."
+   "text": "<i>oren</i>: <i>sindiyan</i> <span class=\"cit\">(Dalman, <i>Arbeit und Sitte</i>, vol. 1, p. 259)</span>{tn:b}."
   },
   {
    "type": "body",
@@ -1881,7 +1881,7 @@
    "marker": "",
    "page": 156,
    "para": 75,
-   "text": "טפיח has three meanings: <i>a)</i> a plant <span class=\"cit\">(<i>Otzar ha-Geonim</i>, Shabbat 2, 479)</span>. —"
+   "text": "טפיח has three meanings: <i>a)</i> a plant{tn:c} <span class=\"cit\">(<i>Otzar ha-Geonim</i>, Shabbat 2, 479)</span>. —"
   },
   {
    "type": "body",
@@ -3064,7 +3064,7 @@
    "marker": "",
    "page": 159,
    "para": 84,
-   "text": "גרגולא <span class=\"cit\">(p. 3, lines 16 f.; vol. 1, pp. 491, 508)</span>, גרגיר: rocket <span class=\"cit\">(p. 9, line 18)</span>, Mishnaic, Arabic <i>jarjīr</i>. —"
+   "text": "גרגולא <span class=\"cit\">(p. 3, lines 16 f.;{tn:d} vol. 1, pp. 491, 508)</span>, גרגיר: rocket <span class=\"cit\">(p. 9, line 18)</span>, Mishnaic, Arabic <i>jarjīr</i>. —"
   },
   {
    "type": "body",
@@ -4431,7 +4431,19 @@
  "trans_notes": [
   {
    "id": "a",
+   "text": "In vol. 1, p. 278, Löw quotes the same saying of Saadia, from the same place, with oak wood instead of cedar."
+  },
+  {
+   "id": "b",
    "text": "In this list Löw prints only “AS” and a page number. His abbreviation AS usually means Ascherson and Schweinfurth, <i>Illustration de la flore d’Égypte</i>, but the pages here are those that he cites elsewhere for the same plants from Gustaf Dalman, <i>Arbeit und Sitte in Palästina</i>, vol. 1, and the reference just before the list is to Dalman."
+  },
+  {
+   "id": "c",
+   "text": "Löw prints only the first of the three meanings."
+  },
+  {
+   "id": "d",
+   "text": "In this list, page and line numbers without a title refer to Epstein’s edition of Sherira’s explanations, named above."
   }
  ],
  "meta": {

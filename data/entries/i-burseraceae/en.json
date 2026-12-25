@@ -481,7 +481,7 @@
    "marker": "",
    "page": 302,
    "para": 29,
-   "text": "ᵃ) Also <i>appursama</i>, <span class=\"cit\">Bar Bahlul</span>,**) <span class=\"cit\">Audo</span>: <i>apursama</i>. ܚܠܒܐ ܕܐ [sap of balsam], balsam resin, صمغ البلسان [gum of balsam], <span class=\"cit\">Bar Bahlul</span>; <span class=\"cit\"><i>Orientalische Studien Theodor Nöldeke gewidmet</i>, p. 577</span>."
+   "text": "ᵃ) Also <i>appursama</i>{tn:a}, <span class=\"cit\">Bar Bahlul</span>,**) <span class=\"cit\">Audo</span>: <i>apursama</i>. ܚܠܒܐ ܕܐ [sap of balsam], balsam resin, صمغ البلسان [gum of balsam], <span class=\"cit\">Bar Bahlul</span>; <span class=\"cit\"><i>Orientalische Studien Theodor Nöldeke gewidmet</i>, p. 577</span>."
   },
   {
    "type": "body",
@@ -642,7 +642,7 @@
    "marker": "",
    "page": 303,
    "para": 38,
-   "text": "Foreign-language names: <span class=\"cit\">Löw, <i>Pflanzennamen bei Raschi</i>, no. 36</span>: בלסמא; <span class=\"cit\">Perles, <i>Beiträge</i>, p. 11</span>. Menachot 86a:{tn:a} בלשמא, <span class=\"cit\">Kohut, <i>Aruch completum</i>, vol. 7, p. 84b; Mb. 31</span>."
+   "text": "Foreign-language names: <span class=\"cit\">Löw, <i>Pflanzennamen bei Raschi</i>, no. 36</span>: בלסמא; <span class=\"cit\">Perles, <i>Beiträge</i>, p. 11</span>. Menachot 86a:{tn:b} בלשמא, <span class=\"cit\">Kohut, <i>Aruch completum</i>, vol. 7, p. 84b; Mb. 31</span>."
   },
   {
    "type": "body",
@@ -803,7 +803,7 @@
    "marker": "",
    "page": 304,
    "para": 47,
-   "text": "Nuwairī (died 1332) calls bdellium ᵇ) <i>al-muql al-azraq</i>, the blue ᵃ) <i>muql</i>."
+   "text": "Nuwairī (died 1332) calls bdellium ᵇ) <i>al-muql al-azraq</i>{tn:c}, the blue ᵃ) <i>muql</i>."
   },
   {
    "type": "body",
@@ -1531,7 +1531,7 @@
    "marker": "",
    "page": 309,
    "para": 81,
-   "text": "The Midrash Song of Songs Rabbah 5:16 <span class=\"cit\">(ed. Romm, fol. 29b)</span>{tn:b} translates <i>nerd</i> [nard] by <i>nardinon</i> <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 484)</span>, <i>mor</i> by אינמרנון <span class=\"cit\">(p. 486)</span>, which Nahmanides holds to be Persian <span class=\"cit\">(Ki Tissa, on Exod 30:23)</span>."
+   "text": "The Midrash Song of Songs Rabbah 5:16 <span class=\"cit\">(ed. Romm, fol. 29b)</span>{tn:d} translates <i>nerd</i> [nard] by <i>nardinon</i> <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 484)</span>, <i>mor</i> by אינמרנון <span class=\"cit\">(p. 486)</span>, which Nahmanides holds to be Persian <span class=\"cit\">(Ki Tissa, on Exod 30:23)</span>."
   },
   {
    "type": "body",
@@ -2105,7 +2105,7 @@
    "marker": "",
    "page": 313,
    "para": 107,
-   "text": "קורט שלל׳**) [a grain of frankincense]: Mishnah Menachot 1:2; Tosefta Menachot 5 <span class=\"cit\">(p. 519, line 11)</span>; Shabbat 43a;{tn:c} Song of Songs Rabbah 4:6 <span class=\"cit\">(fol. 26d)</span>, 5:1 <span class=\"cit\">(ed. Romm, fol. 29d)</span>.{tn:d} [שני קרטין [two grains]: Tosefta Menachot 1 <span class=\"cit\">(p. 513, line 35)</span>]."
+   "text": "קורט שלל׳**) [a grain of frankincense]: Mishnah Menachot 1:2; Tosefta Menachot 5 <span class=\"cit\">(p. 519, line 11)</span>; Shabbat 43a;{tn:e} Song of Songs Rabbah 4:6 <span class=\"cit\">(fol. 26d)</span>, 5:1 <span class=\"cit\">(ed. Romm, fol. 29d)</span>.{tn:f} [שני קרטין [two grains]: Tosefta Menachot 1 <span class=\"cit\">(p. 513, line 35)</span>]."
   },
   {
    "type": "body",
@@ -2449,7 +2449,7 @@
    "type": "footnote",
    "kind": "footnote",
    "marker": "*)",
-   "text": "The Targum on ᵈ ᶜ) also plays with the like sound of <i>mor</i> and <i>Moriya</i>.",
+   "text": "The Targum on ᵈ ᶜ){tn:g} also plays with the like sound of <i>mor</i> and <i>Moriya</i>.",
    "page": 309
   },
   {
@@ -2527,19 +2527,31 @@
  "trans_notes": [
   {
    "id": "a",
-   "text": "The word stands in Rashi’s commentary on Menachot 86a, not in the Talmud text."
+   "text": "The raised letters in this and the following paragraphs go back to the Syriac and Hebrew names marked ᵃ) to ʰ) in the two paragraphs before this one."
   },
   {
    "id": "b",
-   "text": "So Löw prints it; the explanation of <i>nerd</i> as <i>nardinon</i> stands in Song of Songs Rabbah 4:14."
+   "text": "The word stands in Rashi’s commentary on Menachot 86a, not in the Talmud text."
   },
   {
    "id": "c",
-   "text": "So Löw prints it; the words stand in Sanhedrin 43a."
+   "text": "The raised letters here are those of the Arabic names two paragraphs below; the list goes on in the paragraphs after it."
   },
   {
    "id": "d",
+   "text": "So Löw prints it; the explanation of <i>nerd</i> as <i>nardinon</i> stands in Song of Songs Rabbah 4:14."
+  },
+  {
+   "id": "e",
+   "text": "So Löw prints it; the words stand in Sanhedrin 43a."
+  },
+  {
+   "id": "f",
    "text": "In both places the current text of Song of Songs Rabbah has קמץ, a handful, not קורט, a grain."
+  },
+  {
+   "id": "g",
+   "text": "So in the print, but no verse of the Song of Songs has these letters in this chapter. Probably ᵃ), Song 3:6, is meant, where the Targum names Mount Moriah; it does so at Song 1:13 and 4:6 too."
   }
  ],
  "meta": {

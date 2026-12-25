@@ -670,7 +670,7 @@
    "marker": "",
    "page": 328,
    "para": 29,
-   "text": "So also R. Joseph Karo, <span class=\"cit\"><i>Birkei Yosef</i> 202</span>. The later casuists are not clear about the right meaning of <i>kafrisin</i> (<i>Turei Zahav</i>, Yoreh De'ah 114:8), and their error, which comes from a mistaken understanding of Berakhot 36b, still echoes in Franz Delitzsch (Oraḥ Ḥayyim, loc. cit.). ᵈ) It is also laid down whether capers pickled and sold by non-Jews may be used (Avodah Zarah 40b; Tur and Shulḥan Arukh, Yoreh De'ah 114:8)."
+   "text": "So also R. Joseph Karo, <span class=\"cit\"><i>Birkei Yosef</i> 202</span>. The later casuists are not clear about the right meaning of <i>kafrisin</i> (<i>Turei Zahav</i>, Yoreh De'ah 114:8), and their error, which comes from a mistaken understanding of Berakhot 36b, still echoes in Franz Delitzsch (Oraḥ Ḥayyim, loc. cit.){tn:f}. ᵈ) It is also laid down whether capers pickled and sold by non-Jews may be used (Avodah Zarah 40b; Tur and Shulḥan Arukh, Yoreh De'ah 114:8)."
   },
   {
    "type": "body",
@@ -789,7 +789,7 @@
    "marker": "",
    "page": 328,
    "para": 32,
-   "text": "Abraham ibn Ezra, on the passage and on Ps 58:10,{tn:f} regards it as a derivation from the root בין."
+   "text": "Abraham ibn Ezra, on the passage and on Ps 58:10,{tn:g} regards it as a derivation from the root בין."
   },
   {
    "type": "body",
@@ -810,7 +810,7 @@
    "marker": "",
    "page": 328,
    "para": 33,
-   "text": "R. Simeon b. Lakish teaches: Three are hard to restrain (עזים; in the parallel passage, Exodus Rabbah 42:9, חצופים [impudent]; Rashi: קשי׳ להנצח [hard to overcome]): among the nations Israel, among the four-footed animals the dog, among the birds [p. 329] the cock (Beitzah 25a{tn:g}; <span class=\"cit\"><i>Otzar Midrashim</i>, p. 508a; Bacher, <i>Palästinensische Amoräer</i>, vol. 1, p. 371</span>)."
+   "text": "R. Simeon b. Lakish teaches: Three are hard to restrain (עזים; in the parallel passage, Exodus Rabbah 42:9, חצופים [impudent]; Rashi: קשי׳ להנצח [hard to overcome]): among the nations Israel, among the four-footed animals the dog, among the birds [p. 329] the cock (Beitzah 25a{tn:h}; <span class=\"cit\"><i>Otzar Midrashim</i>, p. 508a; Bacher, <i>Palästinensische Amoräer</i>, vol. 1, p. 371</span>)."
   },
   {
    "type": "body",
@@ -1560,10 +1560,14 @@
   },
   {
    "id": "f",
-   "text": "On Ps 58:10 Ibn Ezra quotes R. Hai, who compares the verse with the ripening of the blossom of a tree and names the אביונות of the Sages; he does not speak of the root there."
+   "text": "So in the print. Probably Delitzsch’s commentary on Ecclesiastes, p. 401, is meant, which Löw cites in a footnote on p. 325 for the explanation “skins of the fruits.”"
   },
   {
    "id": "g",
+   "text": "On Ps 58:10 Ibn Ezra quotes R. Hai, who compares the verse with the ripening of the blossom of a tree and names the אביונות of the Sages; he does not speak of the root there."
+  },
+  {
+   "id": "h",
    "text": "So Löw prints it; the words stand in Beitzah 25b."
   }
  ],

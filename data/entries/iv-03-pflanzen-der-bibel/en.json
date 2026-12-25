@@ -1230,7 +1230,7 @@
    "marker": "",
    "page": 34,
    "para": 34,
-   "text": "Twelve times: מור myrrh, ראש poppy? hemlock? שטה acacia, תמר date palm. —"
+   "text": "Twelve times: מור myrrh, ראש poppy? hemlock? שטה acacia{tn:c}, תמר date palm. —"
   },
   {
    "type": "body",
@@ -1454,14 +1454,14 @@
    "marker": "",
    "page": 36,
    "para": 44,
-   "text": "Chizik probably wrongly counts here <i>mahlūl</i>, <i>Quercus lusitanica</i> <span class=\"cit\">Lam.</span> [an oak], which is supposed to be the preserved Biblical <i>nahalol</i> (Josh 19:14),{tn:c} since the place name of Josh 19:14 is equated in Yerushalmi Megillah 1:1 <span class=\"cit\">(70a, line 63)</span> with <i>kefar mahlul</i> <span class=\"cit\">(<i>Ha-Sadeh</i> 9, pp. 564 ff.)</span>."
+   "text": "Chizik probably wrongly counts here <i>mahlūl</i>, <i>Quercus lusitanica</i> <span class=\"cit\">Lam.</span> [an oak], which is supposed to be the preserved Biblical <i>nahalol</i> (Josh 19:14),{tn:d} since the place name of Josh 19:14 is equated in Yerushalmi Megillah 1:1 <span class=\"cit\">(70a, line 63)</span> with <i>kefar mahlul</i> <span class=\"cit\">(<i>Ha-Sadeh</i> 9, pp. 564 ff.)</span>."
   },
   {
    "type": "body",
    "marker": "",
    "page": 36,
    "para": 44,
-   "text": "Certainly wrong is the identification, proposed <span class=\"cit\">(loc. cit.)</span>, of <i>beka'im</i>, because of <i>allon bakhut</i> [oak of weeping], with <i>Quercus coccifera</i> <span class=\"cit\">L.</span> [kermes oak], and the explanation acorn for <i>rosh</i> 2 Kgs 5:22,{tn:d} with a mistaken reference to <i>roshei liftot</i> [heads of turnips] <span class=\"cit\">(loc. cit., and 2, p. 33)</span>."
+   "text": "Certainly wrong is the identification, proposed <span class=\"cit\">(loc. cit.)</span>, of <i>beka'im</i>, because of <i>allon bakhut</i> [oak of weeping], with <i>Quercus coccifera</i> <span class=\"cit\">L.</span> [kermes oak], and the explanation acorn for <i>rosh</i> 2 Kgs 5:22,{tn:e} with a mistaken reference to <i>roshei liftot</i> [heads of turnips] <span class=\"cit\">(loc. cit., and 2, p. 33)</span>."
   },
   {
    "type": "heading",
@@ -1856,10 +1856,14 @@
   },
   {
    "id": "c",
-   "text": "So Löw prints it, here and in the next clause; Nahalal stands in Josh 19:15 (and Nahalol in Judg 1:30)."
+   "text": "So Löw counts. Without the place names, the Hebrew Bible has the word 28 times: 26 times in Exodus, and in Deuteronomy 10:3 and Isaiah 41:19."
   },
   {
    "id": "d",
+   "text": "So Löw prints it, here and in the next clause; Nahalal stands in Josh 19:15 (and Nahalol in Judg 1:30)."
+  },
+  {
+   "id": "e",
    "text": "So Löw prints it; the word does not stand there. Probably 2 Kgs 6:25 is meant, <i>rosh ḥamor</i> (“a donkey’s head”)."
   }
  ],

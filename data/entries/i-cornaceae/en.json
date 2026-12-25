@@ -187,7 +187,7 @@
    "marker": "",
    "page": 465,
    "para": 7,
-   "text": "Fleischer in Levy <span class=\"cit\">(<i>Chaldäisches Wörterbuch über die Targumim</i>)</span> has a root √מרן, “tough, hard and elastic,” which cannot be shown to exist in Hebrew and Aramaic. ᵉ) Mistakenly connected with the place name Meron: <span class=\"cit\">Rapaport in Neubauer, <i>Géographie du Talmud</i>, p. 228</span>. ᶠ) Spear, stick. <span class=\"cit\">Bar Bahlul, Payne Smith</span>."
+   "text": "Fleischer in Levy <span class=\"cit\">(<i>Chaldäisches Wörterbuch über die Targumim</i>)</span> has a root √מרן, “tough, hard and elastic,” which cannot be shown to exist in Hebrew and Aramaic. ᵉ){tn:a} Mistakenly connected with the place name Meron: <span class=\"cit\">Rapaport in Neubauer, <i>Géographie du Talmud</i>, p. 228</span>. ᶠ) Spear, stick. <span class=\"cit\">Bar Bahlul, Payne Smith</span>."
   }
  ],
  "notes": [
@@ -214,7 +214,12 @@
   }
  ],
  "warnings": [],
- "trans_notes": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "The letters ᵉ) and ᶠ) go back to the two words that have these letters in the paragraph above."
+  }
+ ],
  "meta": {
   "source": "itkin",
   "itkin_editor": "Igor Mendel Itkin",

@@ -1167,7 +1167,7 @@
    "marker": "",
    "page": 243,
    "para": 6,
-   "text": "From Polish: <i>klon</i>, maple; <i>jagde</i>, berry; <i>rote borikes</i>, beet; <i>kweit</i>, blossom; <i>fasolje</i>, bean; <i>kropiwe</i>, stinging nettle; <i>ošenice</i>, blackberry; <i>grike</i>, <i>rietške</i>, buckwheat; <i>domb</i>, oak; <i>aliche</i>, alder; <i>josnije</i>, ash; <i>osine</i>, aspen; <i>sosne</i>, spruce; <i>buzine</i>, elder; <i>kaše</i>, groats; <i>ugerke</i> [cucumber] [according to <span class=\"cit\"><i>Monatsschrift</i> 73, p. 476</span>, <i>ugerke</i> is from Slovenian <i>ugorka</i>, Czech <i>ohurka</i>, Russian <i>ogurec</i>; according to <span class=\"cit\">74, p. 22</span>, from Polish <i>ugurki</i>, plural];"
+   "text": "From Polish: <i>klon</i>, maple; <i>jagde</i>, berry; <i>rote borikes</i>, beet; <i>kweit</i>, blossom; <i>fasolje</i>, bean; <i>kropiwe</i>, stinging nettle; <i>ošenice</i>, blackberry; <i>grike</i>, <i>rietške</i>, buckwheat; <i>domb</i>, oak; <i>aliche</i>, alder; <i>josnije</i>, ash; <i>osine</i>, aspen; <i>sosne</i>, spruce; <i>buzine</i>, elder; <i>kaše</i>, groats; <i>ugerke</i> [cucumber] [according to <span class=\"cit\"><i>Monatsschrift</i> 73, p. 476</span>, <i>ugerke</i> is from Slovenian <i>ugorka</i>, Czech <i>ohurka</i>, Russian <i>ogurec</i>; according to <span class=\"cit\">74, p. 22</span>{tn:b}, from Polish <i>ugurki</i>, plural];"
   },
   {
    "type": "body",
@@ -1251,7 +1251,7 @@
    "marker": "",
    "page": 244,
    "para": 12,
-   "text": "<i>hazelnuß-leifen</i> [hazelnut shells]: הזלנוס <span class=\"cit\">(fols. 36a, 47a)</span> = לוז [hazel]; <i>hawern</i>, <i>habern</i> [oats]: האוורן, האברן <span class=\"cit\">(fols. 11b, 111a)</span>; <i>hirz</i>, <i>hirzen</i> [millet]: אורז [rice]{tn:b} <span class=\"cit\">(fols. 11b, 23b)</span>;"
+   "text": "<i>hazelnuß-leifen</i> [hazelnut shells]: הזלנוס <span class=\"cit\">(fols. 36a, 47a)</span> = לוז [hazel]; <i>hawern</i>, <i>habern</i> [oats]: האוורן, האברן <span class=\"cit\">(fols. 11b, 111a)</span>; <i>hirz</i>, <i>hirzen</i> [millet]: אורז [rice]{tn:c} <span class=\"cit\">(fols. 11b, 23b)</span>;"
   },
   {
    "type": "body",
@@ -1307,7 +1307,7 @@
    "marker": "",
    "page": 245,
    "para": 14,
-   "text": "<i>dreiblatt-kust</i> [three-leaf shrub], <i>goldregen</i> [golden rain, laburnum]; <i>dreiblatt</i> [three-leaf], <i>Trifolium</i>; <i>dulkrajt</i> [mad herb] <span class=\"cit\">(<i>dollkraut</i>, <i>dallkraut</i>, Pritzel and Jessen, p. 186)</span>, <i>Hyoscyamus</i>; <i>blinde krigelech</i> [blind little jugs], <i>dulmon</i>? [mad poppy], <i>stacherl</i> [little prickle], <i>Datura</i> <span class=\"cit\">(<i>dollkraut</i>, p. 130)</span>{tn:c};"
+   "text": "<i>dreiblatt-kust</i> [three-leaf shrub], <i>goldregen</i> [golden rain, laburnum]; <i>dreiblatt</i> [three-leaf], <i>Trifolium</i>; <i>dulkrajt</i> [mad herb] <span class=\"cit\">(<i>dollkraut</i>, <i>dallkraut</i>, Pritzel and Jessen, p. 186)</span>, <i>Hyoscyamus</i>; <i>blinde krigelech</i> [blind little jugs], <i>dulmon</i>? [mad poppy], <i>stacherl</i> [little prickle], <i>Datura</i> <span class=\"cit\">(<i>dollkraut</i>, p. 130)</span>{tn:d};"
   },
   {
    "type": "body",
@@ -1335,7 +1335,7 @@
    "marker": "",
    "page": 245,
    "para": 14,
-   "text": "<i>gelzaft</i> [yellow sap], <i>šwadenmilch</i>, <i>cuchtl</i>, <i>Chelidonium</i> [greater celandine]; <i>geron</i>, <i>Geranium</i>; <i>glekelech</i> [little bells], <i>Campanula</i>; <i>gramofondl</i> [little gramophone], <i>šlenderl</i>, <i>Convolvulus</i> [bindweed]; <i>waldgreifele</i>, <i>Draba nemorosa</i> <span class=\"cit\">L.</span> [woodland whitlow grass]; <i>grozlilie</i> [grass lily], <i>Anthriscus</i>; <i>hajlcon</i> [hollow tooth] <span class=\"cit\">(<i>Hohlzahn</i>, p. 158)</span>, <i>Galeopsis</i>; <i>hendelkorn</i> [chicken grain], <i>greigerl</i>, <i>Rhinanthus</i> [yellow rattle]; <i>himl-bajm</i> [heaven tree], <i>papel-bajm</i> [poplar tree], <i>Populus</i>; <i>hirzs</i>, <i>prosse</i> [millet], <i>Panicum</i>;"
+   "text": "<i>gelzaft</i> [yellow sap], <i>šwadenmilch</i>, <i>cuchtl</i>, <i>Chelidonium</i> [greater celandine]; <i>geron</i>, <i>Geranium</i>; <i>glekelech</i> [little bells], <i>Campanula</i>; <i>gramofondl</i> [little gramophone], <i>šlenderl</i>, <i>Convolvulus</i> [bindweed]; <i>waldgreifele</i>, <i>Draba nemorosa</i> <span class=\"cit\">L.</span> [woodland whitlow grass]; <i>grozlilie</i> [grass lily], <i>Anthriscus</i>{tn:e}; <i>hajlcon</i> [hollow tooth] <span class=\"cit\">(<i>Hohlzahn</i>, p. 158)</span>, <i>Galeopsis</i>; <i>hendelkorn</i> [chicken grain], <i>greigerl</i>, <i>Rhinanthus</i> [yellow rattle]; <i>himl-bajm</i> [heaven tree], <i>papel-bajm</i> [poplar tree], <i>Populus</i>; <i>hirzs</i>, <i>prosse</i> [millet], <i>Panicum</i>;"
   },
   {
    "type": "body",
@@ -1356,7 +1356,7 @@
    "marker": "",
    "page": 245,
    "para": 14,
-   "text": "<i>krigelech</i> [little jugs], <i>Silene</i>; <i>leberbliml</i> [little liver flower], <i>Hepatica</i>; <i>leibnmaul</i> [lion’s mouth], <i>leibnšlung</i> [lion’s gullet], <i>Antirrhinum</i>; <i>lein</i>, <i>flachs</i> [flax], <i>Linum</i>; <i>leinchl</i>, <i>leinbliml</i> [little flax flower], <i>Linaria</i>; <i>leizkrajt</i> [louse herb], <i>leizgroz</i> [louse grass], <i>Pediculus</i>; <i>lindzn</i> [lentils], <i>Ervum</i>; <i>lonkeknop</i> [meadow knob], <i>Sanguisorba</i>; <i>maiblum</i> [May flower], <i>mai-glekl</i> [little May bell], <i>Convallaria</i>; <i>majm-korn</i>, <i>Setaria</i> [bristle grass]; <i>malwe</i>, <i>Malva</i>; <i>mandl-bajm</i> [almond tree], <i>Prunus communis</i>; <i>mente</i> [mint], <i>Mentha</i>; <i>mern</i> [carrots], <i>Daucus</i>;"
+   "text": "<i>krigelech</i> [little jugs], <i>Silene</i>; <i>leberbliml</i> [little liver flower], <i>Hepatica</i>; <i>leibnmaul</i> [lion’s mouth], <i>leibnšlung</i> [lion’s gullet], <i>Antirrhinum</i>; <i>lein</i>, <i>flachs</i> [flax], <i>Linum</i>; <i>leinchl</i>, <i>leinbliml</i> [little flax flower], <i>Linaria</i>; <i>leizkrajt</i> [louse herb], <i>leizgroz</i> [louse grass], <i>Pediculus</i>{tn:f}; <i>lindzn</i> [lentils], <i>Ervum</i>; <i>lonkeknop</i> [meadow knob], <i>Sanguisorba</i>; <i>maiblum</i> [May flower], <i>mai-glekl</i> [little May bell], <i>Convallaria</i>; <i>majm-korn</i>, <i>Setaria</i> [bristle grass]; <i>malwe</i>, <i>Malva</i>; <i>mandl-bajm</i> [almond tree], <i>Prunus communis</i>; <i>mente</i> [mint], <i>Mentha</i>; <i>mern</i> [carrots], <i>Daucus</i>;"
   },
   {
    "type": "body",
@@ -1830,11 +1830,23 @@
   },
   {
    "id": "b",
-   "text": "The brackets give today’s sense of the two Hebrew words. Here אורז is glossed as millet, and further on דוחן as rice. Löw says elsewhere that Rashi in his commentary on the Talmud explains אורז as millet <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 736)</span>, and that according to <i>Yosif Ometz</i>, no. 400, it is not certain which of the two words is rice and which is millet <span class=\"cit\">(vol. 4, p. 517)</span>."
+   "text": "So in the print; probably p. 220 is meant, as in the list above under “Cucumber.” Löw cites p. 220 of the same volume for another Slavic word too (vol. 4, p. 426)."
   },
   {
    "id": "c",
+   "text": "The brackets give today’s sense of the two Hebrew words. Here אורז is glossed as millet, and further on דוחן as rice. Löw says elsewhere that Rashi in his commentary on the Talmud explains אורז as millet <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 736)</span>, and that according to <i>Yosif Ometz</i>, no. 400, it is not certain which of the two words is rice and which is millet <span class=\"cit\">(vol. 4, p. 517)</span>."
+  },
+  {
+   "id": "d",
    "text": "Löw names Pritzel and Jessen here only with the number 186. The other bare numbers in brackets in this list are probably pages of the same book, but he does not say so."
+  },
+  {
+   "id": "e",
+   "text": "So Löw prints it; <i>Anthriscus</i> is chervil (<i>Flora</i>, vol. 3, p. 470). Probably <i>Anthericum</i>, the grass lily, is meant."
+  },
+  {
+   "id": "f",
+   "text": "So Löw prints it; <i>Pediculus</i> is the louse itself. Probably the plant <i>Pedicularis</i>, lousewort, is meant."
   }
  ],
  "meta": {

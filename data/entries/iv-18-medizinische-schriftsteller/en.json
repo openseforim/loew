@@ -1762,7 +1762,7 @@
    "marker": "",
    "page": 172,
    "para": 46,
-   "text": "צולינגאן <span class=\"cit\">(86)</span>: <i>galanga</i> [galangal]. —"
+   "text": "צולינגאן{tn:a} <span class=\"cit\">(86)</span>: <i>galanga</i> [galangal]. —"
   },
   {
    "type": "body",
@@ -2168,7 +2168,7 @@
    "marker": "",
    "page": 173,
    "para": 51,
-   "text": "ערבזזא <span class=\"cit\">(52, 64, 79, 110, 170)</span>: <i>kentauria</i> [centaury] <span class=\"cit\">(vol. 2, p. 652)</span>{tn:a}. —"
+   "text": "ערבזזא <span class=\"cit\">(52, 64, 79, 110, 170)</span>: <i>kentauria</i> [centaury] <span class=\"cit\">(vol. 2, p. 652)</span>{tn:b}. —"
   },
   {
    "type": "body",
@@ -2686,7 +2686,7 @@
    "marker": "",
    "page": 175,
    "para": 63,
-   "text": "ברבא סלבנא, for Pliny{tn:b}."
+   "text": "ברבא סלבנא, for Pliny{tn:c}."
   },
   {
    "type": "body",
@@ -3213,10 +3213,14 @@
  "trans_notes": [
   {
    "id": "a",
-   "text": "So Löw prints it; volume 2 ends before that page. The word stands in <i>Flora</i>, vol. 1, p. 652."
+   "text": "So in the print. The word stands among those that begin with <i>kaf</i>, so probably כולינגאן (<i>kulingan</i>, galangal) is meant."
   },
   {
    "id": "b",
+   "text": "So Löw prints it; volume 2 ends before that page. The word stands in <i>Flora</i>, vol. 1, p. 652."
+  },
+  {
+   "id": "c",
    "text": "Probably <i>phu</i> (פו, valerian) is meant, not Pliny: on p. 174 <i>barba silvana</i> is the synonym of פו, and in <i>Flora</i>, vol. 3 (Valerianaceae), Löw cites the same place in Dioscorides for <i>phu</i>, Latin <i>valeriana</i>."
   }
  ],
