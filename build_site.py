@@ -1015,6 +1015,21 @@ SECTION_WORDS = {1: 420, 2: 18040, 3: 833, 4: 228, 501: 12118, 502: 13139, 503: 
                  147: 5174, 148: 5444, 149: 5660, 150: 1187, 151: 1076, 152: 4472, 153: 5713, 154: 13321, 155: 6002}
 
 
+def plain_reference_lines(page: str) -> str:
+    """References are small and gray inside an English sentence (span.cit). A line or a note that is nothing but references (less
+    than 15% other letters) keeps the normal font: in gray it looks like the German."""
+    def letters(t: str) -> int:
+        return len(re.sub(r"[\W\d_]", "", html.unescape(re.sub(r"<a class=\"scanlink\".*?</a>|<[^>]+>", "", t, flags=re.S))))
+
+    def one(m: re.Match) -> str:
+        cell = m.group(0)
+        if 'class="cit"' not in cell:
+            return cell
+        rest = letters(re.sub(r'<span class="cit">.*?</span>', "", cell, flags=re.S))
+        return cell.replace('<span class="cit">', "<span>") if rest < 0.15 * letters(cell) else cell
+    return re.sub(r'<(p|div) class="en"[^>]*>.*?</\1>', one, page, flags=re.S)
+
+
 def percent_done() -> int:
     """The share of the words in the chapters that are whole and aligned (the sample pages are not counted)."""
     done = 0
@@ -1266,7 +1281,7 @@ def main():
         if d["kind"] == "entry" and not (DATA / "entries" / d["entry"] / "en.json").exists():
             print(f"skip docs/{d['slug']}.html (no translation yet)")
             continue
-        (OUT / f"{d['slug']}.html").write_text(doc_html(d), encoding="utf-8")
+        (OUT / f"{d['slug']}.html").write_text(plain_reference_lines(doc_html(d)), encoding="utf-8")
         print(f"wrote docs/{d['slug']}.html")
     print("wrote docs/index.html, docs/abbreviations.html")
 
