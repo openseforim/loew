@@ -1125,7 +1125,13 @@ p.title-he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr;te
 .tn-list{list-style:none;padding:0;margin:.4em 0 0;font-size:.92rem;line-height:1.58}
 .tn-list li{padding:.32em 0;border-bottom:1px solid var(--os-rule,var(--rule,var(--line)))}
 .tn-lbl,.warn-lbl{font:600 .8rem system-ui,sans-serif;color:var(--accent,#8a3b12);margin-right:.35em}
-sup.tn a{font:600 .7rem system-ui,sans-serif;color:var(--accent,#8a3b12);text-decoration:none;padding:0 .1em}
+/* the translator's note calls: the badge of the Zunz and Tzitzat readers */
+main sup.tn{line-height:0;vertical-align:.45em;font-size:1em;scroll-margin-top:6rem}
+main sup.tn a{font:600 .82rem/1 system-ui,sans-serif!important;font-style:normal!important;color:var(--os-accent,#7a4b12)!important;background:color-mix(in srgb,var(--os-accent,#7a4b12) 13%,transparent);border-radius:.35em;padding:.12em .32em;margin:0 .1em;text-decoration:none!important;letter-spacing:.01em}
+main sup.tn a:hover,main sup.tn a:focus-visible{background:color-mix(in srgb,var(--os-accent,#7a4b12) 28%,transparent)}
+main sup.tn:target a,main sup.tn a:target{outline:2px solid var(--os-accent,#7a4b12)}
+.tn-list li{scroll-margin-top:6rem}
+.tn-list li:target{border-inline-start:3px solid var(--os-accent,#7a4b12);padding-inline-start:.65em}
 main.prose a.warn{font:600 .72rem system-ui,sans-serif;color:var(--accent,#8a3b12);text-decoration:none;vertical-align:super;margin-left:2px}
 .ed-subhead{font-size:1.15rem;margin:1.8em 0 .45em;padding-bottom:.25em;border-bottom:1px solid var(--rule,var(--line));color:var(--fg)}
 details.botlist{background:var(--panel,var(--hl,#f2efe7));border:1px solid var(--rule,var(--line,#e4e0d6));border-radius:4px;padding:.45rem .85rem;margin:.8rem 0 1.2rem}

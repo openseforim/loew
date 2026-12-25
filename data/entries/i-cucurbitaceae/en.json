@@ -1,0 +1,4527 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 528,
+   "para": 1,
+   "text": "Cucurbitaceae (Gourd Family). [p. 528]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 2,
+   "text": "<span class=\"cit\">Engler-Prantl, vol. 4, part 5, pp. 1–39.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 2,
+   "text": "<span class=\"cit\">Forskål, p. 167.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 2,
+   "text": "In the Modern Hebrew of Palestine: דלעניים <span class=\"cit\">(<i>Ha-Sadeh</i> 5, p. 336)</span>. משׁפּחת הדלעת [the gourd family] <span class=\"cit\">(<i>Giddul yerakot</i>, pp. 34–39)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 3,
+   "text": "<i>General</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 3,
+   "text": "Place of origin according to De Candolle, <span class=\"cit\"><i>Monographiae phanerogamarum</i>, vol. 3 (Paris, 1884)</span>: <i>Bryonia dioica</i> <span class=\"cit\">Jacq.</span>: <i>in Asia occidentali et Africa boreali rarior</i> [in western Asia and, less often, in northern Africa]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 3,
+   "text": "<i>B. Syriaca</i> <span class=\"cit\">Boiss.</span>: <i>in dumetis Syriae, Antilibanus circa</i> Rasheya, <i>prope Berythum, ad Ramleh, circa Hierosolymam, ad Carmel et Gerizim</i> [in the thickets of Syria, in the Antilebanon around Rasheya, near Beirut, at Ramla, around Jerusalem, at Carmel and Gerizim] <span class=\"cit\">(pp. 470, 474)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 4,
+   "text": "<i>Citrullus vulgaris</i> <span class=\"cit\">Schrad.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 4,
+   "text": "<i>In Africa tropica et australi indigena; in omnibus regionibus calidis culta et subspontanea</i> [native in tropical and southern Africa; cultivated and half-wild in all warm regions] <span class=\"cit\">(p. 508)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 4,
+   "text": "<i>C. Colocynthis</i> <span class=\"cit\">Schrad.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 4,
+   "text": "Egypt, western Asia, Syria, Persia <span class=\"cit\">(p. 510)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 5,
+   "text": "<i>Cucumis Prophetarum</i> <span class=\"cit\">L.</span> <i>Prope Suez—Arabia petraea et felici, in vallibus Sinaiticis</i> [near Suez—in Arabia Petraea and Arabia Felix, in the valleys of Sinai] <span class=\"cit\">(p. 495)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 6,
+   "text": "<i>Lagenaria vulgaris</i> <span class=\"cit\">Ser.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 6,
+   "text": "Tropical Africa, the East Indies."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 6,
+   "text": "<i>Per totam zonam tropicalem hodie culta et subspontanea</i> [today cultivated and half-wild throughout the tropical zone] <span class=\"cit\">(p. 418)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 7,
+   "text": "<i>Luffa cylindrica</i> <span class=\"cit\">Roem.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 7,
+   "text": "Native in all the tropics <span class=\"cit\">(p. 456)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 8,
+   "text": "<i>Cucurbita maxima</i> <span class=\"cit\">Duch.</span> and <i>C. Pepo</i> <span class=\"cit\">L.</span> are probably native in southern Asia <span class=\"cit\">(pp. 544 f.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 8,
+   "text": "<i>Cucumis Melo</i> <span class=\"cit\">L.</span> is native in southern Asia and in tropical Africa <span class=\"cit\">(p. 485)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 9,
+   "text": "<i>In the region</i>: <i>Bryonia multiflora</i> <span class=\"cit\">Boiss. et Heldr.</span>, bryony: Dinsmore: <i>jarmūʿa</i>, <i>ʿinab el-ḥīye</i> [the snake’s grapes]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 9,
+   "text": "The epithet “snake” comes from the poisonousness."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 9,
+   "text": "Ha-Reubeni: قرعة الحية [the snake’s gourd], بندورة الحية [the snake’s tomato]. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 9,
+   "text": "<i>B. mult.</i> var. <i>pauciflora</i> <span class=\"cit\">Post</span> (= <i>B. syriaca</i> <span class=\"cit\">Boiss.</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 10,
+   "text": "<i>Colocynthis Citrullus</i> <span class=\"cit\">O. Ktze.</span> (<i>Citr. edul.</i> <span class=\"cit\">Schrad.</span>), watermelon: Post: <i>jebas</i>, <i>baṭṭīkh aḥmar</i>, <i>b. akhdhar</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 10,
+   "text": "<i>C. vulgaris</i> <span class=\"cit\">Schrad.</span>, colocynth: Post: <i>ḥanḍal</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 11,
+   "text": "<i>Cucumis</i>, cucumber: Post: <i>jelmātā</i>, <i>khiyār</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 11,
+   "text": "<i>C. Melo</i>, melon: Post: <i>baṭṭīkh asfar</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 11,
+   "text": "<i>C. Melo</i> var. <i>Chate</i> <span class=\"cit\">Naud.</span>: Post: <i>muqthe</i>, Dinsmore: <i>quṭṭe</i>, <i>faqqūs</i>; a ribbed variety: <i>ajūr</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 11,
+   "text": "<i>C. Melo</i> var. <i>Dudaim</i> <span class=\"cit\">L.</span>, musk melon: Dinsmore: <i>shemmām</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 11,
+   "text": "<i>C. sativus</i> <span class=\"cit\">L.</span>, cucumber: Post: <i>khiyār</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 11,
+   "text": "<i>C. trigonus</i> <span class=\"cit\">Roxb.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 12,
+   "text": "<i>Cucurbita Pepo</i> <span class=\"cit\">L.</span>, gourd: Dinsmore: <i>qarʿ</i> <span class=\"cit\">(Musil, vol. 3, p. 152)</span>, <i>yaqṭīn</i>, <i>qarʿ shitwi</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 12,
+   "text": "<i>C. P.</i> var. <i>ovifera</i>: Dinsmore: <i>kūsa</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 528,
+   "para": 12,
+   "text": "A kind of cucumber: <span class=\"cit\">Musil, loc. cit.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 13,
+   "text": "[p. 529] <i>Ecballium Elaterium</i> <span class=\"cit\">(L.) Rich.</span>, squirting cucumber: Post: <i>qitta el-ḥamār</i>, Dinsmore: <i>faqqūṣ eḥmār</i>, <i>khuff eḥmār</i>, <i>lewāye</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 13,
+   "text": "The fruit: <i>bizz eḥmār</i>, <i>ʿawarwar</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 13,
+   "text": "Eig: ירוקת חמור."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 14,
+   "text": "<i>Lagenaria vulgaris</i> <span class=\"cit\">Ser.</span>, bottle gourd: Dinsmore: <i>yaqṭin</i>, <i>qarʿ beledi</i>, <i>qarʿ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 15,
+   "text": "<i>Momordica balsamina</i> <span class=\"cit\">L.</span>: Post: <i>beilasān</i>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 529,
+   "para": 16,
+   "text": "Arabic names of Cucurbitaceae."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 17,
+   "text": "<i>Blastanea fimbristipeda</i> <span class=\"cit\">Ky. Peyr.</span>: Schweinfurth, p. 161: <i>tarräḥ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 18,
+   "text": "<i>Bryonia</i> <span class=\"cit\">L.</span>, bryony: Dinsmore: <i>jarmūʿa</i>, <i>ʿinab el-ḥīye</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 19,
+   "text": "<i>B. alba</i> <span class=\"cit\">L.</span>: Schweinfurth, p. 10, the rootstock: <i>alfesh</i>, <i>al-feshīre</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 20,
+   "text": "<i>B. cretica</i> <span class=\"cit\">L.</span>: Ascherson-Schweinfurth, p. 77, without an Arabic name."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 21,
+   "text": "<i>B. dioica</i> <span class=\"cit\">Jacq.</span>: Schweinfurth, p. 217: <i>kheiyāṭa</i> (<i>B. d.</i> and <i>acuta</i>, Foureau: <i>fashira</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 22,
+   "text": "<i>Coccinea Moghad</i> <span class=\"cit\">Aschs.</span>: Schweinfurth, p. 135: <i>moghaḍ</i>; p. 163: <i>jaʿder-taēl</i>, <i>hamaq er-robakh</i>, <i>mserräʿ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 22,
+   "text": "In tropical Africa."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 22,
+   "text": "<span class=\"cit\">Engler-Prantl, p. 35.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 23,
+   "text": "<i>Colocynthis Citrullus</i> <span class=\"cit\">(L.) O. Ktze.</span>, watermelon: Philby: <i>jah</i>, <i>raqqī</i> = <i>Citrullus edulis</i> <span class=\"cit\">Schrad.</span>: Schweinfurth, p. 134: <i>dubba-farakīs</i>, <i>shurrēj</i>; p. 162: <i>baṭṭīkh</i>; <i>C. edulis</i> <span class=\"cit\">Schrad.</span> var. <i>Kasch</i> <span class=\"cit\">Forsk.</span>: Schweinfurth, p. 134: <i>qash</i>, <i>qāsh</i> (<i>C. vulgaris</i> <span class=\"cit\">Schrad.</span>: Foureau: <i>dellāa</i>); Ascherson-Schweinfurth, p. 77: <i>baṭṭīkh</i> (Philby: <i>melon</i>), <i>baṭṭēkh</i> <span class=\"cit\">(<i>Zeitschrift für Semitistik</i> 5, p. 135)</span> = Dinsmore: <i>b. ʿaḥmar</i>, <i>b. akhḍar</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 23,
+   "text": "Post: <i>jebas</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 23,
+   "text": "The seeds: <i>ḥabb</i> (<i>libb</i>) <i>baṭṭīkh</i> <span class=\"cit\">(Meyerhof, p. 403)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 24,
+   "text": "<i>C. vulgaris</i> <span class=\"cit\">Schrad.</span> (<i>Cucumis Colocynthis</i> <span class=\"cit\">L.</span>), colocynth."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 24,
+   "text": "<span class=\"cit\">Sarre-Herzfeld, p. 50; <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 65, p. 340</span>: <i>ḥanẓal</i> (the extract of the fruit حج <i>ḥejj</i>); Ascherson-Schweinfurth, pp. 77, 796, Schweinfurth, pp. 13, 134, 163, 200: <i>ḥanẓal</i> (= Post, Dinsmore, <span class=\"cit\"><i>Zeitschrift für Semitistik</i> 5, p. 137</span>), <i>ḥandal</i>, <i>ḥamdal</i>, <i>ḥadeq</i>, <i>daḥaq</i>, <i>jehēd</i>, <i>ḥedīj</i>, <i>ḥejj</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 24,
+   "text": "Socotra, p. 26: <i>dakhshawo</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 24,
+   "text": "Foureau: <i>ḥanẓal</i>, <i>ḥadaj</i>, <i>ḥaj</i>. — var. <i>colocynthoides</i> <span class=\"cit\">Schf.</span>: Schweinfurth, p. 13: <i>jurma</i> [not <i>gujurma</i>, Schweinfurth in a letter]; Ascherson-Schweinfurth, p. 77: <i>arānj</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 25,
+   "text": "<i>Corallocarpus</i> [<i>Turia</i>] <i>gijef</i> <span class=\"cit\">(Forsk.) Cogn.</span>: Schweinfurth, p. 136: <i>jiyef</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 26,
+   "text": "<i>Cucumis</i> sp.: Schweinfurth, p. 136: <i>baṭṭīkh jebelī</i>, <i>mehēmṭa</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 27,
+   "text": "<i>C.</i> in general: Post: <i>jelmātha</i>, <i>khiyār</i> [<i>khiār</i>, <span class=\"cit\"><i>Zeitschrift für Semitistik</i> 5, p. 138</span>]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 28,
+   "text": "<i>C. daucus indicus</i> <span class=\"cit\">Forsk.</span>: Schweinfurth, p. 136: <i>juzar hendī</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 29,
+   "text": "<i>C. dipsaceus</i> <span class=\"cit\">Ebb.</span>: Socotra, p. 97: <i>shaúa</i>; p. 131: <i>tāna</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 30,
+   "text": "<i>C. inedulis</i> <span class=\"cit\">Forsk.</span>: Schweinfurth, p. 136: <i>ʿaraqīṣ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 31,
+   "text": "<i>C. ficifolius</i> <span class=\"cit\">R.</span> var. <i>echinophorus</i> <span class=\"cit\">Naud.</span>: Schweinfurth, p. 164: <i>ḥadaq</i>, <i>shirue</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 32,
+   "text": "<i>C. Melo</i> <span class=\"cit\">L.</span>, muskmelon: Post: <i>baṭṭīkh aṣfar</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 32,
+   "text": "Philby: <i>habbab</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 32,
+   "text": "Ascherson-Schweinfurth, p. 77, Schweinfurth, p. 16, cultivated forms: <i>qāwūn</i>, <i>shemmām</i>, <i>mahannāwī</i>, <i>dumērī</i>, <i>sheḥādī</i>, <i>ḥersh</i>, <i>ḥursh</i>, <i>qurz sheḥḥādī</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 529,
+   "para": 33,
+   "text": "<i>C. Melo</i> <span class=\"cit\">L.</span> var. <i>Chate</i> <span class=\"cit\">Naud.</span>, in the classical language and among the Bedouins <i>ʿajjūr</i> <span class=\"cit\">(J. J. Hess, <i>Zeitschrift für Semitistik</i> 2, p. 219)</span>. Schweinfurth, p. 16: <i>qattā</i>, <i>qiththa</i> [<span class=\"cit\"><i>Zeitschrift für Semitistik</i> 5, p. 141</span>], <i>quṭṭe</i>, <i>qatte</i>, <i>khiyār</i>; p. 164: <i>yaqṭīn</i> [<i>iqṭēn</i>, gourd, <span class=\"cit\"><i>Zeitschrift für Semitistik</i> 5, p. 142; <i>Journal Asiatique</i> 15 (1870), p. 108; [p. 530] Ibn al-ʿAwwām, vol. 2a, p. 226; Dozy</span>: يقطين <i>citrouille</i> [gourd], قرع, then any creeping plant], <i>samill</i>; p. 136: <i>smillī</i>; Schweinfurth, p. 16, Ascherson-Schweinfurth, p. 77: <i>ʿabd el-lāui ʿabdalaúi</i>, <i>ʿajūr</i>, <i>faqqūṣ</i>, <i>ḍumeirī</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 33,
+   "text": "Foureau: <i>beṭṭikha</i>, <i>faqqūs</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 34,
+   "text": "<i>C. Melo</i> <span class=\"cit\">L.</span> var. <i>Dudaim</i> <span class=\"cit\">Naud.</span>, musk melon: Schweinfurth, p. 16: <i>shammām</i> (= Post), <i>shammām frenjī</i>, <i>qauún sheḥḥādī</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 35,
+   "text": "<i>C. odoratissimus</i>: Foureau: <i>shemmām</i> [<i>shimmām</i>, a small striped melon, <span class=\"cit\"><i>Zeitschrift für Semitistik</i> 5, p. 139</span>, Iraqi Arabic; <i>raggī</i>, syn. <i>dibshī</i>, a green melon, <span class=\"cit\">pp. 62, 138</span>], <i>guddima</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 36,
+   "text": "<i>C. öllochie</i> <span class=\"cit\">Forsk.</span>: Schweinfurth, p. 136: <i>ʿoloḥīe</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 37,
+   "text": "<i>Cucumis Prophetarum</i> <span class=\"cit\">L.</span>: Ascherson-Schweinfurth, p. 76, Schweinfurth, p. 16: <i>henedlai</i>; Post: <i>nāfiʿa</i>, <i>henedlai</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 37,
+   "text": "Philby: <i>mishṭ ed-dhīb</i> [the wolf’s comb]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 38,
+   "text": "<i>C. pustulatus</i> <span class=\"cit\">Hk. f.</span>: Schweinfurth, p. 164: <i>hamaq el-ḥomr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 38,
+   "text": "Philby: <i>hadaj</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 39,
+   "text": "<i>C. sativus</i> <span class=\"cit\">L.</span>: Ascherson-Schweinfurth, p. 76, Post, Foureau: <i>khiyār</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 39,
+   "text": "Schweinfurth, p. 16: <i>khiyār frengi</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 40,
+   "text": "<i>C. tuberculatus</i> <span class=\"cit\">Forsk.</span>: Schweinfurth, p. 137: <i>daḥaq</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 41,
+   "text": "<i>Cucurbita maxima</i> <span class=\"cit\">Duch.</span>: Ascherson-Schweinfurth, p. 77, Schweinfurth, pp. 16, 137: <i>qaraʿ</i>, <i>qaraʿ aṣfar</i> [yellow gourd], <i>qaraʿ stambulī</i>, <i>qaraʿ maltī</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 41,
+   "text": "Foureau: <i>qerāa</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 41,
+   "text": "<span class=\"cit\"><i>Giddul yerakot</i>, pp. 36, 82</span>: <i>potiron</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 42,
+   "text": "<i>C. Pepo</i> <span class=\"cit\">L.</span>, gourd: <span class=\"cit\">Musil, vol. 3, p. 152</span>; Ascherson-Schweinfurth, p. 77, Schweinfurth, pp. 16, 164: <i>qūza</i>, <i>qaraʿ qūza</i>, <i>qaraʿ maghrebī</i>, <i>qaraʿ shitwī</i>, <i>qaraʿ stambulī</i>, <i>qaraʿ rotāli</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 42,
+   "text": "Foureau: <i>kabūiā</i>. — var. <i>ovifera</i>: Dinsmore and <span class=\"cit\"><i>Ha-Sadeh</i> 1, 10, p. 30</span>: <i>kūsa</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 43,
+   "text": "<i>C.</i> sp.: Schweinfurth, p. 137: <i>ḥabbab</i>, حَبّب ?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 44,
+   "text": "<i>Dendrosicyos</i>: Socotra, p. 155: <i>qámkhem</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 45,
+   "text": "<i>Ecballium Elaterium</i> <span class=\"cit\">(L.) Rich.</span>, the fruit: Schweinfurth, p. 19: <i>qiṭṭā el-ḥomār</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 45,
+   "text": "Schweinfurth, p. 201; <span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 65, p. 345</span>: <i>faqūs el-ḥomēr</i>. بَزّ حمار [donkey’s teat]. דדי האתון [the she-ass’s teats] <span class=\"cit\">(Ha-Reubeni, <i>Sefer ha-Shanah</i>, vol. 1, p. 318)</span>. Above, <span class=\"cit\">p. 529</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 46,
+   "text": "<i>Euriandra Balfourii</i> <span class=\"cit\">Coqu.</span>: Socotra, pp. 29, 25: <i>dikhsháni</i>, <i>dikhsháwo</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 47,
+   "text": "<i>Lagenaria vulgaris</i> <span class=\"cit\">Sér.</span>: Ascherson-Schweinfurth, p. 77, Schweinfurth, p. 27, <span class=\"cit\">Keimer, p. 14</span>: <i>qaraʿ tawīl</i> [long gourd], —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 47,
+   "text": "<i>dabbe</i>, —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 47,
+   "text": "<i>drāf</i>, —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 47,
+   "text": "<i>derūf</i>, —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 47,
+   "text": "<i>medauar</i> [round]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 47,
+   "text": "Schweinfurth, p. 145: <i>dubba</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 47,
+   "text": "<i>dibbe</i>; p. 167: <i>dabbe</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 47,
+   "text": "Dinsmore: <i>yaqṭīn</i>, <i>qarʿ</i>, <i>qarʿ beledī</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 48,
+   "text": "<i>Luffa cylindrica</i> <span class=\"cit\">Roem.</span>: Ascherson-Schweinfurth, p. 77, Schweinfurth, p. 29: <i>lūf</i>; p. 146: <i>ṭūrīā</i>; p. 167: <i>ṭūria</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 49,
+   "text": "<i>L.</i> spec. (<i>Turia Leloja</i> <span class=\"cit\">Forsk.</span>): Schweinfurth, p. 146: <i>lūʿ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 50,
+   "text": "<i>Momordica balsamina</i> <span class=\"cit\">L.</span>: Schweinfurth, p. 31: <i>balesān</i>, <i>balsamita</i>; p. 147: <i>moghaḍ</i>, <i>mokaḥ</i>; p. 168: <i>mokaḥ</i>, <i>qumaḥ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 50,
+   "text": "Post, Ascherson-Schweinfurth, p. 76: <i>beilasān</i>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 530,
+   "para": 51,
+   "text": "Cucumber and Melon."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 530,
+   "para": 52,
+   "text": "A. Cucumber."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 530,
+   "para": 53,
+   "text": "<i>On the word</i>: The Hebrew singular is <i>kishut</i>, not <i>kishu’</i>, as <span class=\"cit\">Lagarde, <i>Mittheilungen</i>, vol. 2, p. 356</span>, posits, although <span class=\"cit\">Delitzsch, <i>Assyrisches Handwörterbuch</i>, p. 598</span>, has this; by all analogy it would have to be <i>kishu’a</i>, but the Mishnaic <i>kishut</i> decides the matter."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 54,
+   "text": "[p. 531] Assyrian <i>qissu</i>, cucumber <span class=\"cit\">(Meissner, <i>Zeitschrift für Assyriologie</i> 6, p. 296; Zimmern, <i>Akkadische Fremdwörter</i>, p. 58)</span> (Egyptian <i>ḳꜣdt</i>? <span class=\"cit\">Tschirch, vol. 1, p. 470</span>), Ethiopic <i>qŭesyat</i>, also Hebrew, Arabic, Aramaic: it will probably be Proto-Semitic."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 55,
+   "text": "The cultivation of the cucumber presumably began in the East Indies <span class=\"cit\">(Engler-Prantl, p. 28)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 55,
+   "text": "<i>Cucumis Melo</i> var. <i>chate</i> <span class=\"cit\">Forsk.</span> was, according to Schweinfurth, made into a cultivated plant by the Egyptians."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 55,
+   "text": "It was grown in ancient Egypt and is the parent form of <i>C. Melo</i> <span class=\"cit\">L.</span> <span class=\"cit\">(Hehn, p. 323)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 56,
+   "text": "<i>Greeks and Romans</i>: Dioscorides: σίκυς ἥμερος, cucumber <span class=\"cit\">(Fraas, Lenz)</span>, not melon, as Sprengel and Tschirch take it:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 57,
+   "text": "In Egyptian, according to <span class=\"cit\">Buschan (<i>Vorgeschichtliche Botanik</i>, p. 154)</span>, <i>shupi</i>, Coptic <i>shōbe</i>?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 58,
+   "text": "In the time of the Mishnah <i>kishut</i> and <i>melopepon</i> were held to be most closely related, but this opinion was not undisputed ¹²·¹³; even these two together with אבטיחים [watermelons] and דלועין [gourds] were supposed to be most closely related ²⁸."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 59,
+   "text": "<i>In the region</i>: Grown as a vegetable in gardens on the Carmel: <i>khiār</i>, cucumber; <i>kūsā</i>, the popular gourd cucumber; <i>yaqinti</i>, a kind of cucumber <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 30, p. 138)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 59,
+   "text": "In the gardens of En Gedi there are cucumbers already at the end of March, which are brought to the market of Jerusalem <span class=\"cit\">(30, p. 96)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 60,
+   "text": "<i>C. M.</i> var. <i>Chate</i> <span class=\"cit\">L.</span>, the long מלפפון, especially near Damascus, فقّوس <span class=\"cit\">(<i>Ha-Sadeh</i> 1, 10, p. 30)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 60,
+   "text": "Its original home is said to be Egypt, where pictorial representations have also been found <span class=\"cit\">(Buschan, <i>Vorgeschichtliche Botanik</i>, pp. 153 f.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 60,
+   "text": "<span class=\"cit\"><i>Ginnat Veradim</i>, part 1, 1:25, fol. 14b</span>, reports two kinds of cucumbers in Egypt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 61,
+   "text": "<i>Cultivation in present-day Palestine</i>: <span class=\"cit\"><i>Ha-Sadeh</i> 1, 3, p. 18.</span> During the cholera epidemic (1866) a Hebrew leaflet appeared in Jerusalem."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 61,
+   "text": "In it, on behalf of the Rothschild Hospital, Dr. Rothziegel warns against eating raw and pickled cucumbers: אוגערקיש <i>ugerkes</i>, Polish and Yiddish <span class=\"cit\">(Strack, <i>Jüdisches Wörterbuch</i>, p. 4)</span>, פיפינאס <i>pepinos</i>, קאחאמרעש <i>cohombres</i>, קאגאמברעש."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 61,
+   "text": "He is recommended by the chief rabbi, Ḥayim David Ḥazan, as a successful physician: people should follow his instructions."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 62,
+   "text": "<i>Mishnaic</i>: ᵃ) קישות, plural ᵇ) קשואים."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 63,
+   "text": "ᵃ) ¹ Mishnah Bava Metzia 7:5. — ² Mishnah Uktzin 2:9. — ³ Avodah Zarah 11a. — ᵇ) ⁴ Yerushalmi Maaser Sheni 4 <span class=\"cit\">(54d, line 26)</span>. — (⁵ שומר ק׳ [one who guards cucumbers], Mishnah Bava Kamma 8:3;{tn:a} Yerushalmi Bava Kamma 8 <span class=\"cit\">(6b, line 60)</span>; Tosefta Bava Kamma 9 <span class=\"cit\">(p. 363, line 18)</span>). — ⁶ Tosefta Bava Batra 6 <span class=\"cit\">(p. 405, line 29)</span>. — ⁷ Mishnah Sanhedrin 7:11; Tosefta Sanhedrin 11 <span class=\"cit\">(p. 431, line 25)</span>: מלקטין ק׳ (לוקטין) [they gather cucumbers]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 63,
+   "text": "<span class=\"cit\">Sifre Deuteronomy 171, fol. 107a.</span> — ⁸ᵃ Yerushalmi Sanhedrin 7 <span class=\"cit\">(25d, line 67)</span>, Bavli Sanhedrin 68a. — ⁸ᵇ Avot de-Rabbi Natan 25 <span class=\"cit\">(p. 81a, ed. Schechter)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 531,
+   "para": 63,
+   "text": "Aggadic etymology (wordplay: קשים למעיהם [hard on their bowels]). — ⁹ Mekhilta <span class=\"cit\">(fol. 47a, ed. Friedmann)</span>: לגופו שלאדם [on a person’s body]. — ¹⁰ Avodah Zarah 11a. — ¹¹ 29a. — ᵃ) beside ᵉ) מלפפון: ¹² Mishnah Kilayim 1:2. — ¹³ Mishnah Terumot 2:6. — ᵃ) beside ᵈ) דלעת: ¹⁴ Mishnah Kilayim 3:5. — ᵇ) beside ᵉ) דילועין: ¹⁵ Tosefta Terumot 4 <span class=\"cit\">(p. 31, line 2)</span>. — ¹⁶ Tosefta Sheviit 1 <span class=\"cit\">(p. 61, line 12)</span>. — ¹⁷ Mishnah Maasrot 1:5 (the verb פקס). — ¹⁸ Yerushalmi Shabbat [p. 532] 1{tn:b} <span class=\"cit\">(12c, line 1)</span>. — ¹⁹ Tosefta Makhshirin 3 <span class=\"cit\">(p. 675, line 23)</span>. (Wiped with a wet sponge at the harvest.) — ᵃ) beside ᶠ) פול המצרי: ²⁰ Yerushalmi Kilayim 2 <span class=\"cit\">(28b, line 32)</span> — ᵇ) + ᵉ) + ᶠ): ²¹ Mishnah Kilayim 3:4. — ²² Mishnah Shabbat 9:7; Yerushalmi Shabbat 7 <span class=\"cit\">(9d, line 71)</span> — ᵃ) + ᵉ) + ᵍ) דלעת מצרי ʰ) הרמוצה + ᶠ): ²³ Mishnah Kilayim 1:2. — ᵃ) + ᶠ) + ⁱ) דלעת יונית: ²⁴ Mishnah Kilayim 2:11. — ᵃ) beside ᵏ) אבטיח: ²⁵ Mishnah Terumot 3:1. — ᵇ) + ᵉ) + ᵏ): ²⁶ Mishnah Maasrot 1:5. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 63,
+   "text": "All four: ᵇ) + ᵉ) + ˡ) אבטיחין + ᵐ) מלפפונות: ²⁷ Mishnah Maasrot 1:4.*)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 63,
+   "text": "Tosefta Maasrot 1 <span class=\"cit\">(p. 81, line 23)</span>; Yerushalmi Maasrot 1 <span class=\"cit\">(49a, line 17)</span>. — ²⁸ Tosefta Kilayim 1 <span class=\"cit\">(p. 73, line 22)</span>. — ²⁹ Mishnah Terumot 8:6. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 63,
+   "text": "The four are kinds of חפירה: ³⁰ Tosefta Nedarim 4 <span class=\"cit\">(p. 279, line 14)</span>; Yerushalmi Nedarim 7 <span class=\"cit\">(40b, line 70)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 63,
+   "text": "מקשאות ומדלעות [cucumber fields and gourd fields]: ³¹ Mishnah Sheviit 2:1, 2:2; Tosefta Ohalot 17 <span class=\"cit\">(p. 616, line 5)</span>. Biblical Hebrew מִקְשָׁה, Isa 1:8. The word is today held to have arisen from *מקשאה مقثأة."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 63,
+   "text": "Ibn Janaḥ puts it forward as possible that it is formed on the pattern of <i>mikra</i> מקרא and מכלה."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 63,
+   "text": "David Kimḥi and others follow him, also the Karaites: <i>Mivḥar</i> and <i>Keter Torah</i> on Num 11:5. מקשתה, a proper name; ܡܩܛܝܐ <span class=\"cit\">(Payne Smith, col. 3574)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 64,
+   "text": "<i>Meaning</i>: The <i>kishut</i> of the Mishnah is certainly = <i>khiyār</i>, <span class=\"cit\">Ibn al-ʿAwwām, vol. 2a, p. 205</span>, = <i>qiththā</i>, <i>Cucumis sat.</i> <span class=\"cit\">L.</span>, <i>cornichon</i>, σίκυς ἥμερος."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 65,
+   "text": "To gather cucumbers is called לקט, “to pick.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 65,
+   "text": "Specific to the Cucurbitaceae is the expression <i>pikkes</i> (פיקס, variant with ץ־, <span class=\"cit\">Schwarz, Tosefta, vol. 1, p. 318</span>) ¹⁷·²⁷, from פיקס, πέκος, <i>fiber</i>: the young, unripe cucumber is covered with bristly hairs; when ripe it is smooth or prickly."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 65,
+   "text": "It becomes liable to the tithe at a certain stage of ripeness, which is recognized by the falling off of the bristly hairs <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, s.v.; Bacher, <i>Tanchum</i>, p. 66 n. 2)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 65,
+   "text": "If the cucumber spoils [through overripeness?], it becomes bitter ²⁵."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 65,
+   "text": "It is eaten raw, whereas the gourd must be cooked."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 65,
+   "text": "<span class=\"cit\">R. Ḥananel on Sukkah 56b.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 66,
+   "text": "<i>Folklore</i>: <span class=\"cit\">Sifre Deuteronomy 353, fol. 146b</span>, on Deut 33:14 (see also <i>Mivḥar</i> on the passage): fruits that the moon makes ripe, like cucumbers and gourds (Rashi) <span class=\"cit\">(Clément-Mullet, preface to the translation of Ibn al-ʿAwwām, p. 23)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 66,
+   "text": "The growth of cucumbers is furthered by the sound of the shofar: <span class=\"cit\">Steinschneider, <i>Hebräische Übersetzungen</i>, p. 16 n. 108.</span> When it thunders, the cucumber turns around in fright, so Palladius fables <span class=\"cit\">(4, 9, 7)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 67,
+   "text": "Here belong the Mishnaic rule ⁷·⁸ about the conjuring up and gathering of cucumbers on a field and the report of the Bavli that R. Eliezer b. Hyrcanus once performed this magic feat at the wish of R. Akiva (Sanhedrin 68a; <span class=\"cit\"><i>Teshuvot ha-Geonim</i>, ed. Lyck, no. 31, p. 13; Avot de-Rabbi Natan 25, p. 81c, ed. Schechter</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 532,
+   "para": 67,
+   "text": "With the phrase קיצץ בנטיעות [he cut down the plantings], Hagigah 14b, I should not like to connect this — against <span class=\"cit\">Blau, <i>Zauberwesen</i>, p. 26</span> — if only because this expression refers to plantings of trees in the orchard."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 68,
+   "text": "[p. 533]^{1}) Gauharī, <i>Disclosure of the Secrets</i>, describes a trick, how to sow a cucumber bed so that it grows at once."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 68,
+   "text": "For this one takes the seeds of <i>biṭṭīkh</i>, <i>khiyār</i>, and <i>qiththā</i>, macerates them in water, dries them in the shade, takes hot sand, plants the seed in it, pours lukewarm water on it, and covers the whole with a towel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 68,
+   "text": "Then one occupies the audience for a time with other things until the seed germinates, and uncovers it: it has gotten large leaves <span class=\"cit\">(E. Wiedemann, XXIII, p. 322)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 69,
+   "text": "In the name of Abba Arikha, R. Judah reports: On the tables of Antoninus and Rabbi, radish, lettuce, and cucumbers were lacking neither in summer nor in winter (Berakhot 57b; Avodah Zarah 11a)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 69,
+   "text": "On this S. Krauss has already pointed out that Tiberius had cucumbers and melons grown for himself the whole year round <span class=\"cit\">(<i>Antoninus und Rabbi</i>, 1910, p. 37)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 69,
+   "text": "He has also mentioned the cucumbers that had to be supplied to King Solomon in winter <span class=\"cit\">(p. 36; <i>Flora</i>, vol. 1, p. 347; vol. 3, p. 197; Bacher, <i>Palästinensische Amoräer</i>, p. 475)</span>. מלפפון in Nisan: <span class=\"cit\">Tanḥuma, Yitro 7 (ed. Buber, 5).</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 69,
+   "text": "Melons in Palestine from May to November <span class=\"cit\">(Tristram, p. 468)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 70,
+   "text": "<i>Syriac</i>: ᵃ) ܩܛܘܬܐ <i>kattuta</i>, plural ᵇ) ܩܛܘ̈ܬܐ and ᶜ) ܩܛ̈ܝܐ, Ḥunayn: = ᵈ) قثّاء."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 71,
+   "text": "ᵃ) <span class=\"cit\">Bar Bahlul, p. 1761.</span> ᵉ) σίκυς, <span class=\"cit\">Geoponica; the Syriac translation of Galen, p. 296; Barhebraeus, <i>List of Plants</i>, no. 151; Payne Smith, col. 2618.</span> Not: <i>katuta</i>, <i>ktuta</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 71,
+   "text": "A wrong singular ܩܛ̊ܝ ܚܡܪܐ, <span class=\"cit\">Bar Ali in Payne Smith, col. 3574.</span> ܩܛܘܬܐ ܚܕܐ [one cucumber] = ܒܘܨܝܢܐ <span class=\"cit\">(Bar Bahlul, p. 1762)</span>. — ܩܛܘܬܐ ܕܒܪܐ قثاء برّى [wild cucumber] <span class=\"cit\">(Bar Bahlul, p. 1761)</span>. — ܩܛܘܬ ܒܪܐ [wild cucumber], ܩܛܘܬܐ ܕܫܝܢܐ [cultivated cucumber] <span class=\"cit\">(pp. 1347, 1762)</span>. Elias of Nisibis: <i>khiyār</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 71,
+   "text": "<span class=\"cit\"><i>Aramäische Pflanzennamen</i>, pp. 331 f.</span> — ܥܩܪܐ ܕܩ̄ [root of the cucumber] <span class=\"cit\">(Bar Bahlul, p. 1761 n.; <i>Aramäische Pflanzennamen</i>, p. 170)</span>. — ᵇ) <span class=\"cit\">Bar Bahlul, p. 1346</span> = ܡܠܦܘ̈ܢܐ بطيخ حراسانيّ [melons of Khorasan]. — ᵉ) σίκυς. — ᶜ) Peshitta."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 71,
+   "text": "Bar Bahlul: ܩܛ̈ܝܐ ܒܫܝ̈ܠܬܐ بَطّيخ مستوى [ripe melon], πέπων <span class=\"cit\">(p. 1762)</span>. — ᵈ) ܩ̈ܶܛܶܐ Ephrem. — ᶠ) ܩܛ̈ܝ ܚܡ̈ܪ = ܩܛܘܬ ܒܪܐ, Sergius in Bar Bahlul."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 71,
+   "text": "<span class=\"cit\">The Syriac translation of Galen, p. 296; Elias of Nisibis.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 72,
+   "text": "<i>Arabic among the Syrians</i>: ᵍ) قثّاء <span class=\"cit\">Bar Bahlul, pp. 1346, 1761</span>; Ḥunayn, <span class=\"cit\">p. 1762 n. 17</span>. — ʰ) خيار <span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 50, p. 640</span>, <i>Persian</i>. <i>C. sativus</i> <span class=\"cit\">L.</span>, <i>cornichon</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 72,
+   "text": "<span class=\"cit\"><i>Aramäische Pflanzennamen</i>, p. 331.</span> Frequent in medical writers, for example <span class=\"cit\">Kroner, Maimonides</span>. <i>khiyār</i> <span class=\"cit\">(Ritter, vol. 17, p. 483)</span>. — ⁱ) بَطّيخ. — ᵏ) فقوس (فقوص), Ibn al-ʿAwwām: القثّاء الشامى [the Syrian cucumber]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 72,
+   "text": "Snake cucumber, <span class=\"cit\">Ritter, vol. 17, p. 1729</span>; = <i>kishu’im</i>, <span class=\"cit\"><i>Kaftor va-Feraḥ</i>, fol. 78a.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 73,
+   "text": "<i>Neo-Syriac</i>: ˡ) <i>khiyari</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 73,
+   "text": "<span class=\"cit\">Socin, <i>Neuaramäische Dialekte</i>, p. 76, line 9; Duval, <i>Salamas</i>, p. 14</span>: cucumbers."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 73,
+   "text": "Maclean: <i>khiyara</i>, <i>khiyarta</i>, “a wild cucumber.” —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 73,
+   "text": "Also <span class=\"cit\">Payne Smith, col. 3574</span>: ܟܝܪ̈ܐ? — ᵐ) <i>kusoita</i>, collective <i>kusa</i>, a small, cucumber-like gourd <span class=\"cit\">(Maʿlula glossary, p. 50)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 73,
+   "text": "<i>kusa ḥashshi</i>, stuffed cucumbers <span class=\"cit\">(p. 51, line 21)</span>. — ⁿ) ܒܘ̇ܨܝܢܐ <span class=\"cit\">Bar Ali, no. 2310 (Hübschmann, p. 301); Payne Smith, col. 3574, line 4; <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 29, p. 650: Nöldeke; Lagarde, <i>Semitica</i>, pp. 52 ff.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 533,
+   "para": 73,
+   "text": "(For φλόμος, <i>verbascum</i>, <span class=\"cit\">Geoponica [p. 534]^{1}); the Syriac translation of Galen, p. 301; Bar Bahlul, p. 1569</span>.) <span class=\"cit\"><i>Aramäische Pflanzennamen</i>, pp. 66, 242, 331; Schulthess, p. 23; Vullers, Zend appendix</span>: اربوجينا = خربزه, melon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 73,
+   "text": "Justi, from the Bundahishn: بوجينا: خيار وبادرنگ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 73,
+   "text": "The same for Syriac جلماثا <span class=\"cit\">(Vullers, vol. 1, p. 525)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 73,
+   "text": "<span class=\"cit\">Bar Bahlul, p. 1845</span>, places this ⁿ) with ܩܪܡܒܐ (κράμβη??) = ᵒ) ܟܝܪܒܕܪܢܓ = ᵈ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 73,
+   "text": "<span class=\"cit\">Bar Bahlul, p. 302</span>, likewise ᵒ) = ⁿ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 73,
+   "text": "Jewish Aramaic ביצינא in contrast to קרא, see Gourd."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 73,
+   "text": "Ehrentreu takes the former for the young, the latter for the ripe, old gourd <span class=\"cit\">(<i>Frankfurter Jahrbuch</i> 6, offprint, p. 26)</span>. — ܥܘܡܪܐ ܕܒܘ̈ܨܝܢܐ, the place where cucumbers grow, according to <span class=\"cit\">Bar Bahlul, p. 1418</span>: Vullers knows as Syriac ᵖ) مقلونيا, a long cucumber: حيار دراز [long cucumber] (also نوارس and عصب, long cucumber). — ^{q}) A kind of cucumber is said to be טרווא, Shabbat 109a."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 73,
+   "text": "R. Ḥananel: a kind of <i>kishut</i> (not כשות)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 73,
+   "text": "On the following שריקא טויא he says: one strains the juice of the watermelon and drinks it as a remedy for constipation."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 73,
+   "text": "Nöldeke compared with it: ʳ) ܬܪܥܘ̈ܙܐ, ترعوزة, ܦܩܘܙܐ, فقّوس <span class=\"cit\">(Bar Bahlul, p. 2090; <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 35, p. 497; Payne Smith, cols. 3574, 4507)</span>, from <span class=\"cit\">Hoffmann, <i>Opuscula Nestoriana</i></span>, under ܩܛ̈ܝܐ: ܬܪ̈ܥܘܙܐ ܒܘ̇ܨܝܢܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "<i>ʿajjūr</i>, ἀγγούριον?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "<span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 50, p. 615; 51, p. 299; Ascherson, <i>Sudān</i>, p. 8</span>; ἀγγούρια, Modern Greek, cucumbers; τετράγγουρα, a large kind of cucumber: Simeon Seth, <span class=\"cit\">Meyer, vol. 3, p. 361</span>. Kaleb Afendopolo: <i>anguria</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "<i>Cucumis Melo</i> <span class=\"cit\">L.</span> var. <i>Chate</i> <span class=\"cit\">Naud.</span> has been carefully described by Prosper Alpinus; in Egypt it is called <i>ʿagūr</i> when unripe, <i>ʿabd-al-lawi</i> when ripe."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "The taste is like that of cucumbers, the leaves and flowers like those of melons."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "It grows up to 40 cm long."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "Often depicted on Egyptian monuments <span class=\"cit\">(Woenig, p. 204)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "According to <span class=\"cit\">Meyerhof, p. 400</span>, the seeds are <i>ḥabb ʿabdillāwī</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "<i>qiththā’</i> (in the vulgar language <i>qiththāye</i>), <i>Cucumis</i> in general. <i>qiththā esh-shāmī</i> [the Syrian <i>qiththā</i>] = <i>khiyār</i> <span class=\"cit\">(<i>Journal Asiatique</i> 15 [1870], pp. 92, 95)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "<span class=\"cit\">Bar Bahlul, p. 372</span>. — اهلى [cultivated], <span class=\"cit\">p. 1346</span>, edible; بَرّى [wild] —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "<span class=\"cit\">pp. 1346, 1761</span>; بستانى [of the garden] —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "<span class=\"cit\">pp. 1347, 1762.</span> الحمار [of the donkey] —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "<span class=\"cit\">pp. 33, 518, 1346 f., 1762.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "<i>qathad</i>, a cucumber-like plant."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "ʿAbd al-Laṭīf, <span class=\"cit\"><i>Journal Asiatique</i>, loc. cit., pp. 92, 96</span>: a synonym of <i>qiththā’</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "<i>khiyār</i> <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 30, p. 138)</span>, cucumber."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "<span class=\"cit\">Maimonides, <i>Hanhagat ha-Beri’ut</i>, p. 22.</span> Syrian and fine cucumbers, شامى وَرُفَيّع <span class=\"cit\">(Seetzen, vol. 4, p. 456)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "In Central Arabia and Egypt <i>khiyār</i> is, according to Almkvist, smaller than <i>qiththā’</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "<i>ḥabb khiyār</i>, cucumber seeds <span class=\"cit\">(Meyerhof, p. 405)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "<i>muqṭaʿ el-khiyār</i>, the cucumber quarry on the Carmel <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 31, pp. 198, 212)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "<i>faqqūs</i>, <span class=\"cit\"><i>Journal Asiatique</i> 15 (1870), p. 96</span>, according to ʿAbd al-Laṭīf."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "From this Spanish <i>alficoz</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 74,
+   "text": "<i>rebäʿ faqqūsī</i>, the terrace of the cucumber on the Carmel <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 31, p. 105)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 75,
+   "text": "<i>In foreign languages</i>: <i>kishu’im</i>: <i>zueche</i> <span class=\"cit\">(<i>Revue des Études Juives</i> 18, p. 113)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 76,
+   "text": "1) On <i>kishu’im</i>: قثّاء, celery-green, very long, as thin as a finger, <span class=\"cit\">Kaleb Afendopolo, fol. 16d, 17b</span>, like a writing reed: frequent among us and in Egypt; <i>pipinos</i>: <i>khiyār</i>, Greek <i>anguria</i>. 2) <i>khiyār</i>, מלפפונות, yellowish white, mostly celery-green cucumbers, shorter or thicker than 1)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 534,
+   "para": 76,
+   "text": "Also <span class=\"cit\"><i>Kaftor va-Feraḥ</i>, fol. 78a</span>: <i>khiyār</i>. 3) فقوس, shorter than 2), not found among us, = קשות, green cucumbers. [p. 535] <i>ugorkes</i>, <span class=\"cit\"><i>Shevut Yaʿakov</i> 2:12</span>: salting on the Sabbath."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 76,
+   "text": "<span class=\"cit\"><i>Turei Zahav</i>, Yoreh Deʿah 91:2 (Krauss, <i>Volksküche</i>, p. 36).</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 77,
+   "text": "קוקוטרי <span class=\"cit\"><i>Pflanzennamen bei Raschi</i>, p. 107 (Blondheim, <i>Parlers</i>, p. 38)</span>. קוקומער and <i>ogorek</i> = <i>okurka</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 77,
+   "text": "<span class=\"cit\"><i>Safah Berurah</i>, Prague, 1660, in Joseph Perles, <i>Beiträge</i>, p. 142.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 78,
+   "text": "אגורקס, German <i>umerken</i> אומרקין = קוקומרי = קשואים."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 78,
+   "text": "According to G. A. Kohut, in Ḥayim b. Benjamin Zeev Bochner of Cracow, in <span class=\"cit\">Wagenseil, <i>Exercitationes Sex</i>, Altdorf, 1689. See Steinschneider, <i>Hebräische Bibliographie</i> 15, p. 136.</span>"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 535,
+   "para": 79,
+   "text": "B. Melon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 80,
+   "text": "<i>Cucumis Melo</i> <span class=\"cit\">L.</span> var. <i>Chate</i> <span class=\"cit\">Naud.</span> is in the Mishnaic view most closely related to <i>C. Melo</i> <span class=\"cit\">L.</span>, the sugar melon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 80,
+   "text": "In terms of natural history this is perfectly correct, although it is disputed by R. Judah in the Mishnah."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 81,
+   "text": "The name of the sugar melon is in Mishnaic Hebrew <i>melopepon</i>, which the Syrians also took over, and it comes from the Greek name found in Galen, μηλοπέπων, which will have arisen in Asia Minor."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 81,
+   "text": "Galen would have brought it with him from his homeland, and to Palestine too the way from there would be shorter."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 81,
+   "text": "But already <span class=\"cit\">Pliny (19, 5, 23)</span> has the name <i>melopepo</i>, which thus came to Italy long before Galen and so could reach Palestine already in the 1st century with the other culture words."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 82,
+   "text": "Pliny is the first to speak of a fragrant, cucumber-like fruit."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 82,
+   "text": "He relates that in Campania a cucumber of the appearance of a quince arose, was propagated, and was named <i>melopepo</i>, apple-<i>pepo</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 82,
+   "text": "The long word was shortened to <i>melo</i>, our “melon.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 82,
+   "text": "We shall no longer believe today in a spontaneous origin of the remarkable fruit, but we may well believe in the introduction of its seeds from its southern Asian homeland <span class=\"cit\">(Fischer-Benzon, p. 93)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 82,
+   "text": "We know depictions of the melon from Roman antiquity."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 82,
+   "text": "The name <i>melo</i> is attested only from the 5th century and does not come from <i>mel</i> [honey], as Höfer in <span class=\"cit\">Leunis, p. 663</span>, would have it <span class=\"cit\">(Salmasius, <i>Plinianae exercitationes</i>, p. 673b)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 82,
+   "text": "From the compound name the popular belief was derived in Palestine that melons can be produced by laying an apple seed and a watermelon seed in one little hole."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 82,
+   "text": "In <span class=\"cit\">Sachs, vol. 2, p. 96</span>, the matter is presented inexactly."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 83,
+   "text": "In Egypt the melon belongs to the fruits most frequently depicted."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 535,
+   "para": 83,
+   "text": "We do not know any certain Old Egyptian name <span class=\"cit\">(Keimer, pp. 14 ff.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 84,
+   "text": "[p. 536]^{1}) <i>In the region</i>: Ritter records melon cultivation from Palestine and Syria: from the coastland, <span class=\"cit\">vol. 16, p. 579</span>; Jaffa, <span class=\"cit\">p. 579</span>; the plain of Sharon, <span class=\"cit\">p. 588</span>; Lebanon, <span class=\"cit\">vol. 17, p. 91</span>; the Bekāa, <span class=\"cit\">p. 178</span>; Damascus, <span class=\"cit\">pp. 1357, 1422</span>; Jeirūd, <span class=\"cit\">p. 1461</span>; Aleppo, <span class=\"cit\">pp. 1723, 1729</span>; and Alexandretta, <span class=\"cit\">p. 1845</span>.*)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 85,
+   "text": "<i>Cucumis Melo L. var. Chate Forsk</i>. Wild and small-fruited in Nubia and the eastern Sudan."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 85,
+   "text": "Most probably the parent plant of the cultivated form of the <i>Chate</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 85,
+   "text": "Our <i>C. sat.</i> <span class=\"cit\">L.</span> was probably unknown to the ancient Egyptians and was not cultivated by them until most recent times <span class=\"cit\">(Keimer, pp. 14 ff.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 86,
+   "text": "<i>Mishnaic</i>: מלפפונות, singular מלפפון. ¹ Mishnah Kilayim 1:2. — ² Tosefta Kilayim 1 <span class=\"cit\">(p. 73, line 2)</span> (Yerushalmi Kilayim 1 <span class=\"cit\">[27a]</span>). — ³ 2 <span class=\"cit\">(p. 76, line 14)</span>. — ⁴ 3 <span class=\"cit\">(p. 78, line 2)</span>. — ⁵ Mishnah Terumot 2:6. — ⁶ 8:6. — ⁷ Tosefta Terumot 1 <span class=\"cit\">(p. 26, line 22)</span>. — ⁸ 4 <span class=\"cit\">(p. 31, line 3)</span>. — ⁹ 10 <span class=\"cit\">(p. 42, line 16)</span> (Yerushalmi <span class=\"cit\">42d, line 46</span> = ¹⁵). — ¹⁰ᵃ Mishnah Maasrot 1:4 (¹⁰ᵇ Yerushalmi <span class=\"cit\">48d, line 39</span>). — ¹¹ Tosefta Maasrot 1 <span class=\"cit\">(p. 81, line 16)</span>. — ¹² <span class=\"cit\">line 24</span>. — ¹³ Tosefta Pesaḥim 1 <span class=\"cit\">(p. 155, line 31)</span>. — ¹⁴ Tosefta Tohorot 5 <span class=\"cit\">(p. 664, line 31)</span>. — ¹⁵ Tosefta Uktzin 2 <span class=\"cit\">(p. 687, line 32)</span> = ⁹). — ¹⁶ <span class=\"cit\">p. 688, line 11</span>. — ¹⁷ <span class=\"cit\">Sifra, fol. 87b (R. Samson of Sens and Adeni on Peah 1:4)</span>. — ¹⁸ <span class=\"cit\">Tanḥuma, Yitro 7, ed. Buber, 5; Yalkut Shimoni, Ecclesiastes 968</span>. — ¹⁹ <span class=\"cit\">Pseudo-Hai on Kelim 11:6.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 87,
+   "text": "<i>Aramaic</i>: ²⁰ Sanhedrin 110a in the <i>Arukh</i>. — ²¹ Targum Yerushalmi I, II, on Num 11:5."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 88,
+   "text": "Cucumber, gourd, watermelon, and melon ²·³·⁴·⁵·⁶·¹⁰·¹¹·¹⁷ Beside the cucumber, קישות ¹ [as not heterogeneous, which, however, does not remain uncontested] ¹⁴."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 88,
+   "text": "Beside figs and grapes ⁷, beside mulberries and watermelons ¹³, beside קפלוט, as keeping fresh for three days ⁸."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 88,
+   "text": "The melon is cut open lengthwise, up to the knot, פיקה, at the stem ¹⁶·¹⁹."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 88,
+   "text": "The edible flesh is cut out of the rind, קליפה, which then remains behind empty ⁹·¹⁵."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 88,
+   "text": "Ripeness begins with the becoming bald (יקרחו) ¹¹ <span class=\"cit\">(Schwarz, Tosefta, p. 317)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 88,
+   "text": "They seem to have been dipped in hot water ¹¹ <span class=\"cit\">(Schwarz, Tosefta, p. 318)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 88,
+   "text": "The seed is eaten, whereas the seed of the watermelon serves only for sowing ¹⁰ᵇ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 89,
+   "text": "<i>Explanations of the Mishnaic word</i>: Maimonides on ¹·⁶: white cucumbers, خيار; on ⁵ also قثّاء."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 89,
+   "text": "Following this, <span class=\"cit\">Kaleb Afendopolo, fol. 16a</span>: the green ones are called קישות, the white ones מלפפון."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 89,
+   "text": "<i>Giddul yerakot</i> also takes it for a cucumber, <i>khiyār</i> <span class=\"cit\">(pp. 32, 39)</span>, and for the sugar melon puts אבטיח צהוב <span class=\"cit\">(p. 34)</span>, that is, yellow watermelon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 536,
+   "para": 89,
+   "text": "<span class=\"cit\"><i>Ha-Sadeh</i> 1, 1, p. 18.</span> Someone gave ten people to eat of a sugar melon that had been gnawed by a snake, and all of them died of it <span class=\"cit\">(Preuss, p. 670, from Yerushalmi Terumot 8, 46a, line 25)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 90,
+   "text": "[p. 537]^{1}) <i>Poetry</i>: Judah Halevi on <i>avattiaḥ</i>, watermelon <span class=\"cit\">(vol. 1, no. 241, 33)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 91,
+   "text": "With my own soul I wrangle:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 92,
+   "text": "Do you not hear wisdom’s sound?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 93,
+   "text": "Yet to wander without rest I was bidden"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 94,
+   "text": "By command from God’s throne."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 95,
+   "text": "For Eden’s fruits I took in exchange"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 96,
+   "text": "The mallow, as if in scorn,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 97,
+   "text": "Spurned, like a fool, your manna"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 98,
+   "text": "And chose the melon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 99,
+   "text": "<i>Syriac</i>: ܡܠܦܘ̇ܢ̈ܐ <span class=\"cit\">Geoponica</span>; ܡܠܦܦܘܢܐ <span class=\"cit\">the Syriac translation of Galen</span>; σίκυς πέπων = <span class=\"cit\">Barhebraeus, <i>List of Plants</i>, no. 203</span>. Bar Serapion: البطّيخ الخراسانىّ [the melon of Khorasan] <span class=\"cit\">(Bar Bahlul, p. 1096)</span>. Bar Ali: البطّيخ الطوال الشليق and also the <i>biṭṭīkh</i> from Khorasan."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 99,
+   "text": "Elias of Nisibis: <i>biṭṭīkh</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 99,
+   "text": "<span class=\"cit\">Payne Smith, cols. 2147, 3574.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 100,
+   "text": "<i>Neo-Syriac</i>: melon field: ܒܘܣܬܢܐ <span class=\"cit\">(Maclean)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 100,
+   "text": "Small, green melons: ܒܫܝܠܐ <i>bashili</i> <span class=\"cit\">(Socin, <i>Neuaramäische Dialekte</i>, p. 76; Maclean, p. 41)</span>, the opposite of ܟܢܕܘܪܐ. — ܓܘܓܐ <span class=\"cit\">Maclean</span>, <i>gundúri</i> ܓ̣̇ܢܕܘܪܐ, ܟ̣̇ܢܕܘܪܐ, Kurdish <i>gündōr</i>, “a green musk melon before it ripes,” the opposite of <i>bashila</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 100,
+   "text": "<span class=\"cit\">Socin, loc. cit., p. 187 n. 71, p. 76 passim</span>: <i>kindur</i>. <i>germag</i> ܓܪܡܓ <span class=\"cit\">Maclean</span>, “a new musk melon, green inside.” —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 100,
+   "text": "<i>shamama</i> ܫܡܡܐ شمام <span class=\"cit\">Maclean</span>, “a kind of wild melon.” — ܫܪܢܟ <span class=\"cit\">Maclean</span>, “blight of melons.” —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 100,
+   "text": "<i>takaka</i> ܬܟܟܐ, Turkish تكك, “a creeping melon-plant,” <span class=\"cit\">Maclean</span>, “a stem on which melons, marrows and cucumbers grow.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 100,
+   "text": "In <span class=\"cit\">Payne Smith, col. 4432</span>, wrongly ܬܟܒܐ. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 100,
+   "text": "<i>tara</i> ܬܪܐ, Turkish تره, “a heap of melons” <span class=\"cit\">(Maclean)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 101,
+   "text": "<i>Arabic</i>: <i>serrjuti</i>, Syrian Gypsies <span class=\"cit\">(Seetzen, vol. 2, p. 188)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 101,
+   "text": "<i>shemshié</i>, <i>ganne</i>, sugar melon <span class=\"cit\">(Ritter, vol. 17, p. 1729)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 102,
+   "text": "<i>In foreign languages</i>: מילוני <span class=\"cit\">(Joseph Perles, <i>Beiträge</i>, p. 120)</span>. מילאון <span class=\"cit\"><i>Leket Yosher</i>, p. 34, last line but one</span>. מילונש <span class=\"cit\"><i>Pflanzennamen bei Raschi</i>, p. 70</span>. מלוינס <span class=\"cit\">Ḥayim Sofer, <i>Torat Ḥayim</i>, no. 203</span>. מילוניש <span class=\"cit\"><i>Mikkadmoniyot</i>, p. 126</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 103,
+   "text": "ערדעפעל <span class=\"cit\"><i>Flora</i>, vol. 3, p. 381 n.</span> <span class=\"cit\">Fischer-Benzon</span>: <i>budiecas</i>; <span class=\"cit\"><i>Pflanzennamen bei Raschi</i>, p. 33; Berliner, <i>Raschi</i></span>, wrongly <i>bourrache</i> [borage]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 103,
+   "text": "<span class=\"cit\">Langkavel, p. 48.</span> אלבודקא, אלבוריקא <span class=\"cit\">Maimonides, <i>Hanhagat ha-Beri’ut</i>, p. 15</span>, on אבטיח."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 537,
+   "para": 104,
+   "text": "<i>C. Colocynthis vulgaris</i> <span class=\"cit\">Schrad.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 105,
+   "text": "Colocynth."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 537,
+   "para": 106,
+   "text": "<i>Cucumis prophetarum</i> <span class=\"cit\">L.</span>, prophet’s cucumber <span class=\"cit\">(Tschirch, vol. 1, p. 577; vol. 2, p. 1610; vol. 3, p. 737; Moeller, 2nd ed., p. 214)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 107,
+   "text": "[p. 538] Assyrian <i>piqqūti</i> <span class=\"cit\">(Meissner, <i>Zeitschrift für Assyriologie</i> 6, p. 297)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 107,
+   "text": "Syriac ܦܩܘܥܐ <span class=\"cit\">(<i>Aramäische Pflanzennamen</i>, p. 333)</span>, retained from the Hebrew text of 2 Kgs 4:39."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 107,
+   "text": "The Syrians explain it as: ܩܛܘܬ ܚܘܝܐ [snake’s cucumber] — حنظل, also: ܩܛ̈ܝ ܚܡ̈ܪ [donkeys’ cucumbers], ܒܢ̈ܬ ܡܪܝܪ, ܩܪ̈ܥܘܢܝܬܐ [little gourds]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 107,
+   "text": "Neo-Syriac <i>pakuwa</i> is likewise only the retained Hebrew word."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 108,
+   "text": "A widespread poisonous plant of the valleys of Sinai is the colocynth, the <i>handal</i> or <i>hamdal</i> of the Bedouins."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 108,
+   "text": "It is found everywhere on the whole peninsula where sandy torrent beds lead through the desert."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 108,
+   "text": "In the central mountains and in the south it is represented more by the smaller prophet’s melon, set with claw-shaped spines, the <i>handlan</i> or <i>hamdlan</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 108,
+   "text": "The colocynth strikes the traveler at once, not only by its orange-sized globular fruits, but almost more still by the creeping stems, which grow many meters long and are set with three-lobed, very delicately cut leaves and sulfur-yellow flowers."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 108,
+   "text": "The fruits are used by the Bedouins as a remedy for worms."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 108,
+   "text": "But they are also charred and used for the making of gunpowder and fuses."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 108,
+   "text": "From the standpoint of plant biology the fruit is interesting insofar as it is excellently suited to the dispersal of seeds by torrents."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 108,
+   "text": "It floats on the water like an empty ball, is shattered against boulders as it drifts down, and then finally scatters its seeds at a new site."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 108,
+   "text": "The <i>handlan</i>, which loves the mountains and is not meant to be carried so far out into the desert of debris, has this property to a lesser degree."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 108,
+   "text": "It protects itself from being carried too far by water through the claw-like spines already mentioned, and drops its seeds already in the upper and middle course of the torrent beds <span class=\"cit\">(A. Kaiser, <i>Die Sinaiwüste</i>, p. 56)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 109,
+   "text": "It is a decided desert plant, according to Grisebach an excellent example of the dominion of life even in the desert, and grows in the Mediterranean drug region: Palestine and Syria <span class=\"cit\">(Tschirch, vol. 2, p. 1607)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 109,
+   "text": "In Palestine it still occurs abundantly today as well <span class=\"cit\">(Dinsmore)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 109,
+   "text": "Illustration: <span class=\"cit\">Vietz, vol. 1, p. 115</span>. <span class=\"cit\">Tschirch, vol. 2, p. 1610</span>: <i>pakkuʿot</i> = colocynth is very probable."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 109,
+   "text": "The other form, <i>pekaʿim</i> [see above, p. 29!], probably meaning the leaves, occurs among the ornaments of Solomon’s Temple."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 109,
+   "text": "The colocynth leaf can be used very well for ornament and was closer at hand to the Jews than the acanthus leaf."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 110,
+   "text": "One of the disciples of Elisha finds wild vines and gathers <i>pakkuʿot</i> from them."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 538,
+   "para": 110,
+   "text": "They are cut up into the cooking pot and poured [p. 539]^{1}) out before the men to eat, who, however, after they have tasted, cry out: There is death in the pot!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 110,
+   "text": "When flour was added at Elisha’s order, the dish was fit to eat (2 Kgs 4:39)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 110,
+   "text": "<span class=\"cit\">Preuss, p. 670</span>, decides for the squirting cucumber, for colocynth, he says, is a drastic purgative."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 110,
+   "text": "Against this it must be remarked that the squirting cucumber, <i>Ecb. elat.</i>, is a still more drastic purgative!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 110,
+   "text": "He adds that it also speaks against colocynth that, according to Mishnah Uktzin 3:4, the fruit could be made edible by pickling it in wine or vinegar."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 110,
+   "text": "Against this I remark: it is unthinkable that the squirting cucumber, which I have been growing for years, can be made edible in any form."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 110,
+   "text": "R. Samson too says quite rightly on the passage: From the seed of the <i>pakkuʿa</i> oil is made, but here it is a matter of pickling the vines."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 110,
+   "text": "Maimonides too says on the passage: <i>pakkuʿot</i> is a bitter plant [not fruit], which, however, when pickled in salt becomes sweet and edible."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 111,
+   "text": "On the ground creeps the colocynth, with its little leaves that recall melons and its yellow apples, which Elisha’s disciples, evidently not at home here, cook as food, but which are good only as a purgative."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 111,
+   "text": "People pour milk into the emptied fruit and drink it: the juice itself would act too strongly <span class=\"cit\">(Dalman, <i>Orte und Wege</i>, p. 76)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 112,
+   "text": "Ibn Janaḥ <span class=\"cit\">(p. 409, ed. Bacher)</span> takes pains over the correct explanation. פקועות שדה (2 Kgs 4:39; פקעים, 1 Kgs 7:24, is according to Ibn Janaḥ the same)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 112,
+   "text": "It is explained: גידים*) = حنظل, that is, colocynths, because <i>gefen sadeh</i> [vine of the field] stands beside it, from which they were picked, for the plant of the colocynth is like the vine."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 112,
+   "text": "One could also suppose that this <i>gefen sadeh</i> is the ordinary vine and that the colocynths were not its fruit but only grew beside it, as indeed the colocynth is wont to grow beside the vine and other trees."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 112,
+   "text": "When it says: “there is death in the pot,” it can of course have been the fruit of a dangerous kind [perhaps squirting cucumber], which causes paralysis, that is, shortness of breath … פקועות could be <i>ḥanẓal</i> only if this had two Hebrew names: לענה and <i>pakkuʿot</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 112,
+   "text": "Our sages, it is true, understand by <i>pakkuʿot</i> oil the oil of the colocynth, but <i>pekkuʿot sadeh</i> cannot mean this."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 113,
+   "text": "Parḥon, s.v. <i>pakkuʿot</i>: truffles and mushrooms."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 539,
+   "para": 113,
+   "text": "Others: wild colocynth (לענה מדברית), which has green, bitter fruits [p. 540]^{1}) the size of a pomegranate."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 113,
+   "text": "But this is incorrect, for people cook as food only what they know; if one does not know it, one tastes it and shows it to others."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 113,
+   "text": "So it must be something that is usually eaten, that is, mushrooms, among which there are deadly ones, though this shows itself only after they have been eaten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 114,
+   "text": "In the name of the Geonim R. David Kimḥi says, on the passage and in his dictionary, following the <span class=\"cit\"><i>Arukh</i> (Kohut, vol. 6, p. 403)</span>: <i>pakkuʿot sadeh</i> are like small watermelons, are bitter, and from the seed oil is pressed, which is mentioned in the Mishnah."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 114,
+   "text": "Arabic: חנדל."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 115,
+   "text": "Salmon b. Yeruḥam <span class=\"cit\">(Pinsker, <i>Likkutei Kadmoniyot</i>, appendix, p. 112)</span>: the disciple in question took <i>gefen sadeh</i> for باذنجان, the eggplant <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 378)</span>, whereas it was حنظل."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 115,
+   "text": "The disciples of the prophets were unworldly, and this confusion could happen to them."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 115,
+   "text": "At the same time, however, their undemandingness with regard to food is meant to be characterized."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 116,
+   "text": "A geonic explanation, that <i>gefen sadeh</i> is <i>badhinjān</i>, is known to David Kimḥi too."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 117,
+   "text": "When Rashi explains בוליי״ץ <span class=\"cit\">(<i>Pflanzennamen bei Raschi</i>, p. 32)</span>, David Kimḥi: פטריות*), and Elijah Levita on David Kimḥi: <i>funghi</i> [mushrooms], this goes back to a confusion with Arabic فقع, فقاع <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 29)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 118,
+   "text": "<i>Mishnaic</i>: ᵃ) מתיק, Mishnah Sheviit 3:1, 9:6. — ᵇ) Yerushalmi: פקועא דבקעתא, Yerushalmi <span class=\"cit\">34c, line 14</span>; <span class=\"cit\">Ratner, p. 19; Adeni, from Maimonides</span>. — ᶜ) حنظل."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 118,
+   "text": "<span class=\"cit\"><i>Kaftor va-Feraḥ</i>, fol. 107a</span>: דבקתא <span class=\"cit\">(Bacher, <i>Tanchum</i>, p. 22; Harkavy Festschrift, pp. 73, 87)</span>, λιβάδιν. — ᵇ) Cracks of the fields."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 118,
+   "text": "<span class=\"cit\"><i>Aramäische Pflanzennamen</i>, p. 333.</span> Levy: colocynth."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 118,
+   "text": "Jastrow: “Bitter apple or Cucumis.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 118,
+   "text": "<span class=\"cit\">Dalman, 2nd ed.</span>: moist soil. — ᵃ) A euphemism for מר [bitter] <span class=\"cit\">(Epstein, <i>Der gaonäische Kommentar</i>, p. 115)</span>. — ᵃ) <i>Arukh</i>: המבושל [the ripe one]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 118,
+   "text": "His brother Daniel: פקועות דלועי׳ —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 118,
+   "text": "קרא —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 118,
+   "text": "שדה."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 118,
+   "text": "<span class=\"cit\">J. N. Epstein on Pseudo-Hai, p. 144.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 118,
+   "text": "R. Samson of Sens: the manure that makes the fruit sweet. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 118,
+   "text": "<i>matqu</i> <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 74, pp. 185, 187, 443)</span>. — ᶜ) <i>Arukh</i>, David Kimḥi: חנט̇ל. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 118,
+   "text": "Maimonides on Mishnah Shabbat 2:2, on פקועה, also علقم (= לענה)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 118,
+   "text": "<span class=\"cit\">Ibn Janaḥ, p. 410, ed. Bacher</span>: קולוקונטידש."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 119,
+   "text": "<i>Syrians</i>: ¹ حنظل on ² ܩܛܘܬ ܚܘܝܐ [snake’s cucumber]. — ³ ܩܛܘܬܐ ܕܒܪܐ [wild cucumber]. — ⁴ ܩܛ̈ܝ ܒܪܐ [wild cucumbers]. — ⁵ ܡܪܪܬܐ ܕܕܒܪܐ. — ⁶ ܟܪܡܐ ܕܚܘܝܐ [snake’s vine]. — ⁷ ܒܢ̈ܬ ܡܪܝܪ.**) — ⁸ γνάφαλος = ⁹ κολοκυνθίς = ⁷. ¹ = ⁶ <span class=\"cit\">Bar Bahlul, p. 923</span>. ¹ wrongly = ܡܪ̈ܪܐ <span class=\"cit\">p. 1162</span>. ⁹ = ¹ Gabriel, <span class=\"cit\">Bar Bahlul, p. 1509</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 119,
+   "text": "<span class=\"cit\">p. 1729</span>: ⁹ = ¹⁰ ܩܛ̈ܝ ܚܘܝܐ = ⁸ = ⁵. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 119,
+   "text": "<span class=\"cit\">pp. 1761 f.</span>: ² = ¹ = ¹¹ شحم الحنظل [the pulp of the colocynth] = ¹⁰. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 540,
+   "para": 119,
+   "text": "<span class=\"cit\">pp. 1598 f.</span>, Bar Seroshewai [p. 541] on ܦ̣̇ܩܘܥܐ: ⁷ = ¹⁰. ܦ̣̇ܩܘܥܐ حنظل: 2 Kgs 4:39; Isa 34:4 <span class=\"cit\">(Levy, <i>Chaldäisches Wörterbuch</i>, s.v. נבלת; Ephrem)</span>; Song 2:13 <span class=\"cit\">(Levy, <i>Chaldäisches Wörterbuch</i>, s.v. פגה)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 120,
+   "text": "Κολοκυνθίς, the Syriac translation of Dioscorides: ܩܛܘܬ ܚܘܝܐ (حنظل: <span class=\"cit\">Bar Bahlul, p. 1761</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 120,
+   "text": "In the same place, n. 18, also ܩܛܘܬܐ ܕܚܘܝܐ. ܩܛ̈ܝ ܚܘܝܐ = κολοκ. = ܡܪܪܬܐ ܕܒܪܐ, Bar Bahlul. — ܦܩܘܥܐ — ܒܢܬ ܡܪܝܪܐ <span class=\"cit\">(<i>Aramäische Pflanzennamen</i>, p. 332)</span>, ܩܛܝ ܚܘܝܐ <span class=\"cit\">(the Syriac translation of Galen, p. 277; Bar Bahlul, p. 1762)</span>: σίκυς ἄγριος, <i>Ecb. Elat.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 120,
+   "text": "Geoponica: ܩܛܝ ܚܘܝܐ, ܩܛܘܬ ܕܒܪܐ, correctly .. ܩܛܝ ܚܡܪ, ܥܨܪܐ ܕܩܛ̈ܝ ܚܡܪ [juice of the donkey’s cucumbers] <span class=\"cit\">(Bar Bahlul, p. 33)</span>, <i>agriosykos</i> <span class=\"cit\">(Holma, <i>Neue Beiträge</i>, p. 72)</span>. “<i>garias</i>,” from ἀγρίας <span class=\"cit\">(Bar Bahlul, p. 518)</span>. — κολοκ.. ἀγρία ܩܛܘܬܐ ܕܒܪܝܬܐ [wild cucumber], ܩܛܘܬ ܚܘܝܐ, حنظل. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 120,
+   "text": "<span class=\"cit\">Duval-Berthelot, pp. 27, 245.</span> — Κολοκονθίδες ܒܢ̈ܬ ܡܪ̈ܝܪܐ — ܩܛ̈ܝ ܒܪܐ <span class=\"cit\">(Bar Bahlul, p. 407)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 121,
+   "text": "According to a tradition Muḥammad characterized four kinds of believers thus: The pious man who reads the Quran is like the <i>utrujja</i> [citron], which is lovely in taste and fragrance; he who does not read it is like the palm: lovely in taste, but without fragrance."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 121,
+   "text": "The godless man who reads it is like the myrtle: lovely fragrance, harsh taste; he who does not read it is like the colocynth: without fragrance, of bitter taste."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 122,
+   "text": "The Jewish midrashic source of the comparison was shown by Barth <span class=\"cit\">(Berliner Festschrift, p. 38)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 123,
+   "text": "Arabic حنظل <span class=\"cit\">(Meyerhof, p. 326; <i>Journal Asiatique</i> 15 [1870], p. 107)</span>, <i>Citr. Coloc.</i> <span class=\"cit\">Schrad.; 9 (1867), p. 25</span>, not <i>Ecballium Elaterium</i>!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 123,
+   "text": "Does <i>hanzilatu</i> belong to the Arabic word?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 123,
+   "text": "<span class=\"cit\">(Zimmern, <i>Akkadische Fremdwörter</i>, p. 57.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 123,
+   "text": "According to Lane: شَرْى."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 123,
+   "text": "<span class=\"cit\">Tschirch, vol. 2, p. 1611</span>, Arabic: <i>marār eṣ-ṣakhr</i> [bitterness of the rocks], <i>qiththā en-naām</i> [the ostrich’s cucumber], <i>shaar</i>, unripe: <i>hadaj</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 124,
+   "text": "شحم الحنظل, <i>pulpe de coloquinthe</i>: Guigues."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 124,
+   "text": "<span class=\"cit\">Budge, <i>The Book of Medicines</i>, vol. 1, p. 603</span> = ܓܢܦܠܘܣ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 124,
+   "text": "Budge does not recognize γνάφαλος in this!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 124,
+   "text": "<span class=\"cit\">Vol. 2, p. 717. Steinschneider, <i>Heilmittelnamen</i>, no. 1137</span>, on בשר קולוקגינטינא [flesh of the colocynth]; <span class=\"cit\">no. 1841</span>, on مرارة الصخر; <span class=\"cit\">no. 1645</span>, on Persian كَبَسْت (<span class=\"cit\">Brun, p. 568</span>: ܩ̇ܒܣܬ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 125,
+   "text": "An Aramaic proper name חנטלו in <span class=\"cit\">Cook, p. 55</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 126,
+   "text": "حنظل."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 126,
+   "text": "Among Jews: <span class=\"cit\">Donnolo, p. 149, line 94; Judah Halevi, in Kaufmann, <i>Attributenlehre</i>, p. 205 n.; <i>Flora</i>, vol. 1, p. 389.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 127,
+   "text": "חנטל <span class=\"cit\"><i>Hanhagat ha-Mitboded</i>, in <i>Kovetz</i>, 1895, p. 18, ed. Herzog.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 128,
+   "text": "Maimonides on Mishnah Shabbat 2:2: פקועה حنظل — علقم —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 128,
+   "text": "לענה."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 128,
+   "text": "<span class=\"cit\"><i>Aramäische Pflanzennamen</i>, p. 333; Ibn Janaḥ, p. 410, ed. Bacher</span>: קולוקונטידש."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 129,
+   "text": "Mishnaic שמן פקועות, oil from the bitter “watermelons” (R. Samson of Sens on Ohalot 8:1)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 129,
+   "text": "Of the pressing of oil from colocynths nothing is now known, according to E. Saphier in Jaffa <span class=\"cit\">(S. Klein, 5 June 1911)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 129,
+   "text": "Aaronsohn too <span class=\"cit\">(22 October 1910)</span> has never heard of it, and therefore takes <i>pakkuʿot</i> for <i>Ecbal. Elat.</i>, whose seeds I received from Ascherson in 1911."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 129,
+   "text": "The seed is very rich in oil."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 541,
+   "para": 129,
+   "text": "The plant has been running wild in my garden [p. 542] as a weed since 1911."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 129,
+   "text": "From the seeds of various Cucurbitaceae oil is pressed <span class=\"cit\">(Moeller, 2nd ed., p. 215)</span>, for example from <i>Luffa acutangula</i> <span class=\"cit\">(Oken, p. 824)</span>, from <i>Telfaria pedata</i> <span class=\"cit\">Hook</span> in Mozambique."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 129,
+   "text": "<i>Oleum de colocynthide expressum</i> [oil pressed from colocynth] was to be had in 1644 from an apothecary in Strasbourg."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 129,
+   "text": "The Neapolitan nobleman Porta (1537–1615) describes in his book on distilling the fatty oil of colocynth seeds obtained by pressing, and recommends it as a remedy for worms <span class=\"cit\">(Tschirch, vol. 2, p. 1611)</span>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 542,
+   "para": 130,
+   "text": "D. <i>Lagenaria vulgaris</i> <span class=\"cit\">Sér.</span>"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 542,
+   "para": 131,
+   "text": "Bottle gourd."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 132,
+   "text": "In the Modern Hebrew of Palestine literally: קשוא הבקבוק [bottle cucumber] <span class=\"cit\">(<i>Ha-Sadeh</i> 1, no. 10, p. 30)</span>. Laser and Torczyner: קֵרֵחַ [bald]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 132,
+   "text": "Not rare in Egyptian finds and representations <span class=\"cit\">(Buschan, <i>Vorgeschichtliche Botanik</i>, p. 152)</span>, also on Pompeian wall paintings <span class=\"cit\">(Tschirch, vol. 1, p. 575)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 132,
+   "text": "The gourd of the ancients is the bottle gourd, which is also what <i>cucurbita</i> means in Charlemagne <span class=\"cit\">(Fischer-Benzon, p. 90; Hehn, p. 324)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 132,
+   "text": "It grows wild in Abyssinia."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 133,
+   "text": "<span class=\"cit\">Keimer, p. 13</span>: The bottle gourd is found wild in South Asia and tropical Africa."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 133,
+   "text": "It is attested for ancient Egypt by finds, but not by representations (against Loret and Woenig)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 133,
+   "text": "An Egyptian name cannot be established."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 133,
+   "text": "The fruit serves as a vegetable when unripe, as a vessel when ripe."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 134,
+   "text": "Arabic كُرْنيب, χέρνιψ, <i>courge vide servant de bouteille</i> [an empty gourd that serves as a bottle] <span class=\"cit\">(Dozy)</span>. — Persian <i>kedw</i> <span class=\"cit\">(<i>Orientalische Studien Theodor Nöldeke gewidmet</i>, p. 1069)</span>; <span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 34, p. 398</span> <i>kudī</i>, New Persian <i>kedie</i>; <span class=\"cit\">36, p. 62</span> <i>qarrā</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 135,
+   "text": "<i>Region</i>: “It is probably fully proven that <i>Cucurbita</i> may not be regarded as a genus originally native to the Old World”: such is the judgment of <span class=\"cit\">Engler and Prantl, vol. 4, part 5, p. 9</span>. It exceeds my competence to point, against this, to De Candolle, who has <i>C. maxima</i> and <i>C. Pepo</i> come from South Asia."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 136,
+   "text": "<i>Cucurbita maxima</i> <span class=\"cit\">Duch.</span> <span class=\"cit\">(Tschirch, vol. 3, p. 32; <i>Giddul Yerakot</i>, pp. 36, 82)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 136,
+   "text": "According to some, native to South Asia."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 136,
+   "text": "Schweinfurth, following De Candolle, assumes an African-Asian origin for this gourd, whereas Harms argues that until the discovery of America only the bottle gourd was known in the Old World <span class=\"cit\">(Keimer, p. 84)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 137,
+   "text": "קמחון [mildew] on it <span class=\"cit\">(<i>Ha-Sadeh</i> 6, p. 632)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 138,
+   "text": "Gourd, wrongly קשוא!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 138,
+   "text": "<span class=\"cit\"><i>Giddul Yerakot</i>, p. 47</span>: <i>Courge</i> [gourd]!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 542,
+   "para": 139,
+   "text": "<i>kusa</i> كُسا, a kind of gourd, much planted near Jerusalem. <i>faqūs</i>, a related kind with a greener, harder fruit, in taste more like the cucumber <span class=\"cit\">(Seetzen, vol. 4, p. 260)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 140,
+   "text": "[p. 543]^{1})^{2}) Traditionally one says <i>dela'at</i>, and Ben-Yehuda too vocalizes it so. The plural is mostly written דילועין, with <i>yod</i>, and will have been pronounced <i>dillu'in</i>: names of fruits have the form <i>kattul</i> or <i>kittul</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 140,
+   "text": "The Mishnah concordance gives <i>dalla'at</i> as the singular, which is hardly right."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 141,
+   "text": "In Biblical Hebrew the root occurs only in the place name דלען, Josh 15:38, in the territory of Judah."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 142,
+   "text": "For the etymology, since the bottle gourd is probably meant, people have thought of Biblical Hebrew <i>deli</i> (a bucket, a leather bag for drawing water, <span class=\"cit\">Musil, vol. 3, p. 138</span>) and of Targumic זלועא [jug], 1 Kgs 14:3 (read so!), Jer 19:1 = Syriac ܙܠܘܥܐ, ܙܠܥܐ, <i>cynthus</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 143,
+   "text": "<span class=\"cit\">Ben-Yehuda, s.v.</span>, wanted to prove from דלע and قرع the transition of <i>d</i> to <i>k</i>!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 143,
+   "text": "Others thought of דלה, to climb up, הדלה: Mishnaic ⁶·⁷·⁸·¹⁴."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 144,
+   "text": "Arabic دلاع: Pseudo-Hai on Mishnah Oktzin 1:6; <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, p. 351</span>; <i>melon de Costpl.</i> [melon of Constantinople] <span class=\"cit\">(ʿAbd al-Laṭīf, p. 128; <i>Journal Asiatique</i> 15 (1870), p. 101)</span>. زبس in Syria <i>le melon vert</i> [the green melon], Berber <i>dalāʿ</i> <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 48, p. 393)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 144,
+   "text": "<span class=\"cit\">Nathan, <i>Anonymes Wörterbuch</i>, p. 14</span>, too, has دلاع = <i>faqqūs</i>, a kind of دبّا [gourd]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 145,
+   "text": "דלעת, singular: ¹ Mishnah Kilayim 1:8. — ² Mishnah Kilayim 3:5. — ³ Mishnah Kilayim 3:7. — ⁴ Mishnah Kilayim 7:1. — ⁵ Yerushalmi Orlah 1 <span class=\"cit\">(61a, line 29)</span>. — ⁶ Tosefta Eruvin 1 <span class=\"cit\">(p. 139, line 11)</span>. — ⁷ Yerushalmi Eruvin 1 <span class=\"cit\">(18b, line 41)</span>. — ⁸ Mishnah Sukkah 1:4. — ⁹ Sotah 16a = Yerushalmi Kiddushin 1 <span class=\"cit\">(59d, line 26)</span> (so!). — ¹⁰ Tosefta Kelim Bava Metzia 7 <span class=\"cit\">(p. 586, line 18)</span>. — ¹¹ Tosefta Mikvaot 5 <span class=\"cit\">(p. 657, line 5)</span>. — ¹² Mishnah Makhshirin 6:6. — ¹³ Tosefta Oktzin 2 <span class=\"cit\">(p. 688, line 3)</span>. — ¹⁴ Sifra, Shemini <span class=\"cit\">(54d)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 146,
+   "text": "זרע ד׳ [gourd seed] ¹⁵ Mishnah Kilayim 1:8. — ¹⁶ עלי ד׳ [gourd leaves] Tosefta Gittin 2 <span class=\"cit\">(p. 325, line 2)</span> = Tosefta Shabbat 11 <span class=\"cit\">(p. 125, line 21)</span>. — ¹⁷ עוקץ ד׳ [the stalk of the gourd] Mishnah Oktzin 1:6; Tosefta Oktzin 1 <span class=\"cit\">(p. 687, line 6)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 147,
+   "text": "ᵃ) ד׳ יונית [Greek gourd] ¹⁸ Mishnah Kilayim 1:5. — ¹⁹ Mishnah Kilayim 2:11. — ²⁰ Yerushalmi Kilayim 2 <span class=\"cit\">(28b, lines 19, 22)</span>. — (²¹ᵃ R. Samson of Sens on Mishnah Oholot 8:1). — ²¹ᵇ Mishnah Orlah 3:7; Yerushalmi Orlah 3 <span class=\"cit\">(63b, line 9)</span>; Zevachim 72b. — ²² Tosefta Nedarim 3 <span class=\"cit\">(p. 279, line 5)</span> = Tosefta Kilayim 1 <span class=\"cit\">(p. 73, line 31)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 147,
+   "text": "ד׳ יחידית [a single gourd] ²³ Mishnah Kilayim 3:7. — ᵇ) ד׳ (ה)רמוצה [ash gourd] ²⁴ Mishnah Nedarim 6:1. — ²⁵ Mishnah Kilayim 1:5. — ²⁶ Yerushalmi Kilayim 1 <span class=\"cit\">(27a, line 27)</span>; 2 <span class=\"cit\">(28b, line 26)</span>. — ᶜ) מצרית [Egyptian] ²⁷ Mishnah Kilayim 1:2, 5; Yerushalmi Kilayim 2 <span class=\"cit\">(28b, lines 31, 34)</span>. — ²⁸ ᶜ) + ᵇ) Mishnah Kilayim 1:2. — ²⁹ ᵃ) + ᵇ) + ᶜ) Mishnah Kilayim 1:5."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 148,
+   "text": "דילועין, plural: ³⁰ Mishnah Kilayim 3:4. — ³¹ Mishnah Kilayim 3:6. — ³² Mishnah Kilayim 3:7. — ³³ Mishnah Kilayim 3:8. — ³⁴ Tosefta Kilayim 1 <span class=\"cit\">(p. 73, line 22)</span>. — ³⁵ Mishnah Sheviit 1:7 (³⁶ Tosefta Sheviit 1 <span class=\"cit\">(p. 61, line 12)</span>). — ³⁷ Mishnah Sheviit 2:10. — ³⁸ Mishnah Terumot 8:6. — ³⁹ Tosefta Terumot 4 <span class=\"cit\">(p. 31, line 2; Schwarz, p. 259)</span>. — ⁴⁰ Tosefta Terumot 5 <span class=\"cit\">(p. 33, line 26)</span>. — ⁴¹ Mishnah Maasrot 1:4. — ⁴² Tosefta Maasrot 1 <span class=\"cit\">(p. 81, line 23)</span>. — ⁴³ Mishnah Orlah 3:8. — ⁴⁴ Mishnah Shabbat 9:7 (⁴⁵ Yerushalmi Shabbat 7 <span class=\"cit\">(9d, line 72)</span>). — ⁴⁶ Mishnah Shabbat 24:4. — ⁴⁷ Mishnah Nedarim 7:1. — ⁴⁸ Tosefta Nedarim 4 <span class=\"cit\">(p. 279, lines 4, 14)</span>. — ⁴⁹ Yerushalmi Nedarim 7 <span class=\"cit\">(40b, line 71)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 149,
+   "text": "מדלעת [gourd field] ⁵⁰ Eruvin 104a. — ⁵¹ Yerushalmi Sheviit 2 <span class=\"cit\">(33c)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 149,
+   "text": "מדלעות [gourd fields] ⁵² Mishnah Sheviit 2:1, 2. — — ⁵³ Tosefta Oholot 17 <span class=\"cit\">(p. 616, line 5)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 149,
+   "text": "For דלועין = قرع, G. A. Kohut refers to <span class=\"cit\">Fürst, <i>Geschichte des Kanäertums</i>, vol. 1, pp. 90 and 168</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 150,
+   "text": "The Greek gourd, דלעת יונית."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 150,
+   "text": "When one speaks of kinds of ירק [vegetable], only the Greek gourd, of the kinds of gourd, is meant."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 150,
+   "text": "Likewise when someone vows off kinds of gourd ²²."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 543,
+   "para": 150,
+   "text": "Keimer, April 17, 1927: “For [p. 544]^{1}) the Greek gourd I think of the bottle gourd."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 544,
+   "para": 150,
+   "text": "It is natural to suppose that it was called Greek because no people made as much use of it as a bottle as the Greeks, especially the inhabitants of the Greek islands."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 544,
+   "para": 150,
+   "text": "In the museums of ethnology I have so often seen the vessels of this form that are still made today from <i>Lagenaria</i> in Cyprus and elsewhere and are very often decorated with painting, especially in pokerwork."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 544,
+   "para": 150,
+   "text": "Prof. G. Loeschke, Berlin, has brought together a whole collection of such bottles of Cucurbitaceae in Greece and on the Greek islands.” —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 544,
+   "para": 150,
+   "text": "It was regarded as the finest kind of gourd ²¹·¹⁹."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 544,
+   "para": 150,
+   "text": "In the name of R. Yoḥanan it is transmitted: all the kinds of gourd *) that we eat are Greek gourds."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 544,
+   "para": 150,
+   "text": "Prof. Israel Lewy remarks on this, December 2, 1903: Yerushalmi Orlah, first edition, קירייא וקרוותא, and so also the Constantinople edition."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 544,
+   "para": 150,
+   "text": "Rashba: קורה וקרובתא; <i>Nimmukei Yosef</i>: קוריא וקרובתא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 544,
+   "para": 150,
+   "text": "It is to be considered whether there is not a dittography here (compare, for example, Yerushalmi Bava Kamma 8 <span class=\"cit\">(6c, line 20)</span> למקרילות למקבילות, where the first word is to be deleted), or whether the different forms designate different varieties."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 544,
+   "para": 151,
+   "text": "Five — or seven — halakhic rules apply to the Greek gourd; the last says: whoever vows off gourds is forbidden to eat only this one."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 544,
+   "para": 151,
+   "text": "With the Aramaic [Yerushalmi Kilayim 2 <span class=\"cit\">(28b, line 24)</span>] and the Egyptian and the ash gourd it is heterogeneous ²⁹."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 544,
+   "para": 152,
+   "text": "The <i>Arukh</i> explains that it is a bitter gourd from Greece."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 544,
+   "para": 153,
+   "text": "רמוצה, the ash gourd ²⁵·²⁶, is not boiled but roasted **) ²⁴."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 544,
+   "para": 153,
+   "text": "<span class=\"cit\">Bacher’s Persian, Solomon b. Samuel, p. 28, Hebrew</span>: bitter gourds, which are inedible before they are laid in hot ash and so made to become sweet: for <i>remetz</i> means hot ash ***)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 544,
+   "para": 153,
+   "text": "In Yerushalmi Kilayim 1 <span class=\"cit\">(27a, line 27)</span> = Yerushalmi Nedarim 6 <span class=\"cit\">(39c, line 59)</span> R. Ḥanina explains: it is a kind of bitter — מרה — gourd, which is sweetened in <i>remetz</i> (<i>rimtza</i>), hot ash."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 544,
+   "para": 153,
+   "text": "Pseudo-Hai on Mishnah Negaim 9:1 <span class=\"cit\">(Epstein, <i>Der Gaonäische Kommentar</i>, p. 74)</span> reads instead of <i>mara</i>: מוכין <i>mukkin</i> [smitten], which Epstein wants to explain by pointing to Mishnah Parah 8:9 and Mishnah Mikvaot 1:8."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 154,
+   "text": "[p. 545] The Egyptian gourd is said — if the reading is right, Yerushalmi Kilayim 1 <span class=\"cit\">(27a, line 25)</span> — to be identical with the Aramaic one."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 154,
+   "text": "So R. Neḥemiah."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 154,
+   "text": "In Tosefta Kilayim 1 <span class=\"cit\">(p. 73, line 30; Schwarz, p. 151)</span> he says only that the Aramaic and the Egyptian gourd are heterogeneous both with the Greek and with the ash gourd."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 155,
+   "text": "The Egyptian and the ash gourd are not heterogeneous ²⁷·²⁸."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 155,
+   "text": "Perhaps the Punic κισσουμεσαρ <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, pp. 407 f.)</span> means an Egyptian cucumber."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 155,
+   "text": "The small gourd, μικρή, of the Greek vocabulary in the <span class=\"cit\"><i>Harkavy-Festschrift</i>, p. 70</span>, is said to be corrupted from μισρη <span class=\"cit\">(Epstein, <i>Der Gaonäische Kommentar</i>, p. 78)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 155,
+   "text": "It will be the same as <i>Alexandrinae cucurbitae</i> [Alexandrian gourds], which serve as vessels when dried <span class=\"cit\">(Columella 11.3.49)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 156,
+   "text": "<i>Cucumbers</i>, <i>dillu'in</i>, endive and chard stay fresh only one day; two days: lettuce, leek, turnip and cabbage; three days: <i>kaflot</i> [headed leek] and מלפוניות, מלפפות [melons], Tosefta Terumot 4 <span class=\"cit\">(p. 31, lines 1–5; Schwarz, p. 259)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 157,
+   "text": "A Mishnaic name for a gourd is probably הטריות, plural (Tosefta Nedarim 3 <span class=\"cit\">(p. 278, line 13)</span>; Yerushalmi Nedarim 6 <span class=\"cit\">(39c, line 56)</span>; Nedarim 49a; <span class=\"cit\">Krauss, <i>Lehnwörter</i>, vol. 2, p. 225</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 157,
+   "text": "On this Prof. Israel Lewy remarked, December 2, 1903: “Your explanation in Krauss is right as regards the way the Bavli understands it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 157,
+   "text": "But whether הטריות in the Tosefta and the Yerushalmi is to be understood in the same way is questionable."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 157,
+   "text": "From the somewhat obscure passage in Yerushalmi Beitzah it can be seen that people also מיבש [dried] איטריתא, and in Yerushalmi Nedarim it is remarked on this that nevertheless הנודר מן התבשיל אסור בטרי׳ [one who vows off cooked food is forbidden טרי׳]. So אטריתא in Beitzah{tn:c} fits טריות in Nedarim.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 157,
+   "text": "The word must not be combined with <i>kharbūz</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 157,
+   "text": "<span class=\"cit\">Kohut, <i>Aruch completum</i>, vol. 3, p. 199.</span> קיקיון is wrongly used for the gourd: <span class=\"cit\">Ibn Ezra on Jonah 4:6; Kohut, <i>Aruch completum</i>, vol. 3, p. 71; Kaleb Afendopolo, fol. 17a</span>. This comes from the Septuagint and was preserved among the Jews in Greece, as Kaleb shows <span class=\"cit\">(Blondheim, <i>Échos du Judéo-Hellénisme</i>, p. 166)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 158,
+   "text": "מרחפית, a fruit named between דלעת and קינרס [artichoke] (bad variants קתרוס, קפרס, <span class=\"cit\"><i>Flora</i>, vol. 1, p. 468</span>), Tosefta Oktzin 1 <span class=\"cit\">(p. 687, line 6)</span>. (It is different from מרפייתא, <span class=\"cit\"><i>Flora</i>, vol. 3, p. 246</span>, and has quite another meaning than מחפורת, Tosefta Sheviit 3 <span class=\"cit\">(p. 65, line 9)</span>; Tosefta Maasrot 1 <span class=\"cit\">(p. 81, line 27)</span>; <span class=\"cit\">Schwarz, pp. 202, 318</span>, emends to וממחפרות.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 159,
+   "text": "<i>The gourd</i>, <i>kara</i>, is a food that is hard to digest."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 159,
+   "text": "R. Huna teaches: You may never spit in the presence of your teacher unless you have eaten gourd or barley groats, for these are like lead wire in the body <span class=\"cit\">(Preuss, pp. 96, 670, from Nedarim 49b)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 160,
+   "text": "Dried, burned and ground, the leaves are a remedy (Avodah Zarah 28b)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 161,
+   "text": "<i>Dela'at</i> is named beside נטיעות [saplings]³⁶, beside כרוב [cabbage]¹³, גפן [vine] and קסוס [ivy]⁸, and also ירוקת חמור [squirting cucumber]²¹ᵃ, צנון [radish]¹¹."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 545,
+   "para": 161,
+   "text": "Beside the related קישות, cucumber², and with it פול המצרי [Egyptian bean]³⁰·⁴⁴·⁴⁵; to הפירה [fruit] belong four as subspecies: [p. 546] מלפפונים [melons], אבטיחי׳ [watermelons], דילועין [gourds], קישואין [cucumbers] ⁴⁸·⁴⁹, and hence the four side by side: ³⁴·³⁸·⁴¹·⁴²."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 162,
+   "text": "The gourd is bald and has a hard rind, from which something that causes impurity can be scraped off ¹²."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 162,
+   "text": "To say “shave completely bald,” one says “shave like a gourd,” מגלח כדלעת ⁹."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 163,
+   "text": "The gourd is planted as a field crop ³⁵."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 163,
+   "text": "In contrast to grain it is a <i>yerek</i> [vegetable] ³·³²·³³·⁴¹·⁴⁷."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 164,
+   "text": "Verbs: נטע [to plant] ²·³·⁵·³¹."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 164,
+   "text": "It may be planted in the same spot with the cucumber, but the tendrils must stay apart ²."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 164,
+   "text": "On ¹ see <span class=\"cit\"><i>Flora</i>, vol. 1, p. 293</span>. חתך: the gourd is cut up ⁴⁰·⁴³; it is cut up for the cattle ⁴⁶. עקץ Yerushalmi Sheviit 2 <span class=\"cit\">(34a, line 76)</span>, גרד [to scrape off] ¹²."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 164,
+   "text": "It spreads very much, סבך [to become entangled] ²³·²⁷."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 164,
+   "text": "The ripe gourd can be hollowed out (חקק) and used by children as a toy ¹⁰. דלה, of training the gourd upward as a climbing plant ⁶·⁷·⁸·¹⁴. קשואין [cucumbers] are eaten raw, <i>dela'at</i> is eaten cooked <span class=\"cit\">(R. Ḥananel on Sukkah 56b)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 165,
+   "text": "<i>Aggadic</i>: Gourd, palm heart and wax (קרא קורא קירא) in a dream are mentioned in Berakhot 56b."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 165,
+   "text": "“Gourds,” says an aggadic <i>baraita</i> that R. Yosef transmits <span class=\"cit\">(Bacher, <i>Die Agada der babylonischen Amoräer</i>, p. 103)</span>, “are shown in a dream only to the God-fearing.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 165,
+   "text": "Rashi and R. Nissim — also a variant in Coronel — take the word דלועין apart and cite Isa 38:14 <span class=\"cit\">(<i>Shibbolei ha-Leket</i>, 266)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 165,
+   "text": "R. Nissim, since he knows no traditional explanation, gives his own: the pious are compared to the gourd because the greater they become, the humbler they are: the larger the gourd becomes, the more it presses itself into the earth <span class=\"cit\">(<i>Mafteaḥ</i>, fol. 25a; Berakhot 56b, ed. Romm; Geiger, <i>Wissenschaftliche Zeitschrift</i> 5, p. 436 n.: אין מראין את הדלועין אלא ליראי שמים [gourds are shown only to those who fear Heaven])</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 166,
+   "text": "<i>Ritual</i>: Eaten on Rosh Hashanah as a good omen; a play on words: יקרע, our evil decree shall be torn up!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 166,
+   "text": "<span class=\"cit\">Geonic responsa, <i>Ḥemdah Genuzah</i>, 166.</span> Treated imprecisely in <span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 78, p. 108</span>, as if everything prescribed were served up in one mixture (Keritot 6a; Horayot 12a; Shulchan Arukh, Orach Chayim 583; <span class=\"cit\">Mordechai, Rosh Hashanah, beginning; Ehrentreu, <i>Frankfurter Jahrbuch</i>, offprint, no. 10, p. 57</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 167,
+   "text": "Gourd seeds are eaten in Tehran on the 15th of Shevat <span class=\"cit\">(Grunwald, <i>Mitteilungen</i> 20, p. 151)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 168,
+   "text": "<i>Folklore</i>: Gourd in a dream: R. Nissim on Berakhot 56b. It grows in the moonlight, like the cucumbers: Rashi on Deut 33:14; <span class=\"cit\"><i>Midrash Talpiyyot</i>, 253</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 546,
+   "para": 169,
+   "text": "Roe deer and stag conjured up out of gourds and melons: Yerushalmi Sanhedrin 7 <span class=\"cit\">(25d, line 54)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 170,
+   "text": "[p. 547]^{1}) In certain regions there are people who devour melons and gourds with their eyes <span class=\"cit\">(Menasseh b. Israel, <i>Nishmat Ḥayyim</i>)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 171,
+   "text": "<i>Proverbs</i>: Pepper and gourd: <span class=\"cit\"><i>Flora</i>, vol. 3, p. 54</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 171,
+   "text": "איהו בקרי ואיהי בבוציני [he with gourds, and she with cucumbers], an obscene proverb <span class=\"cit\">(Dukes, p. 96)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 171,
+   "text": "<span class=\"cit\">Tendlau, p. 178</span>: He eats radish, she small radishes <span class=\"cit\">(Perla, <i>Otzar Leshon Ḥakhamim</i>, 25a, 80a–b; Herschberg, <i>Schönheit</i>, p. 17 n. 3; Buber on Aggadat Esther, p. 13; R. Meir b. Baruch, fols. 155c, 157a, Budapest)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 172,
+   "text": "מאה קרי בזוזא <span class=\"cit\">(Dukes, p. 203; Pesachim 113b;{tn:d} Perla, <i>Otzar Leshon Ḥakhamim</i>, no. 3449)</span>: Even if you can get a hundred gourds for a gulden, take them with you all the same [as provisions for the journey]. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 172,
+   "text": "בוצינא טב מקרא <span class=\"cit\">(Dukes, p. 126)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 172,
+   "text": "<span class=\"cit\">Margolis, <i>Grammar</i>, p. 63</span>: Better a cucumber today than a gourd tomorrow. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 172,
+   "text": "Tosafot on Ketubot 83b: Better the cucumber that can be eaten earlier than the late gourd."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 173,
+   "text": "<i>Mishnaic</i> קרויה <i>keruyah</i> — so in Maimonides — is the hollowed-out, dried bottle gourd, whose Arabic names are found above."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 173,
+   "text": "The inside was removed (בני מעיין [the entrails], Tosefta Kelim Bava Metzia 7 <span class=\"cit\">(p. 587, line 1)</span>) and the gourd dried, so that it looked like a bald skull."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 173,
+   "text": "With a piece of one (מטלית ק׳ [a patch of gourd]) a physician repaired the defective skull of a man (Tosefta Oholot 2 <span class=\"cit\">(p. 599, line 7)</span>; Chullin 57b)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 173,
+   "text": "The captive whose head is shorn bald looks like a bottle gourd (דומה לק׳ [like a gourd], Sifrei Devarim 213; <span class=\"cit\">R. Hillel in Friedmann</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 174,
+   "text": "הדוק ק׳ or ח׳ Tosefta Kelim Bava Kamma 3 <span class=\"cit\">(p. 571, line 26)</span>; Yerushalmi Pesachim 3 <span class=\"cit\">(30a, line 23)</span>; Chullin 57b. אבן שבק׳ [the stone in the gourd] Mishnah Shabbat 17:6; Yerushalmi Shabbat 17 <span class=\"cit\">(16b, lines 40–44)</span>; Shabbat 125a; Mishnah Kelim 3:5; Mishnah Parah 5:3; Yerushalmi Eruvin 9 <span class=\"cit\">(25d)</span>; Yerushalmi Chagigah 3 <span class=\"cit\">(79a, lines 22–29)</span>; <span class=\"cit\"><i>Geonica</i>, vol. 2, p. 318</span>. Lined with pitch: <span class=\"cit\">Responsa of the Rosh 19:14, fol. 22a</span>. The reading wavers between <i>hidduk</i> and <i>ḥidduk</i>, which according to Maimonides have the same meaning."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 175,
+   "text": "<i>Ḥ</i> is in Pseudo-Hai, manuscript, on Mishnah Kelim 10:3; <span class=\"cit\">Bacher, Solomon b. Samuel, p. 30, Hebrew</span>; Pseudo-Hai on Mishnah Kelim 3:5, appealing to Megillah 32a, where he also reads <i>ḥ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 175,
+   "text": "Tosefta Kelim Bava Batra 10 <span class=\"cit\">(p. 594, line 30)</span> לחזק, R. Samson of Sens לחוק, but Yerushalmi Shabbat 10 <span class=\"cit\">(12d, line 3)</span> להדיק. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 175,
+   "text": "Tractate Soferim 3:10 מהדקו — יהדקנו [he shall wind it tight] has been corrupted into מחזיק <span class=\"cit\">(Müller, commentary, p. 50)</span> = Megillah 32, where all except Hai read with <i>h</i>, also Meiri, ed. Königsberg, on the passage. After Biblical Hebrew חדק [thorn] with <i>ḥ</i>: <span class=\"cit\">Pesikta de-Rav Kahana, fol. 11a</span>; Eruvin 101, Munich manuscript, <i>Arukh</i>; מתחדקת <span class=\"cit\">Pesikta Rabbati, fol. 33b</span>. With <i>ḥ</i> also Shabbat 78a, manuscripts and <i>Arukh</i>; 125b, Munich manuscript."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 175,
+   "text": "Yoma 72a; Chullin 59b, <i>Arukh</i>. With <i>h</i>: Avodah Zarah 31a; Shabbat 65a, <i>Arukh</i>; Yevamot 102b; Pesachim 109b; Chullin 49b; Shabbat 141a, <i>Arukh</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 176,
+   "text": "The proper name קורייה, קרוייה, קירויה, father of Abba Ḥilfai, does not belong here <span class=\"cit\">(Jastrow, p. 1413)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 547,
+   "para": 177,
+   "text": "Here one would have to mention Mishnaic and Jewish Aramaic קומקם, a vessel, which is borrowed from κουκούμον <span class=\"cit\">(Sophocles, p. 685)</span>, <i>cucuma</i> [kettle] <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, vol. 2, p. 511)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 178,
+   "text": "[p. 548] אבטא (variant אכטא) is not a gourd vessel: Tosafot on Avodah Zarah 34b. On the word: <span class=\"cit\">Cassel, <i>Teshuvot ha-Geonim</i>, fol. 42a; Harkavy, <i>Teshuvot ha-Geonim</i>, p. 23</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 179,
+   "text": "<i>Aramaic</i>: ᵃ) קרעא ᵇ) ܩܪܥܐ ᶜ) ܩܪ̈ܐܐ, ᵈ) Neo-Syriac ܩܪܐ *), ᵉ) קָרא **), often written קארא: Berakhot 36a; Bava Batra 88a; Megillah 12a."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 180,
+   "text": "Named “the bald one” from its smooth rind. Root קרע, קרח, ܩܪܚ — أَقرع [bald] and قرع, fifth form: to have a shaven head. — ᵃ) <span class=\"cit\">Cassel, <i>Teshuvot ha-Geonim</i>, fol. 41b</span>; Pseudo-Hai on Mishnah Oktzin 1:6."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 181,
+   "text": "ᶜ) <span class=\"cit\"><i>Geoponica</i>; Syriac translation of Galen, p. 277; Barhebraeus, <i>List</i>, no. 190</span>, and likewise Ḥunayn for κολοκύνθη."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 181,
+   "text": "<span class=\"cit\">Gottheil, <i>Folk-Medicine</i>, p. 28; Duval and Berthelot, vol. 2, passim.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 181,
+   "text": "Arabic قرع is borrowed from Syriac <span class=\"cit\">(Fraenkel, p. 143)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 181,
+   "text": "The chemist’s flask, too, is called so in Arabic: <span class=\"cit\">E. Wiedemann, <i>Beiträge</i>, no. 24, pp. 77–79</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 182,
+   "text": "ᵇ) <span class=\"cit\">Nöldeke: Land, <i>Anecdota</i>, vol. 2, p. 46; Barhebraeus, <i>Grammar</i>, vol. 1, p. 206; Payne Smith, col. 3764</span>. ܩܪܥܘܢܐ <span class=\"cit\">col. 3755</span>, ܩܪܥܘܢܝܬܐ Ephrem on 2 Kgs 4:39 for the Peshitta’s ܦܩܘ̈ܥܐ [colocynths]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 183,
+   "text": "ᵈ) <span class=\"cit\">Payne Smith, col. 3726</span>; <i>karri</i> <span class=\"cit\">(Duval, <i>Salamas</i>, p. 14; Maclean)</span>; <i>kár'a</i> <span class=\"cit\">(Socin, <i>Neuaramäische Dialekte</i>, p. 166)</span>. — ܩܪܟܬܐ, a kind of gourd <span class=\"cit\">(Maclean)</span>; ܒܠܟܟܐ, <i>bālākhakī</i>, dried pumpkins <span class=\"cit\">(Maclean)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 184,
+   "text": "ᵉ) קרי קרקוזאי <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 351: ܩܪܡܟܙ ? p. 331)</span> Nedarim 51a; <span class=\"cit\">Kohut, <i>Aruch completum</i>, vol. 3, p. 199; vol. 7, p. 214</span>, conjectures קרבוזאי. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 184,
+   "text": "A vessel קקוזא: <span class=\"cit\"><i>Halakhot Gedolot</i>, p. 158, last line</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 185,
+   "text": "<i>Foreign-language names</i>: <i>cocozza</i> — <i>calabacera</i> <span class=\"cit\">(Blondheim, <i>Parlers</i>, p. XXXVI)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 185,
+   "text": "קורקש <span class=\"cit\"><i>Leket Yosher</i>, vol. 1, p. 129</span>. <i>Kirps</i> + <i>pfeben</i> <span class=\"cit\">Grünbaum, <i>Jüdisch-deutsche Chrestomathie</i>, p. 569</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 186,
+   "text": "<span class=\"cit\">Kaleb, fol. 16b</span>: דלעת = קיקיון = קרא — قرع — קבאק — Spanish <i>zucca</i> — Modern Greek <i>kologiti</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 186,
+   "text": "“There are summer gourds and winter gourds."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 186,
+   "text": "The latter our king brought in from Egypt and had planted in Constantinople, the place where we live."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 186,
+   "text": "From them there developed celery-like, spherical, black ones, which are offered for sale here in winter.”"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 548,
+   "para": 187,
+   "text": "<i>Luffa cylindrica</i> <span class=\"cit\">(L.) Roemer</span>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 548,
+   "para": 188,
+   "text": "Luffa, the net cucumber."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 189,
+   "text": "<span class=\"cit\">Forskål, p. 75</span>, in Egypt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 189,
+   "text": "<span class=\"cit\">Engler and Prantl, p. 25; <i>Flora</i>, vol. 2, p. 171.</span> Badly translated in the Modern Hebrew of Palestine: קשוא הספוג, “sponge cucumber” <span class=\"cit\">(<i>Ha-Sadeh</i> 1, no. 10, p. 30)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 190,
+   "text": "Grows in the tropics of the Old World."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 190,
+   "text": "The fruits, but also the leaves, are eaten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 190,
+   "text": "The fruits of <i>L. acutangula</i> <span class=\"cit\">(L.) Roxb.</span>, too, are eaten unripe like cucumbers."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 548,
+   "para": 190,
+   "text": "This one comes from tropical Asia and has been spread by cultivation throughout the tropics."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 191,
+   "text": "[p. 549] Keimer, April 17, 1927: “In a tendril that is published in the Tell el-Amarna publication I have recognized the luffa."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 191,
+   "text": "After Schweinfurth’s death I found among his papers, which he had given me in the last weeks of his illness, a note that expresses the same opinion.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 192,
+   "text": "I look for the luffa in Mishnaic קרמולין (קי׳, קרומלים, קרומנין, קרמלים <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, p. 397</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 192,
+   "text": "This cannot be cress, for it stands beside cress in Tosefta Sheviit 4 <span class=\"cit\">(p. 67, line 7)</span>, and in Yerushalmi Nedarim <span class=\"cit\">(40b, lines 60, 61)</span> = Yerushalmi Sheviit 2 <span class=\"cit\">(24b, lines 1, 2)</span>{tn:e} it is counted among the Cucurbitaceae."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 192,
+   "text": "דילועין grow on it, and it is adduced in the Yerushalmi on Mishnah Sheviit 2:10, on <i>dillu'in</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 193,
+   "text": "Of the Cucurbitaceae of our region we lack the Semitic name of <i>Bryonia</i> and of <i>Luffa</i>: the latter I look for in קרמולין, which of course is not κρόμμυον [onion] <span class=\"cit\">(Krauss, <i>Talmudische Archäologie</i>, vol. 2, p. 582)</span> and also has no connection with גקרמונין <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, vol. 2, pp. 184a, 565)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 194,
+   "text": "Schweinfurth [letter from Ascherson, November 6, 1903] says that the fruits are not eaten even when unripe, and are even regarded as poisonous."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 194,
+   "text": "He thinks of the similar <i>jarma</i>, the fruit of <i>Citrullus vulg.</i> var. <i>colocynthoides</i>, an intermediate form between watermelon and colocynth, of which only the roasted seeds are eaten, not the flesh."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 194,
+   "text": "On the Nile islands near Aswan the plant gives the impression of one growing wild."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 194,
+   "text": "Below, p. 550."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 195,
+   "text": "Luffa is cultivated in Palestine, as L. Grünhut wrote to me (January 2, 1898)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 195,
+   "text": "In popular speech it is called <i>liff</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 195,
+   "text": "Grünhut asked around among the Sephardim, but <i>karmulin</i> was unknown to them."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 196,
+   "text": "Prof. Israel Lewy (November 5, 1903): “By ק׳ are to be understood the leaves of the <i>dillu'im</i>, as follows from עד שלא עשו דלועים [before they have produced gourds]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 196,
+   "text": "People ate the leaves, as with cress."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 196,
+   "text": "They might be imported, but not exported.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 197,
+   "text": "On שושנת כרמל see <span class=\"cit\"><i>Flora</i>, vol. 2, p. 171</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 198,
+   "text": "In Arabic قُرْمُل means something quite different."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 198,
+   "text": "<span class=\"cit\">Dozy</span>: <i>ardoise</i> [slate]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 198,
+   "text": "<span class=\"cit\">Schweinfurth, pp. 74, 111</span>: <i>qarmal</i>, <i>qermel</i>, <i>Zygophyllum simplex</i> S. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 198,
+   "text": "<i>Tāj el-ʿarūs</i>, from Dīnawarī: a tree."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 199,
+   "text": "A Sanskrit name for luffa: <i>ghoṣa</i> <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 71, p. 17)</span>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 549,
+   "para": 200,
+   "text": "<i>Ecballium Elaterium</i> <span class=\"cit\">Rich.</span>"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 549,
+   "para": 201,
+   "text": "Squirting cucumber, ass’s cucumber."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 202,
+   "text": "A characteristic plant of the Mediterranean region <span class=\"cit\">(Engler and Prantl, p. 26; Tschirch, vol. 2, p. 1606)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 202,
+   "text": "A description of how it bursts open: <span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 65, p. 345</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 549,
+   "para": 203,
+   "text": "Aaronsohn (October 22, 1910) took <i>pakku'a</i> to be <i>Ecb. Elat.</i>, not colocynth <span class=\"cit\">(<i>Orientalistische Literaturzeitung</i>, 1912, p. 559)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 204,
+   "text": "[p. 550]^{1}) <i>Mishnaic</i>: ירוקת חמור Mishnah Oholot 8:1; Pseudo-Hai and Maimonides, ed. Derenbourg. Variant in the Naples edition and in Adeni: המור."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 204,
+   "text": "Modern Hebrew of Palestine: <span class=\"cit\"><i>Ha-Sadeh</i> 2, p. 29</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 205,
+   "text": "Pseudo-Hai: قثّاء الحمار [ass’s cucumber] <span class=\"cit\">(<i>Monatsschrift</i> 59, pp. 114 f.)</span> (קשואי חמורים)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 205,
+   "text": "Likewise Maimonides = علقم."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 205,
+   "text": "<i>Arukh</i>: פקועות שדה [wild colocynths]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 205,
+   "text": "<span class=\"cit\">Bacher, <i>Tanchum</i>, p. 17 n.</span>: <i>yerokat ḥamor</i>, bitter like <i>ḥanḍal</i> [colocynth], both remedies against excess phlegm."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 206,
+   "text": "דדי האתון [the teats of the she-ass], in the Modern Hebrew of Palestine, literally for بزّ الحمار <span class=\"cit\">(<i>Sefer ha-Shanah</i>, vol. 1, p. 318)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 206,
+   "text": "Ha-Reubeni takes <i>yerokat ḥamor</i> to be a euphemism for <i>betzat ḥamor</i> [ass’s testicle]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 207,
+   "text": "<span class=\"cit\">Einhorn (<i>Torat Avodat ha-Adamah</i>, p. 106)</span> wrongly: colocynth."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 207,
+   "text": "A mistaken conjecture: <span class=\"cit\">Ehrentreu, <i>Frankfurter Jahrbuch</i> 7, offprint, p. 27</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 208,
+   "text": "<i>Arabic</i>: ᵃ) فقوس الحمير from the neighborhood of Biskra <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 65, p. 345)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 208,
+   "text": "Also خيار الحمار <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 429)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 209,
+   "text": "ᵇ) قثّاء الحمار <span class=\"cit\">Meyerhof, p. 352; Guigues</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 209,
+   "text": "Ḥunayn: σίκυς ἄγριος [wild cucumber] — ܩܛ̈ܝ ܚܡܪ <span class=\"cit\">Bar Bahlul, pp. 1347, 1762; likewise <i>Geoponica</i></span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 209,
+   "text": "<span class=\"cit\">Syriac translation of Galen, p. 296; Barhebraeus, <i>List</i>, no. 191.</span> קשואי חמורים Asaf <span class=\"cit\">(Kroner, <i>Maimonides</i>, passim)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 210,
+   "text": "ᶜ) <i>elatērion</i> ܥܨܪܐ ܕܩܛ̈ܝ ܚܡܪ [juice of the ass’s cucumber] <span class=\"cit\">Barhebraeus, <i>List</i>, no. 73; Bar Bahlul, p. 171</span>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 550,
+   "para": 211,
+   "text": "<i>Citrullus vulgaris</i> <span class=\"cit\">Schrad.</span>"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 550,
+   "para": 212,
+   "text": "Watermelon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 213,
+   "text": "The wild form is in the dry tropical tracts of Africa; the large, improved one will have arisen only at a comparatively late time."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 213,
+   "text": "A pictorial representation is offered only by a drawing in the Book of the Dead papyrus of the 21st Dynasty."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 213,
+   "text": "A hieroglyphic name is not known."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 213,
+   "text": "The meaning of <i>bddwkꜣ</i> is doubtful: in any case it does not belong with <i>baṭṭīkh</i> <span class=\"cit\">(Keimer, p. 17; Hehn, p. 324)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 213,
+   "text": "Its home is looked for in southern Africa <span class=\"cit\">(Engler and Prantl, p. 27)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 214,
+   "text": "<i>Citr. vulg.</i> var. <i>colocynthoides</i> <span class=\"cit\">Schwf.</span> is known in ancient Egypt from finds and representations; in modern Egypt it is much planted, as <i>jurma</i>, for the oil content of its seeds <span class=\"cit\">(Buschan, <i>Vorgeschichtliche Botanik</i>, p. 151; Schweinfurth, <i>Priestergräber</i>, p. 158)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 214,
+   "text": "Market cry in Cairo: <i>burūrlusíh</i>, because those from Burlos are famous."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 214,
+   "text": "<span class=\"cit\">Seetzen, vol. 3, p. 234</span> بُرُلْسِىّ <span class=\"cit\">vol. 4, p. 457; Forskål, p. 169</span> <i>battīkh brullosi</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 214,
+   "text": "Above, p. 549."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 215,
+   "text": "<i>Region</i>: In 1923, 25,000 kg + 240 kantar of watermelons were harvested in the colony of Ḥadera <span class=\"cit\">(Ruppin, <i>Landwirtschaftliche Kolonisation in Palästina</i>, 1925, p. 106)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 216,
+   "text": "<i>Biblical Hebrew</i>: אבטיח, plural; Septuagint πέπων."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 216,
+   "text": "<span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, p. 352; Hehn, p. 324; Rosenmüller, p. 98; Hengstenberg, <i>Egypten und die Bücher Mosis</i>, p. 222.</span> Samaritan בטחה. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 216,
+   "text": "<span class=\"cit\">Grimme, <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 68, p. 269</span>: a Hittite loanword??"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 550,
+   "para": 217,
+   "text": "Badly translated אבטיחי מים [water melons], <span class=\"cit\">Bloch, vol. 2, p. 222b</span>. מלאכת האבטיח [the work of the watermelon] <span class=\"cit\"><i>Kiryat Sefer</i> 3, p. 197</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 551,
+   "para": 218,
+   "text": "[p. 551] <i>Mishnaic</i>: <span class=\"cit\">Guttmann, <i>Mafteaḥ</i>, vol. 1, p. 145</span>. Singular אבטיח ¹ Mishnah Kilayim 1:8. — ² Yerushalmi Kilayim 1 <span class=\"cit\">(27a, lines 12 ff.)</span> — ³ Mishnah Terumot 3:1. — ⁴ Tosefta Terumot 7 <span class=\"cit\">(p. 38, line 26)</span> (= Yerushalmi Avodah Zarah 2 <span class=\"cit\">(41d, line 21)</span>). — ⁵ Mishnah Maasrot 1:5. — ⁶ Mishnah Maasrot 2:6; Tosefta Maasrot 2 <span class=\"cit\">(p. 83, line 23)</span>. — ⁷ Yerushalmi Maasrot 2 <span class=\"cit\">(50a, line 3)</span>; Mishnah Maasrot 3:9. — ⁸ Yerushalmi Maasrot 1 <span class=\"cit\">(48d, line 39)</span>. — ⁹ Tosefta Shabbat 14 <span class=\"cit\">(p. 131, line 23)</span>. — ¹⁰ Mishnah Eduyot 3:3. — ¹¹ Mishnah Oktzin 2:3. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 551,
+   "para": 218,
+   "text": "ים — Plural ¹² Tosefta Kilayim 1 <span class=\"cit\">(p. 73, line 22)</span>. — ¹³ Mishnah Terumot 8:6. — ¹⁴ Mishnah Maasrot 1:4. — ¹⁵ Mishnah Maasrot 2:6. — ¹⁶ Tosefta Maasrot 1 <span class=\"cit\">(p. 81, line 23)</span>. — ¹⁷ Yerushalmi Maasrot 1 <span class=\"cit\">(49a, line 17)</span>. — ¹⁸ Tosefta Pesachim 1 <span class=\"cit\">(p. 153, line 3)</span>. — ¹⁹ Tosefta Nedarim 4 <span class=\"cit\">(p. 279, line 14)</span>. — ²⁰ Yerushalmi Nedarim 7 <span class=\"cit\">(40b, line 70)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 551,
+   "para": 219,
+   "text": "Adjective סרוח [spoiled] ³."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 551,
+   "para": 219,
+   "text": "Verbs: נימוק (מקק), rotted ¹¹, ניקר, gnawed ⁴·⁹, סופת *), to cut off in slivers ⁶·⁷; שלק ⁵."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 551,
+   "para": 219,
+   "text": "Proper name: ben Batiḥa <span class=\"cit\">(Geiger, <i>Nachgelassene Schriften</i>, vol. 3, p. 136)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 551,
+   "para": 220,
+   "text": "In Yerushalmi Kilayim 1 <span class=\"cit\">(27a)</span> R. Yudan b. Menasheh teaches: If one takes a seed from the upper end (פיטמה) of the chate cucumber (<i>kishut</i>) and plants it, a watermelon (אבטיח) comes of it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 551,
+   "para": 220,
+   "text": "From the seed planted from the upper end of the watermelon there comes a sugar melon (מלפפון)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 551,
+   "para": 220,
+   "text": "R. Judah teaches: The sugar melon (מלפפון) comes by its origin from mixed kinds: if one plants a seed from the upper end of the watermelon and an apple seed — here too, by mistake, <i>pitma</i> — in one hole, they grow together and become a hybrid, and that is why the fruit that has arisen in this way is called in Greek <i>mēlo</i> [apple] + <i>pepōn</i> [melon]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 551,
+   "para": 220,
+   "text": "That is an etymological folk belief."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 551,
+   "para": 221,
+   "text": "It was a widespread superstition of gardeners that the seeds of Cucurbitaceae yield different offspring according to the part of the fruit from which the seed comes."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 551,
+   "para": 222,
+   "text": "Of the gourd <span class=\"cit\">Pliny 19.24</span> says: The seeds nearest the neck give slender fruits (<i>proceres</i>), the lowest ones the same, the middle ones round fruits, and those lying at the sides thick and shorter ones."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 551,
+   "para": 223,
+   "text": "<span class=\"cit\">Palladius 4.9.16; Lenz, p. 496</span>: It is a peculiarity of gourds that the seeds from their neck (<i>cervix</i>) give long and narrow fruits, those from the belly thicker ones, and those from the bottom broad ones, if they are planted with the tip turned downward."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 551,
+   "para": 224,
+   "text": "Columella states <span class=\"cit\">(10.381 ff., ed. Bipontina)</span> how the bottle gourd can be given different shapes, according to whether the seed is taken from the middle or from the ends of the fruit. [p. 552]^{1}) Likewise <span class=\"cit\">11, p. 460, ed. Bipontina</span>: <i>de media parte cucurbitae semen … posito, ut fiat incrementi vastioris</i> [when seed from the middle part of the gourd is planted …, so that it may become of larger growth]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 225,
+   "text": "<i>Syriac</i>: ᵃ) ܦܛܝܚܐ (ᵇ) ܒܛܝܟܐ) Peshitta, Num 11:5; <span class=\"cit\">Barhebraeus, <i>List</i></span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 225,
+   "text": "Isa 1:8, <span class=\"cit\">Hoffmann, <i>Opuscula Nestoriana</i>, p. 107</span>: ܒܡܩܛܝܐ ܕܦܛܝ̈ܚܐ [in a field of watermelons]. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 225,
+   "text": "<span class=\"cit\">Aphrahat, Barhebraeus, Ephrem, Jacob of Serugh.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 225,
+   "text": "The glossographers put for it ᶜ) بطّيخ <span class=\"cit\">(Ḥunayn, Bar Ali, Bar Bahlul, Codex Huntington, <i>Lexicon Adlerianum</i>)</span>, also for ᵈ) πέπων, Bar Ali: ᵃ) = ᶜ): ܡܠܦ̈ܘܢܐ : ܒܠܫܢܐ ܐܬܪܝܐ [melons: in the local language]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 225,
+   "text": "Arabic ᶜ) is a loanword <span class=\"cit\">(Fraenkel, p. 140)</span>, ᵇ) is transcribed from Arabic. ᵈ) is translated ܦ̄ ܒܫܝ̈ܠܬܐ بطيخ مستوى [ripe melon]. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 225,
+   "text": "<span class=\"cit\">Payne Smith, col. 1239</span> ܚܙܘܪ̈ܝ ܦ̄ [apples of melon] is a bad translation of <i>mēlopepōn</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 226,
+   "text": "<i>Neo-Syriac</i>: ܦܛܝܚܐ <span class=\"cit\">(Maclean, p. 249)</span>. <i>shiptíyi</i> ܫܦܬܝܐ <span class=\"cit\">(p. 310)</span>, <i>pastèques</i> [watermelons] (<i>shpt.</i>, melon, <span class=\"cit\">Tschirch, vol. 1, p. 470</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 226,
+   "text": "<span class=\"cit\">Duval, <i>Salamas</i>, p. 14</span>: ܗܢܕܘ̈ܝܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 226,
+   "text": "<span class=\"cit\">Socin, <i>Neuaramäische Dialekte</i>, p. 76</span>: <i>shiptíyi</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 226,
+   "text": "<span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 68, p. 203</span>: ܗܢܘܟܝܐ, read ܗܢܕܘܝܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 227,
+   "text": "<i>Arabic</i>: <i>baṭṭīkh aḥmar</i> [red melon], watermelon, <i>b. aṣfar</i> [yellow melon], sugar melon <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 30, p. 138; Clément-Mullet, <i>Journal Asiatique</i> 15 (1870), p. 98; Diez, 3rd ed., vol. 2, p. 163)</span>: <i>pateca</i>, Portuguese, watermelon; Spanish <i>albudega</i>, <i>albudeca</i>, a kind of melon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 227,
+   "text": "In Spanish also <i>batehas</i> <span class=\"cit\">(Grünbaum, <i>Neue Beiträge</i>, p. 245 n.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 228,
+   "text": "Proverb: <i>elwāḥid mǟ biqdar yäḥmil baṭṭīkhten fī īd waḥāde</i>, No one can carry two melons in one hand = No one can serve two masters <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 21, p. 130)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 229,
+   "text": "Among Jews: <span class=\"cit\">Nathan, <i>Anonymes Wörterbuch</i>, p. 23</span>. אלבטיך <span class=\"cit\"><i>Kaftor va-Feraḥ</i>, fol. 78a</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 230,
+   "text": "The seed of the watermelon, لبّ: <span class=\"cit\">Seetzen, vol. 4, p. 460</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 231,
+   "text": "<i>Physicians</i>: بطّيخ الهندى [the Indian melon] <span class=\"cit\">Kroner, <i>Maimonides</i>, passim</span>. بطّيخ <span class=\"cit\">Kroner, <i>berīūt</i>, German, pp. 66, 71</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 232,
+   "text": "Nuwairī in <span class=\"cit\">E. Wiedemann, <i>Beiträge</i>, no. 51, p. 163</span>: according to Thaʿālabī: when it first appears, <i>qaʿsar</i>, then <i>khaḍaf</i>, then <i>quḥḥ</i>, and at last <i>biṭṭīkh</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 232,
+   "text": "Kinds of the cultivated one: <i>alhindī</i> [the Indian], <i>al-ṣīnī</i> [the Chinese] (<i>sindi</i>, <span class=\"cit\">Dozy, vol. 1, p. 457</span>), <i>al-khurāsānī</i> [the Khurasanian], in Egypt <i>al-ʿabdalī</i> *), in the Maghreb <i>dallā</i>, in the Hijaz <i>ḥabḥab</i>, in Syria <i>al-dabash</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 232,
+   "text": "A longish kind in Syria is <i>shāmām</i> (ܫ̈ܡ̈ܡ̈ܐ, Neo-Syriac, melon, <span class=\"cit\">Payne Smith, col. 4211</span>), in Iraq <i>dastbūya</i> (<i>dastnabūna</i>, <i>dastnabu</i> <span class=\"cit\">Dozy, vol. 1, p. 441; Ibn al-Bayṭār</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 232,
+   "text": "Hess remarks on this: In central Arabia <i>barṭīkh</i> is the general expression for <i>Cucumis</i> and <i>Cucurbita</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 232,
+   "text": "In Egypt it is the watermelon, in Yemen the melon or the watermelon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 232,
+   "text": "In Syria <i>dibshī</i> for the watermelon, in northern Syria <i>jibes</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 552,
+   "para": 233,
+   "text": "<span class=\"cit\">Kaleb, fol. 16a</span>: בטיח ᵃ) א׳ שיפי, Arabic, as large as a ten-year-old boy, is green, without flesh, filled only with juice, which is scooped out with spoons or glasses; ᵇ) <i>biṭṭīkh ʿabdullabī</i>, bulging in the middle [p. 553]^{1}) and narrowed at the ends; ᶜ) <i>b. ḥabeshī</i> [Abyssinian melon]: fruit and water, something between ᵃ) and the usual watermelon, which is all flesh; ᵃ–ᵇ) grows in Egypt, not in Romania. ᵈ) ב׳ דומירי, the kind usual in Constantinople, mostly green, but also white and also celery-black. ᵉ) ב׳ אבדר, the Indian or Egyptian one, in Greek <i>karpuz</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 553,
+   "para": 233,
+   "text": "Then there are also some the size of an apple, inedible, used as toys, Modern Greek מלגירא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 553,
+   "para": 234,
+   "text": "<i>Foreign-language names</i>: <i>phedium</i> <span class=\"cit\">(Jos. Perles, <i>Beiträge</i>, p. 137)</span>, קאווען [watermelon] <span class=\"cit\">(Strack, <i>Jüdisches Wörterbuch</i>)</span>, Polish."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 553,
+   "para": 235,
+   "text": "<i>Bryonia</i>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 553,
+   "para": 236,
+   "text": "Bryony."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 553,
+   "para": 237,
+   "text": "<i>Bryonia cretica</i> <span class=\"cit\">L.</span>, <i>vitis alba</i> [white vine]. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 553,
+   "para": 237,
+   "text": "<i>Br. alba</i> <span class=\"cit\">L.: Fraas, p. 102</span>, ἄμπ. μέλ. [black vine], bryony with black fruits <span class=\"cit\">(Engler and Prantl, p. 26; Fraas, p. 102)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 553,
+   "para": 238,
+   "text": "<span class=\"cit\">Asaf, ed. Venetianer, p. 135.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 553,
+   "para": 238,
+   "text": "Asaf confused βρύον, lichen, and <i>bryonia</i>. He also knows פשרשתין for <i>Bryonia</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 553,
+   "para": 239,
+   "text": "ᵃ) <i>Syrians</i>: <i>Bryonia cretica</i> <span class=\"cit\">L.</span> ¹ ܦ̈ܫܪܐ (<span class=\"cit\">Vullers</span> ² فَاشِرَا *) “Syriac”) [Synonyms: ³ هزارجشان — ⁴ ܓܘܦܢܐ ܚܘܪܐ [white vine], <span class=\"cit\">Syriac translation of Galen, p. 251; Barhebraeus, <i>List</i>, no. 17</span> — ⁵ ܣܬܐ ܚܘܪܬܐ [white vine]], named from its strongly purgative root. ܓܠܝܠܘܛܢ, ⁶ ܓܠܝܠܘܦܛܢ, variant, <span class=\"cit\">Bar Bahlul, p. 496</span> = ¹ + ³ ܗܙܪ ܓܘܫܢ <span class=\"cit\">Salmasius, <i>De homonymis hyles iatricae</i>, p. 76; Payne Smith, col. 730</span>, conjectures μήλωθρον? χελιδόνιον?? —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 553,
+   "para": 239,
+   "text": "Gabriel has ³ for Dioscorides’ ἀρχέζωστις <span class=\"cit\">(Bar Bahlul, p. 295)</span>; <span class=\"cit\">p. 1541</span> for κέδρωστις, <span class=\"cit\">p. 826</span> for τριχομανές <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 279)</span>. — ⁷ ܐܠܦܫܪܐ, female bryonia — white <i>ampelos</i> [vine] <span class=\"cit\">Bar Bahlul, p. 178</span>. <i>Alphesora</i>: <span class=\"cit\">Mowat, <i>Alphita</i>, p. 5</span>, <i>vitis alba</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 553,
+   "para": 240,
+   "text": "ᵇ) <i>Bryonia alba</i> <span class=\"cit\">L.</span> ⁸ ܦܫܪܫܬܝܢ, [⁹ ܓܘܦܢܐ ܐܘܟܡܐ [black vine] <span class=\"cit\">Syriac translation of Galen, p. 251; Syriac translation of Dioscorides; Barhebraeus, <i>List</i>, no. 18</span>, ¹⁰ ܣܐܬܐ ܐܘܟܡܬܐ [black vine], from Greek ¹¹ ἄμπ. μέλ.], that is, digesting sixty, named from its strongly purgative root."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 553,
+   "para": 241,
+   "text": "⁸ <span class=\"cit\">Bar Bahlul, p. 1645</span> ¹² شستبدان, شستباداز, ششبندان, the male bryonia = ¹⁰. ¹³ كرم اسود [black vine]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 553,
+   "para": 241,
+   "text": "<span class=\"cit\">Ibn al-ʿAwwām, vol. 2a, p. 371</span> بريون, Persian ¹ = فاشرشتين, Persian."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 553,
+   "para": 242,
+   "text": "¹² <span class=\"cit\">Bar Bahlul, pp. 164, 191, 178; index, p. 220; Lagarde, <i>Gesammelte Abhandlungen</i>, p. 39, line 17.</span> The explanation شستبداز is given in Bar Bahlul by Abdos b. Yazdpanāh <span class=\"cit\">(Duval, Bar Bahlul, <i>prooemium</i>, p. XIII)</span> on <i>bryonia</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 553,
+   "para": 242,
+   "text": "Nothing seems to speak against his being the physician ʿAbdos named in Ibn Abī Uṣaybiʿa."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 553,
+   "para": 242,
+   "text": "This name is so rare that our ʿAbdos b. Yazdpanāh is probably meant."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 553,
+   "para": 242,
+   "text": "The passage of Ṭabarī that Duval adduces does not stand in [p. 554] our edition, but de Goeje already pointed out that certain parts of our text of Ṭabarī give only an extract."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 554,
+   "para": 242,
+   "text": "It would have to stand in the account of the death of Muʿtaḍid."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 554,
+   "para": 242,
+   "text": "But the very fact that in the edition the death of so important a prince as Muʿtaḍid is dealt with in a few lines leads to the conclusion that here we have only an excerpt (Nöldeke, November 25, 1912)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 554,
+   "para": 243,
+   "text": "The name: digesting sixty, ܦܫܪ ܫܬܝܢ; Persian شست “60,” گُداز = بداز “digesting.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 554,
+   "para": 243,
+   "text": "Correct is شستبداز <span class=\"cit\">(Muwaffaq, p. 101)</span>, ششبداز <span class=\"cit\">(Bar Bahlul, p. 1645)</span>. [Original initial <i>w</i> becomes in New Persian, of course, either <i>b</i> or <i>g</i>, and <i>vi</i> becomes <i>bi</i> or <i>gu</i>; both sometimes occur in the same word. Nöldeke.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 554,
+   "para": 244,
+   "text": "On ³ one should recall the Syriac name <i>hugadessi</i> in <span class=\"cit\">Apuleius 67</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 554,
+   "para": 244,
+   "text": "<span class=\"cit\">Dioscorides, vol. 2, p. 329, ed. Wellmann</span>: Syriac for <i>Bryonia</i> = ἄμπ. λευκή [white vine]: λαλλαβιαρια, read <i>satta ḥewwarta</i> [white vine]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 554,
+   "para": 244,
+   "text": "In Pseudo-Apuleius, Cilician: <i>galliadiana</i>?"
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Prof. Israel Lewy by letter (November 10, 1903): והירק is to be read. Compare the Yerushalmi on the passage and <span class=\"cit\">Sifra, ed. Weiss, fol. 87b</span>.",
+   "page": 532
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 590)</span>: <b>533</b>, line 1: Gaubari.",
+   "page": 533
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 508)</span>: <b>534</b>, line 10: S. Krauss: “<i>Arukh</i>, manuscripts: פי׳ מעי הקשות [explanation: the inside of the cucumber]; <span class=\"cit\">Kohut, <i>Aruch completum</i>, vol. 4, p. 76</span>: מעי אבטיח [the inside of the watermelon]. Consequently טרז is only the seed and not a kind of cucumber.” מעי is not the seed but the pulp.",
+   "page": 534
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 508)</span>: <b>536</b>, note: Stones on Mount Carmel, melons cursed by Elijah <span class=\"cit\">(<i>Ha-Ishah</i>, 4th year, no. 1, January 1932)</span>.",
+   "page": 536
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "“Melons from Mount Carmel,” حجراليهود [Jews’ stone] <span class=\"cit\">Ruska, <i>Steinbuch</i>, p. 18a</span>: <i>Cidaris glandaria</i>.",
+   "page": 536
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 590)</span>: <b>537</b>, line 18: ripens.",
+   "page": 537
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 590)</span>: <b>539</b>, line 4 from the bottom: <i>pekuot</i>.",
+   "page": 539
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "ܓܕܐ bitterness, transferred to the colocynth <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 388)</span>.",
+   "page": 539
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 508)</span>: <b>540</b>: מתוק [sweet] <span class=\"cit\">Ben-Yehuda, vol. 7, p. 3442</span>.",
+   "page": 540
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Parḥon: כמהין פטריות, truffles and mushrooms. <span class=\"cit\">Kohut, <i>Aruch completum</i>, vol. 6, p. 403</span>, believes that פקיעין, Tosefta Sotah 7 <span class=\"cit\">(p. 307, line 8)</span> (Yerushalmi 10 <span class=\"cit\">(18d, line 72)</span>), is named after the <i>pakku'ot</i> that grow there. S. Klein agrees with this opinion by letter.",
+   "page": 540
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "Wrongly <span class=\"cit\">Brockelmann, p. 193</span>: aloe.",
+   "page": 540
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 590)</span>: <b>543</b>, line 11: <i>cyathus</i>. — Line 4 from the bottom: <i>Karäertums</i>.",
+   "page": 543
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 508)</span>: <b>543</b>, line 1: <span class=\"cit\"><i>Frankfurter Jahrbuch</i> 18, p. 288a</span>. — Line 7 from the bottom: עלין שלדלועין = טרפי דקרא [gourd leaves] <span class=\"cit\"><i>Festschrift Seminar Budapest</i>, p. 83; p. 80</span> אובלא דקצרי דלעת ובראשו קנה ארוך וזולף בה כובס מים על הבגדים [the fullers’ אובלא: a gourd with a long tube at its end, with which a launderer sprinkles water on the clothes].",
+   "page": 543
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 508)</span>: <b>544</b>: S. Klein, April 7, 1929: “<span class=\"cit\">Jakob Obermeyer, <i>Die Landschaft Babylonien</i>, pp. 35 f.</span>, says: According to Mar Samuel’s explanation, Nedarim 51a, the ד׳ הרמוצה are gourds: קרא קרקוזאי, called in the Mishnah after their place of origin, Harmish, הרמאס = הרמוץ. The Hirmas, the sister river of the Khabur, joins it above Qarqisia (Circesium). According to <span class=\"cit\"><i>Flora</i>, vol. 1, pp. 544 ff.</span>, this will hardly be right.”",
+   "page": 544
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "ᵃ) וקרוותא ᵇ) קרייא. ᵃ) Variants וכרובתא and וק׳, Siponto וקרווצא: Yerushalmi Orlah 3 <span class=\"cit\">(63b, line 9)</span>; Yerushalmi Nedarim 7 <span class=\"cit\">(40b, line 58)</span>; R. Samson of Sens on Mishnah Kilayim 2:11.",
+   "page": 544
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "Roasted, the turban gourd, <i>C. melopepo</i> <span class=\"cit\">L.</span>, tastes best: they are called artichokes of Jerusalem <span class=\"cit\">(Oken, p. 831)</span>.",
+   "page": 544
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "***)",
+   "text": "On occasion he remarks on this: If one bores through a bitter gourd and fills it with water, whoever drinks from it at the upper opening will vomit, and whoever drinks at the lower one will get diarrhea.",
+   "page": 544
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 508)</span>: <b>547</b>, line 11: Wrongly in <span class=\"cit\">Schlesinger, <i>Satzlehre</i>, p. 24</span>: small and large gourd.",
+   "page": 547
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "<span class=\"cit\">Gesenius, <i>Maltesische Sprache</i>, p. 64</span>: <i>qargha</i>, cucumber?",
+   "page": 548
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "A cupping vessel is not קרי but קרני [horns], Shabbat 129b, manuscript and R. Ḥananel.",
+   "page": 548
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 508)</span>: <b>550</b>: F. Perles: with אבטיח belongs also הבטח, “tub,” trough, Mishnah Oholot 12:3, like Arabic בטחה, בטח [?]. — Line 11: Ha-Reubeni, May 4, 1927: various names: <i>qaṣṣe, kussat el-kelb, qaṭṭa, faquʿa.</i> He has seen that it is eaten by <i>asses</i>.",
+   "page": 550
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "The word is said to have two different meanings, but these still need closer investigation. Yerushalmi Ma'aser Sheni 2 <span class=\"cit\">(50a, line 3)</span>;{tn:f} Tosefta Shabbat 14 <span class=\"cit\">(p. 131, line 3)</span>; Shabbat 124b;{tn:g} Bava Metzia 89b (<span class=\"cit\"><i>Halakhot Gedolot</i></span> ישפות), 145a;{tn:h} Avodah Zarah 50b, next to last line; Tosefta Kelim Bava Metzia 1 <span class=\"cit\">(p. 579, line 18)</span>. The Persian explanation, <span class=\"cit\">Kohut, <i>Aruch completum</i>, vol. 6, p. 115</span>, is to be struck out, with Bacher.",
+   "page": 551
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 508)</span>: <b>552</b>, line 9 from the bottom: משמאמאת <span class=\"cit\">Ibn al-Bayṭār, vol. 1, pp. 149, 420</span>.",
+   "page": 552
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Hess: The yellow watermelon in Egypt, <i>ʿabdellāwī</i>, is the <i>Chate</i> cucumber. See above, Cucumber, <span class=\"cit\">p. 530</span>.",
+   "page": 552
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 508)</span>: <b>553</b>: On פשרשתין, <span class=\"cit\">Bar Ali, ed. Gottheil, p. 293</span>, whom K. [Karmsedinaya], in Payne Smith, copies out, has the gloss סנידא רבא; in <span class=\"cit\">Payne Smith, col. 3311</span>, סנידא רבא (<i>karshūnī</i> [Arabic in Syriac script]). Gottheil notes the variant סנבד אבאר.",
+   "page": 553
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "<span class=\"cit\">Vullers</span>: ἄμπ. λευκή = ³ = كرمة البيضة [the white vine]. <span class=\"cit\">Vullers</span> also نخوش. — <span class=\"cit\">Vullers, vol. 1, p. 278</span>: بوطانيه, <i>bryonia</i>, is <i>abutamnia</i>, <i>batanūta</i> <span class=\"cit\">(Dioscorides, vol. 1, p. 676, ed. Sprengel; vol. 2, p. 331, ed. Wellmann)</span>.",
+   "page": 553
+  }
+ ],
+ "warnings": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "In the usual count of the Mishnah it is Bava Kamma 8:1; in the Yerushalmi it is halakhah 3 of the chapter."
+  },
+  {
+   "id": "b",
+   "text": "So in the print; the leaf, 12c, is in chapter 10 (Yerushalmi Shabbat 10:2), where the basket of cucumbers and gourds is mentioned."
+  },
+  {
+   "id": "c",
+   "text": "The print has “b.”, Löw’s sign for the Bavli; by the sense Yerushalmi Beitzah is meant (1:9 in Sefaria’s count)."
+  },
+  {
+   "id": "d",
+   "text": "Pesachim 113a in the Vilna edition."
+  },
+  {
+   "id": "e",
+   "text": "Leaf 34b of Yerushalmi Sheviit is meant (the end of chapter 2, 2:7 in Sefaria’s count)."
+  },
+  {
+   "id": "f",
+   "text": "So Löw prints it; the passage is in Yerushalmi Maasrot 2 (50a, line 3), source 7 in the list above."
+  },
+  {
+   "id": "g",
+   "text": "The word is not in the Vilna text of this leaf; it stands in R. Ḥananel’s commentary there."
+  },
+  {
+   "id": "h",
+   "text": "Leaf 145a belongs to Shabbat (לסופתן במלח), not to Bava Metzia."
+  }
+ ],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 34,
+  "title": "Cucurbitaceae",
+  "pages": [
+   528,
+   529,
+   530,
+   531,
+   532,
+   533,
+   534,
+   535,
+   536,
+   537,
+   538,
+   539,
+   540,
+   541,
+   542,
+   543,
+   544,
+   545,
+   546,
+   547,
+   548,
+   549,
+   550,
+   551,
+   552,
+   553,
+   554
+  ],
+  "itkin_srefs_count": 325,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}

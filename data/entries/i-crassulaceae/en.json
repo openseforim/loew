@@ -33,7 +33,7 @@
    "marker": "",
    "page": 466,
    "para": 3,
-   "text": "<i>C. farinacea</i> <span class=\"cit\">Ref.</span>: Socotra (plant names, 21): <i>bíglka.</i> —"
+   "text": "<i>C. farinacea</i> <span class=\"cit\">Ref.</span>{tn:a}: Socotra (plant names, 21): <i>bíglka.</i> —"
   },
   {
    "type": "body",
@@ -110,7 +110,7 @@
    "marker": "",
    "page": 466,
    "para": 4,
-   "text": "In the region: Bornmüller, p. 48; <i>Jerusalem Catalogue</i>, no. 302. Post has 12 species of <i>Sedum</i>, 7* of them (in Palestine)."
+   "text": "In the region: Bornmüller, p. 48; <i>Jerusalem Catalogue</i>, no. 302. Post has 12 species of <i>Sedum</i>, 7* of them (in Palestine){tn:b}."
   },
   {
    "type": "body",
@@ -152,7 +152,7 @@
    "marker": "",
    "page": 466,
    "para": 5,
-   "text": "<i>Greek names of Crassulaceae</i> are: 1) ἀείζωον τὸ μικρόν, <i>Sempervivum amplexicaule</i> <span class=\"cit\">DC.</span>, ἀ. τὸ μέγα, <i>S. arboreum</i> <span class=\"cit\">L.</span>, ἀ. τρίτον, <i>S. stellatum</i> <span class=\"cit\">L.</span> 2) κηπαία, <i>S. Cepaea</i> <span class=\"cit\">L.</span> 3) κοτυληδών, <i>Saxifraga media</i> <span class=\"cit\">Gouan.</span> and <i>Cotyledon Umbilicus</i> <span class=\"cit\">L.</span> 4) τηλέφιον, <i>Sedum Telephium</i> <span class=\"cit\">L.</span>"
+   "text": "<i>Greek names of Crassulaceae</i> are: 1) ἀείζωον τὸ μικρόν, <i>Sempervivum amplexicaule</i> <span class=\"cit\">DC.</span>, ἀ. τὸ μέγα, <i>S. arboreum</i> <span class=\"cit\">L.</span>, ἀ. τρίτον, <i>S. stellatum</i> <span class=\"cit\">L.</span> 2) κηπαία, <i>S. Cepaea</i> <span class=\"cit\">L.</span> 3) κοτυληδών, <i>Saxifraga media</i> <span class=\"cit\">Gouan.</span> and <i>Cotyledon Umbilicus</i> <span class=\"cit\">L.</span> 4) τηλέφιον, <i>Sedum Telephium</i> <span class=\"cit\">L.</span>{tn:c}"
   },
   {
    "type": "body",
@@ -326,7 +326,20 @@
   }
  ],
  "warnings": [],
- "trans_notes": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "So in the print, as with three other plants from Socotra in this volume. Probably <i>Balf.</i> is meant: Isaac Bayley Balfour, who described the flora of Socotra."
+  },
+  {
+   "id": "b",
+   "text": "The star before a name in this paragraph marks a species that grows in Palestine."
+  },
+  {
+   "id": "c",
+   "text": "The numbers 1) to 4) in the following paragraphs go back to these four Greek names."
+  }
+ ],
  "meta": {
   "source": "itkin",
   "itkin_editor": "Igor Mendel Itkin",
