@@ -1,0 +1,104 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 290,
+   "para": 1,
+   "text": "<b>Betulaceae.</b> [p. 290]^{1})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 2,
+   "text": "E<small>IG</small> 34 tr. בטוֹלתיים."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 3,
+   "text": "Betula alba L., nicht in Palästina."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 3,
+   "text": "Hasade 3, 269 willkürlich תרזה benannt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 3,
+   "text": "Baruch Lindau 73 b setzt dafür לִבְנֶה."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 4,
+   "text": "Auch für die Alnusart, die aus Palästina angegeben wird (D. 1541), kenne ich keinen hebräischen Namen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 4,
+   "text": "E<small>IG</small> tr. אלנוס."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 4,
+   "text": "Arabisch nach P<small>OST</small>: <i>naghṭ.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 4,
+   "text": "F<small>OUREAU</small>: Alnus glutinosa L. <i>ʿūd el-aḥmar.</i>"
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 498): <b>290</b>: Birke <i>chadank</i>: J<small>ACOB</small>, Handelsartikel 61. Die Birke fehlt in Palästina völlig. — D<small>ALMAN</small> AS 1, 102: Alnus orientalis, Erle, <i>naǵṭ</i> 102. 384.",
+   "page": 290
+  }
+ ],
+ "abbrevs": {
+  "JACOB": "G. Jacob, Altarabisches Beduinenleben",
+  "EIG": "A. Eig (Arbeiten zur Flora Palästinas)",
+  "tr.": "transkribiert",
+  "Hasade": "Hebr. landwirtschaftliche Monatschrift. Tel-Aviv 1921 ff",
+  "POST": "G. E. Post, Flora of Syria, Palestine and Sinai",
+  "FOUREAU": "F. Foureau, Essai de catalogue des noms arabes et berbères de quelques plantes etc. cult. en Algérie (Paris 1896)"
+ },
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 14,
+  "title": "Betulaceae",
+  "pages": [
+   290
+  ],
+  "itkin_srefs_count": 2,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+ }
+}

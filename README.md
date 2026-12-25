@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 19%: Vol. IV, chapters 1–40; Vol. I, Apocynaceae
+- **Status:** In progress · about 24%: Vol. I, 17 sections of pp. 1–321; Vol. IV, chapters 1–40
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -24,6 +24,33 @@ The text has two levels, as in the other Open Seforim prose readers: each row is
 switches between Paragraphs and Sentences. The data: [German](data/entries/i-apocynaceae/de.json) ·
 [English](data/entries/i-apocynaceae/en.json); each block is one sentence pair, and `"para"` is the number of the
 printed paragraph. The translation stays close to the German; citations are inline, smaller and lighter.
+
+## Volume I: other sections
+
+| Section | Pages | Sentence pairs | Data |
+| --- | --- | --- | --- |
+| Preface | preface | 32 | [folder](data/entries/i-vorwort/) |
+| Cryptogams | 1–44 | 913 | [folder](data/entries/i-kryptogamae/) |
+| Acanthaceae (Acanthus Family) | 45–47 | 59 | [folder](data/entries/i-acanthaceae/) |
+| Aceraceae (Maple Family) | 47 | 15 | [folder](data/entries/i-aceraceae/) |
+| Anacardiaceae (Pistachio Family) | 190–204 | 286 | [folder](data/entries/i-anacardiaceae/) |
+| Araceae (Arum Family) | 213–218 | 119 | [folder](data/entries/i-araceae/) |
+| Araliaceae (Ivy Family) | 219–221 | 58 | [folder](data/entries/i-araliaceae/) |
+| Aristolochiaceae (Birthwort Family) | 222–223 | 44 | [folder](data/entries/i-aristolochiaceae/) |
+| Asclepiadaceae (Milkweed Family) | 281–286 | 126 | [folder](data/entries/i-asclepiadaceae/) |
+| Berberidaceae (Barberry Family) | 287–289 | 60 | [folder](data/entries/i-berberidaceae/) |
+| Betulaceae (Birch Family) | 290 | 9 | [folder](data/entries/i-betulaceae/) |
+| Boraginaceae (Borage Family) | 290–298 | 176 | [folder](data/entries/i-borraginaceae/) |
+| Bromeliaceae (Pineapple Family) | 298 | 5 | [folder](data/entries/i-bromeliaceae/) |
+| Burseraceae (Balsam, Myrrh and Frankincense) | 299–315 | 331 | [folder](data/entries/i-burseraceae/) |
+| Buxaceae (Boxwood Family) | 316–319 | 84 | [folder](data/entries/i-buxaceae/) |
+| Cactaceae (Cactus Family) | 320–321 | 23 | [folder](data/entries/i-cactaceae/) |
+| Campanulaceae (Bellflower Family) | 321 | 6 | [folder](data/entries/i-campanulaceae/) |
+
+The German is Itkin's transcription with our corrections ([data/german-corrections.json](data/german-corrections.json)); every page
+was compared with the scans. The English is by Claude (Anthropic); a second Claude instance compared each piece with the German.
+[data/doubts-vol-1.md](data/doubts-vol-1.md) lists the places that stay open. Löw's two longest families, the vine and the figs,
+are cut into chapters of the site (`PARTS` in `scripts/segments.py`).
 
 ## Volume IV: preface and chapters 1–40
 

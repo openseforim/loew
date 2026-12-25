@@ -1,0 +1,480 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 45,
+   "para": 1,
+   "text": "Phanerogamae. [p. 45]"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 45,
+   "para": 2,
+   "text": "Acanthaceae."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 3,
+   "text": "Im Gebiet nach P., D., Bornm. 73 nur a) Acanthus Syriacus Boiss., dessen var. dentatus Boiss. und b) Blepharis edulis (Forsk.) Pers. im Jordantal nordwestlich von Jericho Bornm. 73 a) nach Post = S. 9 <i>šauk ed-dibb</i> (AS. 118 <i>šauk ed-dabʿ</i>). b) <i>marʿäwīla</i>, <i>ḥīṣ</i>, <i>šauk el-ġamal</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 4,
+   "text": "Arabisch:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 5,
+   "text": "Acanthus arboreus Forsk. S. 126 <i>sanaf</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 6,
+   "text": "A. mollis L. S. 217 <i>tafrīra</i>, <i>tfēfra</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 7,
+   "text": "Asystasia coromandeliana Nees S. 129 <i>sūdūd</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 8,
+   "text": "Barleria Andersonii Schw. S. 161 <i>šachb</i>, <i>šéchab</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 9,
+   "text": "B. argentea Balf. f. (B. yemensis Schwf.) S. 161 <i>glīt</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 10,
+   "text": "B. bispinosa V. S. 129 <i>kulibe</i>, <i>šechaḍ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 11,
+   "text": "B. diacantha V. S. 161 <i>šuchäḍ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 12,
+   "text": "B. noctiflora L. S. 129 <i>saḳjet</i>, <i>soḳēt</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 13,
+   "text": "B. Prionitis L. S. 130 <i>šechaḍ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 14,
+   "text": "B. trispinosa V. S. 130 <i>kulibe</i>, <i>šechar</i>, <i>uuzar</i> 161 <i>gerōm</i>, <i>šocháḍ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 15,
+   "text": "Blepharis boerhaaviaefolia Pers. S. 130 <i>sebak</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 16,
+   "text": "B. edulis (Forsk.) Pers. S. 130 <i>zogaf</i>, <i>soḳaf</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 16,
+   "text": "Philby: <i>naǵīʿa</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 16,
+   "text": "Burton, Midian: <i>šauk el-gemel</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 17,
+   "text": "Ecbolium Linnaeanum Krz. (Justicia) S. 164 <i>filläʿ</i>, <i>mdäʿda</i>, <i>zebibet el-azfari</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 18,
+   "text": "Justicia coerulea Forsk. S. 145 <i>uusar</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 19,
+   "text": "J. debilis V. S. 167 <i>šechách kelbī</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 20,
+   "text": "J. Ecbolium L. S. 145 <i>chasēr</i> (s. Ecbolium)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 21,
+   "text": "J. flava Schwf. S. 167 <i>geisam</i>, <i>uosér</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 22,
+   "text": "J. odora V. S. 145 <i>ḳēṣamān</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 23,
+   "text": "Ruellia adhaerens Forsk. S. 152 <i>ḥamšed</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 24,
+   "text": "R. guttata Forsk. S. 152 <i>ġobēre</i>, <i>chommāḥ</i>, <i>kasr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 25,
+   "text": "R. longiflora (F.) V. S. 171 <i>bēʿda</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 26,
+   "text": "R. pallida V. S. 152 <i>ġobbār</i>, <i>mtaḳtḳa</i>, <i>ḳoṣēf</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 45,
+   "para": 27,
+   "text": "R. patula Nees S. 171 <i>uzara</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 28,
+   "text": "[p. 46]^{1}) Foureau: A. mollis L. <i>šauket er-round, sebbana, selich.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 29,
+   "text": "Trotz des arabischen Namens „Kameldistel“ wird ns. ܟܬܘܐ ܕܓܘܡܠܐ a large thistle etwas anderes meinen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 29,
+   "text": "M<small>ACLEAN</small> dazu noch: <i>kitwā, ktūtū</i> Distel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 29,
+   "text": "Dornig: <i>kitwānā.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 30,
+   "text": "Syrer: Diosk. I 359. Spr. II 23 W ᵃ) ἄκανθα Syn., ᵇ) μελάμφυλλον, ᶜ) παιδέρως."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 30,
+   "text": "H<small>ONEIN</small> übersetzt a) الشوكة اليهودية ܟܘܒܐ ܝܗܘܕܝܐ und unterscheidet ܕܫܝܢܐ und wilde ܕܒܪܐ, ἀγρία ἄκανθα, außerdem ܥܡܪܐ ܕܐܪ̈ܒܢܐ, wofür Gabriel صوب الرهبان setzt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 31,
+   "text": "H<small>ONEIN</small> nennt also den Bärenklau: Judendistel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 31,
+   "text": "Er meint nicht den A. spinosus L. oder A. mollis L., die man unter der Pflanze des Diosk. versteht, sondern den ihm näherstehenden A. syriacus Boiss. Dies ist: a characteristic spine-bearing plant of Palestine."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 31,
+   "text": "The margin of the leaves bears stiff spines, and the thick flower-spike is also remarkably spiny (Brit. Mus. Special Guide. London 1911, Nr. 5)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 31,
+   "text": "Die Gal.-Üb. 250 setzt für ἄκανθα شوك اليهودىّ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 31,
+   "text": "Im modernen Ph. קוץ היהודים (Hasade 4, 157)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 32,
+   "text": "Sonst werden die Synonyma nur <i>tr.</i> und wörtlich übersetzt. b) ܐܘܟܡ ܛܪ̈ܦܐ اسود الورق. c) krpt. ܦܝܕܘܣ محبّ الصبيان Gabriel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 33,
+   "text": "R<small>OUBINOV</small>. übersetzt A. syr. קוץ הסורי."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 34,
+   "text": "ܥܡܪܐ ܕܐܪ̈ܒܢܐ (ʾ<i>arbānē</i>) Glossographen zu Papyruswolle صوف قصب البردىّ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 34,
+   "text": "Die Gal.-Üb. 252 zu ἀνθυλλίς? Gal. XI. 833, doch hat sie 250 ܥܡܪܐ ܗܘ ܕܐܪ̈ܒܢܐ zu ἄκανθα λευκή, was BB. als ܐܢܩܬܘܠܘܩܐ verschrieben exzerpiert und ܥܡܪܐ ܕܐܪ̈ܒܢܐ LA. ܕܐܪ̈ܒܝܐ erklärt wird. 870 ܟܘܒܐ ܥܪܒܝܐ, باذ اورد, was ebenfalls ἄκανθα λευκή meint."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 35,
+   "text": "Šamlī erklärt bei BB. ἀκανθίς für ܟܘܒܐ ܐܪܒܝܐ (Baumwolle!)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 35,
+   "text": "Honein <i>tr.</i> das griechische Wort in der Diosk.-Üb. und sagt: ܝܥܝܬܐ ܡܕܡ ܕܕܡܝܐ ܠܕܥܡܪ ܓܘܦܢܐ ܘܡܥܕܪܐ ܠܡܩܝܣܘܬܐ Diosk. I 359 Spr. II 22 W. βομβακοειδῆ . . . ὀπισθοτόνῳ βοηθεῖ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 36,
+   "text": "Bekanntlich ist das Akanthusblatt ein beliebtes Motiv der griechischen und späteren Kunst geworden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 36,
+   "text": "Dies Motiv ist auch alten galiläischen Synagogen nicht fremd."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 36,
+   "text": "K<small>RAUSS</small> Syn. Alt. 437: Stele aus der alten Synagoge zu Ḥamat mit Ölkrug, Weintraube und dem „jüdischen“ Akanthus."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 36,
+   "text": "Das älteste literarische Zeugnis über Akanthusverzierung findet sich in der Beschreibung des Prunktisches bei Aristeas 70, p. 11 K<small>AUTZSCH</small>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 37,
+   "text": "Das Acanthusornament ist eines der häufigsten und hat sich durch alle Baustile bis auf die modernsten Bauten erhalten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 46,
+   "para": 37,
+   "text": "Von den zehn Arten der Gattung Acanthus, welche die Mittelmeerflora wildwachsend beherbergt, hat insbesondere Acanthus mollis [p. 47]^{1})^{2}) L., echter Bärenklau als Urform des Acanthusornamentes gedient."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 37,
+   "text": "(K<small>ERNER</small> 2, 732. S<small>ZUTÓRISZ</small> 537.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 37,
+   "text": "Bei den mittelalterlichen Ornamenten dienten mehr die weniger schönen Blätter von A. spinosus L. zum Muster."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 38,
+   "text": "Diese beiden Arten wachsen im Gebiete nicht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 38,
+   "text": "Es wird nur A. syriacus Boiss. angegeben und die Var. dentatus Boiss. P. 607. D. 1332, die heute dort <i>šauk al-ǵamal, marʿawīla</i> und <i>ḥīṣ</i> heißen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 38,
+   "text": "Das Ornament soll aus Griechenland stammen, aber schon in Egypten vorkommen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 38,
+   "text": "Nach Palästina ist es sicher aus dem Auslande gelangt und ist daher kein ursprünglich jüdischer Typus, wie A. M<small>AZIE</small> behauptet (Journal of the Jew. Pal. Expl. Soc. I 1, p. 40. 2, p. 118. 143. 174)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 38,
+   "text": "Wenn der Acanthus bei arabischen Medizinern und Lexikographen „Judendorn“ heißt, so steht dies mit der Verwendung als Ornament in keinem Zusammenhange."
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 487): <b>46</b> Z. 11 vu.: Akanthusblatt. L. B<small>LAU</small>, Cincinnati Annual 3, 205.",
+   "page": 46
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 589): <b>47</b> Z. 31: Analytical.",
+   "page": 47
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Nachtrag (Bd. IV, S. 487): <b>47</b> Z. 19: Hasade 7, 26 auch A. Negundo L. aus Palästina. A. syriacum D<small>ALMAN</small> AS 102 <i>dubb</i>.",
+   "page": 47
+  }
+ ],
+ "abbrevs": {
+  "AS.": "Ascherson und Schweinfurth, Illustration de la flore d’Égypte (Le Caire 1887, Supplément 1889)",
+  "ns.": "neusyrisch",
+  "MACLEAN": "A. J. Maclean, A Dictionary of the Dialects of Vernacular Syriac",
+  "Diosk.": "Dioskurides, De materia medica",
+  "HONEIN": "Ḥunain ibn Isḥāq (Übersetzer des Galen und des Dioskurides)",
+  "Gal.": "Galen",
+  "Hasade": "Hebr. landwirtschaftliche Monatschrift. Tel-Aviv 1921 ff",
+  "tr.": "transkribiert",
+  "ROUBINOV.": "Ephraïm Roubinovitch, Dictionnaire latin-arabe-hébreu des plantes de Palestine, Fasc. I (Jerusalem 1917)",
+  "syr.": "syrisch",
+  "BB.": "Bar Bahlul (Lexicon Syriacum)",
+  "LA.": "Lesart",
+  "KRAUSS": "S. Krauss (LW. = Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum; Arch. = Talmudische Archäologie)",
+  "KAUTZSCH.": "E. Kautzsch, Die Apokryphen und Pseudepigraphen des Alten Testaments",
+  "KERNER": "A. Kerner von Marilaun, Pflanzenleben",
+  "P.": "George E. Post, Flora of Syria, Palestine, and Sinai (Beirut 1896)"
+ },
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 3,
+  "title": "Acanthaceae",
+  "pages": [
+   45,
+   46,
+   47
+  ],
+  "itkin_srefs_count": 6,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+ }
+}

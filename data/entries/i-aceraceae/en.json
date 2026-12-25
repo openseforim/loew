@@ -1,0 +1,134 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 47,
+   "para": 1,
+   "text": "Aceraceae (Maple Family)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 2,
+   "text": "(Sapindaceae <span class=\"cit\">Benth. et Hook.</span>)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 3,
+   "text": "The family is represented in the region by <i>Acer hyrcanum</i> <span class=\"cit\">F. u. M.</span>, <i>A. monspessulanum</i> <span class=\"cit\">L.</span>, <i>A. syriacum</i> <span class=\"cit\">Boiss.</span> and <i>Staphylea pinnata</i> <span class=\"cit\">L.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 3,
+   "text": "From Palestine only <i>A. syriacum</i> is recorded."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 3,
+   "text": "Arabic: <i>qaiqab</i> <span class=\"cit\">(Ritter, vol. 15, p. 1110; Foureau:</span> <i>qeiqob</i>), <i>dubb</i> <span class=\"cit\">(Post, Dinsmore)</span>. Arabic Aceraceae and Sapindaceae:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 4,
+   "text": "<i>Allophylus</i> <span class=\"cit\">(Socotra 106, 138:</span> <i>sirki, zirgin</i>) <i>rubiafolius</i> <span class=\"cit\">(H.) Engl. (Schweinfurth, p. 160)</span>: <i>nishēm.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 4,
+   "text": "<i>Cardiospermum halicacabum</i> <span class=\"cit\">L. (Schweinfurth, p. 11)</span>: <i>nufāh, bakkēf</i> (the latter also <span class=\"cit\">Ascherson and Schweinfurth, p. 58</span>), <span class=\"cit\">(p. 132)</span>: <i>ḥadq, ẓaru asuad.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 4,
+   "text": "<i>Dodonaea viscosa</i> <span class=\"cit\">Jacq. (Schweinfurth, p. 164)</span>: <i>rummākh, shāth, athab</i> <span class=\"cit\">(Burton, p. 274)</span>. According to <span class=\"cit\">Burton, <i>Midian</i></span>: <i>D. arabica</i> <span class=\"cit\">H. and St.</span>: <i>athub</i> (?)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 4,
+   "text": "<i>Sapindus trifoliatus</i> <span class=\"cit\">L.</span>, fruit <span class=\"cit\">(Schweinfurth, p. 41)</span>: <i>rīte.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 5,
+   "text": "<i>Acer creticum</i> <span class=\"cit\">L.</span> is called σφένδαμνος in Theophrastus."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 5,
+   "text": "In the Syriac <i>Geoponica</i> only transcribed <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, pp. 59, 273, 291)</span>. As a foreign word in the Midrash אספינדמון for Hebrew תדהר: Yelammedenu in the <i>Arukh</i>, and Midrash Tanchuma, Terumah 9, also ed. Buber."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 5,
+   "text": "This <i>tidhar</i> is used by modern Palestinian Hebrew for <i>Acer negundo</i> <span class=\"cit\">L. (<i>Ha-Sadeh</i> 5, p. 384)</span>. Eig and Factorovsky <span class=\"cit\">(<i>Analytical key</i>, Tel Aviv, 1925, pp. 31, 39)</span> transcribe the Latin word: אצר."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 6,
+   "text": "For <i>Sapindus</i>, <span class=\"cit\"><i>Ha-Sadeh</i> 4, p. 157</span> uses עץ הסבון: soap tree."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 7,
+   "text": "For <i>Evonymus</i>, from the closely related family of the Celastraceae, <span class=\"cit\"><i>Ha-Sadeh</i> 3, p. 349; 4, p. 157</span> puts אלמוג (מרגאנא, מַרְגָּן); on account of its tough wood, which is used for turnery, it has thus wrongly been named “coral.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 8,
+   "text": "To the Celastraceae belongs also <i>Catha edulis</i> <span class=\"cit\">Vahl (<i>Flora</i>, vol. 3, p. 264)</span>."
+  }
+ ],
+ "notes": [],
+ "warnings": [],
+ "trans_notes": [],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 4,
+  "title": "Aceraceae",
+  "pages": [
+   47
+  ],
+  "itkin_srefs_count": 1,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}

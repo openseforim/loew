@@ -1,0 +1,501 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 287,
+   "para": 1,
+   "text": "<b>Berberidaceae (Barberry Family).</b> [p. 287]^{1})"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 287,
+   "para": 2,
+   "text": "Barberries."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 3,
+   "text": "Eig <span class=\"cit\">(p. 14)</span> transcribes."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 4,
+   "text": "1. <i>Berberis aristata</i> <span class=\"cit\">DC.</span>: Schweinfurth <span class=\"cit\">(p. 130)</span>: <i>mesūk</i>, <i>ṭaraḥ</i>, <span class=\"cit\">(p. 161)</span>: <i>ḥadhūb</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 5,
+   "text": "2. In the region: <i>B. cretica</i> <span class=\"cit\">L.</span> and var. <i>crataegina</i> <span class=\"cit\">DC.</span>: Post: <i>berberis</i>; this, according to Schweinfurth <span class=\"cit\">(p. 9)</span>, is the fruit of <i>B. vulgaris</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 6,
+   "text": "Arabic: ᵃ) <i>barbaris</i>, ᵇ) <i>ambarbaris</i>, ᶜ) <i>amīrbārīs</i>, ᵈ) <i>athrār</i>, ᵉ) <i>watrad</i>, ᶠ) <i>zarshak</i> (<i>zarishk</i>), ᵍ) <i>zairak</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 7,
+   "text": "ᵃ) Maimonides <span class=\"cit\">(<i>Hanhagat ha-Beri’ut</i>, p. 27)</span>. Kroner <span class=\"cit\">(Maimonides, <i>Hanhagat ha-Beri’ut</i>, German part, pp. 77 f.)</span>: <i>ḥabb barbārīs</i> [barberry seeds]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 7,
+   "text": "Steinschneider <span class=\"cit\">(<i>Heilmittelnamen</i>, no. 249)</span>. Berggren: <i>barbārīz</i>. ᵇ) Steinschneider <span class=\"cit\">(nos. 168, 176)</span>, Ibn al-Bayṭār, Berggren, Bar Bahlul, Elias of Nisibis <span class=\"cit\">(p. 24, line 36)</span>, Foureau. ᶜ) Bar Bahlul, Elias of Nisibis <span class=\"cit\">(p. 24, note)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 7,
+   "text": "Guigues: <i>Berberis vulgaris</i> <span class=\"cit\">L.</span>: <i>épine vinette</i> [barberry]. ᵈ) Ibn al-Bayṭār; Dioscorides <span class=\"cit\">(vol. 2, p. 398)</span>, from Serapion; Foureau. ᶠ) Foureau: <i>zarshak</i>; according to the <i>Kashf ar-rumūz</i> <span class=\"cit\">(Steinschneider, no. 934)</span> = ᶜ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 7,
+   "text": "<i>zarshak</i>: barberries, especially the seedless ones from Khorasan."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 7,
+   "text": "Not <i>B. vulgaris</i> <span class=\"cit\">L.</span>,*) but another species."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 7,
+   "text": "Polak <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 28, p. 701)</span>. Honigberger <span class=\"cit\">(p. 521)</span>, on <i>B. vulgaris</i>: ᵇ) ᶠ) with a question mark."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 8,
+   "text": "Syriac and Neo-Syriac ܙܪܫܩ <span class=\"cit\">(Maclean)</span>, Bar Bahlul = ᵇ) ᶜ), in addition ᵍ), and, corrupted from ὀξυάκανθα [sharp thorn], ܐܡܠܘܛܘܣ and ܐܡܠܟܝܛܘܣ <span class=\"cit\">(170)</span>. In addition ʰ) ܟܘܒܐ ܚܪܝܦܐ**) sharp thorn."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 8,
+   "text": "Bar Bahlul <span class=\"cit\">(60, 192, 704, 870)</span> says that he received the reliable information that it is ثمرة العليق [fruit of the bramble]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 8,
+   "text": "This is a confusion of <i>oxyakantha</i> with the synonym <i>kynosbatos</i> [dog’s bramble] <span class=\"cit\">(Dioscorides, vol. 1, p. 117, ed. Sprengel; vol. 1, p. 85, ed. Wellmann)</span>, in which the Arabs, following Modern Greek usage, looked for <i>Berberis</i> <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 140)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 9,
+   "text": "Bar Seroshewai also knows ܩܝܣܐ ܕܙܪܫܩ, barberry wood <span class=\"cit\">(Bar Bahlul 1776)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 9,
+   "text": "Wood, bark and root do, after all, supply yellow wood for dyeing."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 10,
+   "text": "It is very improbable that <i>Berberis</i> comes from the Arabic ᵃ) ᵇ), although Tschirch <span class=\"cit\">(<i>Entstehung der Pflanzen- und Drogennamen</i>, p. 509)</span> considers this probable."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 287,
+   "para": 10,
+   "text": "Leunis offers a choice between “Barbary,” from where the shrub came to Spain through the Arabs, [p. 288]^{1}) and Arabic <i>berberis</i>, the fruit of the shrub."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 10,
+   "text": "The big Larousse wrongly derives it from Greek <i>berberi</i>, pearl oyster."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 10,
+   "text": "Pliny <span class=\"cit\">(24, 13, 70)</span> calls the shrub <i>spina appendix</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 10,
+   "text": "Salmasius <span class=\"cit\">(<i>Plinianae exercitationes</i>, p. 191)</span>, after French <i>épine vinette</i>: <i>spina vinetta</i> <span class=\"cit\">(Danet, <i>Dictionnaire françois et latin</i>, Amsterdam 1710, s.v. <i>espine</i>)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 10,
+   "text": "In French also <i>vinette</i>, <i>vinettier</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 11,
+   "text": "3. <i>B. hispanica</i>, according to Foureau: <i>zersheq</i>, <i>aizara</i>, <i>arghis</i>, <i>būsemane</i>, <i>kesila</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 12,
+   "text": "4. <i>B. rauwolfii</i> <span class=\"cit\">C. A. Mey.</span>: illustration in Engler–Prantl <span class=\"cit\">(vol. 3, part 2, p. 76)</span>. The tuberous rhizome and the leaves are eaten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 12,
+   "text": "It is said to be the <i>chrysogonon</i> of Dioscorides <span class=\"cit\">(vol. 1, p. 546, ed. Sprengel; vol. 2, p. 210, ed. Wellmann)</span>, which Ḥunayn could not identify and only transcribed."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 12,
+   "text": "For the translation of Dioscorides see Löw <span class=\"cit\">(<i>Aramäische Pflanzennamen</i>, p. 67)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 13,
+   "text": "5. <i>Bongardia chrysogonon</i> <span class=\"cit\">L.</span>: Post: <i>ʿarf ed-dīk</i> [cock’s comb]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 13,
+   "text": "Musil <span class=\"cit\">(vol. 3, p. 152)</span>: <i>ʿerēf ed-dik</i>, eaten raw; <span class=\"cit\">(p. 144)</span> <i>ʿarīfet ed-dīk</i>, a fragrant plant; <span class=\"cit\">(p. 421)</span> <i>ʿarīf ed-dīk</i>, put into the kettle when butter is made."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 14,
+   "text": "6. <i>Leontice leontopetalum</i> <span class=\"cit\">L.</span>: Syria and Palestine up to 1000 m. The root is used against epilepsy <span class=\"cit\">(Post, p. 48)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 14,
+   "text": "Illustration in the big Larousse, s.v. <i>Leontice</i>: <i>Le rhizome passe, en Orient, pour guérir la gale; il fournit un mucilage employé pour nettoyer des étoffes de laine, connu sous les noms d’ischar, de moiadé et de saponaire du Levant.</i> [In the East the rhizome is said to cure scabies; it yields a mucilage used for cleaning woolen fabrics, known under the names <i>ischar</i>, <i>moiadé</i> and Levant soapwort.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 14,
+   "text": "Oken <span class=\"cit\">(p. 112)</span>: A herb with a bitter root the size of a fist, like sowbread cyclamen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 14,
+   "text": "The soapy root is used for taking stains out of clothes, especially cashmere shawls."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 14,
+   "text": "Formerly used against snakebite, now still against the effect of opium on opium eaters."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 14,
+   "text": "Ascherson: The deep-lying tubers, the size of a fist, serve as soaproot and are sold in the drug bazaar of Cairo as <i>raqaf</i>, a name that otherwise means cyclamen, likewise a tuberous plant <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 12, p. 155)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 14,
+   "text": "The tubers serve as a medicine and as soaproot <span class=\"cit\">(Ascherson, in Löw, <i>Aramäische Pflanzennamen</i>, p. 426)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 14,
+   "text": "Rauwolf reported in 1583 that at Aleppo clothes are cleaned with the root of <i>Leontice leontopetalum</i>, Arabic <i>aslab</i> (read <i>aslej</i>) <span class=\"cit\">(Meyer, vol. 3, p. 215)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 15,
+   "text": "<i>Leontice leontopetalum</i> <span class=\"cit\">L.</span>: Post: <i>khamīrat adhār</i> [March yeast]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 15,
+   "text": "Ascherson-Schweinfurth <span class=\"cit\">(p. 36)</span>: <i>raqaf</i>; <span class=\"cit\">(p. 789)</span>: <i>khirshef</i>?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 15,
+   "text": "Roubinovitch <span class=\"cit\">(<i>Scripta Universitatis Hierosolymitanarum</i> 1)</span>, in the treatise on <i>Capparis</i>, reports that the plant is called <i>raqaf</i>*) in Egypt, that near Khān Yūnis its part above the ground is called <i>khurfēsh</i>, near the tower ruins close to Gaza طوقيع, and in Gaza طقتيق."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 288,
+   "para": 15,
+   "text": "The name <i>raqaf</i> was transferred from the [p. 289] cyclamen, the <i>Erdscheibe</i> [earth disk], because of the similar root, the size of a fist <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 77)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 16,
+   "text": "Syriac <i>artanita</i> too originally meant cyclamen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 16,
+   "text": "Cardahi and Audo take it for this (عرطانيثا بخور مريم [Mary’s incense, cyclamen])."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 16,
+   "text": "I assume that, as an incense plant, it was originally called *<i>atranita</i>, and that this changed its sounds to <i>artanita</i>, which in this form has no etymology."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 16,
+   "text": "In French <i>artanite</i> and Italian <i>artanita</i> it is a loanword, but not, as the big Larousse states, from Greek <i>artos</i> [bread],*) but from Arabic <i>ʿarṭānīthā</i>, which is a loanword from Syriac."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 16,
+   "text": "In Asaf, ערטניתא stands wrongly as the Aramaic name of the <i>phlomos</i> <span class=\"cit\">(no. 163, ed. Venetianer)</span> of Dioscorides <span class=\"cit\">(vol. 1, p. 596, ed. Sprengel; vol. 2, p. 258, ed. Wellmann)</span>, which according to him is called in Latin איסקופסטין, variant אקופסטרון <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 307)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 16,
+   "text": "ᵃ) ܥܪܛܢܝܬܐ. — ᵇ) عرطنيثا, Bar Bahlul = ᶜ) ܕܘܪܒܘܝ, Ḥunayn; Syriac translation of Dioscorides and Syriac translation of Galen <span class=\"cit\">(279)</span>: λεοντοπέταλον [lion’s leaf]; likewise Gabriel. — ᶜ) On this Greek word: اذربوى <span class=\"cit\">(Gottheil, <i>List</i>, p. 116)</span>, synonym λεοντοπόδιον [lion’s foot].**) Ḥunayn translates: ᵍ) ܪ̈ܓܠܐ ܕܐܪܝܐ [lion’s feet] <span class=\"cit\">(Bar Bahlul 1463)</span>: (ܒܢܝ ܐܬܘܪ [the people of Athor]) in Mosul it was called ᵈ) ܩܒܠܥܐ = ᶜ) ܐܕܪܒܘܝ, Gabriel اذربويه = ᵉ) ܩܘܕܪܩܐ. ᶠ) Bar Bahlul also has جمرة الجبّار."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 16,
+   "text": "Bar Ali: خرمة الحمّار. ᵃ) ערטוניתא <span class=\"cit\">(Bacher, <i>Ein hebräisch-persisches Wörterbuch</i>, no. 778)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 17,
+   "text": "b) Arabic: <i>Leontice leontopetalon</i> <span class=\"cit\">L.</span> Guigues, p. 80*."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 17,
+   "text": "In the <i>Canon</i> <span class=\"cit\">(Asaf, no. 163, ed. Venetianer)</span> Arabic <i>arṭanītā</i> = cyclamen = <i>malum terrae</i> [apple of the earth]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 18,
+   "text": "c) [Also ܐܕܪܒܘܝ اذربوى <span class=\"cit\">(Lagarde, <i>Gesammelte Abhandlungen</i>, p. 10)</span>.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 18,
+   "text": "Bar Bahlul <span class=\"cit\">(548, 783, 944)</span> = ᵃ), <span class=\"cit\">(963)</span> = <i>leontopodion</i>, <span class=\"cit\">(1463)</span> <i>leontopetalon</i>, <span class=\"cit\">(1748)</span> wrongly = <i>kyklaminos</i> [cyclamen]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 19,
+   "text": "Vullers: اذربويه <i>ignis odorem habens, flos herbae alkali</i> (<i>ushnān</i>), <i>flavi coloris, caule spinoso, cuius radicem</i> گليم شوى — <i>penulam lavans</i> — <i>vocant.</i> [having the smell of fire, flower of the alkali herb, yellow in color, with a thorny stem, whose root they call “washing the cloak.”]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 19,
+   "text": "<i>Sec. alios radix plantae spinosae flore flavo</i> چوبك اشنان, <i>cuius alia species est bakhūr maryam.</i> [According to others, the root of a thorny plant with a yellow flower, of which another species is <i>bakhūr maryam</i> (cyclamen).]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 19,
+   "text": "Vullers has the same on بلار and بلال."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 20,
+   "text": "d) Also ܓܒܠܥܐ <span class=\"cit\">(Bar Bahlul 446)</span>, Ḥunayn = b) <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 77)</span>, properly truffle <span class=\"cit\">(see Cryptogamae, above, p. 42)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 20,
+   "text": "Löw <span class=\"cit\">(<i>Aramäische Pflanzennamen</i>, p. 305)</span>: قبلعى, which in Syria is called مُهّد <span class=\"cit\">(Vullers = چوبك اشنان)</span>, according to some عسلج."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 20,
+   "text": "Woolen clothes are washed with it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 21,
+   "text": "e) ܩܘܕܪܩܐ or ܦܩܘܕܪܩܐ, Bar Ali, Payne Smith <span class=\"cit\">(3224)</span>, Bar Bahlul <span class=\"cit\">(1600 n. 2, 1463)</span> = <i>artanita</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 289,
+   "para": 21,
+   "text": "Cod. Huntington: ܩܒܠܥܐ قبلعى."
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum (vol. 4, p. 498): <b>287</b>: J. J. Hess: In <i>ambarbārīs</i> this <i>am</i> is probably simply a transcription of Modern Greek <i>mperperis</i>, i.e., <i>mp</i> = b, for <i>b</i> would be v! In the <i>Scala</i> of Shams al-Riyāsa (c. 1300): <i>barbarizon ambarbāris</i> (sic!).",
+   "page": 287
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "<i>Crespigno</i>, barberry, wrongly taken for <i>ulshin</i> [endive, chicory]; see Compositae, <i>Cichorium</i>.",
+   "page": 287
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "ܚܪܝܦ ܟܘܒܐ [sharp of thorn] <span class=\"cit\">(Syriac translation of Galen, 291)</span>. Hence probably ܚܪܝܦܐ, <i>grana berberis</i> [barberry seeds] <span class=\"cit\">(Kayser, p. 128, in Brockelmann, s.v.)</span>.",
+   "page": 287
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum (vol. 4, p. 498): <b>288</b>: J. J. Hess: <i>Leontice leontopetalum</i> <span class=\"cit\">L.</span>: <i>burjum hamam</i> (cooing of doves), <i>qurqeʿa</i> (tortoise), <i>khamirat el-adhār</i> (March yeast), <i>fuqqēʿa</i> (not <i>tuqqēʿa</i>, as in <i>Flora</i>, loc. cit., last line).",
+   "page": 288
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Likewise Sarre-Herzfeld <span class=\"cit\">(no. 100)</span>.",
+   "page": 288
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "It is to be hoped that no one will want to assume that it was named, like cyclamen = <i>Schweinsbrot</i> [pig’s bread], from the bread shape of the tuber and is a further formation of Greek <i>artos</i>. This word occurs only in transcription, as a headword of the glossographers <span class=\"cit\">(Bar Ali; Payne Smith 377; Bar Bahlul also ܐܪܕܘܢ, 284, 287)</span>. Payne Smith cites it from Athanasius <span class=\"cit\">(<i>Festal Letters</i>, ed. Cureton, p. 39)</span>. Bar Bahlul <span class=\"cit\">(288)</span> also has ἀρτάμη = <i>laḥmanita</i>. Midrash Samuel <span class=\"cit\">(19, ed. Buber, p. 102)</span>: ἀρτοκοπεῖον [bakery] = <i>bet ha-laḥmi</i>. Bar Bahlul: ἀρτοκόπος [baker] ܐܪܛܩܘܦܐ <span class=\"cit\">(288, 284)</span>, miswritten ܐܢܕܝܩܦܐ <span class=\"cit\">(199)</span>.",
+   "page": 289
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "Fraas <span class=\"cit\">(p. 128)</span> takes this for <i>Roemeria hybrida</i> <span class=\"cit\">DC.</span>, but Bonnet <span class=\"cit\">(in Tschirch, vol. 1, p. 562)</span> for <i>Leontice leontopetalum</i>. So too Ḥunayn!",
+   "page": 289
+  }
+ ],
+ "warnings": [],
+ "trans_notes": [],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 13,
+  "title": "Berberidaceae",
+  "pages": [
+   287,
+   288,
+   289
+  ],
+  "itkin_srefs_count": 6,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}

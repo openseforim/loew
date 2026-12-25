@@ -1,0 +1,145 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 47,
+   "para": 1,
+   "text": "Aceraceae."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 2,
+   "text": "(Sapindaceae Benth. et Hook.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 3,
+   "text": "Die Familie ist im Gebiet durch Acer Hyrcanum F. u. M., A. Monspessulanum L., A. syriacum Boiss. und Staphylea pinnata L. vertreten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 3,
+   "text": "Aus Palästina ist nur A. syr. verzeichnet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 3,
+   "text": "Arabisch: <i>ḳaiḳab</i> (R<small>ITTER</small> 15, 1110; F<small>OUREAU</small>: <i>ḳeiḳob,</i>) <i>dubb,</i> P. D. Arabische Aceraceae und Sapindaceae:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 4,
+   "text": "Allophylus (Socotra 106. 138: <i>sirki, zirgin</i>) rubiafolius (H.) Engl. S. 160 <i>nišēm.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 4,
+   "text": "Cardiospermum Halicacabum L. S. 11 <i>nufāh, bakkēf</i> (dies auch AS. 58), 132 <i>ḥadḳ, ẓaru asuad.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 4,
+   "text": "Dodonaea viscosa Jacq. S. 164 <i>rummāch, šāṯ, athab</i> B<small>URTON</small> 274. Nach Burton, Midian: D. arabica H. und St.: <i>aṯub</i> (?)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 4,
+   "text": "Sapindus trifoliatus L., Frucht: S. 41 <i>rīte.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 5,
+   "text": "Acer creticum L. heißt bei Theophrast σφένδαμνος."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 5,
+   "text": "Im syr. Geop. nur <i>tr.</i> Pf. 59. 273. 291. Als FW. im Midraš אספינדמון für hebr. תדהר Jelamdenu bei Aruch und Tanḥ. Ter. 9, auch B<small>UBER</small>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 5,
+   "text": "Dies <i>tidhar</i> gebraucht das moderne Palästina-Hebräisch für Acer negundo L. Hasade 5, 384. E<small>IG</small> und F<small>ACTOROVSKY</small>, Analitical key, Tel-Aviv 1925, 31. 39 transkribieren das lateinische Wort: אצר."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 6,
+   "text": "Für Sapindus gebraucht Hasade 4, 157: עץ הסבון: Seifenbaum."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 7,
+   "text": "Für Evonymus aus der nahestehenden Familie der Celastraceae setzt Hasade 3, 349. 4, 157 אלמוג (מרגאנא, מַרְגָּן), man hat es also nach dem zähen, zu Drechslerarbeiten verwendeten Holze zu Unrecht: „Koralle“ benannt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 47,
+   "para": 8,
+   "text": "Zu den Celastraceae gehört auch Catha edulis Vahl (Flora 3, 264)."
+  }
+ ],
+ "notes": [],
+ "abbrevs": {
+  "syr.": "syrisch",
+  "RITTER": "C. Ritter, Die Erdkunde im Verhältnis zur Natur und zur Geschichte des Menschen (Bände zu Sinai, Palästina und Syrien)",
+  "FOUREAU": "F. Foureau, Essai de catalogue des noms arabes et berbères de quelques plantes etc. cult. en Algérie (Paris 1896)",
+  "AS.": "Ascherson und Schweinfurth, Illustration de la flore d’Égypte (Le Caire 1887, Supplément 1889)",
+  "BURTON": "Richard F. Burton, The Land of Midian (revisited), London 1879. I. II. Vol. II. Appendix IV.: Botany and a list of insects p. 273. Section I. Prof. D. Olivers List of dried plants presented by Captain Burton to the Herbarium, Royal Gardens, Kew, September 1879",
+  "Geop.": "Geoponica",
+  "tr.": "transkribiert",
+  "Pf.": "I. Löw, Aramäische Pflanzennamen (Leipzig 1881)",
+  "hebr.": "hebräisch",
+  "Ter.": "Traktat Terumot",
+  "BUBER.": "S. Buber (Herausgeber von Midrasch-Ausgaben)",
+  "Hasade": "Hebr. landwirtschaftliche Monatschrift. Tel-Aviv 1921 ff",
+  "EIG": "A. Eig (Arbeiten zur Flora Palästinas)"
+ },
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 4,
+  "title": "Aceraceae",
+  "pages": [
+   47
+  ],
+  "itkin_srefs_count": 1,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+ }
+}

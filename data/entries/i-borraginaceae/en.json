@@ -1,0 +1,1366 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 290,
+   "para": 1,
+   "text": "Boraginaceae (Borage Family)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 2,
+   "text": "Eig <span class=\"cit\">(pp. 23, 26)</span>: זיפיים."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 3,
+   "text": "<b>Arabic:</b> <i>Alkanna tinctoria</i> <span class=\"cit\">(L.) Tausch</span>: Schweinfurth, p. 4: <i>kaḥle.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 3,
+   "text": "<i>A. orientalis</i> <span class=\"cit\">(L.) Boiss.</span>: Post: <i>libbeid.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 4,
+   "text": "<i>Anchusa aegyptiaca</i> <span class=\"cit\">DC.</span>: Ascherson-Schweinfurth, p. 109, Schweinfurth, p. 6, Post: <i>shubbēt</i>, <i>dabbūn.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 5,
+   "text": "<i>A. aggregata</i> <span class=\"cit\">Lehm.</span>: Schweinfurth, p. 6: <i>lisān en-naʿje</i>, <i>giluēn.</i> Post: <i>qirʿi temalīq.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 6,
+   "text": "<i>A. hispida</i> <span class=\"cit\">Forsk.</span>: Burton, p. 277: <i>karir.</i> Philby: <i>kahil.</i> Foureau: <i>hamrīsha</i>, <i>lālma.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 7,
+   "text": "<i>A. italica</i> <span class=\"cit\">Retz</span>: Foureau: <i>lisān eth-thor</i> (לישן אלתור [ox-tongue], <span class=\"cit\">Rivlin, <i>Likkutim</i> 2, p. 38</span>). Post: <i>dhanab el-quṭṭ.</i> לשון השור [ox-tongue], <span class=\"cit\"><i>Ha-Sadeh</i> 5, p. 337</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 8,
+   "text": "<i>A. Milleri</i> <span class=\"cit\">Willd.</span>: Ascherson-Schweinfurth, p. 109: <i>kaḥalā.</i> Post: <i>ṭurr</i>, <i>kaḥalā.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 9,
+   "text": "<i>A. strigosa</i> <span class=\"cit\">Labill.</span>: Sarre-Herzfeld, p. 15: <i>lisān eth-thōr.</i> Post: <i>ḥamḥam</i>, Dinsmore: <i>aḥmēm.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 10,
+   "text": "<i>A. officinalis</i> <span class=\"cit\">L.</span>, root: Schweinfurth, p. 6: <i>sāq el-ḥamām.</i> Dinsmore: <i>lisān eth-thōr.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 11,
+   "text": "<i>Arnebia decumbens</i> <span class=\"cit\">Coss. et Kral.</span>: Sarre-Herzfeld, p. 22: جحل. Foureau: <i>lūshan ajena.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 12,
+   "text": "<i>A. hispidissima</i> <span class=\"cit\">DC.</span>: Burton, p. 277: <i>faina.</i> Philby: <i>hamāt.</i> Ascherson-Schweinfurth, p. 110, Schweinfurth, p. 7: <i>fehna</i>, <i>attān.</i> Post: <i>aṭṭaḥn.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 13,
+   "text": "<i>A. linearifolia</i> <span class=\"cit\">DC.</span>: Schweinfurth, p. 7: <i>kaḥali</i>, and in addition Ascherson-Schweinfurth, p. 110: <i>ḥinā el-ghūl</i>, <i>ʿaweinet l-mouslemīn</i> (?). Post: <i>tehalīq</i>, <i>kaḥall</i>, <i>hinā el-ghūl.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 14,
+   "text": "<i>A. tinctoria</i> <span class=\"cit\">Forsk.</span>: Ascherson-Schweinfurth, p. 110, Schweinfurth, p. 7, Post: <i>shejeret el-arneb.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 290,
+   "para": 15,
+   "text": "<i>Asperugo procumbens</i>: Foureau: <i>lisān el-kelb.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 16,
+   "text": "[p. 291]^{1}) <i>Borrago officinalis</i> <span class=\"cit\">L.</span>: Ascherson-Schweinfurth, p. 109, Schweinfurth, p. 9, Foureau, Post: <i>lisān el-tōr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 16,
+   "text": "Dozy: لسان العرض. בורגה: <span class=\"cit\">Rivlin, <i>Likkutim</i> 2, p. 38; Kroner, <i>Terminologie</i>, p. 44</span>. Schweinfurth, p. 217: <i>bushnēf</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 17,
+   "text": "<i>Cordia abyssinica</i> <span class=\"cit\">RBr.</span>: Schweinfurth, p. 136: <i>ṭenab</i>, p. 163: <i>ṭénab</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 18,
+   "text": "<i>C. crenata</i> <span class=\"cit\">Del.</span>: Ascherson-Schweinfurth, p. 108: <i>mukhēt rūmī</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 19,
+   "text": "<i>C. gharaf</i> <span class=\"cit\">Ehrbg.</span>: Schweinfurth, p. 136: <i>ʿeneb</i>, <i>ʿonnéb</i>, <i>eshell</i>, <i>gharaf</i>, <i>sehelī</i>. Post: <i>gharaf</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 20,
+   "text": "<i>C. Myxa</i> <span class=\"cit\">L.</span>: Ascherson-Schweinfurth, p. 108, Schweinfurth, p. 15: <i>mukheṭ</i>, <i>mokhēyēṭ</i>. Post: <i>dibq</i>. Eig <span class=\"cit\">(p. 26)</span>: <i>dibbuk</i>, Modern Hebrew in Palestine."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 21,
+   "text": "<i>C. obovata</i> <span class=\"cit\">Ref.</span>: Socotra <span class=\"cit\">(plant names, 3)</span>: <i>abēte</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 22,
+   "text": "<i>C. ovalis</i> <span class=\"cit\">RBr.</span>: Schweinfurth, p. 163: <i>seḥēl</i>, <i>suḥāle</i> (also <i>C. gharaf</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 23,
+   "text": "<i>Cynoglossum</i> (Post: <i>lisān el-kelb</i>) <i>lanceolatum</i> <span class=\"cit\">Forsk.</span>: Schweinfurth, p. 137: <i>shenaf</i>, p. 164: <i>ḥasaq</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 24,
+   "text": "<i>C. linifolium</i> <span class=\"cit\">Forsk.</span>: Schweinfurth, p. 137: <i>ḥausheb</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 25,
+   "text": "<i>C. pictum</i> <span class=\"cit\">Ait.</span>: Foureau: <i>udhen el-arneb</i>. Dinsmore: <i>ʿeshbet ed-jurḥ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 26,
+   "text": "<i>Echiochilon fruticosum</i> <span class=\"cit\">Df.</span>: Schweinfurth, p. 19: <i>oqrush</i>, <i>shikra</i>. Foureau: <i>halmat eḍ-ḍobb,</i> <i>jerda</i>, <i>rās hamra</i>. Post: <i>mugheirā</i>, <i>kaḥḥāle</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 27,
+   "text": "<i>Echium</i>: Modern Hebrew in Palestine עכנאי <span class=\"cit\">(<i>Ha-Sadeh</i> 2, p. 29; 1, 2, p. 10)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 28,
+   "text": "<i>Echium humile</i> <span class=\"cit\">Desf.</span>: Foureau: <i>ushsham</i>, <i>risha</i>. Schweinfurth, p. 201: <i>ḥaméret el-ʿelq</i>, <i>ḥarīsh</i>, <i>ḥemēmish</i> <span class=\"cit\">(= <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 65, p. 341)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 29,
+   "text": "<i>E. longifolium</i> <span class=\"cit\">Del.</span>: Ascherson-Schweinfurth, p. 110, Schweinfurth, p. 19: <i>kaḥelī</i>, <i>dahamī</i>, <i>ḥina eḍ-ḍabb</i>. Burton, p. 277: <i>kaḥla</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 30,
+   "text": "<i>E. Rauwolfii</i> <span class=\"cit\">Del.</span>: Ascherson-Schweinfurth, p. 110, Post: <i>kaḥēlā</i>, <i>ḥinā el-ghūl</i>, <i>kūda</i>. Schweinfurth, p. 19: <i>ḥágine</i>, <i>hennet el-ghōl</i>, p. 165: <i>lēṣige</i>, <i>lēṣiqe</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 31,
+   "text": "<i>E. sericeum</i> <span class=\"cit\">V.</span>: Schweinfurth, p. 19: <i>kaḥla</i>, <i>kaḥēli</i>, <i>ḥina el-ghūl</i>. Ascherson-Schweinfurth, p. 110, Post: <i>sāq el-ḥamām</i>, <i>lisān el-ʿasal</i>. Dinsmore: <i>khauwa</i>, <i>jauwa</i>, <i>ḍēbalān</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 32,
+   "text": "<i>Heliotropium</i> <span class=\"cit\">Fres.</span>: Philby: <i>ramrām</i>. Eig <span class=\"cit\">(p. 26)</span> transcribes the name."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 33,
+   "text": "<i>H. arbaïnense</i> <span class=\"cit\">Fresen.</span>: Burton, p. 277: <i>rahháb</i>. Ascherson-Schweinfurth, p. 109, Schweinfurth, p. 24: <i>rahāb</i>. Post: <i>raḥāḥ</i>, <i>qurfe</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 34,
+   "text": "<i>H. bacciferum</i> <span class=\"cit\">Forsk.</span>: Schweinfurth, p. 143: <i>haḥfa</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 35,
+   "text": "<i>H. Europaeum</i> <span class=\"cit\">L.</span> var. <i>tenuifolium</i> <span class=\"cit\">(Guss.) Boiss.</span>: Sarre-Herzfeld, p. 86: <i>zureije</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 35,
+   "text": "The seeds are pounded with water, which produces a milk that is prepared like sheep’s milk."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 35,
+   "text": "Foureau: <i>doharet esh-shems</i>, which is probably only a literal translation of <i>Heliotropium</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 35,
+   "text": "Schweinfurth, p. 143: <i>kerīr</i>, <i>akrīr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 35,
+   "text": "Ascherson-Schweinfurth, p. 109, Post: <i>sekrān</i>, <i>ʿufein</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 36,
+   "text": "<i>H. indicum</i>: Sanskrit <i>vajravallī</i> <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 71, p. 38)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 37,
+   "text": "<i>H. luteum</i> <span class=\"cit\">Poir.</span>: Foureau: <i>halmat el-ghozlane</i>. Ascherson-Schweinfurth, p. 109: <i>rughl</i>, <i>netesh</i>, <i>forrēsh</i>, <i>ḥalāme</i>, <i>reḥāma</i>. Schweinfurth, p. 24: <i>kirri</i>, <i>karū</i>, <i>rehāma</i>. Post: <i>ḥisma</i>, <i>fureish</i>, <i>ḥalama</i>, <i>reḥama</i>, <i>rughl</i>, <i>netesh</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 291,
+   "para": 38,
+   "text": "<i>H. supinum</i> <span class=\"cit\">L.</span>: Ascherson-Schweinfurth, p. 109, Post: <i>ghubeira</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 39,
+   "text": "[p. 292] <i>H. undulatum</i> <span class=\"cit\">Vahl.</span>: Schweinfurth, p. 24: <i>medeb</i>, p. 143: <i>sgāʿa</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 40,
+   "text": "<i>H. villosum</i> <span class=\"cit\">W.</span>: Sarre-Herzfeld, p. 87: <i>udheine</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 41,
+   "text": "<i>Lithospermum arvense</i> <span class=\"cit\">L.</span>: Foureau: <i>hasba</i>. Post: <i>ghabashī</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 42,
+   "text": "<i>L. callosum</i> <span class=\"cit\">Vahl.</span>: Foureau: <i>akresht</i>, <i>armb</i>, <i>khemimsa</i>, <i>halma</i>, <i>ralma</i>. Ascherson-Schweinfurth, p. 110, Schweinfurth, p. 28: <i>ḥálame</i>, <i>ḥālem</i>. Post: <i>jureibī</i>, <i>ḥalame</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 43,
+   "text": "<i>Myosotis</i>: Dinsmore: <i>adhān el-fār</i>. Foureau: <i>udhen el-fār</i> (a translation)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 44,
+   "text": "<i>M. palustris</i> <span class=\"cit\">L.</span>: Modern Hebrew in Palestine זכריה <span class=\"cit\">(Menorah dictionary, p. 194)</span>, זכריני <span class=\"cit\">(<i>Ha-Sadeh</i> 1, 10, p. 14)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 45,
+   "text": "<i>M. hispida</i> <span class=\"cit\">Schlecht.</span>: Post: <i>lisān eth-thaur</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 46,
+   "text": "<i>Paracaryum micranthum</i> <span class=\"cit\">Boiss.</span>: Ascherson-Schweinfurth, p. 111, Post: <i>suleiseleh</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 47,
+   "text": "<i>P. rugulosum</i> <span class=\"cit\">DC.</span>: Post: <i>um-libbeid</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 48,
+   "text": "<i>Podonosma syriacum</i> <span class=\"cit\">(Labill.) Boiss.</span>: Dinsmore: <i>muṣṣēṣ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 49,
+   "text": "<i>Symphytum palaestinum</i> <span class=\"cit\">Boiss.</span>: Dinsmore: <i>lisān et-tōr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 50,
+   "text": "<i>Trichodesma africanum</i> <span class=\"cit\">RBr.</span>: Burton, p. 277: <i>aḥmím</i>. Foureau: <i>bejieg</i>. Ascherson-Schweinfurth, p. 111, Schweinfurth, p. 46, Post: <i>lizzeiq</i>, <i>ḥurreiq</i>, <i>khudr</i>, <i>shouk eḍ-ḍabʿ</i>, <i>ḥamima</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 51,
+   "text": "<i>T. calathiforme</i> <span class=\"cit\">(H.)</span>: Schweinfurth, p. 172: <i>tukhān rēb</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 52,
+   "text": "<i>T. Scottii</i> <span class=\"cit\">Blf. fil.</span>: Socotra <span class=\"cit\">(plant names, 62)</span>: <i>jinējéno</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 53,
+   "text": "In the region are represented: <i>Alkanna</i> 9 (4), <i>Anchusa</i> 15 (9), <i>Arnebia</i> 4 (2), <i>Asperugo procumbens</i> <span class=\"cit\">L.</span>, <i>Borrago</i> 1, <i>Caccinia</i> 1, *<i>Cerinthe major</i> <span class=\"cit\">Lam.</span>, *<i>Cordia</i> 2 (2), <i>Cynoglossum</i> 2 (2), *<i>Echinospermum spirocarpus</i> <span class=\"cit\">Forsk.</span>, *<i>Echiochilon fruticosum</i> <span class=\"cit\">Desf.</span>, *<i>Echium</i> 8 (6), *<i>Heliotropium</i> 12 (9), *<i>Lithospermum</i> 8 (3), <i>Moltkia</i> 1, *<i>Myosotis</i> 5 (2), *<i>Nonnaea</i> 4 (4), *<i>Onosma</i> 13 (5), <i>Paracaryum</i> 5, *<i>Podonosma syriacum</i>, <i>Rindera</i> 1, *<i>Rochelia stellulata</i> <span class=\"cit\">Rchb.</span>, <i>Solenanthus</i> 2, *<i>Symphytum</i> 2 (2), *<i>Trachelanthus kurdicus</i> <span class=\"cit\">Ky.</span>, *<i>Trichodesma</i> 2 (2)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 54,
+   "text": "Those marked with * also in Palestine, with the number of species given in parentheses."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 55,
+   "text": "<b>Anchusa.</b> Biblical חלמות,*) Job 6:6."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 55,
+   "text": "This is the only right explanation of the word, rightly recognized by the Syriac translator."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 55,
+   "text": "The meaning “white of egg” or “yolk of egg” is wrong, in spite of the Targum, Moses Kimḥi, Löwenthal (1846), N. J. Fischmann (1854), Hirzel, Hitzig, Reuss, Kautzsch and Siegfried-Stade."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 55,
+   "text": "“Cabbage slime” (Merx) and “purslane” (Hirzel-Olshausen) are a misunderstanding."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 56,
+   "text": "Torczyner, on the passage, changes the text, following the Septuagint, to בדבר חלמות."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 56,
+   "text": "In <span class=\"cit\"><i>Devir</i> 2, p. 74</span> ריו חלמות is proposed."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 56,
+   "text": "Here one must hold to the transmitted text."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 292,
+   "para": 56,
+   "text": "<i>Ḥallamut</i> is the Mishnaic חלמות (variant [p. 293] חלמית, Mishnah Kilayim 1:8, Tosefta Kilayim 3 <span class=\"cit\">(p. 78, line 1)</span>; חלמא, <span class=\"cit\"><i>Halakhot Gedolot</i>, fol. 6c, ed. Venice, in Ratner on Yerushalmi Kilayim, p. 12</span>; and this is different from חלימה, Yerushalmi Berakhot 4{tn:a} <span class=\"cit\">(10b, line 59)</span>, Yerushalmi Kilayim 5 <span class=\"cit\">(30b, line 59)</span>), that is, not mallow, with the <i>Arukh</i> and Adeni,*) still less, with others, ἄλιμος [saltbush], but <i>Anchusa officinalis</i> <span class=\"cit\">L.</span>, which is eaten as a salad when young."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 293,
+   "para": 56,
+   "text": "The whole plant is mucilaginous."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 293,
+   "para": 56,
+   "text": "It contains much mucilage and only very little tannin."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 293,
+   "para": 56,
+   "text": "Post records 15 species of <i>Anchusa</i>, among them <i>A. officinalis</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 293,
+   "para": 56,
+   "text": "<i>Anchusa</i> = <i>radix syriaca</i> [Syrian root]: <span class=\"cit\">Salmasius, <i>Plinianae exercitationes</i>, p. 808</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 293,
+   "para": 56,
+   "text": "<i>Anchusa</i> is also what the Greek-Hebrew glossary <span class=\"cit\">(Harkavy-Festschrift, pp. 71, 79)</span> means by βο … ον, which is to be completed as βούγλωσσον [ox-tongue]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 293,
+   "para": 56,
+   "text": "When the Mishnah forbids planting gourd seed in <i>Anchusa</i>, because these plants are of different kinds, Guisius, who had a wide view, cites on Mishnah Kilayim 1:8 (<i>non immittent semen cucurbitae in althaeam, ut diutius eam servet, quia hoc est olus oleri</i> [they shall not put gourd seed into marshmallow, that it may preserve it longer, because this is vegetable in vegetable]) as a parallel, from <span class=\"cit\">Columella XI, 3, p. 402, ed. Paris, p. 461, ed. Bipontina</span>: The Egyptian Bolus of Mendes recommends planting giant fennel and bramble bushes (<i>ferula</i>, <i>rubus</i>) in alternating rows, cutting them off a little below the ground, putting manure into the pith canals, widened with a small wooden peg, and planting the cucumber seed in them."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 293,
+   "para": 56,
+   "text": "As it grows, this unites with the stock and is nourished by its mother root."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 293,
+   "para": 56,
+   "text": "The stem grafted in this way is said to bear cucumbers even in the cold."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 293,
+   "para": 57,
+   "text": "Albrecht, on the passage, cites the Columella passage without referring to Guisius, and wrongly translates <i>ferula</i> as “fennel”."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 293,
+   "para": 57,
+   "text": "He gives the explanation “mallow, marshmallow” for <i>ḥalamit</i>, but instead of <i>Althaea</i> he wrongly writes <i>Amalthea</i>**) <i>officinalis</i>, and naturally looks for this in vain in Dinsmore."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 293,
+   "para": 57,
+   "text": "Albrecht pictures the matter thus: that the fruit of the marshmallow is a capsule “that can well take up seeds."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 293,
+   "para": 57,
+   "text": "Evidently the seeds that are sprouted in the capsule are meant to germinate.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 293,
+   "para": 57,
+   "text": "I cannot picture how the rather large gourd seed is put into the cheese-shaped fruit of the marshmallow."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 293,
+   "para": 57,
+   "text": "Halakhically correct is Luncz’s explanation on the Yerushalmi passage: that the gourd seed is put into the ח' that is rooted in the ground; halakhically incorrect is what Jastrow <span class=\"cit\">(p. 471)</span> gives, ח': mucilaginous juice of mallows, used for the preservation of gourd seed: the mucilaginous decoction cannot be forbidden as <i>kilayim</i> [mixed kinds]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 58,
+   "text": "[p. 294]^{1}) <i>Syriac.</i> <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, p. 165</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 58,
+   "text": "Ḥunayn <span class=\"cit\">(Bar Bahlul, pp. 126, 202)</span> translates ἄγχουσα by ᵃ) ܚܠܡܬܐ (e.g., the Syriac translation of Dioscorides on <i>onosma</i>, <i>onokleia</i>, <i>onocheiles</i> and <i>lykopsis</i>, <span class=\"cit\">vol. 1, pp. 477, 519, 523, ed. Sprengel</span>; but the Syriac translation of Galen, <span class=\"cit\">pp. 249, 268</span>, transcribes) and explains it by ᵇ) شنجار."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 58,
+   "text": "Gabriel ibn Bukhtīshūʿ follows him here too, and Bar Seroshewai also puts <i>shinjār</i> for it <span class=\"cit\">(Bar Bahlul, pp. 210, 752)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 59,
+   "text": "By mistake it was taken for mallow or marshmallow <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 230)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 59,
+   "text": "So too Maclean <span class=\"cit\">(p. 100)</span> for Old Syriac ᵃ) “marsh-mallow (?)” or “purslane”."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 59,
+   "text": "The reason is that the Syrians, for the ᵃ) that is put for חלמית in Job 6:6, set, instead of the correct <i>Anchusa</i>, the mucilaginous (ריר [slime], ܢܛܦܬܐ) <i>Althaea</i>, which seemed to them more suitable <span class=\"cit\">(Bar Bahlul, p. 752; Löw, <i>Aramäische Pflanzennamen</i>, p. 361)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 59,
+   "text": "On this rests the wrong explanation خطمى [marshmallow] for ᵃ) <span class=\"cit\">(Bar Bahlul, pp. 210, 752, 829, 1021)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 60,
+   "text": "Synonyms: ᶜ) ܫܝܢܓܪ <span class=\"cit\">(Payne Smith, p. 4141)</span>, that is, ᵇ), <i>Anchusa plante pour la teinture rouge</i> [<i>Anchusa</i>, a plant for red dye] <span class=\"cit\">(Dozy)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 60,
+   "text": "Bar Seroshewai and Gabriel <span class=\"cit\">(Bar Bahlul, pp. 210, 752)</span>; Cod. Huntington: ܫܝܢܓܪ شنگار."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 60,
+   "text": "Corrupted: ܫܝܓܪܐ <span class=\"cit\">(Payne Smith, p. 4137)</span>, ܫܢܓܗ <span class=\"cit\">(p. 4241; Bar Bahlul, p. 1991)</span> (variant ܫܝܓܪ!)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 60,
+   "text": "Ḥunayn praises it against stiffness and dryness of the nerves: it must be boiled in oil until it turns red and then mixed with wax until it sets."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 60,
+   "text": "Then, spread on linen rags, it is laid on the painful place."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 60,
+   "text": "Of this, Dioscorides has under <i>anchusa</i> <span class=\"cit\">(vol. 1, p. 524, ed. Sprengel; vol. 2, p. 188, ed. Wellmann)</span> only: ἐναφεψομένη κηρῷ καὶ ἐλαίῳ [boiled down with wax and oil]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 61,
+   "text": "Another gloss on <i>shinjār</i>, <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, p. 166, from Bar Bahlul, p. 1972</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 62,
+   "text": "d) ܚܣ ܚܡܪܐ خسّ الحمار, donkey’s lettuce, is, according to Bar Bahlul <span class=\"cit\">(p. 69, penultimate line, pp. 126, 210, 752, 956)</span> and Cod. Huntington on <i>shinjār</i>, likewise a synonym of <i>Anchusa</i>, which according to Dioscorides <span class=\"cit\">(vol. 1, p. 523, ed. Sprengel; vol. 2, p. 188, ed. Wellmann)</span> has leaves like pointed-leaved lettuce."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 62,
+   "text": "Berggren, manuscript: <i>Anchusa</i>, <i>buglosse rubra</i>, <i>Anchusa tinctoria</i> <span class=\"cit\">L.</span>: ᵇ) خس الحمار, ابو جلسا."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 62,
+   "text": "Vullers: ابو خلسا."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 63,
+   "text": "e) ܚܦܘܦܐ <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 166; Payne Smith, p. 1342; Audo, vol. 1, p. 362)</span>, ܚܦܘܦܐ (Cardahi) and ܚܦ̈ܦܐ خطمى (Bar Ali) probably mean no particular plant, but only a means for washing the head: <span class=\"cit\">Hoffmann, <i>Opuscula Nestoriana</i>, p. 117, line 6</span>, in Brockelmann’s addenda: ܚ̈ܦܘܦܐ (<i>anchusa</i>) <i>qua caput lavant</i> [with which they wash the head]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 63,
+   "text": "Cf. חפף [to wash the head]. Fenugreek flour is used for cleansing the scalp."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 63,
+   "text": "Bean bran for a similar use: <span class=\"cit\">Beckmann, vol. 4, p. 27</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 64,
+   "text": "<i>Anchusa italica</i> <span class=\"cit\">L.</span>: βούγλωσσον [ox-tongue] Ḥunayn renders literally by ᶠ) ܠܫܢ ܬܘܪܐ, and this wandered on into Arabic as ᵍ) لسان الثور."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 64,
+   "text": "Persian translation: ʰ) گاوزبان <span class=\"cit\">(Qazwīnī)</span>, كاوزبان, Arabic physicians <span class=\"cit\">(Steinschneider, <i>Heilmittelnamen der Araber</i>, no. 1636)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 64,
+   "text": "ʰ) Miswritten as ܬܘܓܠܘܣܘܢ by Gabriel, who also inexactly puts ⁱ) لسان الحمل for it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 65,
+   "text": "j) <span class=\"cit\">Land, <i>Anecdota Syriaca</i> 4, p. 102</span>. Ḥunayn’s translation of Dioscorides in Bar Bahlul, and Dioscorides <span class=\"cit\">(vol. 1, p. 604, ed. Sprengel)</span> under κρίσσιον <span class=\"cit\">(Bar Bahlul, p. 1841)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 294,
+   "para": 65,
+   "text": "Following this, Asaf <span class=\"cit\">(p. 174, ed. Venetianer)</span>: ᵏ) [p. 295] לישן תורא, in another place לשון שור, <i>buglosson</i>, <i>lingua bovi</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 65,
+   "text": "<span class=\"cit\">Gottheil, <i>A List of Plants</i>, p. 49; Bar Bahlul, pp. 363, 368, 475</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 66,
+   "text": "g) Arabic physicians: the <i>Canon</i>; <span class=\"cit\">Bar Bahlul, pp. 363, 982; Kroner, Maimonides, <i>Hanhagat ha-Beri’ut</i> [Regimen of Health], passim</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 66,
+   "text": "<span class=\"cit\">Abu Salt, nos. 288, 320</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 67,
+   "text": "According to Guigues: <i>Anchusa italica</i> <span class=\"cit\">L.</span>, <i>buglosse</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 67,
+   "text": "Berggren, manuscript: <i>Borrago officinalis</i> <span class=\"cit\">L.</span>, <i>bourrache</i>: لسان الثور برّى [wild ox-tongue]; <i>Anchusa</i>, <i>Lycopsis</i>, <i>buglose</i>: لسان الثور بستانى [garden ox-tongue]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 68,
+   "text": "l) ܓܘܪܐܘܢ, corrupted from ʰ) <span class=\"cit\">(Payne Smith, p. 1974)</span>, “ox-tongue”."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 69,
+   "text": "i) Synonyms in the <i>Kashf ar-rumūz</i>, in <span class=\"cit\">Steinschneider, <i>Heilmittelnamen</i>, no. 1781</span>: <i>bourrache</i>, the wild one: ᵐ) كحيلا ⁿ) حمحم."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 69,
+   "text": "<span class=\"cit\">Ibn al-Bayṭār, vol. 2, pp. 108, 351, 438</span>: in Spain كحلاء: <i>Echium plantagineum</i>? <i>Anchusa tinctoria</i>?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 69,
+   "text": "<i>Kaftor va-Feraḥ</i> <span class=\"cit\">(fol. 123b, line 4)</span>: חלמית, similar to the לשן השור, in Arabic כוחילא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 70,
+   "text": "o) A prescription in <span class=\"cit\">Goldziher, Berliner-Festschrift, p. 144, note</span>: “ox-tongue flower”."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 71,
+   "text": "p) Ox-tongue = ᶠ) = ᵍ) means, according to Bar Ali and Bar Bahlul (Cardahi, Audo), also ܙܘܬܪܐ <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 244)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 71,
+   "text": "I cannot establish what the Syrians understand by “ox-tongue”."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 71,
+   "text": "Ahrens, <i>Physiologus</i> <span class=\"cit\">(p. 60)</span>, has ܬܘܙܪܐ, which is corrupted either from our word or, as Payne Smith holds, from the following one."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 72,
+   "text": "q) ܬܘܕܪܐ too is a synonym of ox-tongue: <span class=\"cit\">Syriac translation of Galen, p. 254, and Gottheil, <i>A List of Plants</i>, p. 49</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 73,
+   "text": "توذرى, also تودرى, توذريج, قصيصة: <span class=\"cit\">Muwaffaq, p. 67; Steinschneider, <i>Heilmittelnamen</i>, no. 402; Vullers, vol. 1, pp. 142, 478</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 73,
+   "text": "اوسمون (= <i>erysimon</i> or <i>horminon</i>) is, according to R. Seligmann, the seed of <i>Salvia sclarea</i> <span class=\"cit\">L.</span> <span class=\"cit\">(Honigberger, p. 458)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 73,
+   "text": "The <i>horminon</i> of Dioscorides is taken as the closely related <i>S. horminum</i> <span class=\"cit\">L.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 73,
+   "text": "As shown above, however, Ḥunayn, the Syriac translation of Galen and the <i>List</i> <span class=\"cit\">(p. 49)</span> put ^{q}) = ᶠ) for <i>buglosson</i>, which is taken for <i>Anchusa italica</i> <span class=\"cit\">Retz.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 73,
+   "text": "What Ḥunayn understood by it is not certain, and therefore his ^{q}) cannot for the present be identified."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 74,
+   "text": "r) ܛܘܕܪܝܓ <span class=\"cit\">(Lagarde, <i>Gesammelte Abhandlungen</i>, p. 48; Elias of Nisibis, p. 24; Payne Smith, p. 1440)</span>, تودريج = Syriac ܚܠܝܠܐ (variant ܚܠܝܢܐ) قلناق, Ḥunayn puts for the <i>erysimon</i> of Dioscorides, which is taken for <i>Sisymbrium polyceratium</i> or <i>S. Irio</i> <span class=\"cit\">L.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 74,
+   "text": "Ḥunayn may have meant the latter, since it grows in the region <span class=\"cit\">(Post, p. 72)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 74,
+   "text": "Dioscorides <span class=\"cit\">(vol. 1, p. 476, ed. Sprengel; vol. 2, p. 139, ed. Wellmann)</span>: ὅρμινον, <i>Salvia Horminum</i> <span class=\"cit\">L.</span> <span class=\"cit\">(Fraas, p. 184)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 74,
+   "text": "Ḥunayn’s translation <span class=\"cit\">(Bar Bahlul, p. 93)</span>: ܐܘܪܡܝܢܘܢ — ܥܣܒܐ ܐܝܬܘ̈ ܕܛܪ̈ܦܘ̈ ܡܢ ܕܡܝܢ ܠܦܪܐܣܝܘܢ ܙܪܥܗ ܕܝܢ ܐܪܝܟ ܘܐܘܟܡ [a herb whose leaves are like horehound, but its seed is long and black] قال جبريل هو التودرى ويسمى باليونانيّة اورميتون وايضا ܛܘܕܪܝܓ وهو يشبه فى ورقة وقوّته الفراسيون وبزره اسود فيه طول [Gabriel said: it is <i>tūdarī</i>, and in Greek it is called <i>ūrmītūn</i>, and also <i>tudrig</i>; in its leaf and its strength it is like horehound, and its seed is black and somewhat long] πόα ἐστὶν ἐμφερὴς πρασίῳ τοῖς φύλλοις . . . σπέρμα . . ἐπίμηκες καὶ μέλαν [it is a herb like horehound in its leaves . . . seed . . longish and black]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 295,
+   "para": 75,
+   "text": "The identity of <i>horminum</i> and ʳ) = ᶠ) is asserted <i>only</i> by Gabriel!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 75,
+   "text": "[p. 296]^{1}) The Syriac translation of Galen <span class=\"cit\">(p. 254)</span> puts ^{q}) = ᶠ) for <i>buglosson</i>, and so does the <i>List</i> <span class=\"cit\">(p. 49)</span> for <span class=\"cit\">Galen, vol. 11, p. 852</span>, while there, p. 82, for the <i>erysimon</i> of <span class=\"cit\">Galen, vol. 11, p. 877</span>, ʳ) is indeed put, in Karshuni."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 75,
+   "text": "In the Syriac translation of Galen <span class=\"cit\">(p. 257)</span> <i>erysimon</i> is only transcribed."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 76,
+   "text": "Asaf <span class=\"cit\">(p. 149)</span>: Aramaic תודרא, Greek רורדון."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 76,
+   "text": "Venetianer, following <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, p. 165</span>, takes it for a translation of <span class=\"cit\">Dioscorides, vol. 1, p. 297, ed. Sprengel</span>: the small seeds and καρκινώματα κρυπτά [hidden cancers] would fit."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 77,
+   "text": "<b><i>Cordia Myxa</i> L.</b> <i>Black breast-berry tree, mucilage cordia.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 77,
+   "text": "Named from μύξα, mucus, after the slimy-sweet, plum-sized fruits, whose sticky flesh serves for lime twigs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 77,
+   "text": "The Arabic name too, مُخَيَّطا نبقا مُخَيَّط *) <i>petite prune noirâtre du sebestier d’Égypte</i> [small blackish plum of the sebesten tree of Egypt] <span class=\"cit\">(Dozy)</span>, goes back to مخط **) [<i>se moucher</i> [to blow one’s nose], مخاطة <i>morve, goutte d’eau qui pend du nez</i> [snot, a drop of water that hangs from the nose]]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 77,
+   "text": "From this, Modern Greek μουχαΐται <span class=\"cit\">(Salmasius, <i>Plinianae exercitationes</i>, p. 931b; Langkavel, p. 50)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 77,
+   "text": "From the sticky flesh, used as birdlime, in Arabic in Palestine and elsewhere: <i>dibq</i> <span class=\"cit\">(Post, p. 532; Steinschneider, <i>Heilmittelnamen</i>, no. 1835)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 78,
+   "text": "As kinds of fruit of our region Pliny <span class=\"cit\">(13, 9–13; 15, 13, 12)</span> singles out the following: date palm, pistachio, common fig and Cottana fig, damson, and <b>myxa</b>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 78,
+   "text": "From the <i>myxa</i> wine too is made in Egypt.***)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 78,
+   "text": "The fruit ripens in Egypt in November <span class=\"cit\">(Nordmeyer, <i>Calendarium Aegypti oeconomicum</i>, Göttingen, 1792, p. 101)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 78,
+   "text": "The Greek word also made its way into Mishnaic Hebrew: the fruit is called in Mishnaic Hebrew: מוכססין (plural) (Avodah Zarah 14a, Bekhorot 8a, <span class=\"cit\">Duran, <i>Magen Avot</i>, fol. 36a, line 32</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 79,
+   "text": "In Mishnaic Hebrew <i>Cordia Myxa</i> <span class=\"cit\">L.</span> is called גופנן †) <i>gufnan</i>, and is so named after the blossoms, which stand in long clusters <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 462)</span>, not because an artificial wine was made from it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 79,
+   "text": "<i>Bet gufnan</i> is, according to S. Klein (by letter, January 1926), to be read also in Tosefta Oholot 18 <span class=\"cit\">(p. 617, line 16)</span> for <i>gufnin</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 296,
+   "para": 79,
+   "text": "In the Talmud, Berakhot 40b, <i>gufnan</i> is explained: שילי גופנא (<i>Arukh</i> and <i>Kaftor va-Feraḥ</i>, against שילהי of the editions), that is, according to Maimonides on Mishnah Demai 1:1 <span class=\"cit\">(ed. Zivi)</span>, Nathan, <i>Anonymes Wörterbuch</i> <span class=\"cit\">(p. 13, from Tanḥum)</span> and Guisius†) [p. 297]^{1})^{2}) <span class=\"cit\">(loc. cit.)</span>, and <i>Kaftor va-Feraḥ</i> <span class=\"cit\">(fol. 85a, ed. Edelmann; p. 527, ed. Luncz)</span>: Arabic <i>sebestān</i> = <i>Cordia Myxa</i> <span class=\"cit\">L.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 79,
+   "text": "Likewise the Syrians put ܫܐܠܬ ܓܘ̈ܦܢܐ for this plant! <span class=\"cit\">(Bar Bahlul, p. 1312; Krauss, <i>Lehnwörter</i>, vol. 2, p. 324)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 80,
+   "text": "<i>Sebestān</i>, from Persian سگ پستان, <i>mamma canis</i> [dog’s teat], transcribed ܣܓܦܣܬܢ [<span class=\"cit\">Bar Bahlul, p. 377</span>, corrupted ܣܒܣܘܢܗ, ܣܓܣܒܘܢܗ, even into ܣܘܡܦܘܛܘܢ; all of it comes from Bar Seroshewai], translated ܒ̈ܙܝ ܟܠܒܬܐ, dog’s teat."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 80,
+   "text": "According to Bar Bahlul, in Egypt: مُخَيَّطا.*)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 80,
+   "text": "The name <i>sebestān</i> does not come from the place name Sebaste, as Salmasius stated and Leunis still repeats."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 81,
+   "text": "<b><i>Heliotropium villosum</i> Willd.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 81,
+   "text": "Against a disease סמוקה <i>samuka</i> <span class=\"cit\">(Ginzberg, <i>Yerushalmi Fragments</i>, p. 273)</span> = <i>summaka</i>, Yerushalmi Avodah Zarah 2 <span class=\"cit\">(40d, line 21)</span>, Yerushalmi Shabbat <span class=\"cit\">(14d, line 19)</span>, a medicinal plant that may be gathered even on the Sabbath, עוקץ עקרב [scorpion’s sting] <span class=\"cit\">(Rabbenu Ḥananel on Avodah Zarah 28a; Ratner on the passage, p. 137)</span>, is prescribed."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 81,
+   "text": "Preuss <span class=\"cit\">(p. 311)</span> guesses at an eye disease, against which one “may look for a scorpion’s sting” even on the Sabbath."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 81,
+   "text": "The לוקטין [they gather] of the text speaks against “look for” and points to a plant."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 82,
+   "text": "Now there is a medicinal plant σκορπίουρον [scorpion’s tail] (the Syrian translates: ܕܘܢܒ ܥܩܪܒܐ, <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, pp. 108, 323</span>), whose seed Dioscorides <span class=\"cit\">(vol. 1, p. 684, ed. Sprengel)</span> has used against quartan and tertian fever."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 82,
+   "text": "In the parallel passage in the Babylonian Talmud, Avodah Zarah 28a, the hot fever אישתא צמירתא <span class=\"cit\">(Preuss, p. 185)</span> seems to correspond to the disease <i>summaka</i>; against it, therefore, the plant “scorpion’s sting” was used in Palestine too."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 82,
+   "text": "The plant of Dioscorides is <i>Heliotropium villosum</i> <span class=\"cit\">Willd.</span> <span class=\"cit\">(Fraas, p. 160)</span>, which also grows in Palestine <span class=\"cit\">(Dinsmore, no. 1155)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 82,
+   "text": "Modern Hebrew in Palestine: עוקץ עקרב for <i>Heliotropium</i> <span class=\"cit\">(<i>Ha-Sadeh</i> 2, p. 29; 4, p. 157; 5, p. 337)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 83,
+   "text": "<b><i>Lithospermum</i>:</b> Asaf <span class=\"cit\">(p. 150, ed. Venetianer)</span> translates: ᵃ) זרע כיפא [stone seed]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 83,
+   "text": "The Greek word in Dioscorides <span class=\"cit\">(vol. 1, p. 488, ed. Sprengel)</span> is rendered by ᵇ) ܩܘܠܬ ܘܟܘܠܬ قلت <span class=\"cit\">(Bar Bahlul, p. 970)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 83,
+   "text": "In <span class=\"cit\">Bar Bahlul, p. 1733</span>, ܩܘܠܬ is cited from Bar Serapion as a remedy: ᶜ) حبّ القلت, and this is explained by Cod. Huntington in Payne Smith: ᵈ) الماش الهندى."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 83,
+   "text": "Likewise Avicenna, in <span class=\"cit\">Steinschneider, <i>Heilmittelnamen</i>, no. 1593</span> = <i>milium solis</i>, and this in Berggren, manuscript = <i>lithospermum</i> قُلت."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 83,
+   "text": "Dozy, following <span class=\"cit\">Ibn al-Bayṭār, vol. 1, p. 282</span>, for ᶜ): <i>sorte de vesce ou ers, haricots d’Inde</i> [a kind of vetch or bitter vetch, Indian beans]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 83,
+   "text": "The matter still needs to be cleared up."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 84,
+   "text": "<b><i>Symphytum.</i></b> It is represented in the region by <i>S. Palaestinum</i> <span class=\"cit\">Boiss.</span> and <i>S. orientale</i> <span class=\"cit\">L.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 84,
+   "text": "The former is said to be called <i>līsān eth-thōr</i> in Palestine; for the latter no Arabic name is recorded."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 84,
+   "text": "On the articles of Dioscorides about ᵇ) σύμφυτον πετραῖον [rock symphyton] and ᵃ) σ. ἄλλο [another symphyton] the Syrians have nothing certain to say."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 297,
+   "para": 84,
+   "text": "ᵃ) is taken for <i>S. officinale</i> <span class=\"cit\">L.</span> or [p. 298] <i>S. Brochum</i> <span class=\"cit\">Bory</span>, comfrey <span class=\"cit\">(Fraas, p. 163)</span>, ᵇ) for <i>Coris monspeliensis</i>, one of the Primulaceae <span class=\"cit\">(Dioscorides, vol. 2, p. 575)</span>. <span class=\"cit\">Galen, vol. 12, p. 133, Syriac translation of Galen, p. 298</span>: ܣ̄ ܕܗܘܐ ܒܝܬ ܟܐ̈ܦܐ [symphyton that is found among the rocks]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 298,
+   "para": 84,
+   "text": "To this a marginal gloss: ܕܡܐ ܠܩܘܪܢܝܬܐ ܕܢܗܪܐ, نوع من الفوتنج [it is like river origanum, a kind of mint]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 298,
+   "para": 84,
+   "text": "This comes from <span class=\"cit\">Dioscorides, vol. 1, p. 512, ed. Sprengel</span>: like <i>origanon</i> <span class=\"cit\">(= <i>Flora</i>, vol. 2, p. 78, line 2)</span>; according to Bar Ali and Bar Bahlul too, a kind of mint."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 298,
+   "para": 85,
+   "text": "Bar Ali and Bar Bahlul put for it ܣ̄ ܫܘܥܝܐ — صخرى [of the rock], which comes from the Syriac translation of Dioscorides: a kind of <i>fudhanj</i>, eaten with salt, called ܩܘ̈ܝܐ (variant ܩܘ̈ܢܐ) in Mosul."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 298,
+   "para": 85,
+   "text": "Which plant they mean I do not know: in any case not our <i>Symphytum</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 298,
+   "para": 86,
+   "text": "When, in codex S of Bar Bahlul, ܚܙܙܝܬܐ ܕܥܠ ܫܘ̈ܥܐ [the lichen that is on the rocks] is added to it, this is a confusion with λειχὴν ὁ ἐπὶ τῶν πετρῶν [the lichen on the rocks], <span class=\"cit\">Dioscorides, vol. 1, p. 545, ed. Sprengel; Löw, <i>Aramäische Pflanzennamen</i>, p. 154</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 298,
+   "para": 86,
+   "text": "See above, <span class=\"cit\">p. 24</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 298,
+   "para": 86,
+   "text": "<span class=\"cit\">Galen, vol. 12, p. 134</span>: σύμφυτον ἕτερον τὸ μεγά, <span class=\"cit\">Syriac translation, p. 298</span>: ܣܘܡܦܐܛܘܢ ܐܚܪܢܐ ܗܘ ܪܒܐ [another symphyton, the large one]."
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 498)</span>: <b>291</b>, line 1: Meyerhof, p. 214a.",
+   "page": 291
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "The Assyrian proper name <i>ḫi-il-la-mu-tu</i> has been compared with it: <span class=\"cit\">Daiches, <i>The Jews in Babylonia</i>, 1910, p. 18; Zimmern, <i>Akkadische Fremdwörter</i>, p. 57</span>. Against this, König, s.v.",
+   "page": 292
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "For mallow, wrongly, also in Modern Hebrew in Palestine <span class=\"cit\">(<i>Ha-Sadeh</i> 5, p. 335)</span>; see, moreover, <span class=\"cit\"><i>Flora</i>, vol. 2, pp. 230 f.</span> Adeni thinks of a derivation from <i>ḥamma</i> [sun], because the mallow opens to the sun.",
+   "page": 293
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "Since Salomonski too <span class=\"cit\">(p. 45)</span> writes it so and appeals to Sammter, the “Amalthea” probably comes from Sammter.",
+   "page": 293
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 589)</span>: <b>294</b>, line 22: <i>shinjār</i>.",
+   "page": 294
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 498)</span>: <b>296</b>, line 23: <span class=\"cit\"><i>Ginzei Schechter</i> 3, p. 210</span>. <i>Cordia Myxa</i> <span class=\"cit\">L.</span>: illustration in <span class=\"cit\">Engler-Prantl IV, 3, p. 85</span>: The slimy-sweet fruits were formerly officinal with us as <i>Sebestenae Myxae</i> or black breast-berries, and were used against cough. So still today in the East Indies, where they are used as food, like <i>C. Sebestena</i> <span class=\"cit\">L.</span> in the West Indies. See <span class=\"cit\"><i>Flora</i>, vol. 1, p. 527, line 21</span>.",
+   "page": 296
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "<span class=\"cit\">Bochart, <i>Hierozoicon</i> 2, p. 532</span>. <span class=\"cit\">Tschirch, vol. 1, p. 470</span>, wrongly: Egyptian <i>išd</i>. See against this <span class=\"cit\">Keimer, vol. 1, p. 26</span>.",
+   "page": 296
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "ܡܚܘܛܐ, mucus, مخط, to blow one’s nose <span class=\"cit\">(Geiger, <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 28, p. 523)</span>. Of the wick: מחט (variant מהט) <span class=\"cit\">(Jastrow, s.v.; Krengel, <i>Hausgerät</i>, p. 59)</span>. Audo on <i>maḥuta</i>: ܡܠܘܐܐ ܛܠܘܫܐ ܕܫܚܠ ܡܢ ܢܚܝܪ̈ܐ [. . . that drips from the nostrils].",
+   "page": 296
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "***)",
+   "text": "Keimer <span class=\"cit\">(vol. 1, p. 26)</span> is mistaken when he says that Pliny has figs, pomegranates and <i>Cordia myxa</i> used in Egypt for making artificial wines. Pliny says: <i>e myxis in Egypto et vina fiunt</i> [from <i>myxa</i> wines too are made in Egypt], which Keimer indeed <span class=\"cit\">(vol. 1, p. 90)</span> — though inexactly — quotes literally.",
+   "page": 296
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "†)",
+   "text": "<span class=\"cit\">Steinschneider, <i>Heilmittelnamen</i>, no. 1650</span>: Syriac كتنان. Is this corrupted from <i>gufnan</i>?",
+   "page": 296
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 589)</span>: <b>297</b>, line 15: Ginzberg.",
+   "page": 297
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 498)</span>: <b>297</b>: What is said about <i>symphyton</i> in <span class=\"cit\"><i>Monatsschrift</i> 72, p. 270</span> is completely mistaken.",
+   "page": 297
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "<span class=\"cit\">Steinschneider, <i>Heilmittelnamen</i>, no. 1835; Ibn al-Bayṭār, vol. 2, p. 493</span> and elsewhere. <span class=\"cit\">E. Wiedemann, <i>Beiträge</i>, no. 51, p. 156</span>, did not recognize the word in Nuwairī’s MChJṬA.",
+   "page": 297
+  }
+ ],
+ "warnings": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "So Löw prints the chapter; fol. 10b belongs to chapter 6 (Yerushalmi Berakhot 6:1 in Sefaria’s text)."
+  }
+ ],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 15,
+  "title": "Borraginaceae",
+  "pages": [
+   290,
+   291,
+   292,
+   293,
+   294,
+   295,
+   296,
+   297,
+   298
+  ],
+  "itkin_srefs_count": 28,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}

@@ -344,7 +344,7 @@ Generated file: do not edit; edit `abbreviations.json` and run `uv run abbrev.py
 | Sergius | Sergius of Rēšʿainā, Syriac translator of Galen | gk | I/194 |
 | Sha | M. Steinschneider, Heilmittelnamen der Araber, WZKM XI-XII | Löw | I/194, I/195, I/196, I/198, I/199 |
 | Silberberg, Dināwarī | Silberberg, Das Pflanzenbuch des Abū Ḥanīfa Aḥmed ibn Dāūd ad-Dīnawarī, Straßburg 1910 | Löw | I/197 |
-| Soc. | Isaac Bayley Balfour, Botany of Socotra, Edinburgh 1888 | gk | I/191 |
+| Soc. | Plant names from Socotra (slips in the Oriental Institute of the University of Vienna, revised by D. H. Müller, 1902) | Löw | I/191 |
 | Socin, Ortsapell. | Albert Socin, article on Arabic place appellatives (Ortsappellativa), in ZDPV 22 | gk | I/193 |
 | Spr. | edition of Dioscorides by Sprengel | Löw | I/197, I/198 |
 | St. | Ernst Gottlieb von Steudel (botanical author) | gk | I/191 |

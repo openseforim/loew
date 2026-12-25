@@ -91,6 +91,27 @@ def dump(rows: list[dict], path: Path) -> None:
 
 
 CORRECTIONS = X.ROOT / "data" / "german-corrections.json"
+# the first page of a section that begins in the middle of a page: Itkin's text has no page mark there (read on the scans)
+START_PAGE = {1: "V", 4: 47, 14: 290, 15: 290, 16: 298, 20: 321}
+
+# a section that is too long for one page of the site: number of the part -> (section, first paragraph, last paragraph).
+# The part has its own number everywhere (corrections, de.json, SECTION_WORDS), and its paragraphs count from 1.
+PARTS = {501: (5, 1, 180), 502: (5, 181, 370), 503: (5, 371, 491), 504: (5, 492, 648), 505: (5, 649, 1163),
+         1101: (11, 1, 212), 1102: (11, 213, 390)}
+MARK = re.compile(r"(?:\*{1,3}|†{1,2}|\^\{\d{1,2}\})\)")
+
+
+def part_of(data: dict, num: int, lo: int, hi: int) -> dict:
+    """The paragraphs lo to hi of a section, with the notes whose marks stand in them (the notes are in the order of their marks)."""
+    counts = [len(MARK.findall(b["text"])) for b in data["main"]]
+    if sum(counts) != len(data["notes"]):
+        raise SystemExit(f"section {num // 100}: {sum(counts)} note marks, but {len(data['notes'])} notes")
+    first = sum(counts[:lo - 1])
+    opens = PAGE.search(data["main"][lo - 1]["text"]) if data["main"][lo - 1]["type"] == "heading" else None
+    if opens:  # the heading opens on a new page: its mark stands behind it
+        data["main"][lo - 1]["page"] = int(opens.group(1))
+    return {**data, "main": data["main"][lo - 1:hi], "notes": data["notes"][first:first + sum(counts[lo - 1:hi])],
+            "meta": {**data["meta"], "section": num}}
 
 
 def plain_pe(text: str) -> str:
@@ -105,7 +126,10 @@ def corpus_section(num: int, corrected: bool = True) -> dict:
     [{"para" or "note", "from", "to", "why"}]; "from" must stand exactly once in the paragraph, or "all": true; {"drop_notes": [3, 4]} takes out
     footnotes that are none; {"drop_paras": [157]} takes out the last paragraphs, when they belong to the next part)."""
     corpus = json.loads(X.corpus_path().read_text(encoding="utf-8"))
-    data = X.extract_section(next(s for s in corpus["sections"] if s["section"] == num))
+    whole, *span = PARTS.get(num, (num,))
+    data = X.extract_section(next(s for s in corpus["sections"] if s["section"] == whole), START_PAGE.get(whole))
+    if span:
+        data = part_of(data, num, *span)
     for b in data["main"] + data["notes"]:
         b["text"] = plain_pe(b["text"])
     if corrected and CORRECTIONS.exists():

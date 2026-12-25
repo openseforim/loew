@@ -37,26 +37,81 @@ DOCS = [
 ]
 # Volume I plant families (from Itkin's CC BY 4.0 digital edition, v1.0.0, DOI 10.5281/zenodo.24701838)
 VOL1_DOCS = [
+    {"slug": "i-vorwort", "kind": "entry", "entry": "i-vorwort", "vol": "I",
+     "pages": [], "source": "itkin", "title": "Preface", "title_de": "Vorbemerkung",
+     "short": "Vol. I: Preface", "sub": "Volume I, preface"},
+    {"slug": "i-kryptogamae", "kind": "entry", "entry": "i-kryptogamae", "vol": "I",
+     "pages": list(range(1, 45)), "source": "itkin", "title": "Cryptogams", "title_de": "Kryptogamae",
+     "short": "Vol. I: Cryptogams", "sub": "Volume I, pp. 1–44"},
     {"slug": "i-acanthaceae", "kind": "entry", "entry": "i-acanthaceae", "vol": "I",
-     "pages": [45, 46, 47], "source": "itkin", "title": "Acanthaceae (Acanthus family)",
-     "short": "Vol. I: Acanthaceae", "sub": "Vol. I pp. 45–47 · bear’s breeches, acanthus ornament"},
+     "pages": list(range(45, 48)), "source": "itkin", "title": "Acanthaceae (Acanthus Family)",
+     "short": "Vol. I: Acanthaceae", "sub": "Volume I, pp. 45–47"},
     {"slug": "i-aceraceae", "kind": "entry", "entry": "i-aceraceae", "vol": "I",
-     "pages": [], "source": "itkin", "title": "Aceraceae (Maple family)",
-     "short": "Vol. I: Aceraceae", "sub": "Vol. I p. 47 · maple and related genera"},
+     "pages": list(range(47, 48)), "source": "itkin", "title": "Aceraceae (Maple Family)",
+     "short": "Vol. I: Aceraceae", "sub": "Volume I, p. 47"},
+    {"slug": "i-ampelidaceae-1", "kind": "entry", "entry": "i-ampelidaceae-1", "vol": "I",
+     "pages": list(range(48, 77)), "source": "itkin", "title": "Ampelidaceae (Vine Family), 1: Viticulture and the Vine",
+     "short": "Vol. I: Vine Family, 1", "sub": "Volume I, pp. 48–76"},
+    {"slug": "i-ampelidaceae-2", "kind": "entry", "entry": "i-ampelidaceae-2", "vol": "I",
+     "pages": list(range(76, 108)), "source": "itkin", "title": "Ampelidaceae (Vine Family), 2: Wine and Vinegar",
+     "short": "Vol. I: Vine Family, 2", "sub": "Volume I, pp. 76–107"},
+    {"slug": "i-ampelidaceae-3", "kind": "entry", "entry": "i-ampelidaceae-3", "vol": "I",
+     "pages": list(range(107, 132)), "source": "itkin", "title": "Ampelidaceae (Vine Family), 3: Halakhah",
+     "short": "Vol. I: Vine Family, 3", "sub": "Volume I, pp. 107–131"},
+    {"slug": "i-ampelidaceae-4", "kind": "entry", "entry": "i-ampelidaceae-4", "vol": "I",
+     "pages": list(range(131, 155)), "source": "itkin", "title": "Ampelidaceae (Vine Family), 4: Ritual",
+     "short": "Vol. I: Vine Family, 4", "sub": "Volume I, pp. 131–154"},
+    {"slug": "i-ampelidaceae-5", "kind": "entry", "entry": "i-ampelidaceae-5", "vol": "I",
+     "pages": list(range(154, 190)), "source": "itkin", "title": "Ampelidaceae (Vine Family), 5: Aggadah, Poetry, Medicine",
+     "short": "Vol. I: Vine Family, 5", "sub": "Volume I, pp. 154–189"},
+    {"slug": "i-anacardiaceae", "kind": "entry", "entry": "i-anacardiaceae", "vol": "I",
+     "pages": list(range(190, 205)), "source": "itkin", "title": "Anacardiaceae (Pistachio Family)",
+     "short": "Vol. I: Anacardiaceae", "sub": "Volume I, pp. 190–204"},
     {"slug": "i-apocynaceae", "kind": "entry", "entry": "i-apocynaceae", "vol": "I",
-     "pages": [205, 206, 207, 208, 209, 210, 211, 212], "source": "itkin",
-     "title": "Apocynaceae",
+     "pages": list(range(205, 213)), "source": "itkin", "title": "Apocynaceae (Oleander Family)",
      "short": "Vol. I: Apocynaceae", "sub": "Volume I, pp. 205–212"},
     {"slug": "i-araceae", "kind": "entry", "entry": "i-araceae", "vol": "I",
-     "pages": [213, 214, 215, 216, 217, 218], "source": "itkin",
-     "title": "Araceae (Arum family)",
-     "short": "Vol. I: Araceae", "sub": "Vol. I pp. 213–218 · arum, cuckoo-pint, dragon arum, taro"},
+     "pages": list(range(213, 219)), "source": "itkin", "title": "Araceae (Arum Family)",
+     "short": "Vol. I: Araceae", "sub": "Volume I, pp. 213–218"},
     {"slug": "i-araliaceae", "kind": "entry", "entry": "i-araliaceae", "vol": "I",
-     "pages": [219, 220, 221], "source": "itkin", "title": "Araliaceae (Ivy family)",
-     "short": "Vol. I: Araliaceae", "sub": "Vol. I pp. 219–221 · Hedera (ivy)"},
+     "pages": list(range(219, 222)), "source": "itkin", "title": "Araliaceae (Ivy Family)",
+     "short": "Vol. I: Araliaceae", "sub": "Volume I, pp. 219–221"},
     {"slug": "i-aristolochiaceae", "kind": "entry", "entry": "i-aristolochiaceae", "vol": "I",
-     "pages": [222, 223], "source": "itkin", "title": "Aristolochiaceae (Birthwort family)",
-     "short": "Vol. I: Aristolochiaceae", "sub": "Vol. I pp. 222–223 · birthwort, wild ginger (Asarum)"},
+     "pages": list(range(222, 224)), "source": "itkin", "title": "Aristolochiaceae (Birthwort Family)",
+     "short": "Vol. I: Aristolochiaceae", "sub": "Volume I, pp. 222–223"},
+    {"slug": "i-artocarpaceae-1", "kind": "entry", "entry": "i-artocarpaceae-1", "vol": "I",
+     "pages": list(range(224, 255)), "source": "itkin", "title": "Artocarpaceae (Fig Family), 1: The Fig",
+     "short": "Vol. I: Fig Family, 1", "sub": "Volume I, pp. 224–254"},
+    {"slug": "i-artocarpaceae-2", "kind": "entry", "entry": "i-artocarpaceae-2", "vol": "I",
+     "pages": list(range(255, 281)), "source": "itkin", "title": "Artocarpaceae (Fig Family), 2: Hemp, Hops, Mulberry, Sycamore",
+     "short": "Vol. I: Fig Family, 2", "sub": "Volume I, pp. 255–280"},
+    {"slug": "i-asclepiadaceae", "kind": "entry", "entry": "i-asclepiadaceae", "vol": "I",
+     "pages": list(range(281, 287)), "source": "itkin", "title": "Asclepiadaceae (Milkweed Family)",
+     "short": "Vol. I: Asclepiadaceae", "sub": "Volume I, pp. 281–286"},
+    {"slug": "i-berberidaceae", "kind": "entry", "entry": "i-berberidaceae", "vol": "I",
+     "pages": list(range(287, 290)), "source": "itkin", "title": "Berberidaceae (Barberry Family)",
+     "short": "Vol. I: Berberidaceae", "sub": "Volume I, pp. 287–289"},
+    {"slug": "i-betulaceae", "kind": "entry", "entry": "i-betulaceae", "vol": "I",
+     "pages": list(range(290, 291)), "source": "itkin", "title": "Betulaceae (Birch Family)",
+     "short": "Vol. I: Betulaceae", "sub": "Volume I, p. 290"},
+    {"slug": "i-borraginaceae", "kind": "entry", "entry": "i-borraginaceae", "vol": "I",
+     "pages": list(range(290, 299)), "source": "itkin", "title": "Boraginaceae (Borage Family)", "title_de": "Borraginaceae",
+     "short": "Vol. I: Boraginaceae", "sub": "Volume I, pp. 290–298"},
+    {"slug": "i-bromeliaceae", "kind": "entry", "entry": "i-bromeliaceae", "vol": "I",
+     "pages": list(range(298, 299)), "source": "itkin", "title": "Bromeliaceae (Pineapple Family)",
+     "short": "Vol. I: Bromeliaceae", "sub": "Volume I, p. 298"},
+    {"slug": "i-burseraceae", "kind": "entry", "entry": "i-burseraceae", "vol": "I",
+     "pages": list(range(299, 316)), "source": "itkin", "title": "Burseraceae (Balsam, Myrrh and Frankincense)",
+     "short": "Vol. I: Burseraceae", "sub": "Volume I, pp. 299–315"},
+    {"slug": "i-buxaceae", "kind": "entry", "entry": "i-buxaceae", "vol": "I",
+     "pages": list(range(316, 320)), "source": "itkin", "title": "Buxaceae (Boxwood Family)",
+     "short": "Vol. I: Buxaceae", "sub": "Volume I, pp. 316–319"},
+    {"slug": "i-cactaceae", "kind": "entry", "entry": "i-cactaceae", "vol": "I",
+     "pages": list(range(320, 322)), "source": "itkin", "title": "Cactaceae (Cactus Family)",
+     "short": "Vol. I: Cactaceae", "sub": "Volume I, pp. 320–321"},
+    {"slug": "i-campanulaceae", "kind": "entry", "entry": "i-campanulaceae", "vol": "I",
+     "pages": list(range(321, 322)), "source": "itkin", "title": "Campanulaceae (Bellflower Family)",
+     "short": "Vol. I: Campanulaceae", "sub": "Volume I, p. 321"},
 ]
 # Volume IV sections (from Igor Mendel Itkin's CC BY 4.0 digital edition, v1.0.0, DOI 10.5281/zenodo.24701838)
 ITKIN_DOI = "https://doi.org/10.5281/zenodo.24701838"
@@ -821,7 +876,9 @@ def doc_html(doc: dict) -> str:
 # Words of the German text (Itkin's edition, tags taken off), to say how much of the work is done. The whole work is
 # all four volumes without the indexes and the two lists of abbreviations. The number of a chapter is its section there.
 WORK_WORDS = 966846
-SECTION_WORDS = {7: 2898, 115: 539, 116: 2873, 117: 6439, 118: 4247, 119: 1161, 120: 4245, 121: 2924, 122: 372, 123: 261, 124: 458, 125: 1239, 126: 888, 127: 2453, 128: 2857,
+SECTION_WORDS = {1: 420, 2: 18040, 3: 833, 4: 228, 501: 12118, 502: 13139, 503: 9950, 504: 8914, 505: 13315,
+                 6: 6364, 7: 2898, 8: 2690, 9: 1207, 10: 701, 1101: 13155, 1102: 10780, 12: 2346, 13: 1232, 14: 97, 15: 3314, 16: 55, 17: 6817, 18: 1701, 19: 412, 20: 74,
+                 115: 539, 116: 2873, 117: 6439, 118: 4247, 119: 1161, 120: 4245, 121: 2924, 122: 372, 123: 261, 124: 458, 125: 1239, 126: 888, 127: 2453, 128: 2857,
                  129: 14869, 130: 7143, 131: 2540, 132: 7281, 133: 4407, 134: 9690, 135: 9175, 136: 3706, 137: 2355,
                  138: 3407, 139: 13162, 140: 5027, 141: 4341, 142: 940, 143: 484, 144: 4986, 145: 3144, 146: 3453,
                  147: 5174, 148: 5444, 149: 5660, 150: 1187, 151: 1076, 152: 4472, 153: 5713, 154: 13321, 155: 6002}
@@ -890,13 +947,15 @@ def index_html() -> str:
 Jewish literature, in German, with Hebrew, Aramaic, Syriac, Arabic and Greek on every page.</p>
 <h2>What this is, and what it is not</h2>
 <ul class="plain">
+<li><b>Volume I, plant families:</b> the German text is from the same digital edition as Volume IV below; every page was compared with the scans.
+There is <a href="{REPO}/blob/main/data/doubts-vol-1.md">a list of the doubtful readings</a>.
+Translated with Claude; a second Claude instance compared the English with the German. The Apocynaceae are an exception: English draft by Gemini, revised by OpenAI Codex.
+A warning mark there shows an uncertain reading. Letters lead to the translator's notes.</li>
 <li><b>Volume IV, chapters 1–40:</b> {ITKIN_CREDIT.split("; all")[0]}; chapters 1–17 were compared with the scans throughout, the later ones at the doubtful places:
 <code>[?]</code> marks an uncertain reading of the transcription, and there is
 <a href="{REPO}/blob/main/data/doubts-vol-4.md">a list of the doubtful readings</a>.
 Translated with Claude, aligned sentence by sentence; a second Claude instance compared the English with the German.
 The German keeps Löw's spelling of Hebrew, Arabic and other words (<i>šīḥlajīm</i>); the English has a modern one (<i>shiḥlayim</i>).</li>
-<li><b>Volume I, Apocynaceae:</b> the German text is from the same digital edition; English draft by Gemini, revised by OpenAI Codex.
-A warning mark shows an uncertain reading, and letters lead to the translator's notes.</li>
 <li><b>Sample pages (Vols. I–III):</b> transcribed and translated with Claude Opus 5.5. One page (Vol. I p. 194)
 was checked by hand; its Syriac words are not yet verified.</li>
 <li>Abbreviations are expanded from Löw's own list in Vol. IV pp. 731–740 where possible
