@@ -92,13 +92,53 @@ def dump(rows: list[dict], path: Path) -> None:
 
 CORRECTIONS = X.ROOT / "data" / "german-corrections.json"
 # the first page of a section that begins in the middle of a page: Itkin's text has no page mark there (read on the scans)
-START_PAGE = {1: "V", 4: 47, 14: 290, 15: 290, 16: 298, 20: 321}
+START_PAGE = {1: "V", 4: 47, 14: 290, 15: 290, 16: 298, 20: 321, 25: 337, 26: 337}
 
 # a section that is too long for one page of the site: number of the part -> (section, first paragraph, last paragraph).
 # The part has its own number everywhere (corrections, de.json, SECTION_WORDS), and its paragraphs count from 1.
 PARTS = {501: (5, 1, 180), 502: (5, 181, 370), 503: (5, 371, 491), 504: (5, 492, 648), 505: (5, 649, 1163),
-         1101: (11, 1, 212), 1102: (11, 213, 390)}
+         1101: (11, 1, 212), 1102: (11, 213, 390),
+         2901: (29, 1, 336), 2902: (29, 337, 498), 2903: (29, 499, 749), 3301: (33, 1, 419), 3302: (33, 420, 601)}
 MARK = re.compile(r"(?:\*{1,3}|†{1,2}|\^\{\d{1,2}\})\)")
+
+
+# note marks of Itkin's text that are not in the print (seen on the scans): section -> (paragraph, text, right text).
+# A star that belongs to a page number stays, with a word joiner behind it, so that it does not count as a mark.
+FALSE_MARKS = {21: [(24, "wurde.†)", "wurde.")],  # a dagger at the foot of the page belongs to the note, not to the text
+               22: [(2, "*)", "*\u2060)")],  # stars of the plants that grow in Palestine
+               29: [(159, "(</i>ʿanbarīje*)", "(</i>ʿanbarīje)"), (604, "ist†)", "ist")],
+               30: [(49, "berichtet:†)", "berichtet:")],
+               33: [(415, "28*)", "28*\u2060)")]}
+RAISED = "⁰¹²³⁴⁵⁶⁷⁸⁹"
+
+
+def source_numbers(data: dict, num: int) -> dict:
+    """Löw numbers the sources of a word (¹ ... — ² ...) and refers to them with raised numbers (שום ⁷·¹²). In some sections
+    Itkin's text makes a footnote of each such reference, with the sources as its text. Here the numbers of the print come back
+    and these footnotes go out (seen on p. 508)."""
+    for para, wrong, right in FALSE_MARKS.get(num, []):
+        b = data["main"][para - 1]
+        if b["text"].count(wrong) != (7 if num == 22 else 1):
+            raise SystemExit(f"section {num}, paragraph {para}: {wrong!r} stands there {b['text'].count(wrong)} times")
+        b["text"] = b["text"].replace(wrong, right)
+    count = sum(len(MARK.findall(b["text"])) for b in data["main"])
+    if count != len(data["notes"]):
+        raise SystemExit(f"section {num}: {count} note marks, but {len(data['notes'])} notes")
+    notes, keep = iter(data["notes"]), []
+
+    def one(m: re.Match) -> str:
+        note = next(notes)
+        plain = visible(note["text"])
+        if not re.match(f"[{RAISED}]", plain):
+            keep.append(note)
+            return m.group(0)
+        if not m.group(0).startswith("^"):
+            raise SystemExit(f"section {num}: the note {plain[:40]!r} has the mark {m.group(0)}")
+        return "·".join(re.findall(f"(?:^|— ?)([{RAISED}]+)", plain))
+
+    for b in data["main"]:
+        b["text"] = MARK.sub(one, b["text"])
+    return {**data, "notes": keep}
 
 
 def part_of(data: dict, num: int, lo: int, hi: int) -> dict:
@@ -128,6 +168,8 @@ def corpus_section(num: int, corrected: bool = True) -> dict:
     corpus = json.loads(X.corpus_path().read_text(encoding="utf-8"))
     whole, *span = PARTS.get(num, (num,))
     data = X.extract_section(next(s for s in corpus["sections"] if s["section"] == whole), START_PAGE.get(whole))
+    if 20 < whole < 115:
+        data = source_numbers(data, whole)
     if span:
         data = part_of(data, num, *span)
     for b in data["main"] + data["notes"]:

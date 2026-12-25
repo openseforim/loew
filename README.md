@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 30%: Vol. I, 22 sections of pp. 1–321; Vol. IV, chapters 1–40
+- **Status:** In progress · about 32%: Vol. I, pp. 1–321; Vol. IV, chapters 1–40
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -42,6 +42,8 @@ printed paragraph. The translation stays close to the German; citations are inli
 | Araceae (Arum Family) | 213–218 | 119 | [folder](data/entries/i-araceae/) |
 | Araliaceae (Ivy Family) | 219–221 | 58 | [folder](data/entries/i-araliaceae/) |
 | Aristolochiaceae (Birthwort Family) | 222–223 | 44 | [folder](data/entries/i-aristolochiaceae/) |
+| Artocarpaceae (Fig Family), 1: The Fig | 224–254 | 640 | [folder](data/entries/i-artocarpaceae-1/) |
+| Artocarpaceae (Fig Family), 2: Hemp, Hops, Mulberry, Sycamore | 255–280 | 499 | [folder](data/entries/i-artocarpaceae-2/) |
 | Asclepiadaceae (Milkweed Family) | 281–286 | 126 | [folder](data/entries/i-asclepiadaceae/) |
 | Berberidaceae (Barberry Family) | 287–289 | 60 | [folder](data/entries/i-berberidaceae/) |
 | Betulaceae (Birch Family) | 290 | 9 | [folder](data/entries/i-betulaceae/) |

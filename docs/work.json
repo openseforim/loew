@@ -7,10 +7,10 @@
   "title": "Immanuel Löw, *Die Flora der Juden*",
   "short_title": "*Flora der Juden*",
   "author": "Immanuel Löw (1854–1944)",
-  "status_label": "In progress · about 30%: Vol. I, 22 sections of pp. 1–321; Vol. IV, chapters 1–40",
+  "status_label": "In progress · about 32%: Vol. I, pp. 1–321; Vol. IV, chapters 1–40",
   "start": "i-kryptogamae.html",
   "start_label": "Vol. I: Cryptogams",
-  "summary": "German text and English translation of Löw's study of the plants of Jewish sources: the first plant families of Volume I (cryptogams, vine, pistachio, oleander, balsam, boxwood and others) and chapters 1–40 of Volume IV (the sense of nature, the plants of the Bible, parts of plants and verbs; the plants of the New Testament, Apocrypha, Josephus, Koran, Mishnah, Targums and Talmud; the Geonim, the medical writers, the medieval authors and the Karaites; modern Hebrew and Yiddish names; gardens, halakhah, ritual, kitchen, trade, folklore and more), aligned sentence by sentence, with sample pages and the contents lists.",
+  "summary": "German text and English translation of Löw's study of the plants of Jewish sources: the first plant families of Volume I (cryptogams, vine, pistachio, oleander, fig, balsam, boxwood and others) and chapters 1–40 of Volume IV (the sense of nature, the plants of the Bible, parts of plants and verbs; the plants of the New Testament, Apocrypha, Josephus, Koran, Mishnah, Targums and Talmud; the Geonim, the medical writers, the medieval authors and the Karaites; modern Hebrew and Yiddish names; gardens, halakhah, ritual, kitchen, trade, folklore and more), aligned sentence by sentence, with sample pages and the contents lists.",
   "base_edition": {
     "label": "Vienna and Leipzig 1924–34 (scans: Frankfurt University Library, Freimann collection)",
     "scan_url": "https://sammlungen.ub.uni-frankfurt.de/freimann/",

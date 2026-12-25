@@ -1,0 +1,4876 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 224,
+   "para": 1,
+   "text": "Artocarpaceae (Fig Family), 1: The Fig [p. 224]^{1})^{2})"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 224,
+   "para": 2,
+   "text": "<i>Ficus Carica</i> <span class=\"cit\">L.</span>"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 224,
+   "para": 3,
+   "text": "Cultivated fig."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "1. Literature. 2. Language."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "Hebrew."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "Aramaic."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "Arabic. 3. In the region."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "Place names. 4. History."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "The Bible; <i>sho'arim</i>; <i>ketzafah</i>; Joel 1:17; <i>ḥanat</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "New Testament. 5. Post-biblical period."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "<span class=\"cit\">Goldmann.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "Verbs and nouns of fig growing. <i>yiḥor</i>, <i>sokhah</i>, <i>murbit</i>. 6. Origin of the cultivated fig."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "Caprification."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "Hastening the ripening by oiling and pricking."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "Reddling."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "Stages of ripeness."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "Dropped figs; <i>paggah</i>; <i>bikkurah</i>; <i>sifsuf</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "The fig harvest, <i>kayitz</i>. 7. Kinds of figs: <i>phibaleos</i>, <i>parsaot</i>; <i>benot sheva</i> and <i>benot shuaḥ</i>; white figs. 8. Parts of the fig: <i>oketz</i>, <i>petoteret</i>. 9. Processing: <i>gerogeret</i>; <i>ketzi'ah</i>; <i>develah</i>. 10. Storage. 11. Food and drink. 12. Trade. 13. Technical use."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 4,
+   "text": "Rennet. 14. Halakhah. 15. Aggadah. 16. Poetry. 17. Folklore. 18. Proverbs. 19. Medicine. 20. Foreign-language material."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 5,
+   "text": "1. <b>Literature.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 5,
+   "text": "<span class=\"cit\">Hehn, 8th ed., pp. 95 ff.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 5,
+   "text": "<span class=\"cit\">Graf zu Solms-Laubach, <i>Die Herkunft, Domestikation und Verbreitung des gewöhnlichen Feigenbaums</i>, Göttingen, 1882.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 5,
+   "text": "<span class=\"cit\">Goldmann, Felix, <i>La figue en Palestine à l’époque de la Mišna</i> (offprint from the <i>Revue des Études Juives</i>), Paris, 1911, 48 pages.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 5,
+   "text": "<span class=\"cit\">Klein, Sam., “Weinstock, Feigenbaum und Sykomore in Palästina” (offprint from the Festschrift for A. Schwarz), Vienna, 1917, 14 pages.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 5,
+   "text": "Illustrations from Assyrian monuments: <span class=\"cit\">Bonavia, p. 14.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 5,
+   "text": "Of Greek coins, Bernhard <span class=\"cit\">(<i>Pflanzenbilder … auf … Münzen</i>, 1924, 18 and 2)</span> gives drachmas of Idyma in Caria with a fig leaf. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 5,
+   "text": "Egyptian material: <span class=\"cit\">Woenig, <i>Die Pflanzen im alten Ägypten</i>, pp. 293 f.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 5,
+   "text": "<span class=\"cit\">Cobelli, Ruggero, “Il Ficus carica L. nel Trentino,” <i>Verhandlungen der zoologisch-botanischen Gesellschaft Wien</i> 60 (1910), pp. 245 ff.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 5,
+   "text": "<span class=\"cit\">Tschirch, A., <i>Handbuch der Pharmakognosie</i>, vol. 2, pp. 24 ff.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 5,
+   "text": "<span class=\"cit\">Tschirch, A., “Das Feigenproblem,” <i>Prometheus</i>, weekly, Leipzig, 1914, nos. 1280/1.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 6,
+   "text": "2. <b>Language.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 6,
+   "text": "Hebrew, Bible and Mishnah: תאנה <i>te'enah</i>, plural <i>te'enim</i> <span class=\"cit\">(Goldmann, pp. 22 f.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 6,
+   "text": "Akkadian <i>tittu</i>, <span class=\"cit\">Zimmern, <i>Akkadische Fremdwörter</i>, p. 55</span>; Phoenician <i>tin</i> <span class=\"cit\">(Bloch, <i>Phönicisches Glossar</i>, p. 63)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 6,
+   "text": "Aramaic תאינתא, <span class=\"cit\">Goldmann, p. 4</span>: Jewish Aramaic, Palestinian, Babylonian and Targums; Christian Palestinian: <span class=\"cit\">Schulthess, p. 217</span>. Syriac ܬܐܬܐ, plural ܬܐ̈ܢܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 6,
+   "text": "<span class=\"cit\">Nöldeke Festschrift, p. 575</span>: <i>Ficus vicarica</i>, read <i>carica</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 6,
+   "text": "<span class=\"cit\">Goldmann, p. 22 n.; Sachau, <i>Papyri</i>, p. 65, line 2.</span> Peshitta, <i>Geoponica</i>, and the Syriac translations of Dioscorides and Galen <span class=\"cit\">(pp. 293, 298)</span> for συκῆ [fig tree] and σῦκον [fig]. ܚܡܪܐ ܕܬܐ̈ܢܐ: συκίτης [fig wine]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 6,
+   "text": "Neo-Syriac <i>tīnī</i>, <span class=\"cit\">Duval, <i>Salamas</i>, pp. 14, 35; Maclean, pp. 107, 315; Maʿlūla, p. 93; Maʿlūla Glossary, p. 102.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 6,
+   "text": "Place names: <i>tēcca</i>, —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 224,
+   "para": 6,
+   "text": "<i>ʿain tīne.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 7,
+   "text": "[p. 225]^{1}) A gloss of Bar Ali’s in Payne Smith asserts that ܡܫ̈ܝܐ means figs, and the <span class=\"cit\"><i>Lexicon Adlerianum</i></span> too equates <i>mashaye</i> with <i>tīn barrī</i>, wild figs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 7,
+   "text": "To judge by the glosses on <i>meshaye</i>, this probably goes back to a <i>tīn</i> misread from <i>tibn</i> [straw]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 8,
+   "text": "<i>Arabic</i> تين."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 8,
+   "text": "Recognized as a loanword by Guidi and Fraenkel <span class=\"cit\">(p. 148)</span>, <i>tīn</i> is a witness against the view that fig growing came from Arabia."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 8,
+   "text": "References: <span class=\"cit\">Bochart, <i>Hierozoicon</i>, vol. 1, p. 383; Sarre and Herzfeld, p. 72; Ascherson and Schweinfurth, p. 140; Schweinfurth, p. 165</span>, in addition <i>beles</i>; 201, 220 <i>karām</i>, <i>karmūs</i> <span class=\"cit\">(Solms-Laubach, pp. 9, 84; Foureau</span> <i>kerma</i>), the fruit <i>kartōs</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 8,
+   "text": "The physicians: <i>tīn</i>, <span class=\"cit\">Steinschneider, <i>Heilmittelnamen</i>, no. 405</span>, την <span class=\"cit\">Langkavel, p. 92</span>. [<i>karmūs en-neṣāra</i> [fig of the Christians], <i>Opuntia Ficus indica</i> <span class=\"cit\">L.; Dozy</span> also <i>karmūs surí</i> and <i>hendī</i> [Indian]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 8,
+   "text": "The latter also in Foureau.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 9,
+   "text": "<i>Ficus carica</i> <span class=\"cit\">L.</span> var. <i>rupestris</i> <span class=\"cit\">Hsskn.: Sarre and Herzfeld, p. 70</span> <i>tīn barrī</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 9,
+   "text": "<span class=\"cit\">Philby</span>: the wild fig <i>hamāt</i> = <i>F. Pseudosycomorus</i> <span class=\"cit\">Dcne.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 9,
+   "text": "<span class=\"cit\">Ascherson and Schweinfurth, p. 140; Schweinfurth, p. 22</span> <i>hammāt</i>, <i>dablūt</i>, <i>zamyūk</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 9,
+   "text": "<span class=\"cit\">Post</span>: <i>ḥammāt</i>, <i>abn ḥammād</i>, <i>zamyūk</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 10,
+   "text": "<i>F. carica</i> <span class=\"cit\">L.</span> var. <i>caprificus</i>: <span class=\"cit\">Schweinfurth, p. 220</span> <i>kerma dakār</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 10,
+   "text": "<span class=\"cit\">Dozy</span>: <i>dhakār ettīn</i>, <i>figuier mâle, caprifiguier</i> [male fig tree, caprifig tree], usually <i>dhukkār</i> or <i>dhakar</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 10,
+   "text": "<span class=\"cit\">Solms-Laubach</span> <i>dokkar</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 11,
+   "text": "<i>F. capensis</i> <span class=\"cit\">Thbg.: Schweinfurth, p. 140</span> <i>sūr</i>, 165 <i>khonṣūr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 12,
+   "text": "<i>F. glumosa</i> <span class=\"cit\">Del.: Schweinfurth, p. 165</span> <i>bédaḥ</i>, <i>medaḥ</i>, <i>muddaḥ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 13,
+   "text": "<i>F. ingens</i> <span class=\"cit\">Miq.: Schweinfurth, pp. 165, 190</span> <i>dharaf</i>, <i>dhuraf</i>, <i>bédaḥ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 14,
+   "text": "<i>F. palmata</i> <span class=\"cit\">Forsk.: Schweinfurth, pp. 140, 165</span> <i>beles</i>, <i>beles el-ḥēge</i>; in <span class=\"cit\">Solms-Laubach, p. 67</span>, <i>beles</i>: <i>F. morifolia</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 15,
+   "text": "<i>F. populifolia</i> <span class=\"cit\">V.: Schweinfurth, p. 140</span> <i>mudaḥ</i>, <i>vudaḥ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 16,
+   "text": "<i>F. salicifolia</i> <span class=\"cit\">V.: Schweinfurth</span> <i>ṭaʿb</i>, 165 <i>athāb</i>, <i>athēb</i>, <i>dharaf</i> <span class=\"cit\">(Socotra:</span> <i>ʾeṭeb</i>, <i>ʾetʿeb</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 17,
+   "text": "<i>F. serrata</i> <span class=\"cit\">Forsk.: Schweinfurth, p. 140</span> <i>ḥashref</i>, 165 <i>khashref</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 18,
+   "text": "<i>F. socotrana</i> <span class=\"cit\">Blf. fil.: Plant names from Socotra, 125</span>: <i>tēke</i>, <i>ṭēq</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 19,
+   "text": "<i>F. vasta</i> <span class=\"cit\">Forsk.: Schweinfurth, pp. 141, 165</span> <i>ṭūlaq</i>, <i>ṭōluq</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 20,
+   "text": "Sanskrit names, <span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 71, pp. 4, 18, 34</span>: <i>F. indica</i> <i>anekapadā</i>, <i>F. infectoria</i> <i>jaṭi</i>, <i>F. religiosa</i> <i>mātāṅga</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 21,
+   "text": "3. <b>The Region.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 21,
+   "text": "For the occurrence of the fig tree in Palestine S. Klein has collected the post-biblical reports."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 22,
+   "text": "Judaea: Bethphage and Bethany do not belong here."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 22,
+   "text": "(For Bethphage this is already proved by the spelling*) פאגי, פוגי, <span class=\"cit\">Goldmann, p. 19</span>.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 22,
+   "text": "To my references in Goldmann there is to be added Tosefta Menachot 11 <span class=\"cit\">(p. 529, lines 27 f.)</span> (Maimonides on Mishnah Menachot 7:3)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 22,
+   "text": "<span class=\"cit\">Dalman, <i>Orte und Wege</i>, p. 247</span>: <i>pagus, paganus</i> [village, villager]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 22,
+   "text": "On <i>paga</i>, henna: <span class=\"cit\"><i>Flora</i>, vol. 2, p. 223; <i>Otzar Yisrael</i></span>, פאג."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 22,
+   "text": "Bethphage on the Mount of Olives does not mean unripe fig."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 225,
+   "para": 22,
+   "text": "Between Lod (<i>ludd</i>) and Ono (<i>kafr ānā</i>), northwest of Jerusalem, one could [p. 226]^{1})^{2}) wade up to the ankles in fig honey (Ketubot 111b; <span class=\"cit\">Midrash Shir ha-Shirim, ed. Grünhut, fol. 14a</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 22,
+   "text": "In the same area is to be sought <i>har tzeva'in</i>, from where first ripe figs once came to Jerusalem even before the Feast of Weeks."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 22,
+   "text": "In <i>Bene Berak</i> the fig honey dripped from the trees."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 22,
+   "text": "In the Judaean Emmaus R. Yoḥanan b. Zakkai sits under a fig tree."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 22,
+   "text": "From the Darom came the fig cakes of <i>ke'ilah</i> (<i>Kh. qīlā</i>). ברברית, Moed Katan 17a, Yerushalmi 3 <span class=\"cit\">(81d, line 30 from the bottom)</span>, <span class=\"cit\">Goldmann, p. 18</span>, is according to S. Klein Barbara, southeast of Jaffa <span class=\"cit\">(letter, 31 October 1916)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 22,
+   "text": "The Aggadah knows of shade-giving figs in Sodom (Genesis Rabbah 41:5{tn:a} <span class=\"cit\">(ed. Theodor, p. 410)</span>; Pesikta <span class=\"cit\">(fol. 187b)</span>). פגי מדון, <span class=\"cit\">Goldmann, p. 18, n. 2</span>, is to be struck out, for it must read בקעה שעל פני מרון [the valley that is opposite Meron] <span class=\"cit\">(Klein, <i>Beiträge</i>, p. 24, n. 7)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 23,
+   "text": "Samaria: בית היני, probably <i>ānīn</i>, east of Caesarea <span class=\"cit\">(Klein in the Schwarz Festschrift, p. 398, and <i>Monatsschrift für Geschichte und Wissenschaft des Judentums</i>, 1910, pp. 18–22)</span>, בית ינאי in Samaria; in Babylonia it was called בית היני. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 23,
+   "text": "עין תאינתא, a monastery near Scythopolis."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 24,
+   "text": "Galilee: Josephus praises <span class=\"cit\">(<i>Jewish War</i> 3.10.8)</span> the figs of the plain of Gennesaret, at whose northern end lay <i>en te'enah</i> (today <i>ʿain et-tīne</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 24,
+   "text": "On figs at Sepphoris, Mahlul and Sikhnin (today Sukhnin) there are tannaitic and amoraic reports."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 25,
+   "text": "Transjordan: fig cakes from Botzra, probably today’s <i>Boṣra eski shām.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 26,
+   "text": "Movers sought an Old Phoenician place name derived from <i>te'enah</i> in one of the Phoenician emporia of the Syrtis: Thenae <span class=\"cit\">(Solms-Laubach, p. 84)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 27,
+   "text": "For Arabic place names derived from the fig, see <span class=\"cit\">Socin, <i>Zeitschrift des Deutschen Palästina-Vereins</i> 22, p. 18</span>. In עין התנין, Neh 2:13, the Septuagint found <i>ha-te'enim</i>, figs <span class=\"cit\">(Kittel, <i>Studien</i>, vol. 1, p. 178)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 27,
+   "text": "Tanath = <i>ficus</i> [fig tree], <span class=\"cit\"><i>Onomasticon</i>, p. 31, ed. Lagarde</span>. עין תאנה <span class=\"cit\">(Klein, <i>Beiträge</i>, pp. 30, 35)</span>. <i>ʿēn et-tīne</i>, a spring, 128, near Sepphoris: <span class=\"cit\">Klein, <i>Meḥkarim</i> 2, pp. 71, 68</span>. Ενθε[ν]ανηθ near Beth Shean <span class=\"cit\">(<i>Loca sancta</i>, p. 61)</span>. ܒܝܬ ܬܐܬܐ [place of the fig], <span class=\"cit\">Hoffmann, <i>Auszüge aus syrischen Akten persischer Märtyrer</i>, p. 47</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 28,
+   "text": "As a large shrub with small leaves and almost inedible fruits the fig still grows wild today on the rocky ground and in the dried-up watercourses of Palestine <span class=\"cit\">(<i>Ha-Sadeh</i> 3, p. 515)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 28,
+   "text": "Ritter <span class=\"cit\">(vol. 11, pp. 537 ff. and elsewhere)</span> calls Palestine the land of the cultivated fig <span class=\"cit\">(p. 546)</span> and records it in the region of Palestine and Syria as far as Aleppo, Antioch, Ashkelon, Beirut, Bethlehem, the plain of Esdraelon, Gaza, the Ghūta, Hama, Hebron, Jerusalem, Jaffa, Lebanon and Anti-Lebanon, Nablus, Sidon <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 8, p. 24)</span> and Tripoli."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 226,
+   "para": 28,
+   "text": "The true land of the fig is not the plain but the hill country, or rather [p. 227]^{1}) even the truly rocky ground, in which the tree thrives."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 28,
+   "text": "On the southern slopes of the Taurus ranges it is at home on sandstone and chalk cliffs <span class=\"cit\">(Ritter, vol. 11, pp. 541 f.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 28,
+   "text": "In the plain by Mount Carmel in sheltered places <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 30, p. 138)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 28,
+   "text": "Sweet, dried figs, <i>qoṭṭēn</i>, on Carmel <span class=\"cit\">(p. 166)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 28,
+   "text": "Today the newly introduced <i>Ficus elastica</i> <span class=\"cit\">L.</span>, the rubber tree, is grown in Palestine as an indoor foliage plant <span class=\"cit\">(<i>Ha-Sadeh</i> 1, no. 9, p. 8)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 29,
+   "text": "Outside our region, the surroundings of Basra supply the best figs <span class=\"cit\">(Ritter, vol. 11, pp. 1052, 1054)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 29,
+   "text": "Figs around Urfa <span class=\"cit\">(p. 326)</span> and elsewhere in Mesopotamia <span class=\"cit\">(pp. 495, 501)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 30,
+   "text": "Of figs that grow in Provence and Spain people in Germany knew in the Middle Ages <span class=\"cit\">(Isaac Tyrnau, <i>Minhagim</i>, fol. 5a, note)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 31,
+   "text": "4. <b>History.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 31,
+   "text": "From Egypt it is attested around 2550 BCE (6th Dynasty) that the conquering Egyptian army cut down the figs and vines in Palestine <span class=\"cit\">(Jeremias, <i>Das Alte Testament im Lichte des alten Orients</i>, 3rd ed., p. 193, from Sethe, <i>Urkunden</i>, vol. 1, pp. 98–110)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 32,
+   "text": "The history of the fig tree in Palestine is briefly summarized in the journal <i>Ha-Sadeh</i> <span class=\"cit\">(3, p. 515)</span>, which at the same time stresses emphatically the importance of fig growing in the colonies there <span class=\"cit\">(2, pp. 214 ff.; 3, p. 550)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 32,
+   "text": "In the year 1921 more than 6000 tons of figs are said to have been exported <span class=\"cit\">(3, p. 428)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 33,
+   "text": "Everything necessary about the fig tree in the Bible is found in the biblical dictionaries and in the literature given by Fonck <span class=\"cit\">(pp. 112 and 116)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 33,
+   "text": "Ritter has summed up the significance of the fig in the Bible most aptly <span class=\"cit\">(vol. 11, p. 546)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 34,
+   "text": "Fonck has presented everything that belongs here most clearly, and I do not want to repeat what has often been said."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 34,
+   "text": "Vine and fig tree, symbols of the expected golden age <span class=\"cit\">(Jeremias, <i>Das Alte Testament im Lichte des alten Orients</i>, 3rd ed., pp. 290, 406, 594)</span>, are the true fruit trees of the Bible: they occur together as a pair 16 times in the Old Testament (see Ampelidaceae, p. 50)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 34,
+   "text": "Likewise Mishnah Nedarim 11:6, Yerushalmi <span class=\"cit\">(42d, lines 37 f.)</span>; Mishnah Bava Metzia 7:4; Yerushalmi Maasrot 2 <span class=\"cit\">(50a, line 50)</span>. With reservations I report here a remark by Jeremias:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 35,
+   "text": "Among the trees, the vine and the fig tree are regarded by preference as representatives of the two halves of the world, of life and of death."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 35,
+   "text": "In Babylonian ideograms the vine is written as “wood of life.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 35,
+   "text": "The fig tree, which in the Orient has a phallic meaning, is the tree of death."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 35,
+   "text": "It is the tree of the underworld <span class=\"cit\">(Jeremias, <i>Das Alte Testament im Lichte des alten Orients</i>, 3rd ed., pp. 76, 408)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 227,
+   "para": 35,
+   "text": "Various mythological matters are collected by Friedreich <span class=\"cit\">(p. 317)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 36,
+   "text": "[p. 228]^{1})^{2}) Of the biblical expressions connected with the fig, I should like to set right the meaning, misunderstood until now, of <i>ha-sho'arim</i>, Jer 29:17."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 36,
+   "text": "It means neither “abominable” <span class=\"cit\">(Franz Delitzsch)</span>, nor horrible <span class=\"cit\">(Kautzsch Bible)</span>, rough <span class=\"cit\">(Umbreit)</span>, shudder figs <span class=\"cit\">(Hitzig)</span>, nor again bad figs, as in the Targum, the Vulgate and, after it, Luther: “as with bad figs, which one loathes to eat,” nor defiled <span class=\"cit\">(Ibn Janaḥ and his followers)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 37,
+   "text": "The expression means figs that are overripe and have burst open because of it, and belongs to Aramaic תרע [also Targum Yerushalmi Lev 1:17 for שסע in the text, attested also by <span class=\"cit\">Ginsburger, <i>Fragmententargum</i> (1899), p. 45</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 37,
+   "text": "The <i>Arukh</i>’s תלה, which is identified with תלח, could be an error for תרע], to burst open, to split, put for בקע and פרץ; also Neo-Syriac “to make a hole or opening in; to break down or through.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 37,
+   "text": "Overripe figs (indigestible according to Rashi on Nedarim 49b) burst open, rot easily and become inedible <span class=\"cit\">(Preuss, p. 673)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 37,
+   "text": "It is these burst figs that the prophet means by <i>sho'arim.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 38,
+   "text": "A second misunderstood expression is <i>ketzafah</i>, Joel 1:7, where it is said of the army of locusts: It made my vine a desolation, my fig tree a <i>ketzafah.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 38,
+   "text": "Ibn Janaḥ guessed at “to burn,” but it means: <i>mourning</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 38,
+   "text": "Syriac ܩܨܦܐ, mourning, is authentically attested for Palestinian Aramaic by the teachers there, R. Meir (?) and R. Levi."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 38,
+   "text": "They report on הקצפתם, Deut 9:8, that there is a region in which people say for mourning (אבלא, בית אבלא [mourning, house of mourning]): קצפא (בית קצופה)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 38,
+   "text": "(Midrash Tehillim 106:5{tn:b} <span class=\"cit\">(ed. Buber, p. 455)</span>; <span class=\"cit\">Yalkut ha-Makhiri on Psalms, ed. Buber, p. 165</span>; Song of Songs Rabbah 8:5 <span class=\"cit\">(fol. 39c, ed. Romm)</span>.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 38,
+   "text": "This Palestinian Aramaic <i>ketzafah</i> is what we have here in Joel, as so often there is something Aramaic in the elevated language of the Bible."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 38,
+   "text": "The army of locusts peels the fig branches (חשׂף [to strip bare]) and throws them down, that is, despite their great elasticity the branches break under the load, and those that do not break off, being peeled, are white (הלבינו שריגיה [its branches have turned white])."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 38,
+   "text": "This does not refer, as has several times been assumed, to the vine, for its shoots do not turn white when they are peeled."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 39,
+   "text": "Ursinus tried in 1699 to give a factual explanation <span class=\"cit\">(<i>Arboretum biblicum</i>, vol. 1, p. 426)</span>. He quotes Jerome: <i>Heu mihi! in tantum cuncta depopulantur, ut et arborum derodant cortices exutasque proiiciant, et omni virore consumpto, albos ramos aridosque relinquant.</i> [Woe is me! They lay everything waste to such a degree that they even gnaw off the bark of the trees and cast them away stripped, and, when all the green is consumed, leave the branches white and dry.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 228,
+   "para": 39,
+   "text": "<i>In fontibus tamen est: posuit ficum liczapha, in spumam: id est, adeo decorticavit, ut humor omnis ebulliens in spumam,</i> [p. 229] <i>fungos et tubercula, concrescat; quod arboris emorientis vitium et indicium est.</i> [In the original, however, it says: he made the fig tree <i>liczapha</i>, into foam: that is, he stripped it of its bark so completely that all the sap, boiling up, hardens into foam, fungi and swellings, which is the defect and the sign of a dying tree.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 40,
+   "text": "Ibn Janaḥ treats Joel 1:17 in detail and is not a little proud of his explanation <span class=\"cit\">(p. 411, ed. Bacher)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 40,
+   "text": "The [sown] kernels dry up under their clods."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 40,
+   "text": "Down to the most recent times the Bible translators follow him: Keil, Hitzig, Bacher, Marti."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 40,
+   "text": "The last, it is true, remarks that the hapax legomena of the line, עבש, פרדות and מגרפות, are doubtful."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 40,
+   "text": "Levy <span class=\"cit\">(vol. 3, p. 21b)</span> doubted the explanation and pointed to Mishnaic מגריפה*), shovel, and פרודת, dried figs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 41,
+   "text": "Now in Mishnah Shabbat 17:2 <i>magrefah</i> occurs beside dried figs: מגריפה לגרוף בה את הגרוגרת [a shovel to scoop up the dried figs with], and פרודות, Mishnah Terumot 4:10, for dried figs (as opposed to קציעות)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 41,
+   "text": "Likewise מפרד בגרוגרת [one who separates dried figs] beside dried figs (Tosefta Bava Metzia 8 <span class=\"cit\">(p. 388, line 5)</span>, to be completed after Yerushalmi Maasrot 2 <span class=\"cit\">(50a, line 16)</span> = Yerushalmi Bava Metzia 7 <span class=\"cit\">(11b, line 66)</span>; <span class=\"cit\"><i>Flora</i>, vol. 3, p. 97</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 41,
+   "text": "This well-attested linguistic connection compels us to explain the verse in Joel in its sense, all the more since פרדות would be a clumsy expression for seed grains and מגרפה = clod is only a guess."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 41,
+   "text": "It means, then: The dried figs have shriveled under their shovels (one must imagine that the shovel lies ready on the fig barrel for taking them out!), the storerooms are desolate; the granaries have fallen to pieces, for the grain is ruined."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 41,
+   "text": "According to verse 16 the food (אכל) has been taken away; verse 17 specifies the food as figs and grain."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 41,
+   "text": "In the next verse comes the turn of the misery of the livestock."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 42,
+   "text": "There is still a fourth expression belonging here to be explained."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 43,
+   "text": "In the fig the fruit breaks forth directly from the fruit bud, without the blossom having become visible beforehand."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 43,
+   "text": "Bacher’s Persian, Solomon b. Samuel, remarks very correctly: All trees that bear fruit first bring forth the blossom, but the fig puts out no blossoms; it lets the fruits break forth at once <span class=\"cit\">(תחניט, p. 134 of the German)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 44,
+   "text": "This can be observed very easily: from one bud the leaves develop, from the other the little figs break forth."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 44,
+   "text": "The inflorescence is formed at first as a flat dish on whose rim sit scale-like leaves."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 44,
+   "text": "The scale-like lower leaves (bracteoles) of the bud part, and the little head of the fruit breaks forth."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 229,
+   "para": 44,
+   "text": "This breaking forth from the bracteoles, which stay behind, is called in Hebrew <i>ḥanat</i>,**) in the Bible only of [p. 230]^{1}) the fig."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 44,
+   "text": "In Mishnaic Hebrew of the fig,*) Yerushalmi Sheviit 5 <span class=\"cit\">(35d, line 51)</span>; of the kind of fig בנות שוח, Rosh Hashanah 15b in R. Ḥananel and Rashi on the passage."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 44,
+   "text": "Transferred to the setting of the fruit of other trees: Tosefta Sheviit 4 <span class=\"cit\">(p. 67, line 13)</span>, Yerushalmi 5 <span class=\"cit\">(35d, lines 18–31)</span>; Rosh Hashanah, loc. cit.; of the <i>etrog</i> in particular: Yerushalmi Sheviit 5 <span class=\"cit\">(35d, line 43)</span>; Yerushalmi Orlah 1 <span class=\"cit\">(61a, lines 60–64)</span>; Rosh Hashanah 14b, Yerushalmi 1 <span class=\"cit\">(57a, line 27)</span> (R. Ḥananel on Rosh Hashanah, loc. cit.: מחנטו); of olives, dates and carobs: Tosefta Sheviit 4 <span class=\"cit\">(p. 67, line 15)</span>, Yerushalmi 5 <span class=\"cit\">(35d, line 22)</span>; Rosh Hashanah 15b."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 44,
+   "text": "With carobs, Yerushalmi Sheviit 5 <span class=\"cit\">(35d, lines 18–33)</span>, the curving, <i>shilshul</i>, is to be regarded as the setting of the fruit, Yerushalmi Sheviit 4 <span class=\"cit\">(35c, line 23; 35d, line 35)</span>; Yerushalmi Maasrot 1 <span class=\"cit\">(48d, line 67)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 44,
+   "text": "Here, as a noun, חֶנֶט = Yerushalmi Shekalim 3 <span class=\"cit\">(47b, line 40)</span>, Yerushalmi Rosh Hashanah 1 <span class=\"cit\">(56d, line 40)</span>; חנטא, Menachot 69a, and חנטה, Rosh Hashanah 15a–b, R. Ḥananel on the passage, Sukkah 39b f. <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 309)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 45,
+   "text": "In this usage lies also the solution of the etymology of <i>ḥittah</i>, wheat. שעורה [barley] is the hairy grain, כסמת = גולבא the shorn one, <i>ḥittah</i> the grain that breaks forth, with kernels that lie between the outer glumes and stand out between the splitting glumes (<i>glumae</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 45,
+   "text": "The spikelets of wheat mostly bear three kernels, which do <i>not</i> stay enclosed by the glumes."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 45,
+   "text": "So <i>Triticum vulgare</i> <span class=\"cit\">L.</span>, <i>T. turgidum</i> <span class=\"cit\">L.</span>, <i>T. polonicum</i> <span class=\"cit\">L.</span> and <i>T. durum</i> <span class=\"cit\">Desf.</span>, in contrast to spelt, emmer and einkorn."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 46,
+   "text": "Fünn was on the right track in his dictionary, which remained unfinished, but he missed the mark in the explanation, for he took <i>ḥanat</i> to mean to split but thought of the cleft in the wheat kernel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 47,
+   "text": "The New Testament mentions the fig tree several times."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 47,
+   "text": "Jesus curses the tree that bears only leaves, and the tree withers (Matt 21:19; Mark 11:13)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 47,
+   "text": "Figs do not grow on thorns (Matt 7:16; Luke 6:44)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 47,
+   "text": "The fig tree bears no olives (Jas 3:12)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 47,
+   "text": "Parable of the fig tree: Matt 24:32; Mark 13:28; Luke 21:29. Cutting down the fig tree that bears no fruit: Luke 13:6, 7. In Rev 6:13 it says: the stars of heaven fall to the earth, as a fig tree casts its fruits."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 47,
+   "text": "John 1:48, 50: Under the fig tree I saw you."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 48,
+   "text": "5. <b>Post-biblical period:</b> <span class=\"cit\">Preuss, p. 672; Klein, S., “Feigenbaum in Palästina” (Schwarz Festschrift, pp. 396 ff.).</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 48,
+   "text": "Felix Goldmann has devoted to the fig in Palestine at the time of the Mishnah an exhaustive monograph, for which I supplied some contributions, in particular references to passages."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 48,
+   "text": "For the details I refer to this fine study, which is, after all, easily accessible in the <i>Revue des Études Juives</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 49,
+   "text": "The great age of fig growing among the Jews is attested by the verbs and nouns that refer to it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 230,
+   "para": 49,
+   "text": "Some apply specifically [p. 231]^{1}) to fig growing."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 49,
+   "text": "(The numbers refer to page and note in Goldmann.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 50,
+   "text": "¹) ארה [to pick], already in biblical Hebrew specially of picking figs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 50,
+   "text": "Treated exhaustively in <span class=\"cit\">Goldmann, p. 13; Büchler, <i>Am ha-Aretz</i>, p. 217 n.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 50,
+   "text": "²) בדל [to separate], Tosefta Bava Metzia 8 <span class=\"cit\">(p. 388, line 5)</span>. ³) בחל [to ripen], 10 n. 7. ⁴) בכר [to bear early fruit], 12. ⁵) בלל [to mix], Mishnah Demai 5:5. ⁶) בלס, <span class=\"cit\">Solms, pp. 9, 67, 75</span>, biblical, 44 n. 1. ⁷) גמם [to cut down to the stump]. ⁸) גרף [to scoop up], Mishnah Shabbat 17:2."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 50,
+   "text": "⁹) גרס [to crush], 36 n. ¹⁰) דוש [to tread], Mishnah Maasrot 1:8. ¹¹) דרג [to cut in steps]. ¹²) דרס [to trample], 36 n. 2, 37 n. 13; Mishnah Maasrot 3:4. ¹³) זרח hiphil [to begin to ripen], 10 n. 5. ¹⁴) חלק [to distribute], Yerushalmi Eruvin 4 <span class=\"cit\">(22a, line 33)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 50,
+   "text": "¹⁵) חנט [to break forth], biblical, 10 n. 3. See above, p. 229. ¹⁶) חתך [to cut], 36 n., 38 n. 4. ¹⁷) טוח [to smear], 8 n. 7. ¹⁸) כנס [to gather in]. ¹⁹) לקט [to gather], 14 n. 7; Tosefta Demai 5 <span class=\"cit\">(p. 54, line 10)</span>. ²⁰) מעך [to squash], Tosefta Tahorot 1 <span class=\"cit\">(p. 661, line 23)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 50,
+   "text": "²¹) נבל piel, to drop the fruit, 24 n. 8. ²²) נטע [to plant]. ²³) סוך [to oil], 9 n. 6 — 39 n. 8. ²⁴) סטף, to score, 43 n. 8, of the sycamore, like no. 6 above. ²⁵) עדר [to hoe], 13 n. 2. ²⁶) עשה [to make], Tosefta Beitzah 4 <span class=\"cit\">(p. 207, line 7)</span>; Tosefta Bava Metzia 11 <span class=\"cit\">(p. 397, line 13)</span>. ²⁷) פרד [to separate], Yerushalmi Maasrot 2 <span class=\"cit\">(50a, line 16)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 50,
+   "text": "²⁸) פרס nitpael [to fall apart], 37 n. 8. ²⁹) צמק [to shrivel]. ³⁰) קלף [to peel]. ³¹) קפל [to fold], 35. ³²) קוץ [to cut off], 5 n. 12. — 6 n. 6. ³³) קצה [to cut (figs) for drying], 16 n. 1, 33 n. 3. ³⁴) קצע [to cut], 35. ³⁵) רכב hiphil [to graft], 8 n. 9."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 50,
+   "text": "³⁶) רסק piel [to mash], 36 n. ³⁷) תלע [to become wormy], 8 n. 3, 42 n. 5. ³⁸) התריף, 8 n. 5, not θρίψ, woodworm, despite Schwarz <span class=\"cit\">(<i>Tosifta</i>, vol. 1, p. 190; see <i>Wiener Zeitschrift für die Kunde des Morgenlandes</i> 10, p. 135)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 51,
+   "text": "Nouns: ³⁹) יחור [shoot], 6; Yerushalmi Maasrot 2 <span class=\"cit\">(50a, lines 43, 45)</span>. ⁴⁰) סוכה [branch], 7. ⁴¹) מורבית [bough]. ⁴²) עוקץ [stalk]. ⁴³) פטוטרת [stalk], 7. ⁴⁴) צמל [ripe fig]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 52,
+   "text": "²⁹) Figs that shrivel on the tree: תאינים שצמקו באיביהין [figs that have shriveled on their stems], Chullin 127b. Maimonides makes it clearer: שיבשו [that have dried up], Mishneh Torah, Sabbath 8:4; <i>Shulḥan Arukh</i>, Oraḥ Ḥayyim 336:12."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 53,
+   "text": "³⁰) A fig tree whose bark has been partly peeled off is smeared with clay (Tosefta Sheviit 1 <span class=\"cit\">(p. 61, line 29)</span>), which we too, after all, do when no grafting wax is at hand."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 54,
+   "text": "This year’s shoot, <i>yiḥur</i> — (so vocalized in the Mishnah, ed. Livorno; <span class=\"cit\">Ben Yehuda, s.v.</span>) — ³⁹) <span class=\"cit\">Goldmann, pp. 6, 38</span>, is an old, etymologically opaque Palestinian word of husbandry that has been preserved in Christian Palestinian Aramaic: Matt 24:32 ܝܘܚܪܗ = κλάδος [branch]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 55,
+   "text": "Mishnaic: Yerushalmi Maasrot 2 <span class=\"cit\">(49d, line 11; 50a, lines 43, 45)</span>. י׳ שלתאנה [shoot of a fig tree], Mishnah Kilayim 1:8; Mishnah Orlah 1:9, Tosefta 1 <span class=\"cit\">(p. 44, line 19)</span>; Sanhedrin 41a; Mishnah Oktzin 3:8; Chullin 128b, 129b; Tosefta Kelim Bava Kamma 1 <span class=\"cit\">(p. 570, line 15)</span>; as fodder: Tosefta Bava Kamma 6 <span class=\"cit\">(p. 356, line 13)</span>. Plural: Yerushalmi 6 <span class=\"cit\">(5b, line 66)</span>, Bavli 59a; <span class=\"cit\">Goldmann, p. 38</span>. ייחורים, Genesis Rabbah 31:14 <span class=\"cit\">(ed. Theodor, p. 287)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 56,
+   "text": "By way of exception, imprecisely, of the olive tree, Yerushalmi Yevamot 16 <span class=\"cit\">(15d, line 40)</span>, Bavli 122b, or of the nut tree, Yerushalmi Kilayim 1 <span class=\"cit\">(27a, line 48)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 56,
+   "text": "Later, imprecisely, יחור שלאילן [shoot of a tree], R. Ḥananel on Shabbat 73b; Maimonides, Mishneh Torah, Second Tithes and Fourth Year’s Fruit 10:11; Diverse Species 1:7; of the apple and the <i>etrog</i>, ibid. 1:5."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 57,
+   "text": "Last year’s twig with this year’s shoot, on which the figs sit, is called סוכָּה (biblical שוכה and שוך (?) Judg 9:48, 49), plural סוכות, Tosefta Zavim 4 <span class=\"cit\">(p. 679, line 10)</span> (Bava Metzia 105b), on which unripe figs, פגים, hang."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 231,
+   "para": 57,
+   "text": "Likewise: סוכי תאנים ובהם תאנים [fig branches with figs on them], Tosefta Maasrot 3 <span class=\"cit\">(p. 84, line 23)</span> = Sukkah 13b. סוכי תאנים, Tosefta Beitzah 4 <span class=\"cit\">(p. 270, line 9)</span>,{tn:c} Yerushalmi 4 <span class=\"cit\">(62c, line 25)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 58,
+   "text": "[p. 232] But סוכה*) is not specially a fig branch (Mishnah Makhshirin 1:3; Yerushalmi Shabbat 15 <span class=\"cit\">(15b)</span>; סוכו (variant שוכו), Mishnah Bava Kamma 10:2; Yerushalmi Ketubot 2 <span class=\"cit\">(27a, line 6)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 59,
+   "text": "סוכה, Pesikta Rabbati <span class=\"cit\">(ed. Friedmann, fols. 33b, 71b)</span>. Avot de-Rabbi Natan 39 <span class=\"cit\">(ed. Schechter, p. 119)</span>: the correct reading is סוכו (variant נופו)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 60,
+   "text": "Leszynsky sought a <i>ḥag ha-sokhot</i> [feast of branches] in 2 Macc 10:6 and Zech 14:16 <span class=\"cit\">(<i>Monatsschrift</i> 55, p. 409)</span>, and also claimed סך, Ps 42:5, where Baethgen proposed “hut,” for “branch” <span class=\"cit\">(loc. cit., p. 409)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 61,
+   "text": "The shoot that is several years old and has grown strong into a bough is called מ(ו)רבית, <i>marbit</i> or <i>murbit</i>, but not only of the fig, also of other trees, for example the nut tree, the <i>etz shemen</i> [oil tree], the willow: Mishnah Tamid 2:3; Tosefta Menachot 9 <span class=\"cit\">(p. 526, line 25)</span> (to be read so); Mishnah Sukkah 4:5; Aramaic מרביתא, of the fig tree, Yerushalmi Sheviit 1 <span class=\"cit\">(33c, line 15)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 61,
+   "text": "It does not mean young tree <span class=\"cit\">(Jastrow)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 61,
+   "text": "Syriac ܡܪܒܝܬܐ, Ezek 17:4, for יונקות in the text, does not mean <i>germen</i> [sprout] <span class=\"cit\">(Payne Smith)</span>, but bough, like the Targum’s שבשתא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 62,
+   "text": "6. <b>Origin of the cultivated fig:</b> Schweinfurth <span class=\"cit\">(<i>Im Herzen von Afrika</i>, pp. 234, 248, 270, 342 f.)</span> offers reports from Africa on the Rokko fig tree, <i>Ficus Schimperi</i>, whose bark supplies the only clothing material of the Mangbetu."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 62,
+   "text": "A mighty <i>F. platyphylla</i> <span class=\"cit\">(p. 526)</span> he depicts on p. 427."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 62,
+   "text": "The noonday shadow of an <i>F. lutea</i> measured 70 m at its circumference <span class=\"cit\">(p. 468)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 63,
+   "text": "Schweinfurth took <i>Ficus palmata</i> <span class=\"cit\">Forsk.</span> (<i>F. pseudocarica</i> <span class=\"cit\">Hochst.</span>), which still occurs today in South Arabia and northern Abyssinia, for the ancestral form from which the cultivated fig arose <span class=\"cit\">(Tschirch, vol. 2, p. 28)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 64,
+   "text": "We owe the cultivated fig to the Semites of Syria <span class=\"cit\">(Solms, p. 77)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 64,
+   "text": "Tschirch and Ravasini solve the question of the origin of the cultivated fig in the following way."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 64,
+   "text": "Both the edible fig and the caprificus are to be derived from an original fig tree that brought forth both female receptacles and receptacles with male flowers and gall flowers, and from which cultivation produced the caprificus as a purely male derivative and the edible fig as a purely female one."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 64,
+   "text": "This original fig has been preserved in its original form even to the present day, especially in northern and central Italy <span class=\"cit\">(Engler-Prantl, supplementary number 3, p. 69)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 64,
+   "text": "Tschirch has presented the matter in <i>Prometheus</i> (see above) as follows:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 232,
+   "para": 65,
+   "text": "<i>Ficus Carica</i> <span class=\"cit\">(L.)</span> <i>Erinosyce</i> <span class=\"cit\">Tsch. et Rav.</span> Wild fig, monoecious ancestral form, the συκῆ ἀγρία [wild fig tree] of Theophrastus:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 233,
+   "para": 66,
+   "text": "[p. 233]^{1}) <i>fico silvatico</i> [wild fig]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 233,
+   "para": 67,
+   "text": "<i>F. Car.</i> <span class=\"cit\">(L.)</span> <i>Caprificus</i> <span class=\"cit\">Tsch. et Rav.</span> | <i>F. Car.</i> <span class=\"cit\">(L.)</span> <i>Domestica</i> <span class=\"cit\">Tsch. et Rav.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 233,
+   "para": 68,
+   "text": "the ἐρινεός [wild fig tree] of Theophrastus."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 233,
+   "para": 69,
+   "text": "The caprificus*) is called in Mishnaic Hebrew תחוב, “that which is stuck in,” in Syriac, with loss of the <i>ḥ</i>, ܬܘܒܐ, and borrowed from it in Arabic توب <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 391; Goldmann, p. 9)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 233,
+   "para": 69,
+   "text": "Jastrow is mistaken when he takes Mishnaic גמז for caprifying <span class=\"cit\">(Ben Yehuda, p. 797)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 233,
+   "para": 69,
+   "text": "The branch of the caprificus was hung (תלה) on the female fig."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 233,
+   "para": 69,
+   "text": "Graf Solms-Laubach reports <span class=\"cit\">(p. 61)</span> that caprification is widespread everywhere in Syria and Asia Minor."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 233,
+   "para": 69,
+   "text": "[תחב is a very common Mishnaic word: to stick into or between, for example a knife into the wool of the lamb; to stick something together, to join it with a sliver of wood; to spit. Tosefta Chullin 1 <span class=\"cit\">(p. 500, line 30)</span>; תחבה, Tosefta Oholot 4 <span class=\"cit\">(p. 600, line 34)</span>; Tosefta Parah 10 <span class=\"cit\">(p. 639, line 32)</span>; תחבן, Yerushalmi Megillah 1 <span class=\"cit\">(70c, line 56)</span>; Yerushalmi Taanit 2 <span class=\"cit\">(66a, line 17)</span>; Mishnah Chullin 9:4; Mishnah Oholot 3:4; Sifra, Shemini <span class=\"cit\">(57a, line 5)</span>;"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 233,
+   "para": 69,
+   "text": "לתחוב, Mishnah Shabbat 17:2, Yerushalmi 17 <span class=\"cit\">(16b, line 11)</span>; Yerushalmi Eruvin 3 <span class=\"cit\">(20d, line 48)</span>; תוחב, Tosefta Shabbat 16 <span class=\"cit\">(p. 135, line 19)</span>, Yerushalmi 3 <span class=\"cit\">(5d, line 76)</span>; Tosefta Moed Katan 1 <span class=\"cit\">(p. 229, line 18)</span>, Yerushalmi 1 <span class=\"cit\">(80c, line 34)</span>; Tosefta Chagigah 3 <span class=\"cit\">(p. 237, line 9)</span> (Yerushalmi 3 <span class=\"cit\">(79b, line 44)</span>);"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 233,
+   "para": 69,
+   "text": "תוחבו, Yerushalmi Pesachim 7 <span class=\"cit\">(34a, line 33)</span>; Mishnah Keritot 3:8; Tosefta Oktzin 1 <span class=\"cit\">(p. 687, line 9)</span>; Sifra, Vayikra <span class=\"cit\">(16b, line 22)</span>; ־ה, Tosefta Shabbat 16 <span class=\"cit\">(p. 135, line 2)</span>, Yerushalmi 19 <span class=\"cit\">(17a, line 7)</span>; Yerushalmi Pesachim 6 <span class=\"cit\">(33a, line 43)</span>; Yerushalmi Avodah Zarah 5 <span class=\"cit\">(45b, line 65)</span>;"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 233,
+   "para": 69,
+   "text": "תוחבין, Mishnah Kilayim 1:8; Tosefta Yoma 5 <span class=\"cit\">(p. 190, lines 4 f.)</span>; תחוב, Yerushalmi Kilayim 6 <span class=\"cit\">(30b, line 72)</span>; Mishnah Pesachim 7:1; Mishnah Mikvaot 10:8; Mishnah Oholot 1:3, 16:2; ־ה, Yevamot 116b; ־ים, Mishnah Oholot 3:4, Tosefta 4 <span class=\"cit\">(p. 601, line 14)</span>.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 233,
+   "para": 70,
+   "text": "<i>Caprification</i>: Reynier mentions in his work <i>De l’économie publique et rurale des Arabes et des Juifs</i>, which appeared in 1820 <span class=\"cit\">(p. 770)</span>: The Mishnah speaks of caprification (Mishnah Maasrot 2:8)**) and also “<i>de l’opération analogue de piquer l’œil du fruit avec une pointe enduite d’huile</i> (Mishnah Sheviit 2:5). <i>J’ignore si réellement ils n’ont commencé à connaître ce procédé que depuis leurs relations avec les Grecs; mais j’ai peine à le croire puisqu’ils ont pratiqué très anciennement une opération analogue sur les fruits du sycomore</i> (Amos 7:14) <i>que les Grecs ont aussi connue</i>” [of the analogous operation of pricking the eye of the fruit with a point coated with oil. I do not know whether they really began to know this procedure only since their relations with the Greeks; but I find it hard to believe, since in very early times they practiced an analogous operation on the fruits of the sycamore, which the Greeks also knew]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 233,
+   "para": 70,
+   "text": "This, says Solms <span class=\"cit\">(p. 76)</span>, is the so-called “ogliazone” [oiling] of the Italians: a needle or a little knife dipped in oil is brought to the ostiole, or oil is dabbed with the finger on its scales, evidently to seal it airtight."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 233,
+   "para": 70,
+   "text": "The procedure is described by Theophrastus <span class=\"cit\">(<i>De causis plantarum</i> 5.2.4)</span> and repeated by the Romans."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 233,
+   "para": 70,
+   "text": "Even [p. 234] today it is customary in Italy, Syria, Spain and elsewhere."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 234,
+   "para": 70,
+   "text": "It has the effect that the fruits ripen three weeks earlier <span class=\"cit\">(Solms, loc. cit.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 234,
+   "para": 71,
+   "text": "In 1881 Lagarde treated the etymology of <i>te'enah</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 234,
+   "para": 71,
+   "text": "His desperate attempt has rightly found no favor."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 234,
+   "para": 71,
+   "text": "It rests on caprification."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 234,
+   "para": 71,
+   "text": "Lagarde concludes: If the name of the fig tree means a plant that ripens its fruits, or keeps them on the twig, only when another joins it, then the fig tree may be taken as the symbol of the belief that without God’s help man cannot thrive."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 234,
+   "para": 71,
+   "text": "We would express this in our modern gibberish thus: the fig tree is the symbol of man’s need of revelation and redemption: as such it is named <span class=\"cit\">(<i>Mittheilungen</i>, vol. 1, p. 74)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 234,
+   "para": 71,
+   "text": "Out of regard for Lagarde I would not have mentioned the unrabbinic absurdity of this etymological blunder, if the grand master of pharmacognosy, Tschirch, in his clear essay on the origin of the names of plants and drugs <span class=\"cit\">(<i>Schweizerische Apotheker-Zeitung</i> 57 [1919], nos. 33–38, p. 509)</span>, did not assert without further ado: From Old Arabic comes, according to Lagarde, the Hebrew name of the fig, <i>te'enah</i>, which is remodeled from the Semitic <i>ti'n</i> (= a tree that brings ripe fruits only when another is joined to it — which points to a great age of caprification), Aramaic <i>tina</i>, Egyptian <i>teb</i> (<i>db</i>), Akkadian <i>tittu</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 234,
+   "para": 72,
+   "text": "<i>Hastening the ripening</i>: With a straw a drop of olive oil is put on the ostiole."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 234,
+   "para": 72,
+   "text": "The operation is called <i>ogliazione</i>, oiling."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 234,
+   "para": 72,
+   "text": "It was known to Theophrastus and, as we see, to the Jews of the Mishnaic period, is still practiced today in Italy, Syria, Spain and Provence, and brings the fruit clusters to ripeness earlier <span class=\"cit\">(Tschirch, vol. 2, p. 27)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 234,
+   "para": 72,
+   "text": "To hasten the ripening, the fellahin still dab the eye of the fig with a drop of oil."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 234,
+   "para": 72,
+   "text": "This practice, as well as the pricking of the unripe fruit for the same purpose, is also known to the Mishnaic period."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 234,
+   "para": 72,
+   "text": "<span class=\"cit\">Goldmann, pp. 9 f.</span>, after Mishnah Sheviit 2:5; Tosefta 1 <span class=\"cit\">(p. 61, line 25)</span>; <span class=\"cit\">Schwarz, p. 189</span>. Yerushalmi Bikkurim 1 <span class=\"cit\">(63a, line 71)</span> תאנים סוכות מנוקבות [figs oiled, pricked]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 234,
+   "para": 72,
+   "text": "The pricking, נקב*), of the fig to make it ripen is the same as the scoring (בלס) of the sycamore fig, and belongs to the tending (עבודה) of the fig."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 234,
+   "para": 73,
+   "text": "For the saying of R. Judah, Tosefta, loc. cit. <span class=\"cit\">(line 28)</span>, Schwarz’s emendation, <span class=\"cit\"><i>Tosifta</i>, p. 191</span>, אין סכין [one does not oil], is probably the right solution: If someone buys unripe figs on the tree, he may not oil them, even where it is the custom [p. 235] to further the ripening by oiling, for the faster ripening of the fruit makes greater demands on the tree than are due to the buyer for the price."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 73,
+   "text": "He has to wait for the natural ripening."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 73,
+   "text": "Schwarz explains <span class=\"cit\">(9 December 1925)</span>: The seller does not need to oil the figs he has sold."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 74,
+   "text": "<i>Reddling</i>: Red is the color of the underworld <span class=\"cit\">(Jeremias, <i>Das Alte Testament im Lichte des alten Orients</i>, 3rd ed., p. 651)</span>, and therefore protective magic <span class=\"cit\">(p. 680)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 74,
+   "text": "Jeremias goes so far as to suspect in <i>pere adam</i> (Gen 16:12) a “red horse” <span class=\"cit\">(p. 306)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 74,
+   "text": "Because red has the effect of averting evil, the reddling (<i>maghghar</i>) of the livestock and the doors is customary in Palestine <span class=\"cit\">(<i>Palästinajahrbuch</i> 8, p. 136)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 74,
+   "text": "But this has no connection with the blood of the Passover lamb."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 74,
+   "text": "W. Brandt <span class=\"cit\">(<i>Zeitschrift für die alttestamentliche Wissenschaft</i> 33 — 1913 — p. 81)</span> cites:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 75,
+   "text": "“In the land of Egypt, among its idolatrous population, a tradition of the sacrificed Passover lamb is said still to resound."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 75,
+   "text": "Namely, at the time at which the Passover took place there — and this is the beginning of spring, at the first equinox — all Egyptians, without knowing why, take a quantity of red lead (or ruddle: ἐκ μιλτέως) and smear the sheep with it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 75,
+   "text": "But they also smear the trees, the fig trees and the others, declaring and saying that once on this day fire burned the whole earth."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 75,
+   "text": "And the fire-colored appearance of the blood is a means of defense against a calamity so great and of such a kind.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 76,
+   "text": "“Originally the sheep will have been smeared with blood so that the demons (spirits of the slaughtered animals?), satisfied by it, might leave the herd alone."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 76,
+   "text": "Then, because this means still came too dear, the demons were fobbed off with red paint: in a similar way among the Egyptians, as among other peoples, the souls of the dead too were bought off or — cheated."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 76,
+   "text": "Finally the cheap procedure was applied to the protection of the fruit trees too, without considering that spirits who wanted the sap of the trees would not let themselves be lured by blood.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 77,
+   "text": "The reddling of trees against the dropping of the fruit is a general practice of antiquity."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 77,
+   "text": "<span class=\"cit\"><i>Geoponica</i> 10:48, 2</span>: The figs do not drop if at the time of the full moon the trunk is painted with ruddle (μίλτῳ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 77,
+   "text": "Niclas has put the parallels together on <span class=\"cit\">10:45, 10</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 235,
+   "para": 77,
+   "text": "To the Mishnaic rule, Yerushalmi Maaser Sheni 5 <span class=\"cit\">(55d, line 43)</span>, אילן שמשיר [שהוא מנבל] פירותיו סוקרין אותו בסיקרא [a tree that sheds [drops] its fruits is painted with ruddle], there corresponds word for word <span class=\"cit\">Palladius 4:10 (p. 119, Bipontine ed.)</span>: <i>si fructus suos velut aegra projiciet alii rubrica . . . arborem liniunt</i> [if it casts off its fruits as if it were sick, others smear the tree with ruddle] (Tosefta Sheviit [p. 236]^{1}) 1 <span class=\"cit\">(p. 61, line 31)</span>, Yerushalmi 4 <span class=\"cit\">(35b, line 55)</span>; Tosefta Maaser Sheni 5 <span class=\"cit\">(p. 96, line 4)</span>, Yerushalmi 5 <span class=\"cit\">(55d, lines 40, 43)</span>; Tosefta Shabbat 7 <span class=\"cit\">(p. 118, line 26)</span>, Bavli 67a; Chullin 77b; <span class=\"cit\">Blau, <i>Das altjüdische Zauberwesen</i>, p. 165, and on it Goldmann, p. 15, n. 3; Krauss, <i>Talmudische Archäologie</i>, vol. 2, p. 592</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 77,
+   "text": "The question also occupies Maimonides <span class=\"cit\">(<i>Guide</i>, vol. 3, p. 283, French)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 78,
+   "text": "<i>Stages of ripeness</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 78,
+   "text": "The figs do not ripen all at the same time, as every fig grower knows."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 78,
+   "text": "If you want sweet figs, pick those of the east side, which have the sun until noon (Yoma 82a).{tn:d}"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 78,
+   "text": "The various stages of ripeness have special names."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 78,
+   "text": "In Italy, for example, <i>grossi</i> is the name for what appears toward the end of winter on the upper part of last year’s boughs; <i>forniti</i> break forth at the leaf axils of the new twigs on the lower part, <i>cratiri</i> on the upper part."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 78,
+   "text": "In Arabic the first large, sweet figs are called <i>dayfur</i>, the bastard figs, white inside and tasteless, <i>naffal</i>, <i>nuffel</i>, the small figs that stay behind the leaves and soon drop, <i>suqqēṭ</i> <span class=\"cit\">(Musil, vol. 3, p. 15)</span>, <i>quṭṭēn</i> <span class=\"cit\">(loc. cit., on Isa 34:4)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 79,
+   "text": "הנובלוֹת*) שיתין, Syriac ܬܐܢ̈ܐ ܚܪ̈ܫܬܐ, the figs that do not come to ripeness but drop, which with us appear first in spring and mostly drop early (Berakhot 40a;{tn:e} Mishnah Demai 1:1, Tosefta 1 <span class=\"cit\">(p. 45, line 8)</span>, Yerushalmi 1 <span class=\"cit\">(21c, lines 50, 55)</span>; Tosefta Sheviit 4 <span class=\"cit\">(p. 67, line 17)</span>, Yerushalmi 5 <span class=\"cit\">(35d, line 49)</span>; Bekhorot 8a; Eruvin 18a)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 79,
+   "text": "<i>Grossi</i>, Theophrastus’s πρόδρομα [forerunners], at times also ὄλυνθοι [unripe figs] <span class=\"cit\">(Solms, p. 9)</span>, <span class=\"cit\">Guisius on Mishnah Demai 1:1; <i>Geoponica</i> 10:48</span>, are figs set before the leaves break out."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 79,
+   "text": "According to the Yerushalmi: תחת העלין [under the leaves]: <i>ficos sub folia, grossos post folium nasci</i> [that the figs grow under the leaves, the <i>grossi</i> behind the leaf] <span class=\"cit\">(Pliny)</span>, ἐξόπισθεν [behind], <span class=\"cit\">Athenaeus, from Theophrastus</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 79,
+   "text": "The name <i>shitin</i> will go back to √שחת and be contracted from *שחיתין <span class=\"cit\">(Goldmann, p. 24, n. 8; Klein, <i>Meḥkarim</i> 2, p. 71)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 80,
+   "text": "At the beginning of vegetation, in February, there come out the <i>di fiori di fico, fichi primatici, grossi</i> [fig flowers, early figs, <i>grossi</i>]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 80,
+   "text": "In most varieties they drop in their earliest youth, so that in some it is a rarity when a <i>fiore</i> comes to ripeness, while there are, however, varieties that regularly bring their <i>fiori</i> to ripeness <span class=\"cit\">(Solms, p. 8)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 81,
+   "text": "These figs, which bring their <i>grossi</i> to ripeness, are called in Mishnaic Hebrew “twice-bearing,” שלדופרא, that is, they bear spring figs and summer figs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 81,
+   "text": "Their <i>grossi</i> are therefore to be judged differently in halakhah from the ordinary dropped <i>grossi</i> (<span class=\"cit\">Goldmann, p. 25, n. 5</span>; Mishnah Demai 1:1)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 81,
+   "text": "In Sepphoris such figs that bear twice were grown. דפרא, דופרא, דיפרא, δίφορος [bearing twice], <span class=\"cit\">Krauss, <i>Lehnwörter</i>, s.v.</span>, Greek, a variety of fig (Mishnah Demai 1:1; Mishnah Sheviit 9:4, Tosefta 7 <span class=\"cit\">(p. 71, line 32)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 236,
+   "para": 81,
+   "text": "According to <span class=\"cit\">p. 72, line 1 (Schwarz, p. 229)</span> and Yerushalmi 9 <span class=\"cit\">(39a, lines 4, 5)</span> the second crop too ripens before the end of summer. <i>Minḥat Bikkurim</i> on the passage. [p. 237]^{1})^{2}) Tanḥuma, Tetzaveh 13 <span class=\"cit\">(10, ed. Buber)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 81,
+   "text": "They are the <i>biferae</i> [twice-bearing figs] of Pliny <span class=\"cit\">(15:19, 71, ed. Detlefsen)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 81,
+   "text": "From this, Arabic دَيْفُور, <i>figue précoce</i> [early fig] <span class=\"cit\">(Dozy); Fraenkel, <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 60, p. 369</span>: ديفال."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 81,
+   "text": "In the vulgar Arabic dialect of Jerusalem, according to Löhr, the word is still alive today <span class=\"cit\">(Goldmann, p. 11, n. 9)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 82,
+   "text": "The unripe fruit, especially the fig, is called פגה (<i>Ficus</i> is a chance similarity of sound, <span class=\"cit\"><i>Revue des Études Juives</i> 17, p. 290</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 82,
+   "text": "The first stage of ripeness is called הזריח, a higher one ביחל (Mishnah Sheviit 4:7, Tosefta 1 <span class=\"cit\">(p. 61, lines 25, 28)</span>, 3 <span class=\"cit\">(p. 65, line 16)</span>; Yerushalmi Kilayim 1 <span class=\"cit\">(27b, line 44)</span>; Tosefta Shabbat 16 <span class=\"cit\">(p. 135, line 18)</span>, Yerushalmi 3 <span class=\"cit\">(5d, line 74)</span>, Bavli 124b;{tn:f} Mishnah Pesachim 2:4, Yerushalmi 2 <span class=\"cit\">(29b, line 25)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 82,
+   "text": "Beside בוסר [unripe grapes]: Tosefta Bava Kamma 6 <span class=\"cit\">(p. 356, line 13)</span>, Yerushalmi <span class=\"cit\">(5b, line 67)</span>, Bavli 59a; Tosefta Zavim 4 <span class=\"cit\">(p. 679, line 10)</span>; Mishnah Oktzin 3:6, Tosefta 3 <span class=\"cit\">(p. 689, line 7)</span> (בוסר)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 82,
+   "text": "Figuratively: Mishnah Niddah 5:9,{tn:g} Tosefta 6 <span class=\"cit\">(p. 647a, line 23)</span>, Bavli 47a; Sanhedrin 107a. Pseudo-Hai: תינוקת [young girl] <span class=\"cit\">(Goldmann, p. 21)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 82,
+   "text": "Figuratively: David enjoyed Bathsheba, אכלה פגה [he ate her as an unripe fig]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 82,
+   "text": "Genesis Rabbah 49:9 <span class=\"cit\">(p. 509)</span>, as opposed to יישוב{tn:h}: Tanḥuma, Vayera 7 <span class=\"cit\">(45, ed. Buber)</span>; <span class=\"cit\">Bacher, <i>Palästinensische Amoräer</i>, vol. 2, pp. 189, 398</span>. The phrase is also in Saadia, <span class=\"cit\"><i>Devir</i> 1, p. 180, n. 2</span>. Analogous is: <i>tolle libidinem immitis uvae</i> [away with the desire for the unripe grape] <span class=\"cit\">(Horace, <i>Odes</i> 2.5.9)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 83,
+   "text": "The <i>Arukh</i>: فجّ = Maimonides."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 83,
+   "text": "Also فُقَيْع, unripe fig, <span class=\"cit\">Dozy</span>. ܦܩܘܥܐ, <span class=\"cit\">the Syriac translation of Galen, p. 298</span>: κράδοι."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 84,
+   "text": "בוחל, Mishnah Niddah 5:7, Tosefta 6 <span class=\"cit\">(p. 647, line 23)</span>, was placed by Barth with √בחר in בחור, young man <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 50, p. 290)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 84,
+   "text": "But J. Bondi has very well identified this <i>boḥel</i>, ripening, with the synonymous بلح, which means “dry.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 84,
+   "text": "A. Geiger recognized this earlier <span class=\"cit\">(<i>Jüdische Zeitschrift</i> 9, p. 16 n.; <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 50, p. 291)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 85,
+   "text": "According to <span class=\"cit\">Payne Smith, col. 505</span>, not in Schulthess, also Christian Palestinian ܒܚܠ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 85,
+   "text": "But in Syriac this root cannot be shown to exist <span class=\"cit\">(Nöldeke, <i>Zeitschrift für die alttestamentliche Wissenschaft</i> 17, p. 187; Gesenius, 16th ed., s.v.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 85,
+   "text": "Pseudo-Hai <span class=\"cit\">(p. 113)</span>: בחל and בוחל mean ימי הנערות [the days of girlhood], like התאנים שיבחילו [figs, when they begin to ripen], Mishnah Maasrot 1:2, Bavli: משילבין ראשיהן [when their tips turn white]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 85,
+   "text": "Maimonides: ימי הנעוּרים [the days of youth]. צמיל, <span class=\"cit\">Zuckermandel, Tosefta, line 24</span>, ed. Romm צמל; probably <i>tzamel</i> is to be read."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 85,
+   "text": "Pseudo-Hai, from יצׄאה מׄלׄאה [she came out full], <span class=\"cit\">p. 113</span>. Maimonides: בגרה [she has come of age]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 85,
+   "text": "According to Barth: صُمُّل, hard, صَميل, dry, صُمْلَة, stick."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 85,
+   "text": "(Do biblical צנם, Aramaic צונמא belong to it, and are they to be separated from ضمر, to dry? <span class=\"cit\">Barth, <i>Etymologische Studien</i>, p. 44</span>.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 85,
+   "text": "But this does not fit the facts, for the fully ripe fig feels soft."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 85,
+   "text": "Rather it could go with צלם (Nöldeke: صلم, “to cut off,” <span class=\"cit\"><i>Zeitschrift für die alttestamentliche Wissenschaft</i> 17, p. 186</span>): what is fully formed, carved as it were, from the rounded form of the breast and of the fig, פגה = תינוקת."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 85,
+   "text": "The passage in Niddah means, then: unripe, ripening, fully ripe fig."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 86,
+   "text": "Rabban Simeon b. Gamaliel estimates the time of the fig’s development in Palestine until it is ripe at 100 days, R. Judah ha-Nasi at 80."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 237,
+   "para": 86,
+   "text": "From the appearance of the leaves to the breaking forth of the fruits, then from their breaking forth to the dropped fruits, and from these to the ripeness of the figs, there pass according to the former [p. 238] 50 days each, according to the latter 40 days each (Tosefta Sheviit 4 <span class=\"cit\">(p. 67, line 16)</span>, Yerushalmi 5 <span class=\"cit\">(35d, line 48)</span>; <span class=\"cit\">Ratner, p. 41!</span>; R. Ḥananel on Pesachim 53a and Rosh Hashanah 15b)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 87,
+   "text": "In Göttingen in 1785 Johann Gottlieb Buhle wrote a very fine dissertation, <span class=\"cit\"><i>Calendarium Palaestinae oeconomicum</i></span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 87,
+   "text": "He draws on the whole travel literature existing at that time and offers for the fig the following data: January: No leaves, but violet winter figs that ripen in spring <span class=\"cit\">(p. 6)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 87,
+   "text": "March: Beside the winter figs the fresh setting appears, which ripens in the middle or at the end of June (that would be 90 days), but a part ripens six weeks earlier, that is, at the end of April, thus in 42 days."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 87,
+   "text": "Usually, however, the figs in April are still hard and only the size of a plum <span class=\"cit\">(p. 15)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 87,
+   "text": "June: Black and white early figs ripen, but once ripe they drop at once [<i>shitin ha-nobelot</i> [the <i>shitin</i> that drop]]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 87,
+   "text": "If they do not ripen, they are called, just like unripe summer figs, <i>paggin</i>, <i>olynthoi</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 87,
+   "text": "When the early figs ripen in June, there appear the summer figs, which are caprified <span class=\"cit\">(p. 34)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 87,
+   "text": "In August follows the ripening of the summer figs, from which dried figs and fig cakes are also made (thus ¹/₂ June + July + ¹/₂ August = 60 days)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 87,
+   "text": "In August the winter figs break forth <span class=\"cit\">(p. 41)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 88,
+   "text": "Since the figs do not ripen at the same time, one could count on it that until the end of Kislev (עד החנוכה [until Hanukkah], Pesachim 53a) some were still hanging on the trees: late figs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 88,
+   "text": "Pliny <span class=\"cit\">(15:19, 73, ed. Detlefsen)</span> says: In some provinces people also have winter figs, but by art, not by nature."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 88,
+   "text": "A small kind is covered with dung together with the <i>grossi</i> that cling to it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 88,
+   "text": "Dug out in mild weather with the tree and brought to the light, they receive the new rays of the sun as if newly born, and ripen along with the sprouting of those that newly appear."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 88,
+   "text": "Thus one has early figs from the preceding year."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 88,
+   "text": "In warmer regions the fig tree does not first have to be covered in order to bear early figs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 88,
+   "text": "The matter stands as follows: In the axil of the leaves, on last year’s shoots, there develop already at the end of winter the early figs that ripen in June (<i>grossi</i>, <i>profichi</i>, <i>orni</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 88,
+   "text": "Later, then, come the summer figs in the lower leaf axils (<i>forniti</i>, <i>mammoni</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 88,
+   "text": "Finally come the late figs, which last over the winter and ripen in April–May of the next year (<i>cratiri</i>, <i>mamme</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 238,
+   "para": 89,
+   "text": "These winter figs, סתווניות, Mishnah Sheviit 9:4 (not grapes!), do not count as fruits growing in the open that come into consideration for the permission to enjoy the fruit of the sabbatical year."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 90,
+   "text": "[p. 239]^{1}) Elijah of Vilna and Ad. Schwarz <span class=\"cit\">(<i>Tosifta</i>, vol. 1, p. 229)</span> take שיפוניות, Tosefta Sheviit 7 <span class=\"cit\">(p. 71, last line)</span>, which R. Judah also mentions, variant סיפווניות, for a corruption of the Mishnah’s סתווניות."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 90,
+   "text": "More probably a synonymous <i>shifonit</i> (from <i>shuf</i>, to rub off, to polish), “smooth-skinned,” is meant."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 90,
+   "text": "Late figs (<i>serotinae, a corio appellatae duro</i> [late ones, named for their hard skin]) are called hard-skinned <span class=\"cit\">(Pliny, loc. cit., 71)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 90,
+   "text": "The <i>sitvanit</i>, which is not unknown, would hardly have been distorted into <i>shifonit</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 91,
+   "text": "Early figs: <span class=\"cit\">Goldmann, p. 12</span>: <i>bikkurah</i>, biblical also <i>bakkurah</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 91,
+   "text": "Late figs: <span class=\"cit\">Goldmann, p. 13</span>: סייפות <i>seyafot</i> ᵃ) Mishnah Terumot 4:6, Tosefta 10 <span class=\"cit\">(p. 42, line 19)</span>. אמצע הקיץ – סיפות – בכורות [the middle of the summer – late figs – early figs]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 91,
+   "text": "ᵇ) Tosefta Demai 1 <span class=\"cit\">(p. 45, lines 12 f.)</span> סייפות, as opposed to בכורות (Yerushalmi 1 <span class=\"cit\">(21c, line 51)</span> מסוייפות)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 91,
+   "text": "ᶜ) סייפות (as opposed to פגים), Tosefta Sheviit 3 <span class=\"cit\">(p. 65, line 16)</span> (Yerushalmi 4 <span class=\"cit\">(35c, line 10)</span> מסוייפות)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 91,
+   "text": "ᵈ) [פגי הסיפות, Tosefta Oktzin 3 <span class=\"cit\">(p. 689, line 8)</span> ?]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 91,
+   "text": "ᵉ) הסיפות, as opposed to הבכורות, Genesis Rabbah 22:5 <span class=\"cit\">(ed. Theodor, p. 207)</span>, variant הסייפות."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 91,
+   "text": "Paraphrased: ᶠ) סיפי תאנים, Pesachim 6b; ᵍ) Yerushalmi Yevamot 12 <span class=\"cit\">(12d, line 43)</span>: סופין. ʰ) Tosefta Maasrot 3 <span class=\"cit\">(p. 85, line 15)</span> אסיפת ת׳, variant סופת, will probably have been handed down originally as סייפות."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 91,
+   "text": "Schwarz <span class=\"cit\">(p. 339)</span> prefers the reading <i>sofe</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 91,
+   "text": "Obscure is סיפי סיפנים, Midrash Shmuel 1 <span class=\"cit\">(ed. Buber, p. 43)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 91,
+   "text": "(It is perhaps distorted from <i>apsintin</i> [wormwood], which was an explanation of <i>gidda</i>.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 91,
+   "text": "Targum Mic 7:1 סיופי קיטא, variant סופי; Amos 8:1 סיופי, variant סייפי."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 91,
+   "text": "Let us also recall ספסוף, late fruit, according to some late fig: Yerushalmi Peah 7 <span class=\"cit\">(20a, line 69)</span>; Yerushalmi Sotah 1 <span class=\"cit\">(17b, line 24)</span>, 9 <span class=\"cit\">(24b, line 55)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 92,
+   "text": "<i>Fig harvest</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 92,
+   "text": "The time of the fig harvest lies between the early figs and the late figs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 92,
+   "text": "Since the figs do not ripen at the same time, workers are hired for the harvest: <i>kayyatz</i> [fig gatherer]. They probably went out to their work from their place of residence only by way of exception (Tosefta Eruvin 3 <span class=\"cit\">(p. 142, line 19)</span>); like the shepherds, they put up a hut for themselves in the field itself (Tosefta Sukkah 1 <span class=\"cit\">(p. 192, line 15)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 92,
+   "text": "Aggadic: צבי קייץ [a deer as a fig gatherer] (Midrash Tannaim <span class=\"cit\">(p. 22, ed. Hoffmann)</span>; Tosefta Kiddushin 5 <span class=\"cit\">(p. 343, variant to line 13)</span>; Yerushalmi 4 <span class=\"cit\">(66d, line 8)</span>; Bavli 82b; <span class=\"cit\">Goldmann, p. 16, n. 6</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 92,
+   "text": "Aramaic*) <i>kayyat</i>: Yerushalmi Shabbat 6 <span class=\"cit\">(8c, line 61)</span>. Also named beside shepherds in Yerushalmi Berakhot 4 <span class=\"cit\">(8c, line 36)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 92,
+   "text": "Their outfit consisted of gloves, an apron and greaves. This speaks for the view of R. Samson, who understands by <i>kayyatz</i> a worker who pulls out thorns <span class=\"cit\">(Goldmann, p. 16, n. 7)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 93,
+   "text": "The name comes from the fact that <i>kayitz</i>, summer fruit, was mostly understood as figs, although grapes too could be meant with them (Tosefta Nedarim 4 <span class=\"cit\">(p. 279, line 13)</span>; Bavli 61b; Tosefta Nazir 1 <span class=\"cit\">(p. 284, line 7)</span>; Bavli 8b; Yerushalmi 1 <span class=\"cit\">(51b, line 54)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 93,
+   "text": "In Mishnah Bava Batra 3:1: grain, olives, <i>kayitz</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 239,
+   "para": 93,
+   "text": "The fig harvest is also called <i>kayitz</i>**) (Mishnah Terumot 4:6; Tosefta 10 <span class=\"cit\">(p. 42, line 19)</span>; Tosefta Taanit 1 <span class=\"cit\">(p. 215, line 16)</span>; Mishnah Nedarim 8:4; Tosefta 4 <span class=\"cit\">(p. 279, line 25)</span>; Yerushalmi <span class=\"cit\">(41, line 17)</span>; Bavli 62b; Bava Metzia 106b; Bava Batra 28a; Genesis Rabbah 34:11 <span class=\"cit\">(ed. Theodor, p. 323)</span>). [p. 240]^{1}) It falls in the time from the second half of Sivan to the first half of Av: ירח קץ [month of the summer fruit] of the Gezer inscription <span class=\"cit\">(Marti, <i>Zeitschrift für die alttestamentliche Wissenschaft</i> 29, p. 226; Jeremias, <i>Das Alte Testament im Lichte des alten Orients</i>, 3rd ed., p. 225)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 240,
+   "para": 94,
+   "text": "In a discussion of the New Testament parable of the fig <span class=\"cit\">(<i>Zeitschrift für die neutestamentliche Wissenschaft</i> 10, p. 333)</span> I remarked <span class=\"cit\">(ibid. 11, p. 167)</span>: Roland Schütz is wrong when he believes that θέρος [summer] and ἐπὶ θύραις [at the doors] are meant to render Aramaic זרע and תרע."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 240,
+   "para": 94,
+   "text": "If the original text had the play on words, it can only have had קַיִץ [summer] and קֵץ, the end, the fulfillment of time."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 240,
+   "para": 94,
+   "text": "For the Semitic ear, ז and ת are not to be confused. קיץ is, like Greek θέρος, summer fruit (2 Sam 16:1, 2; Isa 16:9; Jer 40:10, 12; 48:32; Amos 8:1, 2; Mic 7:1)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 240,
+   "para": 94,
+   "text": "In Amos 8:2 stands the play on the words <i>kayitz</i> and <i>ketz</i> [end]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 240,
+   "para": 94,
+   "text": "Fruit harvest: Isa 28:4; Jer 8:20; so <span class=\"cit\">Gesenius, s.v.</span> The word was alive in Mishnaic as in biblical times: a) as the harvest of the figs and b) as the harvested figs themselves."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 240,
+   "para": 95,
+   "text": "It is an error when the author of the monograph on the fig in <span class=\"cit\"><i>Ha-Sadeh</i> 3, p. 517</span>, claims that the word <i>kayitz</i> lives on in قطَّ, pl. قطّين: dried fig of the fellahin."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 240,
+   "para": 95,
+   "text": "This word, which has traveled far and is still alive in Palestine, appears among Greeks and Romans as <i>kottana</i>, small figs, for example as a food in Tyre <span class=\"cit\">(Athenaeus 3, 119b; 9, 385a, and Schweighäuser ad loc., p. 332)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 240,
+   "para": 95,
+   "text": "References in <span class=\"cit\">Goldmann, p. 4, n. 2</span>. <i>Khirbet qoṭṭeine</i>, ruin of the dried figs <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 31, p. 206)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 240,
+   "para": 96,
+   "text": "An insect that harms the figs and brings danger to the eater is called פה דתאני, Shabbat 90a. A <i>Botrytis</i> grows all through the infructescences, that is, the figs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 240,
+   "para": 96,
+   "text": "This is probably what is meant by פה, not the insects that pollinate the fig, especially <i>Blastophaga grossorum</i> <span class=\"cit\">Gravenhorst</span>, whose trace is found only seldom in the ripe fig <span class=\"cit\">(Tschirch, vol. 2, pp. 26, 28)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 240,
+   "para": 96,
+   "text": "In the dried figs mites are often found <span class=\"cit\">(ibid., p. 33)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 240,
+   "para": 97,
+   "text": "7. <b>Kinds of figs.</b> a) One kind of fig bears the Greek name φιβάλις, φιβάλεως, which is said to come from a town Phibalis <span class=\"cit\">(Athenaeus 3, 75c, and Schweighäuser, p. 15, ad loc.</span>: בלופסין Mishnah Maasrot 2:8; Yerushalmi 2 <span class=\"cit\">(50a, line 44)</span>; Nedarim 49b, 50b; <span class=\"cit\">Goldmann, p. 26, n. 3)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 240,
+   "para": 97,
+   "text": "Yerushalmi Demai 2 <span class=\"cit\">(22c, lines 48, 66)</span> does not belong here <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, vol. 2, p. 139)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 240,
+   "para": 98,
+   "text": "b) פרסיות is wrongly held to be a kind of fig (Mishnah Sheviit 5:1; Tosefta 4 <span class=\"cit\">(p. 65, line 20)</span>; Yerushalmi 4 <span class=\"cit\">(35d, line 54)</span>; Sifra <span class=\"cit\">(105d, line 6)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 240,
+   "para": 98,
+   "text": "It is neither πρόσυκα <span class=\"cit\">(<i>Harkavy-Festschrift</i>, pp. 73, 88)</span> nor πέρυσιν, “last year’s” <span class=\"cit\">(Mussafia, and Schwarz, <i>Tosifta</i>, vol. 1, p. 204)</span>, but, as Guisius recognized in 1698, περσέα = <i>Mimusops Schimperi</i> <span class=\"cit\">Hochst.</span> <span class=\"cit\">(<i>Flora</i>, vol. 3, pp. 348, 517)</span>. To be added there is Pseudo-Aristotle, <i>De plantis</i> 1.7 <span class=\"cit\">(p. 821, ed. Bekker)</span>: <i>beleninum</i> (Barhebraeus: [p. 241] ܠܙܢܓ, variant ܠܙܓܟܕ), poisonous in Persia, becomes edible when transplanted to Egypt and Palestine <span class=\"cit\">(Barhebraeus, <i>List of Plants</i>, p. 4)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 98,
+   "text": "I have given the passage in <span class=\"cit\"><i>Flora</i>, vol. 2, p. 454</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 98,
+   "text": "On the basis of the explanation of Barhebraeus, ترمس [lupine], I put forward in <span class=\"cit\"><i>Zeitschrift für Assyriologie</i> 23, p. 292</span>, the erroneous claim that ܦܪܣܬܐ is lupine."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 98,
+   "text": "From the context of Pseudo-Aristotle it is clear that the <i>persea</i> is meant. Although Payne Smith cites the word also from Barhebraeus’ <i>Candelabrum</i>, and although ܦܪܣܬܐ could indeed very well be a reshaping of <i>persea</i>, I cannot suppress the conjecture that originally ܦܪܣܐܐ stood there <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 376)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 98,
+   "text": "In spite of the doubts that I expressed in <span class=\"cit\"><i>Flora</i>, vol. 3, p. 347</span>, I must, after a new examination of the question, profess the view that the name of <i>Mimusops Schimperi</i> <span class=\"cit\">Hochst.</span> came into Mishnaic Hebrew once from Egyptian, as פירשע, and once from the Greek loanword περσέα, as פרסיות, pl."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 99,
+   "text": "c) With regard to the color of the ripe fruit there are different kinds of figs, for example white and black ones on Ischia <span class=\"cit\">(Tschirch, vol. 2, p. 24)</span>, <i>bianchi</i> and <i>neri</i> [white and black] in general <span class=\"cit\">(Hehn, p. 97)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 99,
+   "text": "In Palestine there are green, yellow — this is the most widespread and most productive kind — and dark blue-red ones <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 11, p. 79)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 99,
+   "text": "The ancient Greeks too distinguish white and black figs; the ancient Jews distinguish לבנות [white] and שחורות [black] (Sanhedrin 41a*) <span class=\"cit\">Goldmann, p. 25, n. 4; <i>Ha-Sadeh</i> 5, p. 155)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 99,
+   "text": "Syriac ܬܐܢ̈ܐ ܚܘܪ̈ܬܐ [white figs], Bar Bahlul, and ܐܘܟ̈ܡܐ [black], <span class=\"cit\">Gottheil, “Contributions to Syriac Folk-Medicine,” pp. 34, 44</span>. تين اسود [black fig] in Arab physicians, for example <span class=\"cit\">Kroner, Maimonides, p. 91</span>. As a food the white is better than the black, says Ibn al-Bayṭār."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 100,
+   "text": "d) בנות שבע. <i>Bat Sheva</i> [Bathsheba] was destined for David, but he enjoyed her unripe (<i>paggah</i>) (Sanhedrin 107a)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 100,
+   "text": "H. Ehrentreu recognized in this a play on words with the name of this kind of fig <span class=\"cit\">(<i>Frankfurter Jahrbuch</i> 8, no. 31 of Ehrentreu’s contributions)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 100,
+   "text": "It is the only biblical personal name compounded with <i>bat</i> [daughter]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 100,
+   "text": "Why Jeremias <span class=\"cit\">(<i>Das Alte Testament im Lichte des alten Orients</i>, 3rd ed., p. 469)</span> takes the name “daughter of the seven” to be obviously hieratic is hard to say. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 100,
+   "text": "Laible’s view too <span class=\"cit\">(<i>Monatsschrift</i> 64, p. 278)</span> is no better: “seven-year-old olive tree” as a girl’s name, or “daughter of the Pleiades,” and Elisheva, “My God is the Pleiades” <span class=\"cit\">(<i>Orientalistische Literaturzeitung</i> 1907, p. 629)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 101,
+   "text": "ᵃ) <i>benot sheva</i> and ᵇ) <i>benot shuaḥ</i>, two kinds of figs, are never named beside each other."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 101,
+   "text": "But the reading often wavers between ᶜ) the two."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 102,
+   "text": "a) <span class=\"cit\">Goldmann, pp. 25, 27</span>. Mishnah Maasrot 2:8, opposed to לבסים (Mishnah Bava Metzia 7:1{tn:i} תאנים [figs] and ענבים [grapes], <span class=\"cit\">Albeck, <i>Mishna</i>, p. 29</span>); Yerushalmi 2 <span class=\"cit\">(50a, line 44)</span> בלוסין. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 241,
+   "para": 102,
+   "text": "ב׳ שבע לבנות [white <i>benot sheva</i>]: Yerushalmi Maasrot 1 <span class=\"cit\">(49a, line 13)</span> (Aramaic ברת שובעין חיוורין, Yerushalmi Bava Batra 2 <span class=\"cit\">(13c, line 51)</span>):"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 103,
+   "text": "[p. 242]^{1})^{2}) In Tosefta Nedarim 5 <span class=\"cit\">(p. 280, line 19)</span> שבע is to be read in the whole paragraph, as Romm rightly has it, = Yerushalmi 9 <span class=\"cit\">(41c, line 53)</span>. In the Bavli ב׳ שוח was transmitted; this got into the text of the Tosefta here."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 103,
+   "text": "Beside it stands in Yerushalmi Maasrot 1 <span class=\"cit\">(49a, line 10)</span> צמייא קייטא, an unsolved riddle. ברת שבע: Genesis Rabbah 15 <span class=\"cit\">(ed. Theodor, p. 141)</span> (interpreted here aggadically of the seven days of mourning)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 103,
+   "text": "Beside this, the kind of fig is also called ברת אלי (variant אליתא) [daughter of lament], because it brought lamentation into the world."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 103,
+   "text": "<span class=\"cit\">(See Theodor ad loc.; Bacher, <i>Tannaiten</i>, vol. 2, p. 108; <i>Palästinensische Amoräer</i>, vol. 2, p. 339; vol. 3, p. 413; Ginzberg, <i>Monatsschrift</i> 43, p. 149; Venetianer, <i>Bloch-Festschrift</i>, p. 61, in Hungarian; below, p. 249.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 104,
+   "text": "May one combine with this a kind of fig <i>sibāʿī</i>, which according to al-Muqaddasī (985) occurs only in Palestine <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 7, p. 217)</span>?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 104,
+   "text": "Prof. Dr. Richard Hartmann points to the passage in al-Muqaddasī <span class=\"cit\">(ed. de Goeje, p. 181, line 8)</span>: التين السباعىّ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 105,
+   "text": "b) <span class=\"cit\">Goldmann, loc. cit.</span> Tosefta Peah 1 <span class=\"cit\">(p. 18, line 30)</span>; Mishnah Demai 1:1; Mishnah Sheviit 5:1 (Rosh Hashanah 15b)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 105,
+   "text": "Mishnah Avodah Zarah 1:5; Sifra <span class=\"cit\">(105b)</span>. Explanation of the Yerushalmi: ᵈ) פיטיריה, which ripen in three years, Yerushalmi Sheviit 5 <span class=\"cit\">(35)</span>; Mishneh Torah, Sabbatical Year 4:16. Hence the Geonim (Genizah): תאינין לבנות [white figs]; R. Gershom on Bekhorot 8a. تين ابيض [white fig]: <span class=\"cit\">Nathan, <i>Anonymes Wörterbuch</i>, p. 35</span>. Explanation of R. Yoḥanan: תאיני חיווראתא, white figs, Berakhot 40b; Avodah Zarah 14a."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 106,
+   "text": "c) Mishnah Maasrot 2:8; <i>Arukh</i>, s.v. שום; Shevuot 12b, R. Ḥananel, <i>Arukh</i> and Tosafot."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 107,
+   "text": "d) Cited by R. Ḥananel, Rosh Hashanah 15b: “Greek פיטיריאה.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 107,
+   "text": "This is neither <i>potērion</i> [cup] <span class=\"cit\">(Kohut, vol. 2, p. 128)</span> nor <i>petraia</i> [of the rock] <span class=\"cit\">(vol. 6, p. 320b)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 107,
+   "text": "There was a kind of olive <i>pityris</i> [bran-like] <span class=\"cit\">(Athenaeus 2, 56c)</span>, and a kind of fig that looked as if dusted with yellowish bran could have had the same name."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 108,
+   "text": "8. <b>Parts of the fig.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 108,
+   "text": "Entirely different from this is פטוטרת (Mishnah Avodah Zarah 1:5; Yerushalmi 1 <span class=\"cit\">(39d, line 35)</span>; Bavli 13b, 14a), something on the stalk of the figs called <i>benot sheva</i> <span class=\"cit\">(Goldmann, p. 28; Brüll, <i>Jahrbuch</i> 8, p. 67)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 108,
+   "text": "The word is good Semitic."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 108,
+   "text": "It is the name of the upper part of a kind of fig, a little drawn in, that passes over into the stalk."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 108,
+   "text": "This upper part is called, because of its shape, little mushroom, little fungus, for <i>petoteret</i> is a diminutive of פטריה, fungus."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 108,
+   "text": "A geonic explanation of פטוטרותיהן has been published by Weisz <span class=\"cit\">(שרידים מהגניזה, Budapest, 1924, p. 27)</span>: בעוקסיהן, “with their stalks.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 108,
+   "text": "The Geonim read <i>benot shuaḥ</i> (for so it was transmitted in Babylonia, instead of <i>benot sheva</i>) and explain in the sense of R. Yoḥanan’s statement: white figs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 242,
+   "para": 108,
+   "text": "The stalk of the fig, like that of all fruits, is called עוקץ (grapes: Tosefta Oktzin 1 <span class=\"cit\">(p. 686, line 25)</span>; various fruits: <span class=\"cit\">(p. 687, line 6)</span>; cucumbers: Yerushalmi Maaser Sheni 4 <span class=\"cit\">(54d, line 27)</span>; gourd: Yerushalmi Kilayim 2 <span class=\"cit\">(28b, line 21)</span>; <i>etrog</i>: Mishnah Sukkah 3:6, Yerushalmi 3 <span class=\"cit\">(53d, line 37)</span>; pomegranate: Tosefta Kilayim 1 <span class=\"cit\">(p. 74, line 9)</span>; carobs and <i>Prosopis Stephaniana</i>: Mishnah Terumot 11:4; root node of <i>Nelumbo nucifera</i> <span class=\"cit\">[<i>Flora</i>, vol. 2, p. 282; here the Tosefta has ס]</span>: Yerushalmi Maasrot 5 <span class=\"cit\">(52a, line 40)</span> and <span class=\"cit\">Cassel, <i>Teshuvot ha-Geonim</i>, no. 88</span>, with צ. Also of utensils: Tosefta Kelim, Bava Metzia 1 <span class=\"cit\">(p. 579, line 10)</span>, [p. 243]^{1}) and of animals: Tosefta Yoma 1 <span class=\"cit\">(p. 181, line 27)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 108,
+   "text": "Fig: Mishnah Terumot 11:4; Tosefta Makkot 4 <span class=\"cit\">(p. 442, line 4)</span>; Mishnah Oktzin 1:6. Three can sit on one stalk (Menachot 64a)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 108,
+   "text": "By pinching off the tip of the fresh shoot, more than 15 cm long, I have obtained twins; I have never seen triplets."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 108,
+   "text": "The stalks are not alike in different kinds (Mishnah Sanhedrin 5:2; Bavli 41a, given another turn; Yerushalmi 5 <span class=\"cit\">(22d, line 18)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 109,
+   "text": "9. <b>Processing.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 109,
+   "text": "Dried fig <span class=\"cit\">(Goldmann, p. 32, n. 5; sufficient references, p. 35)</span>: גרוגרת (Tosefta Terumot 7 <span class=\"cit\">(p. 38, line 25; Schwarz, p. 291; <i>Flora</i>, vol. 2, p. 345, line 3)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 109,
+   "text": "They are dried with the stalk (<span class=\"cit\">Goldmann, p. 34</span>; Mishnah Terumot 11:4; Mishnah Oktzin 1:6)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 109,
+   "text": "They were kept in the קופה [basket] (Sefer Torah 3:11; Soferim 3:14; <span class=\"cit\">Joel Müller ad loc., p. 55</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 109,
+   "text": "A personal name: Judah b. Gerogeret (Yerushalmi Shekalim 4 <span class=\"cit\">(48a, line 35)</span>; Yoma 78a; <span class=\"cit\">Bacher, <i>Tradition</i>, pp. 245, 250, n. 9</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 110,
+   "text": "The good figs are dried in two ways: 1. One cleans a piece of ground, pours the figs on it and leaves them in the sun until no spot is green any more: <i>tīn zebālī</i>; or 2. one tears the figs into two or three pieces that still hold together, <i>qshur</i>, and lays them on dry peppermint: these are called <i>quṭṭēn</i> <span class=\"cit\">(Musil, vol. 3, p. 15)</span>. 1. is the Mishnaic <i>gerogeret</i>, 2. the Mishnaic <i>ketzi'ah</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 110,
+   "text": "In Mishnaic times these figs were not torn but cut into with a folding pocketknife (<span class=\"cit\">Goldmann, p. 34, n. 8</span>, קפל; Tosefta Demai 1 <span class=\"cit\">(p. 45, line 13)</span>; Yerushalmi 1 <span class=\"cit\">(21c, line 53)</span>; Mishnah Nedarim 8:4): קצע, in places קצה."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 110,
+   "text": "From this מוקצה: Mishnah Sheviit 8:6; Yerushalmi 8 <span class=\"cit\">(38, line 25)</span>. לקצות: Mishnah Maasrot 2:7. קציעה."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 111,
+   "text": "With Biblical Hebrew מקצעות, Isa 44:13, a tool for scraping wood — drawknife — has been placed مقصع, <i>coin en fer pour fendre la pierre</i> [iron wedge for splitting stone] <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 70, p. 559)</span>. Figs divided with a knife made of reed or with the fingers: in Columella."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 111,
+   "text": "The splitting was called קציעה,*) the worker קוצע קציעות, the figs treated in this way קציעות (Mishnah Terumot 4:10; Tosefta 5 <span class=\"cit\">(p. 34, line 1)</span>; a less good variant in Mishnah Maasrot 3:4: קציצות; <span class=\"cit\">Goldmann, p. 34, n. 8</span>; Bava Metzia 21b)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 111,
+   "text": "These could be eaten fresh (Yerushalmi Sheviit 4 <span class=\"cit\">(35b, line 18)</span>), kept singly, פרודות, dried, Mishnah Makhshirin 6:2, pressed, or pounded in the mortar (Mishnah Taanit 4:5; Tosefta 4 <span class=\"cit\">(p. 220, line 5)</span>; Bavli 28a; Yerushalmi 4 <span class=\"cit\">(68b, line 53)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 111,
+   "text": "In distinction from this, the fig cakes that were kneaded fresh and pressed into molds were called דבלה."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 243,
+   "para": 112,
+   "text": "In the Edict of Diocletian there are fresh and dried figs, <i>pressae</i> [pressed] (<i>develah</i>) and <i>duplices</i> [double] (split, that is, קציעות, <span class=\"cit\">Tschirch, vol. 2, p. 35</span>). מקצוע של דבילה: with the fig-splitting knife one could also"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 113,
+   "text": "[p. 244]^{1}) cut into fig cakes (Tosefta Shabbat 14 <span class=\"cit\">(p. 130, line 25)</span>; Yerushalmi 17 <span class=\"cit\">(16a, line 52)</span>; Bavli 123b, Rashi = איזמל, penknife)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 114,
+   "text": "The fig cake, <i>develah</i>, was prepared from fresh, kneaded figs. So Jerome testifies <span class=\"cit\">(<i>Onomastica</i>, p. 17, line 21)</span>: <i>Lateres sive massas, quas de recentibus ficis conpingere solent, quas Hebraei deblathan, Graeci palatas nuncupant</i> [the bricks or lumps that they are used to press together from fresh figs, which the Hebrews call <i>deblathan</i>, the Greeks <i>palatas</i>] <span class=\"cit\">(Goldmann, p. 35)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 115,
+   "text": "Fresh figs, לחים, are crushed; then they are kneaded by hand into loaves."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 115,
+   "text": "So runs the geonic explanation in the <span class=\"cit\"><i>Arukh</i>, vol. 3, p. 6</span>. A homogeneous body forms (David Kimḥi)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 115,
+   "text": "The fig cake is a compact mass in which the single figs are not to be told apart."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 115,
+   "text": "It was one of the most important foods of biblical and postbiblical antiquity <span class=\"cit\">(Goldmann, p. 39; Preuss, p. 672)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 115,
+   "text": "The fig cakes from Botzra and Keilah had a special reputation (Josephus: <i>ke'illa</i>; <span class=\"cit\">Schlatter, <i>Hebräische Namen bei Josephus</i>, p. 100</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 115,
+   "text": "The latter have an intoxicating effect; so their sugar content had passed over into alcoholic fermentation (<span class=\"cit\">Goldmann, p. 18, n. 5</span>; Tosefta Keritot 1 <span class=\"cit\">(p. 562, line 37)</span>; Bavli 13b and parallel passages; Yerushalmi Bikkurim 3 <span class=\"cit\">(65c, line 21)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 115,
+   "text": "<i>Ke'ilit</i> is to be supplied in Tosefta Shabbat 8 <span class=\"cit\">(p. 121, line 13, Zuckermandel’s variant and ed. Romm)</span>; Yerushalmi Yoma 8 <span class=\"cit\">(45b, line 4)</span>. So S. Klein, following Yoma 83b. Hos 1:3: <i>Gomer bat Divlayim</i> . ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 115,
+   "text": "Jerome ad loc.: <i>deblaim παλάτας sonat</i> <span class=\"cit\">[<i>Onomastica</i>, p. 51, line 9, ed. Lagarde]</span>: <i>quarum in Palaestina permagna copia est</i> [<i>deblaim</i> means fig cakes, of which there is a very great supply in Palestine] . . . ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 115,
+   "text": "<i>Est autem massa pinguium caricarum, quas in morem laterum figurantes, ut diu illaesae permaneant, calcant atque conpingunt.</i> [It is a mass of fat figs, which they shape like bricks and, so that they stay undamaged for a long time, tread and press together.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 115,
+   "text": "<i>Igitur et Israel, consummato in fornicatione atque perfecta filia voluptatis, quae fruentibus </i>suavis<i> videtur et dulcis, in typo domini Salvatoris ab Osee uxor accipitur</i> [And so Israel too, consummated in fornication and the perfect daughter of pleasure, which seems pleasant and sweet to those who enjoy it, is taken as a wife by Hosea, as a type of the Lord the Savior] . . . ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 116,
+   "text": "The symbolic name is explained symbolically in the Talmud too."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 116,
+   "text": "According to one view: she seemed sweet to all, like the fig cake (Targum Yerushalmi, Num 33:46, בסימין כדבלתא [sweet as a fig cake]); according to others: all trod her, like the fig cake (Pesachim 87b; <span class=\"cit\">Rabbinovicz ad loc.</span>; Yalkut Shimoni, Hosea 515; <span class=\"cit\">Bacher, <i>Palästinensische Amoräer</i>, vol. 1, p. 266</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 117,
+   "text": "10. <b>Storage.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 117,
+   "text": "At the harvest the figs came into the ᵃ) כלכלה [basket], (^{b)} קרטלא, ^{c)} פטליא, ^{d)} מסאנא), then into ᵉ) כד [jar], ᶠ) חבית [cask], ᵍ) סל [basket], ʰ) קופה [large basket] or ⁱ) חותל [palm-leaf basket]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 118,
+   "text": "ᵃ)—ᵍ) see <span class=\"cit\">Goldmann, pp. 29 ff.</span>; on ʰ) see <span class=\"cit\">above, p. 243</span>; on ⁱ) <span class=\"cit\"><i>Flora</i>, vol. 2, p. 354; Goldmann, p. 31</span>, where the Syriac and Arabic words are treated (دوخلة <span class=\"cit\">Friedländer, <i>Lexikon</i> to Maimonides, p. 41; <i>Geonica</i>, vol. 2, p. 320; Epstein, <i>Der Gaonäische Kommentar</i> — 1915 — p. 84)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 119,
+   "text": "11. <b>Food and drink.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 244,
+   "para": 119,
+   "text": "With the exception of the stalk the whole fig can be eaten (Genesis Rabbah 46 <span class=\"cit\">(ed. Theodor, p. 458); Goldmann, [p. 245] p. 38</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 119,
+   "text": "Pseudo-Ben Sira too counts it among the fruits that are wholly edible <span class=\"cit\">(<i>Aramäische Pflanzennamen</i>, p. 3)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 119,
+   "text": "In case of need, life can be kept up on mere sucked-out figs without any other food (<span class=\"cit\">Preuss, p. 514</span>; Gittin 56b{tn:j})."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 119,
+   "text": "For one week one reckoned one <i>kav</i> of dried figs, which corresponds to one <i>maneh</i> of fig cake (Mishnah Peah 8:5; Mishnah Ketubot 5:8)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 119,
+   "text": "Two dried figs could already count as compensation for lost time (Tosefta Bava Metzia 4 <span class=\"cit\">(p. 380, line 4)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 119,
+   "text": "A dish prepared from figs is called, according to the <i>Arukh</i> and Rashi, לפדא <span class=\"cit\">(Goldmann, p. 39)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 119,
+   "text": "May one recall in this connection λέπιδι, which stands beside κόττανα as a dish in Tyre? <span class=\"cit\">(Schweighäuser on Athenaeus 3, 119b, Notes, p. 333!)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 119,
+   "text": "In Austria the word was translated in the Middle Ages as ויגן מוז, <i>vīgen muos</i> = fig purée <span class=\"cit\">(<i>Leket Yosher</i>, vol. 1, p. 66)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 120,
+   "text": "Maimonides is no friend of raw fruit."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 120,
+   "text": "“What the trees bring forth is in general not to be recommended for human consumption . . ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 120,
+   "text": "Less unwholesome, almost good, are the figs and grapes” <span class=\"cit\">(Maimonides, <i>Hanhagat ha-Beri’ut</i>; now: Kroner, <i>Gesundheitsanleitung des Maimonides</i>, Leiden, 1925, p. 67)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 121,
+   "text": "This year’s shoots, ייחור, could serve as fodder for cattle, not, as <span class=\"cit\">Goldmann, p. 38</span>, states, as human food."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 121,
+   "text": "The unripe figs too, <i>paggim</i>, did not serve as food <span class=\"cit\">(p. 39)</span> but as fodder for cattle (Tosefta Bava Kamma 6 <span class=\"cit\">(p. 356, line 13)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 121,
+   "text": "Other use as fodder: <span class=\"cit\">Goldmann, p. 40</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 122,
+   "text": "A fermented drink was also prepared from the figs, שכר תאנים, שכרא דתאיני [fig beer] <span class=\"cit\">(Goldmann, p. 40; <i>Tashbetz</i> 86)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 122,
+   "text": "Fig honey too is mentioned in talmudic times <span class=\"cit\">(Goldmann, p. 40)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 123,
+   "text": "Rafael Mordechai Malki, a physician in Jerusalem, 1673–1704, recommends brandy from the sweetest raisins, but not the fig brandy, which is harmful to the sick."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 123,
+   "text": "He calls brandy שכר, as the Spaniolish Jews still do today <span class=\"cit\">(Rivlin, <i>Likkutim</i>, Jerusalem, 5683 [1922/3], vol. 2, p. 14)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 123,
+   "text": "Figs give a rich yield of alcohol: fresh ones 4.7 liters, dried ones 32.4 liters per 100 kg <span class=\"cit\">(Maercker, <i>Handbuch der Spiritusfabrikation</i>, 7th ed., p. 366)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 124,
+   "text": "12. <b>Trade.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 124,
+   "text": "Figs easily become wormy. The buyer must therefore accept up to 10% wormy ones without objection (Mishnah Bava Batra 6:2): מתולעות [wormy]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 245,
+   "para": 124,
+   "text": "To become wormy is called התליע, for example of figs*): Yerushalmi Berakhot 2 <span class=\"cit\">(5c, line 15)</span> = Genesis Rabbah 62:2. Dried figs can, like dates (Moed Katan 10b), [p. 246] become wormy (Chullin 67b)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 124,
+   "text": "Moths like to eat dried figs <span class=\"cit\">(Solms-Laubach, p. 26)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 125,
+   "text": "In Palestine the fig was an important article of trade. It was exported in quantity, and in years of need, by way of exception, also imported by sea <span class=\"cit\">(Goldmann, pp. 40 f.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 125,
+   "text": "In Babylonia too people traded in figs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 125,
+   "text": "Dried figs, for example, were exported by ship (Bava Batra 22a)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 125,
+   "text": "Export from Syria to Italy: <span class=\"cit\">Pliny 15.83</span>. Al-Idrīsī speaks of the export of figs to Syria and Egypt <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 8, p. 138)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 126,
+   "text": "It is well known that the new colonies too zealously take up fig growing."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 126,
+   "text": "Yet the professional journal <i>Ha-Sadeh</i> thinks it necessary to point emphatically to its importance <span class=\"cit\">(3, p. 519)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 127,
+   "text": "Characteristic of the modern way of business is the following advertisement in <i>The New Palestine</i>, New York, 6 March 1925:"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 246,
+   "para": 128,
+   "text": "PURIM PALESTINE PRODUCTS"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 246,
+   "para": 129,
+   "text": "THE BEST SHALACH MONAS{tn:k} FOR PURIM"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 130,
+   "text": "For $5.25 the Palestine Products Co. will send you the following Shalach Monas for Purim"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 131,
+   "text": "1 Bag Richon Almonds (5 lbs.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 132,
+   "text": "1 Box Raanan Fruit Marmalade Candy"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 133,
+   "text": "1 Package Dates"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 134,
+   "text": "1 Package Figs"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 135,
+   "text": "1 Jar Honey"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 136,
+   "text": "1 Bottle Olive Oil"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 137,
+   "text": "1 Package Raisins"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 138,
+   "text": "1 Package Cocoa"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 139,
+   "text": "Order a Shalach Monas package for your friends."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 139,
+   "text": "We shall gladly do the shipping."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 140,
+   "text": "These delicious products have just been received."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 140,
+   "text": "By purchasing them you contribute to the rehabilitation of Eretz Israel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 141,
+   "text": "Order now."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 141,
+   "text": "Supply limited."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 141,
+   "text": "Send check, money order or will send C.O.D."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 246,
+   "para": 142,
+   "text": "PALESTINE PRODUCTS COMPANY"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 143,
+   "text": "New York City"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 246,
+   "para": 144,
+   "text": "13. Technical use."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 145,
+   "text": "<i>Die Milch von allen Feigen beümen in küw milch gethon, machet sie züsammen lauffen und gerinnen.</i> [The milk of all fig trees, put into cow’s milk, makes it run together and curdle.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 145,
+   "text": "<i>Und herwiderumb so zertheilt diese Feigenmilch andere gerunnene milch, gleich wie der essig</i> [And on the other hand this fig milk breaks up other curdled milk, just as vinegar does] <span class=\"cit\">(Hieronymus Bock, fol. 396)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 146,
+   "text": "The Greeks used the tart juice of the fig tree, obtained by cuts, to make the milk curdle faster in cheesemaking (rennet) <span class=\"cit\">(<i>Iliad</i> and Pliny; Bernhard, <i>Pflanzenbilder</i>, p. 18)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 246,
+   "para": 146,
+   "text": "Among the substances used as rennet, [p. 247] the first place belonged, with Greeks and Romans, to the juice of the cultivated fig tree."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 146,
+   "text": "Herdi <span class=\"cit\">(<i>Die Herstellung und Verwertung von Käse im griechisch-römischen Altertum</i>, 1917/8, p. 32)</span> collects the reports of the ancients <span class=\"cit\">(v. Lippmann, vol. 1, pp. 35, 62, 70; vol. 2, p. 125, from Aristotle, Pliny and Dioscorides)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 146,
+   "text": "Fig juice, שרף הפגים [sap of the unripe figs]: Mishnah Orlah 1:7; Yerushalmi Sheviit 7 <span class=\"cit\">(37c, line 57)</span>; Mishneh Torah, Forbidden Foods 16:26."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 147,
+   "text": "חלב תאנה, milk of the unripe fig, is prescribed by Aldabi <span class=\"cit\">(fol. 62a, line 30)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 147,
+   "text": "Milky juice of the fig leaves: <span class=\"cit\">Barhebraeus, <i>Scholia</i>, on 2 Kgs 20:7; Payne Smith, col. 1273</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 148,
+   "text": "Pieces of pomegranate, olive and fig wood occur in the Jewish life of Jesus edited by Krauss <span class=\"cit\">(Berlin, 1902, p. 75)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 149,
+   "text": "For the fire on the altar mainly fig wood was used (Mishnah Tamid 2:3; Tosefta Menachot 9 <span class=\"cit\">(p. 526, line 25)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 150,
+   "text": "14. <b>Halakhah</b>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 150,
+   "text": "There is no lack of halakhic questions that concern the fig."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 150,
+   "text": "The prohibition against putting fig cuttings into sea squills has already been treated in <span class=\"cit\"><i>Flora</i>, vol. 2, pp. 190 ff.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 151,
+   "text": "The blessing at the eating of figs (Tosefta Berakhot 4 <span class=\"cit\">(p. 9, line 1)</span>) is that of the other kinds of fruit that make up the glory of Palestine (Mishnah Berakhot 6:8)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 151,
+   "text": "Since the figs do not come to the harvest (לקיטה) at the same time, they are not subject to <i>pe'ah</i> [the corner left for the poor] (Mishnah Peah 1:4; Tosefta 1 <span class=\"cit\">(p. 18, line 27)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 151,
+   "text": "On the other hand they play the first part among the first fruits, and are named before grapes and pomegranates (Mishnah Bikkurim 3:1, 3; Tosefta 2 <span class=\"cit\">(p. 101, lines 22, 27)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 151,
+   "text": "In the sabbatical year the figs are to be treated and gathered in a special way (Mishnah Sheviit 2:5, 8:6; Tosefta 1 <span class=\"cit\">(p. 61, lines 25 ff.)</span>); and the fact that a part of the fruits comes to ripeness only in the second or third year called for special rules in regard to the sabbatical year (4:7, 5:1)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 151,
+   "text": "The time directly before the beginning of the sabbatical year too has its own regulations for the care of the fig <span class=\"cit\">(Büchler, <i>Am ha-Aretz</i>, p. 217 n.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 152,
+   "text": "The workers may not eat dried figs that belong to the Temple (Mishnah Meilah 3:6; Tosefta 1 <span class=\"cit\">(p. 558, line 24)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 153,
+   "text": "The ostiole of the fig, פי תאנה [mouth of the fig], does not hold the danger that venom has got in there (Avodah Zarah 30b; <span class=\"cit\"><i>Adam ve-Ḥavvah</i> 1, fol. 112c</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 153,
+   "text": "Rashi wrongly refers this to the opening that arises at the stalk when the fig is torn off (Mishneh Torah, Murderer 12:3)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 153,
+   "text": "A fig pecked by a bird, or pecked and shriveled into a dried fig: Mishnah Terumot 8:4;{tn:l} Tosefta 7 <span class=\"cit\">(p. 38, line 25; Schwarz, p. 291)</span>; Yerushalmi 8 <span class=\"cit\">(45c, lines 19, 23)</span>, Aramaic, <span class=\"cit\">line 21</span>; Maimonides, loc. cit. 4."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 154,
+   "text": "Later halakhic questions concern first of all the figs on the festival of Passover."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 247,
+   "para": 154,
+   "text": "About the year 1300 we hear from Aaron ha-Kohen of Lunel that one should eat no figs on Passover, for it is usual to sprinkle them with flour when they are prepared, although there are many figs [p. 248] that are not sprinkled <span class=\"cit\">(<i>Orḥot Ḥayyim</i>, fol. 72c, ed. Florence)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 154,
+   "text": "Consistently he also forbids the use of dried figs for <i>ḥaroset</i> <span class=\"cit\">(fol. 79a)</span>, to which no one otherwise took offense."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 154,
+   "text": "(See, for example, <span class=\"cit\"><i>Rokeaḥ</i> 284</span>; <i>Beit Yosef</i> on the Tur, and Shulḥan Arukh, Oraḥ Ḥayyim 473:5; <span class=\"cit\"><i>Flora</i>, vol. 3, p. 104</span>.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 154,
+   "text": "Maharil <span class=\"cit\">(fol. 23a)</span> teaches: Figs are held to be forbidden on Passover, for some are sprinkled with flour."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 154,
+   "text": "This follows from the fact that one can knead a proper dough out of them."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 154,
+   "text": "Some want to except the fine ones, since only the poorer ones are sprinkled."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 154,
+   "text": "But custom forbids all of them."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 154,
+   "text": "Even if one has figs grown in one’s own garden (!), one should respect this prohibition."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 155,
+   "text": "This presupposes fig growing in Germany about the year 1400, which is indeed not surprising, since the fig is attested in the <i>Capitulare de villis</i> and in the plan of a monastery garden of the 9th century <span class=\"cit\">(Fischer-Benzon, pp. 157, 186)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 155,
+   "text": "In their zeal people could not do enough, and extended the prohibition to bay leaves, between which figs are packed <span class=\"cit\">(<i>Leket Yosher</i>, vol. 1, p. 73)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 156,
+   "text": "Certain kinds of commercial figs are sprinkled with powdered fruit sugar <span class=\"cit\">(Tschirch, vol. 2, p. 30)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 156,
+   "text": "Often, too, the grape sugar crystallizes out and covers the surface as a crust."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 156,
+   "text": "Figs kept for more than a year become covered with a layer of effloresced grape sugar."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 156,
+   "text": "It happens that figs are sprinkled with flour (especially chestnut flour) to make them keep longer <span class=\"cit\">(p. 33)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 157,
+   "text": "Mordecai b. Hillel reports the view of the Spaniards, in whose land the figs grow."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 157,
+   "text": "They say: fine figs need no flour, but the dry ones do <span class=\"cit\">(on Pesachim 2, no. 591)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 157,
+   "text": "Whether figs may be taken for <i>ḥaroset</i> is also discussed in a remark on Isaac Tyrnau <span class=\"cit\">(<i>Minhagim</i>, fol. 5a)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 158,
+   "text": "The blessing over the juice of soaked figs and of figs mixed with grape pomace is discussed (Shulḥan Arukh, Oraḥ Ḥayyim 202:11, 204:6)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 159,
+   "text": "Among the foods of good omen that the codes prescribe or recommend for the eve of the New Year festival, Bodenschatz, who wrongly translated <i>rubya</i> by fennel, <i>karrate</i> wrongly by garlic, and <i>temarim</i> by almonds, also counts, evidently following the custom of German Jews: “figs, raisins, lemons, beans, sweet porridge and other sweet things” <span class=\"cit\">(vol. 2, p. 182)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 248,
+   "para": 159,
+   "text": "Of course figs are not lacking at the fruit festival of the 15th of Shevat <span class=\"cit\">(<i>Ḥemdat Yamim</i>, vol. 2, fol. 109d)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 160,
+   "text": "[p. 249] 15. <b>Aggadah</b>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 160,
+   "text": "In the Aggadah the fig plays a less important part than the vine. But it owes its place there not to its mention in the verse of Scripture but to the scholars’ intimate acquaintance with the most common fruit tree of the Holy Land."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 161,
+   "text": "The idea of the fig in Paradise rests on the verse of Scripture <span class=\"cit\">(Ludwig Levy, <i>Imago</i> 5 — 1917 — p. 26)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 162,
+   "text": "In the pseudepigraphic Life of Adam and Eve, Eve tells, after the Fall: The serpent came down from the tree and vanished."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 162,
+   "text": "But I looked in my district for leaves to cover my shame, yet I found none on the trees of Paradise."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 162,
+   "text": "For as soon as I had eaten, the leaves had fallen from all the trees of my district, the fig tree alone excepted."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 162,
+   "text": "Then I took leaves from it and made myself a girdle."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 162,
+   "text": "And it was of this very tree that I had eaten <span class=\"cit\">(Kautzsch, <i>Pseudepigraphen</i>, p. 522)</span>!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 162,
+   "text": "According to the Syriac Testament of Adam too the fruit was the fig <span class=\"cit\">(<i>Aramäische Pflanzennamen</i>, p. 390)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 163,
+   "text": "The fig tree with which they had transgressed served them as a covering (Rashi, Gen 3:7: בתאנה סרחו ובתאנה נתכסו [with the fig they sinned and with the fig they covered themselves], <span class=\"cit\">Buber, <i>Tanḥuma</i>, Introduction, p. 156</span>; Sanhedrin 70b)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 163,
+   "text": "The leaf of the <i>te'enah</i> [fig tree] brought mourning (תואנה or תאונה, <span class=\"cit\">Theodor on Genesis Rabbah 19:6, p. 175</span>) into the world."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 163,
+   "text": "Among the Syrians too the fig was held to be the forbidden fruit of Paradise <span class=\"cit\">(<i>Book of the Bee</i>, p. 24)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 164,
+   "text": "The Midrash and Philo look for Cain’s offering in the fig."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 164,
+   "text": "Both have him eat the early figs himself and bring the late figs to his king <span class=\"cit\">(Theodor on Genesis Rabbah 22:5)</span>. Aptowitzer <span class=\"cit\">(<i>Kain und Abel</i>, p. 38)</span> stresses that the offering was placed in the season of Hanukkah, when one could really find only late figs still on the tree."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 165,
+   "text": "The trees went to anoint a king over them, and said to the olive tree: rule over us (Judg 9:8)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 165,
+   "text": "This, says Measha, is an allegory of the time of the judges: the trees are Israel, the olive tree is Othniel, the fig tree Deborah, the vine Barak and Gideon, the thornbush Abimelech <span class=\"cit\">(Bacher, <i>Palästinensische Amoräer</i>, vol. 3, p. 615; Yalkut from Tanḥuma, ed. Buber, Vayera 29; also Rashi ad loc.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 166,
+   "text": "Otherwise the figs are interpreted as the pious and righteous, but also as evildoers (Song of Songs Rabbah 15:1;{tn:m} Exodus Rabbah 16; Yalkut Shimoni, Hosea 11; Tanḥuma, Beha'alotekha 8; <span class=\"cit\"><i>Magyar Zsidó Szemle</i> 26, p. 32</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 249,
+   "para": 166,
+   "text": "It is not surprising that for Erbt and Jeremias the four trees of Jotham’s parable are “cosmic” and at the same time representatives of classes of people <span class=\"cit\">(Jeremias, <i>Das Alte Testament im Lichte des alten Orients</i>, 3rd ed., p. 428)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 167,
+   "text": "[p. 250] From the Middle Ages the following characteristic discussion may be given."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 167,
+   "text": "A late Austrian follower of the aggadic way of thinking says: The fig tree points to Paradise, in keeping with the assumption that the forbidden fruit was the fig, for it says: they sewed fig leaves (Gen 3:7)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 167,
+   "text": "Whoever wants to gain the delights of Paradise should take delight on the Sabbath."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 167,
+   "text": "The joys of the Sabbath recall the fig tree, whose fruits do not ripen at the same time, but some today, some tomorrow."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 167,
+   "text": "It is similar with the preparations for the Sabbath: the purchases for it are to be made not all at once but in many stages, so that the joy may increase."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 167,
+   "text": "This joy is a reflection of Paradise <span class=\"cit\">(<i>Leket Yosher</i>, vol. 1, p. 121)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 168,
+   "text": "In the Ethiopic Apocalypse of Baruch it is told that an Ethiopian, Abimelech, that is, Ebed-melech, the chamberlain of Zedekiah, was sent by Jeremiah into the vineyard of Agrippa to fetch figs, and fell asleep there."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 168,
+   "text": "After he had slept, as he supposed, only a little while, but in truth for 66 years, he returned to the city."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 168,
+   "text": "An old man enlightens him about what has happened."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 168,
+   "text": "Abimelech meets Baruch, who receives from God the command to write to Jeremiah."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 168,
+   "text": "The letter, together with a sample of the figs that had stayed fresh for 66 years, is brought to Babylon by an eagle <span class=\"cit\">(Kautzsch, <i>Pseudepigraphen</i>, p. 402)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 169,
+   "text": "The figs that stayed fresh are an image of the Jewish people, among whose symbols the fig belongs already in the Bible (Jer 24:2; 29:17; Hos 9:10)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 170,
+   "text": "From acquaintance with the fig tree a number of aggadic expressions arise."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 171,
+   "text": "Although tender, the root penetrates into rock and stone, even to a depth of 50 cubits <span class=\"cit\">(Buber on Midrash Tehillim 78:11 and Midrash Shmuel, p. 80; Yalkut Shimoni, Va'era, fol. 56d)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 171,
+   "text": "The fig tree does indeed like to grow in clefts of the rock."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 171,
+   "text": "Fig and olive tree grow between rocks <span class=\"cit\">(Luncz, <i>Jerusalem</i>, 1916, p. 377)</span>: the honey from the rock, Deut 32:13, is fig honey."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 172,
+   "text": "As the fig tree develops mightily in trunk and branches, so will the new Jerusalem develop <span class=\"cit\">(Pesikta Rabbati, fol. 172b, ed. Friedmann; Bacher, <i>Palästinensische Amoräer</i>, vol. 2, p. 525)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 173,
+   "text": "Of the fruits, the early fig surprises first: as such God beheld Abraham (Hos 9:10; Genesis Rabbah 53:3 <span class=\"cit\">(p. 556)</span>; Pesikta Rabbati <span class=\"cit\">(fol. 177b, ed. Friedmann)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 250,
+   "para": 173,
+   "text": "Like an early fig I beheld your father (ראיתי [I saw] interpreted as אריתי [I gathered]): at the beginning one gathers (ארה) from the fig tree one ripe fruit at a time; later they offer themselves in twos and threes; [p. 251] at last one can pick the figs by the basket. So at the beginning Abraham alone, then Abraham and Isaac, and so on; at last: the children of Israel increased very greatly."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 173,
+   "text": "The fig is, apart from the stalk, wholly edible and without <i>pesolet</i> [refuse]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 173,
+   "text": "With the stalk the only faulty thing about it is removed."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 173,
+   "text": "This is interpreted of the <i>orlah</i> [foreskin] (Genesis Rabbah 53 <span class=\"cit\">and Theodor ad loc.</span>;{tn:n} Leviticus Rabbah 25; Yalkut Shimoni, Hosea 525 <span class=\"cit\">(fol. 76d)</span>; Yalkut Shimoni, Joshua 2 <span class=\"cit\">(fol. 2b)</span>; <span class=\"cit\"><i>Monatsschrift</i> 22, p. 266</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 174,
+   "text": "The figs break forth all at once, but do not ripen at the same time and are harvested little by little (Genesis Rabbah 12:4 <span class=\"cit\">(p. 108, and Theodor ad loc.; Bacher, <i>Palästinensische Amoräer</i>, vol. 2, p. 105)</span>): so the Torah is learned only little by little (Pesikta <span class=\"cit\">(fol. 101b, ed. Buber)</span>; Tanḥuma, Pinḥas 11)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 175,
+   "text": "Why are the words of the Torah compared with the fig tree?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 175,
+   "text": "As one always finds more figs on it, as often as one searches it, so one always discovers new teachings in the Torah, as often as one turns to it in study (Eruvin 54a; <span class=\"cit\">Bacher, <i>Palästinensische Amoräer</i>, vol. 1, p. 237</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 175,
+   "text": "The careful gardener fetches the ripe figs early in the morning, so that they do not become wormy in the sun (Yerushalmi Berakhot 2 <span class=\"cit\">(5c)</span>; Yerushalmi Maaser Sheni 5 <span class=\"cit\">(56a, line 4)</span>; Genesis Rabbah 62:2; Song of Songs Rabbah 6:2; Ecclesiastes Rabbah 5:11; Lamentations Rabbah 3:3; <span class=\"cit\"><i>Kaftor va-Feraḥ</i>, fol. 40b, ed. Edelmann</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 175,
+   "text": "If the fig is picked at the right time, that is good for fruit and tree; before the time the picking harms both: that is the difference between the death of the young and of the aged (Genesis Rabbah, Song of Songs Rabbah, Ecclesiastes Rabbah, loc. cit.; <span class=\"cit\">Bacher, <i>Palästinensische Amoräer</i>, vol. 2, p. 105</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 176,
+   "text": "A king ordered: whoever gathers and eats figs (פגי') of the sabbatical year*) shall as a punishment be dragged through the arena (<i>campus</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 176,
+   "text": "A woman offended against the prohibition and was condemned to be led around in the arena."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 176,
+   "text": "Then she begged: Lord, have the figs hung around my neck, so that people do not think I am being punished for unchastity and sorcery!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 176,
+   "text": "(Sifrei Devarim 26 <span class=\"cit\">(fol. 70a)</span> and parallel passages.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 176,
+   "text": "In this way the reason is given why Moses must die before the entry into the promised land <span class=\"cit\">(Büchler, <i>Am ha-Aretz</i>, p. 203)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 177,
+   "text": "R. Yose of יודקרת{tn:o} is late with the bread ration of his workers."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 177,
+   "text": "They are sitting under a fig tree and say to his son: we are hungry!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 177,
+   "text": "Then he says: Fig tree, fig tree, let your fruits grow, so that my father’s workers can eat their fill."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 177,
+   "text": "The miracle happens (Taanit 24a)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 251,
+   "para": 177,
+   "text": "Pious tradition, however, still shows the fig tree today, reports Gershon b. Israel of Prague in holy simplicity in the 17th century <span class=\"cit\">(<i>Gelilot Eretz Yisra'el</i>, in <i>Seder ha-Dorot</i>, vol. 2, p. 224)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 178,
+   "text": "[p. 252] In the same way, not far from Rachel’s tomb, the fig tree is still shown in whose shade the Holy Family sat when they were about to begin their flight <span class=\"cit\">(Dähnhardt, vol. 2, p. 35)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 179,
+   "text": "16. <b>Poetry.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 179,
+   "text": "The fig has not been sung of as often as wine."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 179,
+   "text": "Judah Halevi gives thanks for almonds, raisins, figs and <i>etrogim</i> from Malacca <span class=\"cit\">(vol. 1, no. 7, lines 33–36.)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 180,
+   "text": "The almond ripens — Aaron’s staff — in the foliage,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 181,
+   "text": "The grape grows sweet and becomes a raisin,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 182,
+   "text": "<i>Etrog</i> wreathes the stave of the fig cask."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 183,
+   "text": "<i>Al-Ḥarizi</i> sings of the figs <span class=\"cit\">(<i>Taḥkemoni</i>, fol. 62b)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 184,
+   "text": "You were fetched from the beloved’s bosom,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 185,
+   "text": "You are boldly stolen from maidens’ breasts,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 186,
+   "text": "You figs, as if you were nurses,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 187,
+   "text": "With honey wine you nourish us richly."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 188,
+   "text": "Of the month of Av he says: The figs already syrupy, the grapes still tardy, pomegranates are bloody, the apples lovely, the almonds ready to grasp, the dates in masses <span class=\"cit\">(ibid., fol. 11a)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 189,
+   "text": "The same author <span class=\"cit\">(<i>Likkutei ha-Pardes</i>, fol. 22b, col. 2)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 190,
+   "text": "Seek to buy the best fruits, the figs, the grapes, the almonds; whether they are eaten fresh or old, they remain fine and desirable."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 191,
+   "text": "17. <b>Folklore.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 191,
+   "text": "From the field of folklore the <i>higa</i>, the fig gesture, is to be mentioned <span class=\"cit\">(Seligmann, <i>Böser Blick</i>, vol. 2, p. 184)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 191,
+   "text": "It is the widespread obscene gesture <span class=\"cit\">(my <i>Die Finger</i>, p. XVII, n. 4; <i>Otzar Yisrael</i>, vol. 1, p. 281b)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 191,
+   "text": "The thumb closed into the other fingers is also a fig sign."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 191,
+   "text": "Against a demon one should bend the thumb under the index finger."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 191,
+   "text": "<span class=\"cit\"><i>Sefer Ḥasidim</i> 236; my <i>Die Finger</i>, p. XVI; Menasseh ben Israel, <i>Nishmat Ḥayyim</i>, p. 208; Rubin, <i>Segullot ha-Tzemaḥim</i>, p. 36.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 192,
+   "text": "Figs [eaten] in a dream protect against forgetfulness (Berakhot 57a; <span class=\"cit\">Kristianpoller, <i>Traum und Traumdeutung</i>, p. 60</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 193,
+   "text": "Fresh figs eaten in a dream mean good business <span class=\"cit\">(Almoli, p. 65)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 194,
+   "text": "Gabirol was buried by a “Turk,” who murdered him, under a fig tree, which then bore wonderful fruits <span class=\"cit\">(<i>Am Urquell</i> 5, p. 187)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 195,
+   "text": "Haman’s gallows."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 252,
+   "para": 195,
+   "text": "Fig tree, vine, pomegranate, apple tree and walnut protest against being used as a gallows <span class=\"cit\">(<i>Lekaḥ Tov</i>, Esth 7:10, pp. 108 f., ed. Buber; Midrash <i>Panim Aḥerim</i>, p. 77; <i>Abba Gorion</i>, p. 42; Esther Rabbah 9:2, fol. 14b, ed. Romm; Kämpf, <i>Nichtandalusische Poesie</i>, Hebrew part, pp. 54, 239)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 196,
+   "text": "[p. 253] A woman “made a present” of figs to R. Yonatan."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 196,
+   "text": "Thereupon he says: If you brought them in uncovered, carry them out in the same way; if you brought them covered, take them out in the same way, so that people do not say: she gave him denars and he made her a present of figs (Yerushalmi Bava Batra 2 <span class=\"cit\">(13c, line 47)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 197,
+   "text": "A certain R. Netanel curses a fig tree <span class=\"cit\">(Neubauer, <i>Mediaeval Jewish Chronicles</i>, vol. 1, p. 105)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 198,
+   "text": "Judas Iscariot hangs himself on a fig tree — <i>Informem rapuit ficus de vertice mortem</i> [he snatched a hideous death from the top of a fig tree] — and this tree is shown on the Mount of Offense in Jerusalem <span class=\"cit\">(Dähnhardt, vol. 2, p. 236)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 199,
+   "text": "According to L. Jacquot’s <i>Légendes sahariennes</i>, the Jews relate that Jesus suffered death on a Berber fig tree."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 199,
+   "text": "As a punishment the tree has since borne prickly fruits shunned by all people <span class=\"cit\">(ibid., p. 208)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 200,
+   "text": "The Holy Family, pursued by robbers, fled into a fig tree, which opened and took them in for three days."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 200,
+   "text": "Four hours from Old Cairo the tree is still shown today <span class=\"cit\">(ibid., p. 46)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 200,
+   "text": "It is probably the sycamore fig shown at Maṭarīye (Heliopolis), under which the Holy Family rested <span class=\"cit\">(ibid., p. 34)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 201,
+   "text": "18. <b>Proverbs.</b> a) From a pious man comes a pious man."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 201,
+   "text": "Proverbially: סדנא דאקים תאינתא, as from the block (of the sycamore fig) a sycamore fig sprouts again."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 201,
+   "text": "So it is to be read, with Benveniste (Song of Songs Rabbah 1:1 <span class=\"cit\">(fol. 1c, ed. Romm)</span>, for סרכא; Yalkut Shimoni, Samuel 134: ברבא; <span class=\"cit\">Krauss, <i>Lehnwörter</i>, vol. 2, p. 413; Goldmann, p. 27 n.</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 201,
+   "text": "Parallel to this it is said of the evildoer whose son is pious: סניא דאפיק ורדא, from the bramble bush a rose broke forth <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 210.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 202,
+   "text": "b) בר מזבין תאני תאני דאבוך זבין: Son of the fig seller, trade in your father’s figs!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 202,
+   "text": "(Berakhot 62b; <span class=\"cit\">Harkavy, <i>Teshuvot ha-Geonim</i>, p. 213; Kohut, vol. 8, p. 203; Goldmann, p. 38, n. 41</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 203,
+   "text": "c) Berekhiah: The earth was waste (<i>tohu</i>): עד דהיא פגה אפקת כובייא, “still unripe it put forth thorns” (Genesis Rabbah 2:1 <span class=\"cit\">(ed. Theodor, p. 15; <i>Yalkut ha-Makhiri</i>, Proverbs, fol. 15a, n. 4)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 203,
+   "text": "<span class=\"cit\">Perle 4973</span> cites as parallels to it: <i>Protinus apparet quem fructum planta datura est</i> [It is at once apparent what fruit the plant will give] <span class=\"cit\">(Margalits, <i>Florilegium</i>, p. 212)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 203,
+   "text": "What wants to become a nettle begins to sting early."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 204,
+   "text": "Here, however, <i>paggah</i> does not mean the unripe fig, for that puts forth no thorns <span class=\"cit\">(Bacher, <i>Palästinensische Amoräer</i>, vol. 3, p. 387)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 205,
+   "text": "d) An Arabic proverb from Palestine runs: <i>Kīf ḥālak? mitl ettīn filfarde</i>: How are you?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 205,
+   "text": "Like the figs in the sack!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 253,
+   "para": 205,
+   "text": "The figs are shaken and pressed on the camel <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 21, p. 147)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 206,
+   "text": "[p. 254] 19. <b>Medicine.</b>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 206,
+   "text": "(Hippocrates, Dioscorides, Pliny, Galen.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 206,
+   "text": "The fig is also used medicinally <span class=\"cit\">(Goldmann, p. 40; Preuss, p. 394)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 206,
+   "text": "So already in the illness of Hezekiah (2 Kgs 20:7)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 206,
+   "text": "Dried figs for the sick: Menachot 64a. Figs help against bulimia (Ecclesiastes Rabbah 7:12 <span class=\"cit\">(fol. 20b, line 4, ed. Romm)</span>; Yalkut Shimoni, Ecclesiastes <span class=\"cit\">(fol. 186c)</span>, 975, beginning; <span class=\"cit\">Preuss, p. 209</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 207,
+   "text": "Ibn Ezra teaches (on Hab 3:17): Figs, whether fresh or dried, increase the blood, which walnut, almond, pomegranate and apple do not do."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 207,
+   "text": "Maimonides recommends the fig in his dietetics <span class=\"cit\">(<i>Hanhagat ha-Beri’ut</i>, pp. 15 ff.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 207,
+   "text": "He knows black figs, <i>tīn aswad</i>, as a medicament <span class=\"cit\">(Kroner, Maimonides, passim)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 207,
+   "text": "Also شريحة and fat figs and fig cake <span class=\"cit\">(Kroner, <i>Terminologie</i>, p. 45)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 207,
+   "text": "The fresh fig has a laxative effect <span class=\"cit\">(Tschirch, p. 33)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 208,
+   "text": "<i>Feigen sind etwas wärmer und feuchtler eingeschafft, machen zuvil und stets genossen faul geblüt und blähen den bauch</i> [Figs are of a somewhat warm and moist nature; eaten too much and constantly they make foul blood and bloat the belly] <span class=\"cit\">(Hieronymus Bock, fol. 396)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 208,
+   "text": "<i>Frische Feigen genossen laxieren und erweichen den bauch</i> [Fresh figs, eaten, purge and soften the belly] ...."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 208,
+   "text": "<i>Dürre eingemachte Feigen erwärmen den leib, stercken die natur, bringen durst, heilen den rauhen Hals, die lufftrörlin und verseerte Keelen, dienen wol den nieren und blasen, vertreiben die Mißfarbe</i> [Dry preserved figs warm the body, strengthen nature, bring thirst, heal the raw throat, the windpipe and sore gullets, serve the kidneys and bladder well, and drive away discoloration] <span class=\"cit\">(loc. cit.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 209,
+   "text": "Aldabi, <span class=\"cit\">fol. 79b</span>: Fresh figs are hot and moist, dried ones hot and dry and more nourishing than the fresh, for they cleanse body, lungs and kidneys of bad humors, form good blood and are diuretic."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 209,
+   "text": "But they must not be eaten constantly."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 209,
+   "text": "Eaten with nuts they nourish more richly."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 209,
+   "text": "The best are the white, then follow the red, then the black."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 209,
+   "text": "Fully ripened ones are the best and are far removed from the harmful, unripe ones."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 209,
+   "text": "<span class=\"cit\"><i>Ma'aseh Tuviyah</i>, fol. 145c</span>: <i>te'enah</i>, <i>ficus</i>, figs, <i>ingīr</i> (Turkish)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 209,
+   "text": "The unripe fig is not edible, but it is useful against every rash and leprosy."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 209,
+   "text": "Fully ripened in the sun and dried in a little, it is softening for the bowels and lungs and every internal and external ulcer; it also stills coughing, promotes expectoration, is diuretic and <i>menses ciens</i> [brings on the menses]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 210,
+   "text": "A decoction of the twigs and leaves heals every skin rash."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 210,
+   "text": "He himself healed a snow-white leprosy with powdered dry leaves mixed with three times their weight of honey."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 210,
+   "text": "Dose: twice a day, the size of a walnut."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 211,
+   "text": "20. <b>Foreign-language material.</b>{tn:p} 13th century: הניצנים־ליבורגונש; חנטה־בורגונא; סמדר־בורגונא. פגיה־ש. בורגונש <span class=\"cit\"><i>Revue des Études Juives</i> 67, p. 193.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 254,
+   "para": 212,
+   "text": "<i>Figui sicchi</i> [dried figs] — דבלה, <span class=\"cit\"><i>Revue des Études Juives</i> 18, p. 113</span>; <i>figues sèches</i> [dried figs], <span class=\"cit\">Darmesteter, p. 38</span>. פיגא [fig]: <span class=\"cit\">the journal ציון 2, p. 159</span>."
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 589)</span>: <b>224</b>: Artocarpaceae.",
+   "page": 224
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 494)</span>: <b>224</b> and <b>232</b>: To the literature and to the origin of the cultivated fig there is now to be added: E. Werth, <span class=\"cit\">“Die ‘wilde’ Feige im östlichen Mittelmeergebiet und die Herkunft der Feigenkultur,” <i>Berichte der deutschen Botanischen Gesellschaft</i> 50 — 1932 — p. 539</span>. According to him <span class=\"cit\">(p. 550)</span> <i>Ficus carica</i> is not only a cultivated form; it occurs beside this in wild form too. As the area where it was taken into cultivation one might consider perhaps the Punjab, Afghanistan, Baluchistan and southern Persia, or the area around the Persian Gulf, on the one side, and southwestern Arabia — Yemen — together with Abyssinia and the rest of the Red Sea area on the other. In Mesopotamia the fig is found already in early Sumerian times under King Urukagina (about 2900 BCE), but it is very probably much older here. The excavations at Gezer have shown the cultivation of fig, vine, olive and pomegranate already for the Neolithic period (before 2500 BCE) <span class=\"cit\">(p. 555)</span>. — On the Semitic names of the fig tree: <span class=\"cit\">J. Halévy, <i>Mélanges de critique et d’histoire relatifs aux peuples sémitiques</i>, Paris, 1883</span>.",
+   "page": 224
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 495)</span>: <b>225</b>, line 5: <i>tīn</i> in the old Arab poets: <span class=\"cit\">Horovitz, <i>Koranische Untersuchungen</i>, p. 124</span>.",
+   "page": 225
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Against the equation Bethany = ביתהיני: <span class=\"cit\">Fenner, <i>Zeitschrift des Deutschen Palästina-Vereins</i> 29, p. 154; Goldmann, p. 18, n. 3</span>.",
+   "page": 225
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 589)</span>: <b>226</b>, line 10: מרון.",
+   "page": 226
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 495)</span>: <b>226</b>, line 19: Sikhnin: <span class=\"cit\">S. Klein, <i>Jeschurun</i> 14, p. 373</span>. S. Klein (2 Jan. 1926): he has now happily recognized, in the spring עין טובה that was preserved after the Flood, עין תאנה [spring of the fig tree] = עין תינה.",
+   "page": 226
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 495)</span>: <b>227</b>: Family name: Feigenberg, <span class=\"cit\"><i>Kiryat Sefer</i> 3, p. 160</span>. — Line 12 from below: תאנים גפנים זיתים [fig trees, vines, olive trees], Genesis Rabbah <span class=\"cit\">(ed. Theodor, p. 993, note on line 4)</span>.",
+   "page": 227
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 589)</span>: <b>228</b>, line 19: Eruvin. — Line 22: אכל.",
+   "page": 228
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 495)</span>: <b>228</b>: With <i>sho'arim</i> Perles (13 Feb. 1931) wanted to place שערם, <span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 84, p. 253</span>. In the אהן that follows he recognized “unripe dates” <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 342)</span>. In substance, however, the overripe, burst fig does not fit the context of the list. Bauer also finds in the list שישמן, sesame; שחלת, onycha; צמוקים, raisins; שכם, which, however, cannot be <i>shikmah</i> [sycamore fig]; כמון, cumin. — Line 10: Horovitz: Hebrew שער, Arabic תׄגר; J. J. Hess, 13 Nov. 1925: תׄגר, “to break through.” In the Central Arabian Bedouin dialects <i>theghāreh</i> is the pit of the throat. Perhaps סערה and סער are to be compared: a color tending too much to black. They would be overripe, blackish figs.",
+   "page": 228
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Sifrei Devarim 6 <span class=\"cit\">(fol. 66b)</span>; Midrash Tannaim <span class=\"cit\">(p. 5, ed. Hoffmann)</span>. On this, Genesis Rabbah 16:1 <span class=\"cit\">(ed. Theodor, p. 142)</span>: מגרופית.",
+   "page": 229
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "This has nothing to do with <i>ḥanat</i>, to embalm. <span class=\"cit\">Holma, <i>Kleine Beiträge</i>, p. 63.</span>",
+   "page": 229
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 495)</span>: <b>230</b>, line 11: in spite of <span class=\"cit\">Fürst (and Franz Delitzsch), <i>Concordantia</i>, s.v.</span>: <i>minime a verbo</i> חנט <i>ortum</i> [by no means sprung from the verb חנט]. — <span class=\"cit\">F. Perles in Gesenius, 16th ed.</span>: root חנט. Horovitz refers to Arabic חנט.",
+   "page": 230
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "It means neither “a certain ripeness” <span class=\"cit\">(Krauss, <i>Talmudische Archäologie</i>, vol. 2, p. 212)</span> nor the “process of ripening” <span class=\"cit\">(p. 213)</span>.",
+   "page": 230
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 495)</span>: <b>231</b>: <i>yiḥur</i>: <span class=\"cit\">Festschrift of the Budapest Seminary, p. 80</span>. — <span class=\"cit\">Ibn Janaḥ, <i>Dictionary</i>, Arabic, p. 217, Hebrew, p. 147</span>, on Gen 40:16, חרי, looks here for baskets made of fig twigs: the <i>y</i> in <i>yiḥur</i> is for him an expansion, as in <i>yalkut</i>.",
+   "page": 231
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Matt 24:32, of the fig twig: ܣܘܟܝܗ. Delitzsch and Ginzburg: ענפה [its branch].",
+   "page": 232
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 495)</span>: <b>233</b>, line 10: <i>Arukh</i>: תהב with <i>h</i> (S. Krauss). — <span class=\"cit\">Brockelmann, <i>Lexicon Syriacum</i>, 2nd ed.</span>, has doubts about the derivation from the root תחב, but overlooked the Mishnaic תחוב.",
+   "page": 233
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "קפרפיא: <span class=\"cit\">Theodor in the <i>Schwarz-Festschrift</i></span>. Gloss on בנות שוח. Joshua Benveniste on Yerushalmi Orlah 1:1: קאברה פיגוש.",
+   "page": 233
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "This rests on the error of Guisius, who on the passage renders בלסין, as he reads, by <i>caprificus</i>. Caprification is mentioned in Tosefta Sheviit 1 <span class=\"cit\">(p. 61, line 30)</span>; Yerushalmi 4 <span class=\"cit\">(35b, line 52)</span>.",
+   "page": 233
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "The unpricked fig, Arabic <i>bā̆ṭ</i>, <span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 51, p. 295</span>, placed with βάτια, mulberry.",
+   "page": 234
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 495)</span>: <b>236</b>, line 3 from below: the Palestinian newspaper <i>Haaretz</i> offers its readers a long discussion of <i>difra</i> <span class=\"cit\">in no. 2504 (1926)</span>.",
+   "page": 236
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "The Targum on נובלת, Isa 34:4: וכדבלא מתאנה; for this <span class=\"cit\">Buxtorf and a manuscript in Dalman</span>: נבלא.",
+   "page": 236
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 589)</span>: <b>237</b>, line 16: for <i>Arukh</i> read Kohut.",
+   "page": 237
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 495)</span>: <b>237</b>, line 18: F. Perles: Akkadian <i>bukhalu</i>, male animal. <span class=\"cit\">Delitzsch, <i>Assyrisches Handwörterbuch</i>, p. 170a; Muss-Arnolt, p. 150a.</span> — Line 5: צמחי פגפוגה תחניט לעיני, <span class=\"cit\"><i>Ginzei Schechter</i>, vol. 3, p. 67, line 145</span>. Davidson: פגיה?",
+   "page": 237
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 495)</span>: <b>239</b>, line 19: ספסוף: F. Perles: Why not סיפי סיפנים from this?",
+   "page": 239
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "A field of figs was called שדה קיץ: Tosefta Bava Metzia 9 <span class=\"cit\">(p. 391, line 15)</span>; so it is to be read, following <span class=\"cit\">line 16</span>.",
+   "page": 239
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "קיטא: Palestinian Syriac, <span class=\"cit\">Schulthess</span>; Samaritan, Gen 8:22; Syriac, Targumic, talmudic (Palestinian and Babylonian). Senjirli: <span class=\"cit\">Nöldeke, <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 47, p. 99</span>.",
+   "page": 239
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 495)</span>: <b>240</b>, line 7: F. Perles: The play on words is highly improbable, since it works only in Hebrew, not in Aramaic. — פה דתאני: <i>Blastophaga psenes</i> <span class=\"cit\">L.</span>; someone chokes on it: <span class=\"cit\"><i>Luncz-Gedenkbuch</i>, p. 313</span>.",
+   "page": 240
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "In Yerushalmi Kilayim 1 <span class=\"cit\">(27b, line 8)</span> the grafting of the white and the black kind on each other is mentioned.",
+   "page": 241
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 589)</span>: <b>242</b>, line 19: delete: <i>Arukh</i>, שום (S. Krauss).",
+   "page": 242
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 495)</span>: <b>242</b>: On <i>petoteret</i>: <span class=\"cit\"><i>Kiryat Sefer</i> 9, p. 15</span>: Ha-Reuveni: Under the stalk of the fig there sometimes appears a small outgrowth that carries the stalk. In the Mishnah the sale to non-Jews is forbidden because they hang up the figs by this outgrowth before their idols.",
+   "page": 242
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 496)</span>: <b>243</b>: קציעות: <span class=\"cit\">S. Klein, <i>Jeschurun</i> 14, p. 374</span>.",
+   "page": 243
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Not “stalkless pressed figs,” <span class=\"cit\">Dalman</span>, following Rashi, Beitzah 3b, nor “the splitting of the pressed fig cakes,” <span class=\"cit\">Levy</span>.",
+   "page": 243
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 496)</span>: <b>244</b>: <i>Gomer bat Divlayim</i>: addition to Rashi, Hos 1:2: ראה דתבעי האי דבילתא <span class=\"cit\">(<i>Monatsschrift</i> 73, p. 311, line 1)</span>.",
+   "page": 244
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Of the grits of flour, <i>solet</i> (Mishnah Shekalim 4:9; Mishnah Menachot 8:2; Tosefta 9 <span class=\"cit\">(p. 526, line 2)</span>), of wheat <span class=\"cit\">ibid., line 3</span> (also of the rotting of the wheat seed in the earth, Mishnah Kilayim 2:3; Tosefta 1 <span class=\"cit\">(p. 74, line 24)</span>; Yerushalmi 2 <span class=\"cit\">(27c, line 15)</span>). Of cucumbers: Chullin 58a, 67a. Of the liver: Tosefta Chullin 3 <span class=\"cit\">(p. 504, line 29)</span>; of foreskins: Genesis Rabbah 47:7 <span class=\"cit\">(ed. Theodor, p. 475)</span>. — To pick out worms, for example from the altar wood: Mishnah Middot 2:5; Yerushalmi Shabbat 7 <span class=\"cit\">(10a, line 26)</span>; Yerushalmi Sheviit 2 <span class=\"cit\">(33d, line 38)</span>: in this last meaning the <i>pi'el</i> is probably the correct form.",
+   "page": 245
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "<span class=\"cit\">Ziegler, <i>Königsgleichnisse</i>, p. 121</span>, wrongly refers this to a prohibition of export.",
+   "page": 251
+  }
+ ],
+ "warnings": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "So Löw prints it; in the common editions the trees of the valley of Sodom stand in Genesis Rabbah 42:5."
+  },
+  {
+   "id": "b",
+   "text": "So Löw prints it; in the text on Sefaria the words stand in Midrash Tehillim 106:6."
+  },
+  {
+   "id": "c",
+   "text": "So Löw prints it; the passage stands on p. 207, the page he gives above under no. 26."
+  },
+  {
+   "id": "d",
+   "text": "So Löw prints it; the words stand in Yoma 83b."
+  },
+  {
+   "id": "e",
+   "text": "So Löw prints it; the word stands in Berakhot 40b."
+  },
+  {
+   "id": "f",
+   "text": "So Löw prints it; the unripe fig hidden in straw stands in Shabbat 123a. On Pesachim 2:4 only the Yerushalmi has it, not the Mishnah."
+  },
+  {
+   "id": "g",
+   "text": "So Löw prints it; the parable of the unripe fig stands in Mishnah Niddah 5:7, which Löw cites below."
+  },
+  {
+   "id": "h",
+   "text": "So Löw prints it, probably by a slip for בישול, “ripeness.” In both midrashim Job speaks of the unripe fruit, פגה, and Abraham of the ripe, בשולה."
+  },
+  {
+   "id": "i",
+   "text": "So Löw prints it. In the usual count the laborers who work on figs and grapes stand in Mishnah Bava Metzia 7:4."
+  },
+  {
+   "id": "j",
+   "text": "So Löw prints it. In the printed Talmud the figs that R. Zadok sucked out stand in Gittin 56a."
+  },
+  {
+   "id": "k",
+   "text": "<i>Shalach monas</i> (Hebrew <i>mishloaḥ manot</i>) are the gifts of food that are sent to friends on Purim (Esther 9:19, 22). The advertisement is in English in Löw’s book too."
+  },
+  {
+   "id": "l",
+   "text": "So Löw prints it. In the usual count the figs with holes pecked in them stand in Mishnah Terumot 8:6."
+  },
+  {
+   "id": "m",
+   "text": "So Löw prints it, but Song of Songs Rabbah has no chapter 15. Exodus Rabbah 15:1 interprets the figs of Song of Songs 2:13 as the righteous."
+  },
+  {
+   "id": "n",
+   "text": "So Löw prints it. The comparison of the stalk of the fig with the foreskin stands in Genesis Rabbah 46:1, which Löw cites by its page (458) on p. 244."
+  },
+  {
+   "id": "o",
+   "text": "So Löw prints it. The printed Talmud has יוקרת."
+  },
+  {
+   "id": "p",
+   "text": "The Hebrew words are those of Song of Songs 2:12–13; פגיה is “its unripe figs.” Beside them stand Old French glosses in Hebrew letters, forms of the word <i>bourgeon</i>, “bud.”"
+  }
+ ],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 1101,
+  "title": "Artocarpaceae",
+  "pages": [
+   224,
+   225,
+   226,
+   227,
+   228,
+   229,
+   230,
+   231,
+   232,
+   233,
+   234,
+   235,
+   236,
+   237,
+   238,
+   239,
+   240,
+   241,
+   242,
+   243,
+   244,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   251,
+   252,
+   253,
+   254,
+   255,
+   256,
+   257,
+   258,
+   259,
+   260,
+   261,
+   262,
+   263,
+   264,
+   265,
+   266,
+   267,
+   268,
+   269,
+   270,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276,
+   277,
+   278,
+   279,
+   280
+  ],
+  "itkin_srefs_count": 567,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}
