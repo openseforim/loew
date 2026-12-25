@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 35%: Vol. I, pp. 1–404 and 2 later chapters; Vol. IV, chapters 1–40
+- **Status:** In progress · about 38%: Vol. I, pp. 1–467; Vol. IV, chapters 1–40
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -62,6 +62,9 @@ printed paragraph. The translation stays close to the German; citations are inli
 | Chenopodiaceae (Beet, Saltbush, Amaranth, Dock) | 338–360 | 557 | [folder](data/entries/i-chenopodiaceae/) |
 | Cistaceae (Rockrose Family) | 361–366 | 116 | [folder](data/entries/i-cistaceae/) |
 | Compositae (Daisy Family), 1: Chamomile, Wormwood, Safflower | 367–404 | 786 | [folder](data/entries/i-compositae-1/) |
+| Compositae (Daisy Family), 2: Thistles, Artichoke, Chicory | 404–424 | 370 | [folder](data/entries/i-compositae-2/) |
+| Compositae (Daisy Family), 3: Lettuce and Bitter Herbs | 424–448 | 622 | [folder](data/entries/i-compositae-3/) |
+| Convolvulaceae (Bindweed Family) | 449–463 | 265 | [folder](data/entries/i-convolvulaceae/) |
 | Cornaceae (Dogwood Family) | 464–465 | 27 | [folder](data/entries/i-cornaceae/) |
 | Crassulaceae (Stonecrop Family) | 466–467 | 45 | [folder](data/entries/i-crassulaceae/) |
 
