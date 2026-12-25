@@ -1097,8 +1097,8 @@ def index_html() -> str:
 Jewish literature, in German, with Hebrew, Aramaic, Syriac, Arabic and Greek on every page.</p>
 <h2>What this is, and what it is not</h2>
 <ul class="plain">
-<li><b>Volume I, plant families:</b> the German text is from the same digital edition as Volume IV below; every page was compared with the scans.
-There is <a href="{REPO}/blob/main/data/doubts-vol-1.md">a list of the doubtful readings</a>.
+<li><b>Volumes I and II, plant families:</b> the German text is from the same digital edition as Volume IV below; every page was compared with the scans.
+There are lists of the doubtful readings (<a href="{REPO}/blob/main/data/doubts-vol-1.md">volume I</a>, <a href="{REPO}/blob/main/data/doubts-vol-2.md">volume II</a>).
 Translated with Claude; a second Claude instance compared the English with the German. The Apocynaceae are an exception: English draft by Gemini, revised by OpenAI Codex.
 A warning mark there shows an uncertain reading. Letters lead to the translator's notes.</li>
 <li><b>Volume IV, chapters 1–40:</b> {ITKIN_CREDIT.split("; all")[0]}; chapters 1–17 were compared with the scans throughout, the later ones at the doubtful places:

@@ -1,0 +1,226 @@
+# Doubtful readings in Volume II
+
+The German is Igor Mendel Itkin's transcription (v1.0.0, commit 4a7f713), with our corrections, which are all listed in
+[german-corrections.json](german-corrections.json). Each section was compared with the page scans from the first line to the
+last. Where the scan confirmed a word that the transcription had marked with `[?]`, only the mark was taken out; those places are
+not listed here. A correction makes the German agree with the print. A misprint of the book itself stays in the German ("so in the print"),
+and the English has the right form. 
+
+The list gives the more important corrections, and the places that stay open: errors of the print, references that do not agree
+with the text cited, words without an explanation.
+
+| Section | Pages | Corrections in the German | Open places |
+| --- | --- | --- | --- |
+| Juglandaceae (Walnut Family), with Nutmeg | 29–64 | 74 | 67 |
+| Lauraceae (Laurel Family) | 107–124 | 68 | 32 |
+| Total | | 142 | 99 |
+
+## Juglandaceae (Walnut Family), with Nutmeg (pp. 29–64)
+
+- p. 29, ¶1: `[p. 29]^{1})`: Addendum, vol. IV p. 521: not compared.
+- p. 30, ¶6: `ܓܘܙܪܐ[?]`: The print has kwrzta; the first letter has the closed curl of kaf. Not found in Payne Smith, so the word has no gloss in the English. Corrected in the German: `ܓܘܙܪܐ[?] -> ܟܘܪܙܬܐ`.
+- p. 30, ¶7: `אמגרזא`: Waw and resh are nearly alike in this type (compare אגוזה on the same page); the word is אמגוזא (so p. 35, and the Bavli at the places cited). The English has it already. Corrected in the German: `אמגרזא Meg -> אמגוזא Meg`.
+- p. 30, ¶7: `אמגרזי`: The same waw as in אמגוזא; plural אמגוזי. The English has it already. Corrected in the German: `אמגרזי Sabb -> אמגוזי Sabb`.
+- p. 30, ¶8: `ܓܘܙܐ[?] Peš.`: Clear in the print. Corrected in the German: `ܓܘܙܐ[?] Peš. -> ܓܘܙܐ Peš.`.
+- p. 30, ¶8: `XII 13)`: The closing bracket has no opening one in the print. Left out in the English.
+- p. 30, ¶8: `8 ܓܘܙܐ[?] ܕܓܘܙ̈ܐ[?] 18`: The print has gwa d-gawze, the inside of nuts. Corrected in the German: `8 ܓܘܙܐ[?] ܕܓܘܙ̈ܐ[?] 18 -> 8 ܓܘܐ ܕܓܘܙ̈ܐ 18`.
+- p. 30, ¶8: `ܡܫܝܚܬܐ[?] 37 [?] und`: The print has marrirata, bitter; after 37 nothing stands in the print. Corrected in the German: `ܡܫܝܚܬܐ[?] 37 [?] und -> ܡܪ̈ܝܪܬܐ 37 und`.
+- p. 30, ¶8: `ܡܫܚܐ ܕܡܢ[?] ܓܘܙܐ`: The print has mshḥna d-men gawza. Corrected in the German: `ܡܫܚܐ ܕܡܢ[?] ܓܘܙܐ -> ܡܫܚܢܐ ܕܡܢ ܓܘܙܐ`.
+- p. 30, ¶8: `ܕܒܣܝܠܝܩܘܢ[?]`: The print has no yod after the samekh. Corrected in the German: `ܕܒܣܝܠܝܩܘܢ[?] -> ܕܒܣܠܝܩܘܢ`.
+- p. 30, ¶8: `ܡܠܟܝ̈ܬܐ[?]`: The print has malkaye. Corrected in the German: `ܡܠܟܝ̈ܬܐ[?] -> ܡܠܟ̈ܝܐ`.
+- p. 30, ¶9: `ܠܘܗܛܐ[?]`: The print has lṭma. Corrected in the German: `ܠܘܗܛܐ[?] -> ܠܛܡܐ`.
+- p. 30, ¶9: `ܠܘܙܐ[?]`: The print has lyma. Corrected in the German: `ܠܘܙܐ[?] -> ܠܝܡܐ`.
+- p. 30, ¶10: `ܐܠܣܪ̈ܐ[?]`: The print has 'ylrsa with two points. Corrected in the German: `ܐܠܣܪ̈ܐ[?] -> ܐܝܠܪ̈ܣܐ`.
+- p. 30, ¶11: `ܥܪܘܙܬܐ[?]`: The print has q'rwta. Corrected in the German: `ܥܪܘܙܬܐ[?] -> ܩܐܪܘܬܐ`.
+- p. 30, ¶11: `was^{1})`: The print has the footnote but no visible call anywhere on the page. By its sense (egoz malki) the note belongs to the royal nuts in para 8. Mark kept where it stands.
+- p. 31, ¶11: `ܕܝܡܘܪܘܢ[?] ܕܓܘܙ̈ܐ[?]`: The print has dymyrwn d-gawze. Corrected in the German: `ܕܝܡܘܪܘܢ[?] ܕܓܘܙ̈ܐ[?] -> ܕܝܡܝܪܘܢ ܕܓܘܙ̈ܐ`.
+- p. 32, ¶17: `[p. 32]^{1})`: Addendum, vol. IV p. 521: not compared.
+- p. 32, ¶21: `De Cand. Term. Növ. 235`: So in the print; not resolved in the abbreviation lists. Probably the Hungarian translation of de Candolle's Origine des plantes cultivées; short form kept in the English.
+- p. 33, ¶24: `[p. 33]^{1})`: Addendum, vol. IV p. 521: not compared.
+- p. 34, ¶28: `[p. 34]^{1})`: Addendum, vol. IV p. 521: not compared.
+- p. 34, ¶28: `ܓܘܙܐ ܕܒܝܬ[?] ܩ̈ܛܠܢܐ[?]`: The print has ṭura d-bet gawze, the mountain of Bet Gauze. Corrected in the German: `ܓܘܙܐ ܕܒܝܬ[?] ܩ̈ܛܠܢܐ[?] -> ܛܘܪܐ ܕܒܝܬ ܓܘܙ̈ܐ`.
+- p. 35, ¶33: `b. 30ᵃ`: So in the print; no parched ears in Bavli Beitzah, nuts on 29b and 30b. Translator's note.
+- p. 36, ¶34: `[p. 36]^{1})^{2})`: ^{2}) is an addendum, vol. IV p. 521: not compared.
+- p. 38, ¶45: `[p. 38]^{1})`: Addendum, vol. IV p. 521: not compared.
+- p. 38, ¶45: `ܩܢܬܐ[?], pl. ܩ̈ܢܐ[?], ܩܢܐ[?] und ܩܢܢܐ[?]`: The print has qnta, pl. qnaya d-gawze and qnane (two points on the plurals). Corrected in the German: `ܩܢܬܐ[?], pl. ܩ̈ܢܐ[?], ܩܢܐ[?] und ܩܢܢܐ[?] -> ܩܢܬܐ, pl. ܩܢ̈ܐ ܕܓܘܙ̈ܐ und ܩܢ̈ܢܐ`.
+- p. 40, ¶55: `[p. 40]^{1})`: Addendum, vol. IV p. 521: not compared.
+- p. 41, ¶62: `Jeb. 84ᵇ`: So in the print; the words stand in Yevamot 81b. Translator's note.
+- p. 41, ¶63: `ܦܪ̈ܟܐ[?] ܘܐܡܟܢܐ[?]`: The print has parke d-ilane. Corrected in the German: `ܦܪ̈ܟܐ[?] ܘܐܡܟܢܐ[?] -> ܦܪ̈ܟܐ ܕܐܝܠܢ̈ܐ`.
+- p. 41, ¶63: `ܩ̈ܢܐ[?] ܕܗܘܐ[?] ܦܪܝܟܐ[?] ܡܠܚܘܕܝܗܘܢ[?]`: The print has gawze da-hwat raqqiqa qlafthon, nuts whose shell is thin. Corrected in the German: `ܩ̈ܢܐ[?] ܕܗܘܐ[?] ܦܪܝܟܐ[?] ܡܠܚܘܕܝܗܘܢ[?] -> ܓܘܙ̈ܐ ܕܗܘܬ ܪܩܝܩܐ ܩܠܦܬܗܘܢ`.
+- p. 42, ¶65: `[p. 42]^{1})`: Addendum, vol. IV p. 521: not compared.
+- p. 42, ¶65: `ܩܛܝܪܐ[?] condensatus`: Clear in the print. Corrected in the German: `ܩܛܝܪܐ[?] condensatus -> ܩܛܝܪܐ condensatus`.
+- p. 42, ¶65: `ܩܛܝܪܐ[?] violentus`: The print has qṭirana. Corrected in the German: `ܩܛܝܪܐ[?] violentus -> ܩܛܝܪܢܐ violentus`.
+- p. 43, ¶70: `[p. 43]^{1})`: Addendum, vol. IV p. 521: not compared.
+- p. 44, ¶75: `[p. 44]^{1})`: Addendum, vol. IV p. 521: not compared.
+- p. 45, ¶81: `אגוז = חטא`: So in the print; the letters give 17 and 18. Translator's note. Paḥad Yitzḥak, vol. 2, fol. 99a, has the same equation.
+- p. 46, ¶84: `[p. 46]^{1})`: Addendum, vol. IV p. 521: not compared.
+- p. 46, ¶84: `Ed. 7, 4`: So in the print. The Mishnah speaks only of water led over the leaf of a nut tree; the dyeing comes from Maimonides. Translator's note.
+- p. 46, ¶84: `T. Sabb. II 125₂₀`: So in the print; p. 125 of Zuckermandel is chapter 11. Translator's note.
+- p. 46, ¶85: `Sabb. 26ᵃ`: So in the print; the rule about nuts as fuel stands in Shabbat 29a, and Tosefta Beitzah 3:9 forbids whole nuts. Translator's note.
+- p. 47, ¶89: `Tēṣē`: So in the print; the passage stands in Tanhuma Tetzaveh 6, Buber 3, and the English has Tetzaveh.
+- p. 47, ¶89: `mancherorts`: The print has manchenorts. Corrected in the German: `mancherorts -> manchenorts`.
+- p. 48, ¶90: `[p. 48]^{1})`: Addendum, vol. IV p. 521: not compared.
+- p. 49, ¶95: `Fische sind als Nachtisch zu empfehlen`: So in the print; the sense is probably nuts after fish. Shevilei Emunah is not on disk. Translator's note.
+- p. 50, ¶98: `[p. 50]^{1})`: Addendum, vol. IV p. 521: not compared.
+- p. 51, ¶101: `[p. 51]^{1})`: Addendum, vol. IV p. 522: not compared.
+- p. 52, ¶107: `[p. 52]^{1})`: Addendum, vol. IV p. 522: not compared.
+- p. 52, ¶109: `uua tribus`: The print has una. Corrected in the German: `additur uua tribus -> additur una tribus`.
+- p. 52, ¶112: `פוצעִין[?]`: Clear in the print, with no point. Corrected in the German: `פוצעִין[?] -> פוצעין`.
+- p. 52, ¶112: `במטפחת א׳ פ׳`: The order of the words is turned around in the transcription; the print has, from right to left, p' a' ba-mitpahat. Corrected in the German: `במטפחת א׳ פ׳ -> פ׳ א׳ במטפחת`.
+- p. 52, ¶112: `נתפצער א׳`: The print has nitpatz'u with vav, as Mishnah Orlah 3:8. Corrected in the German: `נתפצער -> נתפצעו`.
+- p. 53, ¶116: `חטא ohne Alef`: So in the print; the sense needs the word without its alef, as in Isserles, Orah Hayyim 583:2. Translator's note.
+- p. 55, ¶120: `[p. 55]^{1})`: Addendum, vol. IV p. 522: not compared.
+- p. 54, ¶120: `מטורגן`: So in the print, with resh; Mahzor Vitry and the later codes write metugan or metugganin (fried), without it.
+- p. 55, ¶120: `ארביעסל`: The print has dalet as the second letter and no yod (adb'sl); the English follows the print. Corrected in the German: `ארביעסל -> אדבעסל`.
+- p. 55, ¶122: `Das ist: ¹) ²)`: So in the print; the numbers count the forms in the sentence before. Translator's note.
+- p. 56, ¶123: `[p. 56]^{1})`: Addendum, vol. IV p. 522: not compared.
+- p. 56, ¶123: `גרז`: The print has gwz, with vav. Corrected in the German: `גרז -> גוז`.
+- p. 59, ¶145: `[p. 59]^{1})`: Addendum, vol. IV p. 522: not compared.
+- p. 61, ¶162: `ܫܪܓܘܙܐ [?]`: No final alaph in the print; Bar Bahlul p. 598. Corrected in the German: `ܫܪܓܘܙܐ [?] -> ܫܪܓܘܙ`.
+- p. 61, ¶162: `ܫܕܓܘܙܐ [?]`: No final alaph in the print. Corrected in the German: `ܫܕܓܘܙܐ [?] -> ܫܕܓܘܙ`.
+- p. 61, ¶162: `ܙܪܡܣܣ [?]`: So the print; Payne Smith 1162. Corrected in the German: `ܙܪܡܣܣ [?] -> ܙܪܩܘܣ`.
+- p. 61, ¶162: `ܙܕܡܣܣ [?]`: So the print; Bar Bahlul p. 676. Corrected in the German: `ܙܕܡܣܣ [?] -> ܙܕܩܘܣ`.
+- p. 61, ¶162: `ܙܕܘܡܣܣ [?]`: So the print; Bar Bahlul p. 676. Corrected in the German: `ܙܕܘܡܣܣ [?] -> ܙܕܘܩܘܣ`.
+- p. 61, ¶162: `ܙܪܘܐ [?]`: The print has a final sade, apart, and then rish, vav, alaph; the sade is Bar Bahlul's sign for a copy (so p. 676). The entry itself was not found in Bar Bahlul. Corrected in the German: `ܙܪܘܐ [?] -> ܨ ܪܘܐ`.
+- p. 61, ¶162: `ܕܕܘܡܣܣ [?]`: So the print. Corrected in the German: `ܕܕܘܡܣܣ [?] -> ܕܕܘܩܘܣ`.
+- p. 61, ¶162: `ܕܠܡܣܣ [?]`: So the print; Bar Bahlul p. 598. Corrected in the German: `ܕܠܡܣܣ [?] -> ܕܬܩܘܣ`.
+- p. 61, ¶162: `Gewürznelken. Muskatnuß, Narde`: The print has a full stop, but the list goes on; the English takes it as a comma, and the two rows are joined.
+- p. 61, ¶163: `ܓܘܙܐ ܕܒܘܣܡܐ [?]`: So the print; Bar Bahlul p. 461, Payne Smith 676. Corrected in the German: `ܓܘܙܐ ܕܒܘܣܡܐ [?] -> ܓܘܙܐ ܕܗܪ̈ܘܡܐ`.
+- p. 61, ¶163: `ܐܝܓܝܪܘܣ [?]`: The print has dalath; so Bar Bahlul p. 111. Corrected in the German: `ܐܝܓܝܪܘܣ [?] -> ܐܝܓܕܘܣ`.
+- p. 61, ¶163: `Del. HL 169 setzt letzteres als Übersetzung אגוז בושם`: Short sentence; taken as: the Hebrew words translate the latter. Delitzsch, Hoheslied, is not on disk.
+- p. 62, ¶164: `Ascher b. Jechiel (1340)`: So in the print; 1340 is the year that Löw gives elsewhere for the son, Jacob b. Asher. Translator's note.
+- p. 62, ¶166: `בזזר[?]`: So the print; Bach on Orah Hayyim 202 quotes the Smag with the same word. Corrected in the German: `בזזר[?] -> נוזי`.
+- p. 62, ¶166: `מושקד׳א`: The print has no mark before the alef. Corrected in the German: `מושקד׳א -> מושקדא`.
+- p. 62, ¶166: `(falsch מושקיטה im Luach hadinim z. St.;`: The print has no closing bracket; the English closes it after "on the passage".
+- p. 62, ¶166: `Abr. Gumbinnen OCh. 217`: So in the print; the Magen Avraham on section 217 does not have the nutmeg, but on section 202 he has it. Translator's note.
+- p. 63, ¶170: `ܓܘܙ[?] ܓܢܕܡ`: Clear in the print. Corrected in the German: `ܓܘܙ[?] ܓܢܕܡ -> ܓܘܙ ܓܢܕܡ`.
+- p. 63, ¶170: `ܓܘܙ̇ ܓܘܣܡ[?]`: So the print; Bar Bahlul p. 473. Corrected in the German: `ܓܘܙ̇ ܓܘܣܡ[?] -> ܓܘܪ ܓܢܘܡ`.
+- p. 63, ¶170: `ܡܐܠܡܐ[?]`: So the print. Corrected in the German: `ܡܐܠܡܐ[?] -> ܚܙܙܝܬܐ`.
+- p. 63, ¶170: `ܗܘܟܟܐ[?]`: So the print. Corrected in the German: `ܗܘܟܟܐ[?] -> ܗܘܒܒܐ`.
+- p. 63, ¶170: `ترية العسل`: Clear in the print with ya; probably a misprint for تربة العسل, soil of honey. Ibn al-Baytar is not on disk, so the word is not translated.
+- p. 63, ¶171: `ܦܢ̈ܛܐ[?] ܕܐܪ̈ܙܐ`: The print has a single dot only; so Bar Bahlul p. 461. Corrected in the German: `ܦܢ̈ܛܐ[?] ܕܐܪ̈ܙܐ -> ܦܪܣܐ ܕܐܪܙܐ`.
+- p. 63, ¶171: `ܦܐܪ̈ܐ[?]`: The print has only the dot of the rish, no plural points. Corrected in the German: `ܦܐܪ̈ܐ[?] -> ܦܐܪܐ`.
+- p. 64, ¶176: `ܓܘܙ̇ܢܓ[?]`: So the print; Payne Smith 693, Bar Bahlul p. 475. Corrected in the German: `ܓܘܙ̇ܢܓ[?] -> ܓܘܪܨܢܓ`.
+- p. 64, ¶176: `ܓܘܙ̇ܠܢܓ[?]`: So the print; Bar Bahlul p. 475, n. 7. Corrected in the German: `ܓܘܙ̇ܠܢܓ[?] -> ܓܘܪܝܨܢܓ`.
+- p. 64, ¶176: `ܓܘܙ ܕܢ̈ܓ[?]`: So the print; Bar Bahlul p. 462: in a copy, nag. Corrected in the German: `ܓܘܙ ܕܢ̈ܓ[?] -> ܓܘܙ ܒܨ̈ ܢܓ`.
+- p. 64, ¶177: `ܢܓܟܘܫ[?]`: So the print; Payne Smith 2276, Bar Bahlul p. 1214. Corrected in the German: `ܢܓܟܘܫ[?] -> ܢܓܒܘܫܬ`.
+- p. 64, ¶178: `ܕܫܪ̈ܘܝܢܐ[?]`: One dot only in the print; Bar Bahlul p. 461. Corrected in the German: `ܕܫܪ̈ܘܝܢܐ[?] -> ܕܫܪܘܝܢܐ`.
+- p. 64, ¶178: `ܡܥܦܪ̈ܘܣ[?]`: So the print; Bar Bahlul p. 1007. Corrected in the German: `ܡܥܦܪ̈ܘܣ[?] -> ܡܓܦܪܝܣ`.
+- p. 64, ¶176: `zudem Mosta‘ini`: So in the print. Taken as "zu dem": of which Musta'ini says.
+- p. 64, ¶182: `Scheb. Olam Z. 95`: So in the print; Z. is probably a misprint for 2: Löw cites Bloch on Sierra Leone also in vol. I p. 737, and there it is vol. 2, 95. The English has vol. 2, p. 95. Bloch is not on disk.
+- p. 64, ¶183: `אגוז בעע`: So in the print; probably the start of the word for ben (Behen). Bloch is not on disk.
+- p. IV p. 521, note 1: `note 1`: addendum, vol. IV p. 521: not compared.
+- p. IV p. 521, note 6: `note 6`: addendum, vol. IV p. 521: not compared. קאדורה[?] stays open.
+- p. IV p. 521, note 7: `note 7`: addendum, vol. IV p. 521: not compared.
+- p. IV p. 521, note 8: `note 8`: addendum, vol. IV p. 521: not compared.
+- p. IV p. 521, note 11: `note 11`: addendum, vol. IV p. 521: not compared.
+- p. IV p. 521, note 13: `note 13`: addendum, vol. IV p. 521: not compared.
+- p. IV p. 521, note 16: `note 16`: addendum, vol. IV p. 521: not compared.
+- p. IV p. 521, note 19: `note 19`: addendum, vol. IV p. 521: not compared.
+- p. IV p. 521, note 20: `note 20`: addendum, vol. IV p. 521: not compared.
+- p. IV p. 521, note 21: `note 21`: addendum, vol. IV p. 521: not compared. The note ends with a colon; the quoted lines are missing in the transcription.
+- p. IV p. 521, note 22: `note 22`: addendum, vol. IV p. 521: not compared.
+- p. IV p. 521, note 26: `note 26`: addendum, vol. IV p. 521: not compared.
+- p. IV p. 521, note 28: `note 28`: addendum, vol. IV p. 521: not compared. The dots in Gold's title are as in the transcription.
+- p. IV p. 522, note 30: `note 30`: addendum, vol. IV p. 522: not compared.
+- p. IV p. 522, note 31: `note 31`: addendum, vol. IV p. 522: not compared.
+- p. IV p. 522, note 34: `note 34`: addendum, vol. IV p. 522: not compared.
+- p. IV p. 522, note 40: `note 40`: addendum, vol. IV p. 522: not compared.
+- p. IV p. 522, note 43: `note 43`: addendum, vol. IV p. 522: not compared. The note ends with a colon; the quoted lines are missing in the transcription.
+- p. IV p. 523, note 44: `note 44`: addendum, vol. IV p. 523: not compared.
+- p. IV p. 523, note 46: `note 46`: addendum, vol. IV p. 523: not compared.
+- p. IV p. 523, note 48: `note 48`: addendum, vol. IV p. 523: not compared.
+- p. IV p. 523, note 49: `note 49`: addendum, vol. IV p. 523: not compared.
+- p. IV p. 523, note 52: `note 52`: addendum, vol. IV p. 523: not compared. ארמה is probably a misreading of אדמה (ground nuts).
+- p. 37, note 12: `כאוון[?]`: The print has nun as the first letter, as novaine asks. Corrected in the German: `כאוון[?] -> נאוון`.
+- p. 42, note 17: `מפרך מיד אל יד`: So in the print; the Bavli on disk has the words in another form in Bava Metzia 89b.
+- p. 55, note 38: `נרוורים[?]`: The print has nun, vav (broken foot), yod, vav, vav, yod, and a final mem (flat, wide foot; compared with the samekh on p. 31). Corrected in the German: `נרוורים[?] -> נויווים`.
+- p. 58, note 42: `מעוזים`: The print has no vav, as the Mahzor Vitry on disk. Corrected in the German: `מעוזים -> מעזים`.
+- p. 50, note 29: `Genze`: So in the print; meant is Gercke and Norden, and the English has the right name.
+- p. 60, note 45: `skr. jātip auraka`: So in the print, in two words; probably jātipauraka.
+
+## Lauraceae (Laurel Family) (pp. 107–124)
+
+- p. 111, ¶21: `= קְילא[?]`: scan: nun in the print. Corrected in the German: `= קְילא[?] -> = קנילא`.
+- p. 111, ¶24: `קְילא[?]`: scan: nun in the print. Corrected in the German: `קְילא[?] -> קנילא`.
+- p. 111, ¶24: `צימטערינג[?]`: scan: two mems in the print. Corrected in the German: `צימטערינג[?] -> ציממערינג`.
+- p. 112, ¶27: `ܩܘܩܘܡܐ[?]`: scan: yud, not qoph. Corrected in the German: `ܩܘܩܘܡܐ[?] -> ܩܘܝܘܡܐ`.
+- p. 112, ¶27: `ܩܝܢܡܐ[?]`: scan: waw missing in the transcription. Corrected in the German: `ܩܝܢܡܐ[?] -> ܩܝܢܘܡܐ`.
+- p. 112, ¶27: `קירנמא`: scan: vav, not resh; the English has the right word already. Corrected in the German: `קירנמא -> קיונמא`.
+- p. 112, ¶27: `ܩܘܢܢܡܘܢ[?]`: scan: waw, not a second nun. Corrected in the German: `ܩܘܢܢܡܘܢ[?] -> ܩܘܢܘܡܘܢ`.
+- p. 112, ¶27: `ܩܝܢܡܘܢ[?]`: scan: waw missing in the transcription. Corrected in the German: `ܩܝܢܡܘܢ[?] -> ܩܝܢܘܡܘܢ`.
+- p. 112, ¶29: `ܕܪܨܝܢ[?] bei`: scan: yud at the end. Corrected in the German: `ܕܪܨܝܢ[?] bei -> ܕܪܨܝܢܝ bei`.
+- p. 113, ¶29: `ܕܪܨܝܢܝ[?] wird`: scan: the print has another word, clear at 8 times; it stands in Payne Smith col. 3395: cinnamomum, دار صيني. Corrected in the German: `ܕܪܨܝܢܝ[?] wird -> ܨܝܢܕܪܓ wird`.
+- p. 113, ¶29: `Ns. ܕܪܨܝܢ[?]`: scan: kaph with a tilde below. Corrected in the German: `Ns. ܕܪܨܝܢ[?] -> Ns. ܕܪܟ̰ܝܢ`.
+- p. 113, ¶32: `ܩܨܝܥܐ[?]`: scan: waw, not yud. Corrected in the German: `ܩܨܝܥܐ[?] -> ܩܨܘܥܐ`.
+- p. 114, ¶44: `ܡܩܠܦܬܐ[?]`: scan: the print has the word from the root of Arabic selīkha, as the sentence asks. Corrected in the German: `ܡܩܠܦܬܐ[?] -> ܡܫܠܚܬܐ`.
+- p. 115, ¶46: `داركيسة`: scan: he without dots; the English has the right word already. Corrected in the German: `داركيسة -> داركيسه`.
+- p. 115, ¶48: `ܩܠܘܦܐ[?]`: scan: other letters in the print. Corrected in the German: `ܩܠܘܦܐ[?] -> ܩܠܦܬܐ`.
+- p. 115, ¶48: `ܩ̄ ܕܩܘܩܡܐ[?]`: scan: other letters in the print. Corrected in the German: `ܩ̄ ܕܩܘܩܡܐ[?] -> ܩ̄ ܕܒܣܡܐ`.
+- p. 115, ¶48: `ܙܘܪܐ[?]`: scan: other letters in the print. Corrected in the German: `ܙܘܪܐ[?] -> ܨܪܘܐ`.
+- p. 116, ¶55: `ܩܦܘܪ ܟܦܘܪܐ[?]`: scan: other letters in the print. Corrected in the German: `ܩܦܘܪ ܟܦܘܪܐ[?] -> ܩܦܘܪ ܒܣܡܐ`.
+- p. 117, ¶67: `ܦ̣ܠܠ[?]`: scan: the last sign is lamadh with alaph. Corrected in the German: `ܦ̣ܠܠ[?] -> ܦ̣ܠܐ`.
+- p. 117, ¶68: `ܦܘܠܢ[?] = ܛܪ̈ܦܐ[?] [p. 118] ܕܡܠܐܒܛܪܘܢ[?]`: scan: order of the letters; taw, not teth. Corrected in the German: `ܦܘܠܢ[?] = ܛܪ̈ܦܐ[?] [p. 118] ܕܡܠܐܒܛܪܘܢ[?] -> ܦܠܘܢ = ܛܪ̈ܦܐ [p. 118] ܕܡܠܐܒܬܪܘܢ`.
+- p. 118, ¶68: `ܦܘܠܠܘܢ[?] = ܦ̣ܠܠ[?] = ساذج[?]`: scan: lamadh with alaph, two dots below the pe. Corrected in the German: `ܦܘܠܠܘܢ[?] = ܦ̣ܠܠ[?] = ساذج[?] -> ܦܘܠܠܘܢ = ܦ̤ܠܐ = ساذج`.
+- p. 118, ¶68: `ܦܘܠܢ[?] = فلاء[?]`: scan: order of the letters. Corrected in the German: `ܦܘܠܢ[?] = فلاء[?] -> ܦܠܘܢ = فلاء`.
+- p. 118, ¶68: `BA. ܡܠܐܒܛܪܘܢ[?]`: scan: other letters in the print. Corrected in the German: `BA. ܡܠܐܒܛܪܘܢ[?] -> BA. ܡܐܠܝܬܪܘܢ`.
+- p. 118, ¶68: `ܦ̤ܠܠ ܗܢܕܘܝܐ[?]`: scan: lamadh with alaph. Corrected in the German: `ܦ̤ܠܠ ܗܢܕܘܝܐ[?] -> ܦ̤ܠܐ ܗܢܕܘܝܐ`.
+- p. 118, ¶69: `ܕܦܠܠ[?] für ܦܠܠ[?]`: scan: nun at the start; lamadh with alaph. Corrected in the German: `ܕܦܠܠ[?] für ܦܠܠ[?] -> ܢܦܠܐ für ܦܠܐ`.
+- p. 118, ¶69: `ܦܘܠܢ ܗܢܕܝܐ[?] الساذج[?] السبط الهندىّ [?]`: scan: other letters in the print; the Arabic is right. Corrected in the German: `ܦܘܠܢ ܗܢܕܝܐ[?] الساذج[?] السبط الهندىّ [?] -> ܦܠܘܢ ܫܒܛܐ الساذج السبط الهندىّ`.
+- p. 118, ¶70: `ܦܠܠ[?]`: scan: another word in the print, as the sentence asks (transcribed sadaj). Corrected in the German: `ܦܠܠ[?] -> ܣܕܓ`.
+- p. 119, ¶76: `ܦܠܠ[?]`: scan: only two letters in the print. Corrected in the German: `ܦܠܠ[?] -> ܦܠ`.
+- p. 120, ¶82: `ܕܦܢܘܐ[?]`: scan: a second nun in the print. Corrected in the German: `ܕܦܢܘܐ[?] -> ܕܦܢܘܢܐ`.
+- p. 122, ¶96: `צרא[?]`: scan: the ayin is damaged in the print; the sentence and the line before it need ערא. Corrected in the German: `צרא[?] -> ערא`.
+- p. 122, ¶99: `ܥܡܦܦܠܐ[?]`: scan: other letters in the print (creeping). Corrected in the German: `ܥܡܦܦܠܐ[?] -> ܫܦܦܬܐ`.
+- p. 122, ¶99: `ܕܕ̄[?] ܟܠܝܠܐ`: scan: right as it stands. Corrected in the German: `ܕܕ̄[?] ܟܠܝܠܐ -> ܕܕ̄ ܟܠܝܠܐ`.
+- p. 122, ¶99: `ܕܕ̄[?] ܡܫܚܐ[?]`: scan: right as it stands. Corrected in the German: `ܕܕ̄[?] ܡܫܚܐ[?] -> ܕܕ̄ ܡܫܚܐ`.
+- p. 122, ¶99: `ܕܕ̄[?] ܛܪ̈ܦܐ`: scan: right as it stands. Corrected in the German: `ܕܕ̄[?] ܛܪ̈ܦܐ -> ܕܕ̄ ܛܪ̈ܦܐ`.
+- p. 122, ¶99: `ܦܐܪ̈ܐ ܕܕ̄[?] ܦܐܘܣܘܣ[?] [?]`: scan: only these two words in the print. Corrected in the German: `ܦܐܪ̈ܐ ܕܕ̄[?] ܦܐܘܣܘܣ[?] [?] -> ܦܐܪ̈ܘܗܝ ܕܕܐܦܢܐ`.
+- p. 122, ¶99: `ܕܕܦܢܝܕܝܐ[?]`: scan: one dalath at the start. Corrected in the German: `ܕܕܦܢܝܕܝܐ[?] -> ܕܦܢܝܕܝܐ`.
+- p. 122, ¶99: `ܚܢܛܐ[?] ܕ̄ = ܩܘܩܐ[?] ܕܕܦܢܝܕܝܢ[?] [?]`: scan: other letters in the print. Corrected in the German: `ܚܢܛܐ[?] ܕ̄ = ܩܘܩܐ[?] ܕܕܦܢܝܕܝܢ[?] [?] -> ܒܢ̈ܬ ܕ̄ = ܩܘܩܐ ܕܦܢܝܕܝܢ`.
+- p. 122, ¶99: `ܕܦܪ̈ܢܐ[?]`: scan: no plural points in the print. Corrected in the German: `ܕܦܪ̈ܢܐ[?] -> ܕܦܪܢܐ`.
+- p. 122, ¶99: `ܕܦܢܝ[?] BA`: scan: right as it stands. Corrected in the German: `ܕܦܢܝ[?] BA -> ܕܦܢܝ BA`.
+- p. 122, ¶99: `ܐܕܦܢܝ[?]`: scan: dalath before alaph. Corrected in the German: `ܐܕܦܢܝ[?] -> ܕܐܦܢܝ`.
+- p. 122, ¶99: `ܐܕܦܢܘܣ[?]`: scan: dalath before alaph; yud, not waw. Corrected in the German: `ܐܕܦܢܘܣ[?] -> ܕܐܦܢܝܣ`.
+- p. 122, ¶99: `ܕܦܢܐ[?] 586`: scan: right as it stands. Corrected in the German: `ܕܦܢܐ[?] 586 -> ܕܦܢܐ 586`.
+- p. 122, ¶100: `ܕܗܡܘܣܬܐ[?], ܕܗܡܣܬܐ[?]`: scan: no alaph at the end. Corrected in the German: `ܕܗܡܘܣܬܐ[?], ܕܗܡܣܬܐ[?] -> ܕܗܡܘܣܬ, ܕܗܡܣܬ`.
+- p. 124, ¶109: `ܦܐܪܐ ܕܡܘܪܘܒܠܢܘܢ[?]`: scan at 12 times: plural points; order of the letters; a small yud between lamadh and nun. Corrected in the German: `ܦܐܪܐ ܕܡܘܪܘܒܠܢܘܢ[?] -> ܦܐܪ̈ܐ ܕܐܡܘܪܒܠܝܢܘܢ`.
+- p. 124, ¶109: `ܒܣ̈ܬܐ[?] von`: scan: resh in the print. Corrected in the German: `ܒܣ̈ܬܐ[?] von -> ܒܣܪ̈ܬܐ von`.
+- p. 124, ¶109: `ܒܣ̈ܬܐ[?] acinus`: scan: resh in the print, no points. Corrected in the German: `ܒܣ̈ܬܐ[?] acinus -> ܒܣܪܬܐ acinus`.
+- p. 121, ¶92: `V 68ᶜ`: scan: a small lowered 6 (line 6): Zuckermandel p. 68, line 6, has the word (והאורז); the English has the line already. Corrected in the German: `V 68ᶜ -> V 68₆`.
+- p. 124, note 23: `ܡܪܩܐ[?]`: scan: no alaph at the end. Corrected in the German: `ܡܪܩܐ[?] -> ܡܪܩ`.
+- p. 124, note 23: `ܡܦܣܩ[?]`: scan: other letters in the print. Corrected in the German: `ܡܦܣܩ[?] -> ܡܩܛܥ`.
+- p. 123, ¶103: `27¹)`: the footnote mark of note 21 stands here in the print (after Foureau, S. 27); the transcription hung it on the end of para 104. Corrected in the German: `27¹) -> 27note mark 2`.
+- p. 123, ¶104: `94.^{2})`: see para 103: no mark here in the print. Corrected in the German: `94.note mark 2 -> 94.`.
+- p. 107, ¶2: `tošóm`: so in the print; no fix. A dot at the t is possible in the print; not certain
+- p. 108, ¶5: `PAGNIER`: so in the print; no fix. Gagnier is meant: Löw himself writes so for the same edition (Josippon, Oxford 1706) in vol. I p. 182 and vol. IV p. 161; see note {tn:1b}
+- p. 107, ¶3: `SCHRADER RW. 988`: so in the print; no fix. Taken as his Reallexikon, which Löw calls RL. in paras 60 and 63
+- p. 109, ¶8: `Šir r. 4, 14 f. 29ᵇ Romm.`: so in the print; no fix. 4, 1 is cited as f. 33ᵇ in para 9, so one of the two leaves is probably wrong; the edition is not on disk
+- p. 111, ¶24: `gewürzliebenliebenden`: so in the print; no fix. Dittography; translated as gewürzliebenden
+- p. 112, ¶26: `indischen`: so in the print; no fix. Löw's correction, note 8: read jüdischen. The English keeps Indian, and the note stands beside it
+- p. 115, ¶46: `İrrig`: so in the print; no fix. Capital I with a dot
+- p. 115, ¶49: `قرفة الطيب`: the print has فرقة الطيب; the transcription has the right word already. Löw's correction, note 11 (קרפה), seems to mean this line
+- p. 116, ¶49: `Hajatom`: so in the print; no fix. Title kept as Ha-Yatom
+- p. 116, ¶54: `BACHER JE. 167`: so in the print; no fix. Taken as Bacher, Ibn Esra als Grammatiker, which Löw cites for the same kind of words at pp. 170 and 172 (vol. I, Artocarpaceae; vol. IV, Garten und Park); not the Jewish Encyclopedia
+- p. 117, ¶59: `Trinandaphyllidis`: so in the print; no fix. Löw's correction, note 14: Triandaphyllidis
+- p. 118, ¶72: `im allen Sprachen`: so in the print; no fix. Read in allen Sprachen
+- p. 118, ¶75: `„Better“ Jahrb. Jeruschal. 1916, 391`: so in the print; no fix. Probably Luncz's yearbook Yerushalayim, as in para 87 (Jeruschalajim 8, 180); the volume is not on disk
+- p. 119, ¶81: `Schibb. Hal. 311`: in the text on disk the passage is § 339; see note {tn:1d}
+- p. 121, ¶91: `Bb. 81`: the list stands on 80b; see note {tn:1e}
+- p. 124, ¶108: `ܒܠܘܛ ܒܣܡܐ[?])`: so in the print; no fix. The closing bracket has no opening one
+- p. 124, ¶112: `Sasafras`: so in the print; no fix. Sassafras is meant
+- p. 108, note 1: `Berichtigung`: compared with vol. IV p. 590: agrees
+- p. 112, note 8: `Berichtigung`: compared with vol. IV p. 590: agrees
+- p. 115, note 11: `Berichtigung`: compared with vol. IV p. 590: agrees
+- p. 117, note 14: `Berichtigung`: compared with vol. IV p. 590: agrees
+- p. 108, note 2: `Nachtrag`: addendum, vol. IV p. 524: not compared
+- p. 109, note 4: `Nachtrag`: addendum, vol. IV p. 524: not compared
+- p. 111, note 7: `Nachtrag`: addendum, vol. IV p. 525: not compared
+- p. 112, note 9: `Nachtrag`: addendum, vol. IV p. 525: not compared
+- p. 114, note 10: `Nachtrag`: addendum, vol. IV p. 525: not compared
+- p. 116, note 13: `Nachtrag`: addendum, vol. IV p. 525: not compared
+- p. 120, note 15: `Nachtrag`: addendum, vol. IV p. 525: not compared
+- p. 121, note 17: `Nachtrag`: addendum, vol. IV p. 525: not compared
+- p. 121, note 18: `Nachtrag`: addendum, vol. IV p. 525: not compared
+- p. 123, note 20: `Nachtrag`: addendum, vol. IV p. 525: not compared
+- p. 124, note 22: `Nachtrag`: addendum, vol. IV p. 525: not compared
