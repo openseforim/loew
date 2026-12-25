@@ -117,7 +117,8 @@ FALSE_MARKS = {21: [(24, "wurde.†)", "wurde.")],  # a dagger at the foot of th
                33: [(415, "28*)", "28*\u2060)")],
                41: [(31, "anzuschließen.†)", "anzuschließen.")],
                62: [(67, "Wenn Myrte^{2})", "Wenn Myrte")],  # p. 270
-               71: [(132, "d*)", "d*\u2060)")]}  # d* is a place in the list of sources, p. 322
+               71: [(132, "d*)", "d*\u2060)")],  # d* is a place in the list of sources, p. 322
+               73: [(256, "unten^{1)}", "unten^{2})"), (258, "mißlich^{2)}", "mißlich^{3})"), (261, "mehreren^{2})^{3})", "mehreren")]}  # p. 419; 1) is the addendum
 RAISED = "⁰¹²³⁴⁵⁶⁷⁸⁹"
 
 
