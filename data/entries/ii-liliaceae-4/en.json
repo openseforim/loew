@@ -1,0 +1,3391 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 160,
+   "para": 1,
+   "text": "<i>Lilium</i>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 160,
+   "para": 2,
+   "text": "Lily."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 160,
+   "para": 3,
+   "text": "<span class=\"cit\">(Ascherson and Graebner, <i>Synopsis</i>, vol. 3, p. 171.)</span>"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 160,
+   "para": 4,
+   "text": "<i>Introduction: Arabic Liliaceae.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 160,
+   "para": 5,
+   "text": "A generic name for the lily is <i>zanbaq</i>, from Persian <i>zanbah</i> <span class=\"cit\">(Lagarde, <i>Mittheilungen</i>, vol. 2, p. 20)</span>; <span class=\"cit\">Ibn al-Bayṭār, vol. 1, p. 71</span>: in Damascus a white lily is called this, but it is the white jasmine (<i>Jasminum Sambac</i> <span class=\"cit\">L., Ascherson and Schweinfurth, p. 103</span>. Among the physicians: <i>yasmīn</i>: <span class=\"cit\">Steinschneider, <i>Heilmittelnamen</i>, no. 950</span>, <i>huile de jasmin</i> [oil of jasmine], inexactly: <i>huile de zambac</i> <span class=\"cit\">(Berthelot, vol. 1, p. 111; Jacob, <i>Beduinenleben</i>, p. 52)</span> [p. 161]^{1}) <span class=\"cit\">Guigues; Woenig, pp. 235, 344</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 5,
+   "text": "According to <span class=\"cit\">Forskål, pp. XXIV, CIX</span>, the white lily is called σαμβάχι, <i>zambak</i> <span class=\"cit\">(Schweinfurth, p. 146)</span>, according to <span class=\"cit\">Post, p. 803</span>, <i>zenboq</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 6,
+   "text": "But the word also stands for <i>Iris germanica</i> <span class=\"cit\">L.</span> and <i>I. Sisyrinchium</i> <span class=\"cit\">L. (Ascherson and Schweinfurth, p. 149; Forskål, p. LIX)</span> and the tulip <span class=\"cit\">(Dinsmore, no. 1734)</span>, <i>Pancratium expansum</i> <span class=\"cit\">(Berggren, p. 868)</span>, <i>Polianthes tuberosa</i> <span class=\"cit\">L. (Guigues, pp. 13, 66, 96)</span>, <i>Narcissus jonquilla</i> <span class=\"cit\">L.</span> (<span class=\"cit\">Foureau</span>: <i>benzaq</i>, read <i>zenbaq</i>); Bocthor in <span class=\"cit\">Dozy</span>: <i>zanbaq en-narjis</i> = <i>lis narcisse</i> [narcissus lily]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 7,
+   "text": "<span class=\"cit\">Forskål, p. LXIII</span>, has <i>zenbaq</i> for <i>Convolvulus hederaceus</i>!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 7,
+   "text": "Saadia has <i>zanbaq</i> for סימלק [a fragrant plant], <span class=\"cit\">Berakhot 43b, Jerusalem edition</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 7,
+   "text": "Kroner too <span class=\"cit\">(on Maimonides, p. 72, n. 61)</span> wrongly combines the two."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 7,
+   "text": "<i>Nergīs</i>, <i>rengīs</i>, borrowed from <i>narkissos</i>, also has many meanings: <i>Narcissus Tazetta</i> <span class=\"cit\">L.</span> (also <i>runjus</i>, <i>jerjus</i>, <i>jirundus</i>, <span class=\"cit\">Dinsmore, no. 1661</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 7,
+   "text": "Among other things it means <i>Hyacinthus orientalis</i> <span class=\"cit\">L. (Dinsmore, no. 1717)</span>; as <i>renjes</i>, <i>Polyanthes tuberosa</i> <span class=\"cit\">L. (Schweinfurth, p. 170)</span>; as <i>runjus</i>, <i>Erythrostictus palaestinus</i> <span class=\"cit\">Boiss. (Dinsmore, no. 1749)</span>; as <i>nerjes jebeli</i> [mountain narcissus], <i>Bulbocodium</i>, in <span class=\"cit\">Berggren, manuscript</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 8,
+   "text": "In <i>Modern Greek</i> κρίνος denotes all lily-like plants, but especially species of iris <span class=\"cit\">(Fraas, p. 287)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 8,
+   "text": "One will not be surprised that the native <i>sūsan</i> took on still more meanings and served to designate quite different flowers with beautiful blossoms, Liliaceae and Iridaceae."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 9,
+   "text": "Nevertheless I cannot agree with the following remark of Dalman."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 9,
+   "text": "Purple anemones <span class=\"cit\">(<i>Anemone coronaria</i> L.)</span> shine out of the green of the herbs, from which in summer thistles a meter high shoot up, and recall the lilies of the field of <span class=\"cit\">Matt 6:28</span>. There <i>krinon</i>, which goes back to Hebrew and Aramaic <i>shoshana</i>, is indeed rightly translated as lily or iris, but beside the grass of the field it must still have a more general meaning, so that — as with Arabic <i>ḥannūn</i> — one must think of all the blossoms of wild plants that are distinguished by size and color."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 9,
+   "text": "Dalman thinks of <i>Gladiolus segetum</i> and <i>atroviolaceus</i>, which also occur in fields by the Sea of Tiberias."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 9,
+   "text": "The white lily, which is foreign to Palestine, can of course not seriously come into question <span class=\"cit\">(<i>Orte und Wege</i>, p. 155)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 10,
+   "text": "The great translators Sergius and Ḥunayn are rather at a loss before the Liliaceae."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 10,
+   "text": "With their knowledge of the plants and of the Greek and Syriac names for them, they did of course mostly succeed in finding the right Syriac name."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 161,
+   "para": 10,
+   "text": "For Liliaceae, for example, the following translations of the Liliaceae of Dioscorides can be shown: <i>aloē</i> [aloe] = <i>ʿalvai</i>, <i>asphodelos</i> [asphodel] = <i>ʿiruna</i>, <i>krinon</i> [lily], [p. 162] ܫܘܫܢܬܐ, <i>krommyon</i> [onion] = <i>betzla</i>, <i>narkisson</i> [narcissus] = ܢܪܩܝܣ, <i>ornithogalon</i> [star-of-Bethlehem] = ܚܪ̈ܨܢܐ or ܚܠܒܝܨܐ, <i>prason</i> [leek] = <i>karrate</i>, <i>skorodon</i> [garlic] = <i>tuma</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 11,
+   "text": "Literal or paraphrasing rendering: <i>ampeloprason</i> = <i>karratai karma</i> [vineyard leek], <i>ophioskordion</i> [snake garlic] = <i>tume de-dabra</i> [garlic of the field] <span class=\"cit\">(Bar Bahlul, p. 80)</span>, <i>skorodoprason</i> [garlic-leek] = <i>tuma turaya</i> [mountain garlic], <i>tuma de-barra</i> [wild garlic], also ܬܘܡܘܬܐ, which is corrupted from ܬܘܡܟܪ̈ܬܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 12,
+   "text": "Simply <i>transcribed</i>, without an attempt at a Syriac rendering, are: 1. <i>bolbos edodimos</i> [edible bulb] = <i>bulbesa metakhlana</i>, but also <i>betzle baraye</i> [wild onions], <i>Muscari comosum</i> <span class=\"cit\">L.</span>; 2. <i>bolbos emetikos</i> [emetic bulb] = <i>bolbos</i> ܥܒܕܝ ܬܝܒܬܐ [that cause vomiting], according to Daubeny in <span class=\"cit\">Tschirch</span>: <i>Ornithogalum stachyoides</i>; 3. <i>hēmerokallis</i> <span class=\"cit\">(Bar Bahlul, pp. 132, 134)</span>; 4. <i>mōly</i> (but <i>moly</i> also stands for <i>ḥarmal</i>, <i>pigna de-dabra</i> [wild rue], <span class=\"cit\">Bar Bahlul, p. 1031</span>); 5. <i>pankration</i> <span class=\"cit\">(Syriac translation of Galen, p. 292, and Dioscorides, Bar Bahlul)</span>; 6. for <i>satyrion erythraikon</i> <span class=\"cit\">(Dioscorides, vol. 1, p. 476, ed. Sprengel; vol. 2, p. 139, ed. Wellmann)</span> I cannot show Ḥunayn’s translation."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 12,
+   "text": "It is taken for <i>Fritillaria pyrenaica</i> <span class=\"cit\">Sibth.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 13,
+   "text": "For the Liliaceae with beautiful blossoms, for example <i>Bellevalia</i>, hyacinth, tulip and so on, Jews, Syrians and Arabs hardly had special names."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 13,
+   "text": "From the present, too, strikingly few names that belong here are recorded."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 13,
+   "text": "For the Liliaceae that occur in Syria and Palestine I refer to the following list, in which those that lack a native name are marked with a star."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 14,
+   "text": "<i>Bellevalia</i>. <span class=\"cit\">Post, p. 798</span>, seven species <span class=\"cit\">(Tristram, <i>Fauna and Flora of Palestine</i>, pp. 432 f.; Bornmüller, p. 98)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 14,
+   "text": "<span class=\"cit\">Dinsmore, no. 1717</span>, too, has for it only derivatives of <i>baṣal</i> and <i>ʿonṣol</i>, onion: <i>ʿanēṣele</i>, <i>buṣṣēl</i>, <i>bēṣalūn</i>, and for <i>B. trifoliata</i> <span class=\"cit\">Kunth</span> <i>buṣṣēl ghazāl</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 15,
+   "text": "<i>B. flexuosa</i> <span class=\"cit\">Boiss.</span>: <span class=\"cit\">Ascherson and Schweinfurth, p. 153; Schweinfurth, p. 9</span>: <i>ʿonṣol</i>, <i>ersēl</i>, <i>ʿaisalān</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 15,
+   "text": "In <span class=\"cit\">Sarre-Herzfeld, p. 32</span>, <i>ʿanṣalān</i> for <i>B. flexuosa</i> and <i>densiflora</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 16,
+   "text": "<i>B. sessiliflora</i> <span class=\"cit\">Kunth</span>: <span class=\"cit\">Ascherson and Schweinfurth, p. 153; Schweinfurth, p. 9</span>: <i>belbūsh</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 17,
+   "text": "*<i>Danae racemosa</i> <span class=\"cit\">L.</span>: <span class=\"cit\">Post, p. 781</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 18,
+   "text": "<i>Dipcadi</i>: “Oriental name of <i>Muscari</i> species in de l’Obel” <span class=\"cit\">(<i>Synopsis</i>, vol. 3, p. 223)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 19,
+   "text": "<i>D. erythraeum</i> <span class=\"cit\">Webb</span>: <span class=\"cit\">Ascherson and Schweinfurth, pp. 152, 806; Schweinfurth, p. 18</span>: <i>burrēd</i>, <i>borreit</i>, <i>bereit</i>, <i>zaʾeitemān</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 19,
+   "text": "<span class=\"cit\">Post, p. 795</span>: <i>bureiyiṭ</i>, <i>dhibghih</i>, <i>zuʿeitemān</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 20,
+   "text": "<i>D. serotinum</i> <span class=\"cit\">Med.</span>: <span class=\"cit\">Schweinfurth, p. 200</span>: <i>khadda</i>; <span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 65, p. 339</span>: <i>bṣaila</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 162,
+   "para": 21,
+   "text": "*<i>Eremurus spectabilis</i> <span class=\"cit\">M. Bieb.</span>: <span class=\"cit\"><i>Synopsis</i>, vol. 3, p. 44</span>: Near East. <span class=\"cit\">Post, p. 785; Dinsmore, no. 1681</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 163,
+   "para": 22,
+   "text": "[p. 163]^{1}) <i>Erythrostictus palaestinus</i> <span class=\"cit\">Boiss.</span>: <span class=\"cit\">Dinsmore, no. 1749</span>: <i>runjus</i>, <i>ʿeshbet el-ghanam</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 163,
+   "para": 23,
+   "text": "<i>E. punctatus</i> <span class=\"cit\">(Cav.) Schlechtend.</span>: <span class=\"cit\">Ascherson and Schweinfurth, p. 150</span>: <i>kershut</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 163,
+   "para": 24,
+   "text": "*<i>Fritillaria</i>. <span class=\"cit\">Post, p. 804</span>, five species; <span class=\"cit\">Dinsmore, no. 1733</span> <span class=\"cit\">(Bornmüller, p. 96, two; Tristram, p. 426, six species; Ritter, vol. 9, p. 83; vol. 11, p. 619)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 163,
+   "para": 25,
+   "text": "*<i>Gagea</i>. <span class=\"cit\">Post, p. 806</span>, nine species; <span class=\"cit\">Dinsmore, nos. 1738–42; Bornmüller, p. 97</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 163,
+   "para": 26,
+   "text": "<i>G. circinnata</i> <span class=\"cit\">Dr.</span>: <span class=\"cit\">Schweinfurth, p. 201</span>: <i>tallémt el-ghazāl</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 163,
+   "para": 27,
+   "text": "<i>G. reticulata</i> <span class=\"cit\">(Pall.) Schult</span> var. <i>tenuifolia</i> <span class=\"cit\">Boiss.</span>: <span class=\"cit\">Sarre-Herzfeld, p. 74; Ascherson and Schweinfurth, p. 151; Schweinfurth, p. 22</span>: <i>zaʿeitemān</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 163,
+   "para": 28,
+   "text": "*<i>G. saxatilis</i> <span class=\"cit\">Koch</span>: <span class=\"cit\"><i>Synopsis</i>, vol. 3, p. 81</span>: Syria and Palestine <span class=\"cit\">(Ritter, vol. 17, p. 639; Leunis, § 719, 13)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 163,
+   "para": 29,
+   "text": "<i>Hyacinthus aporus</i> <span class=\"cit\">Forsk.</span>: <span class=\"cit\">Schweinfurth, p. 143</span>: <i>selab</i>, <i>membash</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 163,
+   "para": 30,
+   "text": "<i>H. orientalis</i> <span class=\"cit\">L.</span>: Syria: <span class=\"cit\"><i>Synopsis</i>, vol. 3, p. 262</span>. <span class=\"cit\">Post, p. 797</span>: <i>nerjis</i>; <span class=\"cit\">Dinsmore, no. 1717</span>: <i>khuzām</i>, <i>nerjis</i>, <i>renjis</i>, <i>nōʿmin es-sūsan</i>, <i>sūsann</i>, <i>sunbal</i> (<span class=\"cit\">Foureau, p. 37</span>, too has <i>senbel</i> for hyacinth)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 163,
+   "para": 31,
+   "text": "Ḥunayn <i>transcribes</i> <i>hyakinthos</i>^{2}) and some put for it in Arabic, because of the color: حب النيل [literally “indigo seed”], <span class=\"cit\">Bar Bahlul, p. 48</span>. The gemstone Ḥunayn, <span class=\"cit\">loc. cit.</span>, wrongly renders by emerald, but Paulos and Bar Bahlul by <i>yāqūt</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 163,
+   "para": 31,
+   "text": "The name of the gemstone <span class=\"cit\">(Schrader, <i>Reallexikon</i>, p. 383)</span> passed into Arabic by way of Aramaic ܝܩܘܢܬܐ, דייקינתייא: <i>yāqūt</i>, discussed at length in <span class=\"cit\">Clément-Mullet, <i>Essai sur la minéralogie arabe</i> — <i>Journal asiatique</i>, January 1868, pp. 30 ff.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 163,
+   "para": 31,
+   "text": "Syriac, with assimilation of the <i>t</i> to the preceding <i>n</i>, ܝܩܘܢܕܐ, is found in Jewish Aramaic <span class=\"cit\">(Genesis Rabbah 79:7, ed. Theodor)</span>, inexactly <span class=\"cit\">(<i>Revue des études juives</i> 29, p. 84)</span> as דייקינטין <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, vol. 2, p. 212; <i>Maḥzor Vitry</i>, p. 312, line 31; p. 336, line 27)</span>, with transition of the initial <i>y</i> to <i>dy</i> (= Hungarian <i>gy</i>^{3}), as with <i>yukna</i> (from Greek <i>eikōn</i> [image]) to <i>dyukna</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 163,
+   "para": 31,
+   "text": "Cf. <i>diacinto</i>, <i>giacinto</i>, <i>iacinto</i> <span class=\"cit\">(Fischer-Benzon, p. 39)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 163,
+   "para": 31,
+   "text": "On the transition of initial <i>y</i> and <i>dy</i>: <i>Diunan</i> = Jonah on the bowl of Podgoritza <span class=\"cit\">(Kisa, <i>Das Glas im Altertume</i>, p. 679)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 163,
+   "para": 32,
+   "text": "The hyacinth, especially the oriental one, grows in Palestine and Syria <span class=\"cit\">(Post and Dinsmore, loc. cit.)</span>; near Jerusalem in spring tulips, hyacinths and narcissi <span class=\"cit\">(Ritter, vol. 16, p. 483)</span>, in the south of Palestine <span class=\"cit\">(vol. 14, pp. 123, 1099)</span>, in Bteddin, in the Druze mountains, in February narcissi and wild hyacinths with a far sweeter vanilla scent [p. 164]^{1}) than the cultivated ones <span class=\"cit\">(vol. 17, p. 684)</span>, hyacinths in Mesopotamia near Urfa <span class=\"cit\">(vol. 11, p. 328)</span>, hyacinths and stars-of-Bethlehem in the land of Tiyari <span class=\"cit\">(p. 617)</span>, near Baghdad in December hyacinths and narcissi <span class=\"cit\">(p. 800)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 32,
+   "text": "I cannot show a Hebrew or Aramaic name: <i>yākunda</i> and <i>yakunda</i> stand only for the gemstone; in <span class=\"cit\">Cardahi</span>, under √<i>knd</i>: “ܩܘܢܕܐ with prosthetic <i>y</i>.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 33,
+   "text": "*<i>Lloydia rubroviridis</i> <span class=\"cit\">Baker</span>: <span class=\"cit\">Post, p. 808; Dinsmore, no. 1743; <i>Synopsis</i>, vol. 3, p. 94</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 34,
+   "text": "*<i>Merendera sobolifera</i> <span class=\"cit\">C. A. M.</span>: <span class=\"cit\">Post, p. 810</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 35,
+   "text": "*<i>Polygonatum</i>: <span class=\"cit\">Post, p. 779; <i>Synopsis</i>, vol. 3, p. 311</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 36,
+   "text": "*<i>Puschkinia scilloides</i> <span class=\"cit\">Adams</span>: <span class=\"cit\">Post, p. 799; Dinsmore, no. 1722</span> (= <i>P. libanotica</i> <span class=\"cit\">Zucc.</span>), native to Syria, <span class=\"cit\"><i>Synopsis</i>, vol. 3, p. 259 (Ritter, vol. 17, p. 639)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 37,
+   "text": "<i>Scilla</i>, star hyacinth: <span class=\"cit\">Ascherson and Schweinfurth, p. 151; Post, p. 799</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 38,
+   "text": "<i>S. auctumnalis</i> <span class=\"cit\">L.</span>: <span class=\"cit\">Dinsmore, no. 1723</span>: <i>khzēme</i>, <i>buṣṣēl el-ḥaiye</i>. <span class=\"cit\"><i>Synopsis</i>, vol. 3, p. 234</span>: Near East."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 39,
+   "text": "<i>S. hyacinthoides</i> <span class=\"cit\">L.</span>: <span class=\"cit\"><i>Synopsis</i>, vol. 3, p. 227</span>: Near East."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 40,
+   "text": "<i>S. peruviana</i> <span class=\"cit\">L.</span>: <span class=\"cit\">Schweinfurth, p. 224</span>: <i>buṣēla</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 41,
+   "text": "<i>Tulipa</i>: <span class=\"cit\">Ascherson and Schweinfurth, p. 150; Post, p. 805; Dinsmore, no. 1734</span>: <i>zenbaq</i>, <i>shaqīq</i>, <i>ḥannūn el-ghazāl</i>, <i>qarn el-ghazāl</i>, <i>ḥilḥlīya</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 41,
+   "text": "In Palestine and Syria six species <span class=\"cit\">(Bornmüller, p. 97)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 41,
+   "text": "In <i>Neo-Syriac</i> the tulip has the name <i>halala</i>, borrowed from <i>Persian</i> حلاله <span class=\"cit\">(Maclean, p. 77)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 41,
+   "text": "Although tulips grow in Syria and Palestine <span class=\"cit\">(Post and Dinsmore, loc. cit.)</span>, for example in southern Palestine <span class=\"cit\">(Ritter, vol. 14, pp. 123, 1099)</span>, where Schubert recorded <i>T. Clusiana</i>, <i>T. Gessneriana</i>, <i>T. maleolens</i> <span class=\"cit\">(p. 1100)</span>, and on the Sinai Peninsula <span class=\"cit\">(p. 344)</span>, also in eastern Mesopotamia <span class=\"cit\">(vol. 11, p. 410)</span>, no Hebrew or Aramaic name can be shown."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 42,
+   "text": "The 16th edition of Gesenius’ dictionary sums up the result of the many discussions on the identification of Biblical <i>shoshana</i> in the words: “Name of a flower, according to the usual view: the lily, but probably a comprehensive term for several kinds of flowers.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 42,
+   "text": "Fonck has the merit of having secured for the lily the right not to be excluded from the competition, and it is beyond doubt that one does not go wrong with the traditional translation, lily."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 43,
+   "text": "Boissier establishes the occurrence of the lily in Syria and Palestine <span class=\"cit\">(<i>Flora orientalis</i>, vol. 5, p. 746, cited in <i>Zeitschrift des Deutschen Palästina-Vereins</i> 22, p. 71)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 43,
+   "text": "On the specimens of his herbarium he notes for <i>Lilium candidum</i> <span class=\"cit\">L.</span>: <i>spontané dans les rochers au dessus de Ghazir</i> [growing wild in the rocks above Ghazir]. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 43,
+   "text": "<span class=\"cit\">Herbarium of E. Peyron, <i>Flora syr. exsicc.</i></span>: <i>Libano, Peitroun, ubi vere spontaneum crescit</i> [in Lebanon, Peitroun, where it truly grows wild]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 164,
+   "para": 43,
+   "text": "Both [p. 165]^{1}) Gaillardot and Peyron got the impression at the sites in Lebanon that the plant grows wild there."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 165,
+   "para": 43,
+   "text": "According to <span class=\"cit\">Tristram, <i>Fauna and Flora of Palestine</i>, p. 425</span>, <i>L. candidum</i>: Lebanon, rare."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 165,
+   "para": 43,
+   "text": "According to <span class=\"cit\"><i>Synopsis</i>, vol. 3, p. 17</span>: eastward as far as Syria and Transcaucasia."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 165,
+   "para": 43,
+   "text": "<span class=\"cit\">Post, p. 803</span>, site: rocks; Kesruwān (Lebanon)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 165,
+   "para": 43,
+   "text": "Christ rightly rejects the identification of <i>shoshana</i> with <i>Anemone coronaria</i>.^{2})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 165,
+   "para": 44,
+   "text": "It cannot be denied that Syriac and Arabic <i>sūsan</i> is used for large-flowered species of iris."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 165,
+   "para": 44,
+   "text": "But since, on the other hand, it has been established since Boissier, Fonck and Christ that the white lily forms a part of the flora of the Holy Land^{3}) and <i>sūsan</i> is also used for the lily, one should simply go on, with the Jewish and the Christian tradition, rendering <i>shoshana</i> of the Old Testament and <i>krinon</i> of the New Testament by lily."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 165,
+   "para": 44,
+   "text": "There is no reason to assume that in the architectural sense another plant is meant, lotus <span class=\"cit\">(Lagarde)</span> or <i>Nelumbium</i> <span class=\"cit\">(Leunis)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 165,
+   "para": 44,
+   "text": "The word itself is, to be sure, said to be a loanword from Egyptian <i>sššn</i>, lotus,^{4}) but it is probably connected [p. 166] with <i>shesh</i>, “six,” from the sixfold division of the blossom,^{1}) and is probably a loanword in Aramaic."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 166,
+   "para": 45,
+   "text": "It is preserved in Aramaic <i>shoshanta</i> (Targumic,^{2}) Palestinian Syriac,^{3}) Syriac,^{4}) Neo-Syriac^{5})), Arabic <i>susan</i>, <i>sausan</i>,^{6}) New Persian <i>susan</i>, Armenian <i>shūshan</i>;^{7}) <i>shoshana</i> stands in the Bible in headings of psalms, <i>shoshan</i> of capitals of columns and the rim of the bronze sea, in Mishnaic Hebrew of the head of the nail <span class=\"cit\">(Ben Yehuda, p. 331b, n.)</span> and the wart of the etrog, while in the Targum and in part also in the Syriac translation of the Bible it means blossom in general.^{8})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 166,
+   "para": 45,
+   "text": "In the Hebrew Ben Sira <span class=\"cit\">(46:12, Kautzsch, p. 458; <i>Ben Sira</i>, ed. D. Kohn, p. 86)</span>{tn:a} <i>shoshan</i> stands, in the description of the splendor of the high priest, as a parallel to <i>netz</i>, blossom, but for that very reason probably means the lily.^{9})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 166,
+   "para": 45,
+   "text": "Lilies, in a transferred sense, in the Letter of Aristeas <span class=\"cit\">(Kautzsch, vol. 2, pp. 11, 361)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 166,
+   "para": 45,
+   "text": "The Mishnah knows lilies in the cemetery <span class=\"cit\">(Mishnah Tohorot 3:7)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 166,
+   "para": 46,
+   "text": "In early post-biblical times the rose moved to the first place among the flowers, so that already the Targum — misled by the [p. 167]^{1}) “<i>shoshana</i> among thorns” of the Song of Songs — speaks of the rose among thorns, which a long line of Jewish commentators from Parḥon to Mandelkern then retains.^{2})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 167,
+   "para": 46,
+   "text": "A Hebrew-French glossary of the 13th century explains <i>ḥavatzelet</i> by “rose רוֹזְא, that is <i>shoshan</i>” <span class=\"cit\">(<i>Revue des études juives</i> 67, p. 193)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 167,
+   "para": 47,
+   "text": "Luther, “with the Jews” <span class=\"cit\">(Winer, <i>Realwörterbuch</i>)</span>, translates “rose,” <span class=\"cit\"><i>Revue des études juives</i> 18, p. 108</span>. <i>Shoshan</i> and <i>shoshana</i> readily pass over into the meaning flower, blossom."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 167,
+   "para": 48,
+   "text": "Edelstein, for example, forms the following new names: שושן בורית, ־חרב, ־הטבעת, ־פעמונים, ־צהרים, ־התבן(־נייר); שושנת אור, ־אחו, ־האש, ־חמאה, ־לילה, ־פעמונים, ־רבית, ־רוח, ־רעב, ־השמש."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 167,
+   "para": 48,
+   "text": "This means, in order: lye flower, iris, marigold, bellflower, midday flower, strawflower (paper flower), daisy, willowherb, pheasant’s eye (<i>Adonis</i>), buttercup, dame’s rocket, bellflower, chrysanthemum, anemone, whitlow grass, sun rose <span class=\"cit\">(Luncz, <i>Ha-Me’ammer</i>, passim; <i>Otzar Yisrael</i>, vol. 9, p. 43)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 167,
+   "para": 49,
+   "text": "In Mishnaic Hebrew <i>shoshanim</i>, plural, as a flower on graves.^{3})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 167,
+   "para": 49,
+   "text": "In the Midrash it stands for the lily; only by way of exception does the expression <i>shoshana shel vered</i> once turn up <span class=\"cit\">(Leviticus Rabbah 23:3; Song of Songs Rabbah 2:2)</span>, as it seems, rose blossom."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 167,
+   "para": 50,
+   "text": "The Arabic-speaking commentators on Scripture and lexicographers, for example Ibn Janaḥ, give Arabic <i>sūsan</i> and mean the lily. סוסן appears as a gloss in the <i>Halakhot Gedolot</i> <span class=\"cit\">(ed. Hildesheimer, p. 70, lines 33, 35; סוסאן in the Venice edition; <i>Eshkol</i>, vol. 1, p. 68)</span>, in Ibn Ezra <span class=\"cit\">(Salfeld, <i>Hohelied</i>, p. 68)</span>, in Meir Aldabi <span class=\"cit\">(<i>Shevilei Emunah</i> 5, fol. 77b, Amsterdam)</span>, who says that it is similar to the rose, but white. He states its medicinal powers, in which people still believed in the 19th century <span class=\"cit\">(Richter, <i>Arzneimittellehre</i>, 1832, vol. 2, p. 264)</span>. European writers offer Romance and German glosses. Romance: <i>giglio</i> [lily] <span class=\"cit\">(Ibn Ezra: Salfeld, p. 69; <i>Revue des études juives</i> 17, p. 117)</span>, <i>hieli</i> (<i>lili</i>); אילי is to be read in David Kimḥi’s dictionary instead of ויאולי. לירי, <i>liri</i>, in an anonymous commentary on the Song of Songs and in the Book of Azriel <span class=\"cit\">(Salfeld, p. 106)</span>. <i>Lilio</i>, ליליו: <span class=\"cit\">R. Jonah, on Alfasi, Berakhot, chapter 6 (fol. 31 Romm)</span>; ליריו, the same — <span class=\"cit\">Kesef Mishneh on Maimonides, Laws of Blessings 9:6</span>, on נרגיס שלגנה [garden narcissus], and <span class=\"cit\"><i>Divrei Ḥamudot</i> on R. Asher, [p. 168]^{1}) Berakhot 7:36, n. 113</span>;{tn:b} and <i>lilg</i> is in Elijah Levita <span class=\"cit\">(<i>Tishbi</i>, s.v. <i>vered</i>; Grünbaum, <i>Jüdisch-deutsche Chrestomathie</i>, p. 483)</span>, <i>lilgen</i> <span class=\"cit\">(loc. cit.)</span>, also in Jacob Herschel Emden <span class=\"cit\">(<i>Migdal Oz</i>, fol. 6b, line 4)</span>, who recommends laying the leaves in oil on wounds, as Baruch Lindau <span class=\"cit\">(<i>Reshit Limmudim</i>, fol. 80a)</span> also does."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 168,
+   "para": 50,
+   "text": "The physician Tobias Cohen gives for <i>Lilium album</i> Turkish <i>zampaq</i> <span class=\"cit\">(<i>Ma’aseh Tuviyyah</i>, fol. 152a)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 168,
+   "para": 51,
+   "text": "As in Kimḥi, so too in Solomon ibn Melekh there stands <i>violi</i> <span class=\"cit\">(<i>Mikhlal Yofi</i>, Song 2:1)</span>, but he means the lily, for he stresses that the blossom is six-parted and white."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 168,
+   "para": 51,
+   "text": "The remark comes from Ibn Ezra and deserves to be given here as one of the rare descriptions of plants in Jewish literature: “Some take <i>shoshana</i> to be a white flower of good but stupefying scent, and this explanation agrees with the etymology of the word, since the flower always has six white petals and within these again six long, rod-shaped little branches — the stamens —."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 168,
+   "para": 51,
+   "text": "But then the words of Scripture, ‘his lips are lilies’ <span class=\"cit\">[Song 5:13]</span>, must be referred to the scent and not to the color.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 168,
+   "para": 51,
+   "text": "The latter is in keeping with the context and is widely accepted by more recent scholars too."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 168,
+   "para": 51,
+   "text": "Six petals of the lily: <span class=\"cit\">Jellinek, <i>Beiträge</i>, vol. 1, p. 42, n.; <i>Ma’arekhet ha-Elohut</i>, fol. 207b; R. Jonah on Alfasi, loc. cit.</span>: ויש בכל אחד ואחד ששה עלים לבנים [and in each one there are six white petals]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 168,
+   "para": 52,
+   "text": "Otherwise, to be sure, there is not much botanical observation of the lily to record."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 168,
+   "para": 52,
+   "text": "The Midrash stresses a few times how full of sap it is."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 168,
+   "para": 52,
+   "text": "David Kimḥi explains on <span class=\"cit\">Hos 14:6</span> that it has no roots and is easy to uproot, and that Israel is therefore also compared with the deep-rooted trees of Lebanon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 168,
+   "para": 52,
+   "text": "The lily turns its heart upward — probably transferred from the top shoot of the palm <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 113; Midrash Tehillim 45)</span> —: Israel will be redeemed when its heart turns in repentance to God."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 168,
+   "para": 52,
+   "text": "The lily is pierced among thorns, yet its heart remains turned to God: so Israel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 168,
+   "para": 52,
+   "text": "In spite of all taxes and levies to the foreign rule it remains faithful to its God <span class=\"cit\">(Leviticus Rabbah 23:5; Song of Songs Rabbah 2:2 §5)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 168,
+   "para": 53,
+   "text": "The Midrash etymologizes: <i>sheshonim</i>, those who learn;^{2}) the Zohar <span class=\"cit\">(1:221a; 3:170a)</span>:{tn:c} the “changing” flower: at the beginning [p. 169] — as a bud — green, later red (or?) white."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 169,
+   "para": 53,
+   "text": "Here the fire lily is probably mentioned, which does not occur in the older literature."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 169,
+   "para": 54,
+   "text": "Abarbanel’s remark that the lily blossoms under the influence of the dew, while streaming rain washes it away, is only inferred from the verse <span class=\"cit\">Hos 14:6</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 169,
+   "para": 55,
+   "text": "In the Zohar we see the two explanations, lily and rose, flow together."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 169,
+   "para": 55,
+   "text": "The Zohar begins with the exposition of the words of Scripture: “like the lily among the thorns” <span class=\"cit\">[Song 2:2]</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 169,
+   "para": 55,
+   "text": "There the remark is inserted that there are different kinds of <i>shoshana</i>: the white, that is, the lily, and the red, that is, the rose."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 169,
+   "para": 55,
+   "text": "At first the word is referred to the former: just as the lily has thirteen (?) leaves, so thirteen attributes of God surround and protect the Community of Israel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 169,
+   "para": 55,
+   "text": "That is why, at the beginning of the work of creation, God is named a second time only after thirteen words have followed the first naming."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 169,
+   "para": 55,
+   "text": "The five words that follow, up to the third name of God,^{1}) point to the five large leaves that enclose the <i>shoshana</i> — the five-leaved rose, then! — as to salvation, as it is written: I lift up the cup of salvation <span class=\"cit\">[Ps 116:13]</span>, the cup of blessing, which, corresponding to the five leaves of the rose, is to be set upon the five fingers."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 169,
+   "para": 55,
+   "text": "The rose, that is the cup of blessing!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 169,
+   "para": 55,
+   "text": "But the words that follow the third <i>elohim</i> are the first five words of the Shema, while the sixth word, <i>eḥad</i> [one], means the root of the <i>shoshana</i>, which holds everything together <span class=\"cit\">(Zohar 1:1a; 3:233b)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 169,
+   "para": 55,
+   "text": "This can be extracted from the confused presentation of the two passages of the Zohar."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 169,
+   "para": 55,
+   "text": "The thirteen “leaves” of the lily probably refer to the six perigone segments, the six stamens and the style."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 169,
+   "para": 55,
+   "text": "The Zohar mentions the six perigone segments explicitly <span class=\"cit\">(3:286b)</span>: it says there that the lily has two colors — white and red — but the apple three."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 169,
+   "para": 55,
+   "text": "The kabbalistic Book of Azriel sees in the six perigone segments the six faces of a solid body <span class=\"cit\">(Salfeld, <i>Hohelied</i>, p. 106)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 169,
+   "para": 56,
+   "text": "In the Zohar it is further set out: as long as the blossom is closed, אטימא, סתימא, the bud has no scent; it is therefore not sought and gathered among thorns: only when its scent streams from the opened blossom does one find and gather [p. 170]^{1}) it: so Israel, when it repents.^{2})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 170,
+   "para": 56,
+   "text": "The red heifer reminds the kabbalist of the red rose <span class=\"cit\">(3:180b)</span>,^{3}) and in the words of Scripture, his lips are <i>shoshanim</i> <span class=\"cit\">[Song 5:13]</span>, too, the rose is meant for him <span class=\"cit\">(3:140b, 295b)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 170,
+   "para": 56,
+   "text": "The Community of Israel came to share in the rose lips in the kiss of love of the King of the world, of whom it is said: “Let him kiss me with the kisses of his mouth” <span class=\"cit\">[Song 1:2] (3:287a)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 170,
+   "para": 57,
+   "text": "In the Tikkunim <span class=\"cit\">(end of chapter 25, beginning of chapter 26)</span> the theme is varied and continued."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 170,
+   "para": 57,
+   "text": "The lilies among which the beloved pastures are the morning and evening Shema, the five leaves its first words, the thirteen leaves the numerical value of the last word: <i>eḥad</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 170,
+   "para": 57,
+   "text": "The lilies, that is Israel, which in exile will suffer among the thorns <span class=\"cit\">(Tikkunim 29b)</span>.{tn:d}"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 170,
+   "para": 57,
+   "text": "It is like the closed lily, which opens on Sabbath, New Moon and festivals to receive its spirit and scent <span class=\"cit\">(24a)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 170,
+   "para": 58,
+   "text": "The “<i>shoshana</i> of the valleys” <span class=\"cit\">(Song 2:1)</span> and the “lilies of the field” <span class=\"cit\">(Matt 6:28; Luke 12:27)</span> cannot, in view of the habitat, mean the white lily; in this the <i>Synopsis</i> <span class=\"cit\">(vol. 3, p. 174)</span> is right."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 170,
+   "para": 58,
+   "text": "The flower named beside it, <i>ḥavatzelet ha-Sharon</i>, is an autumn crocus, <i>Colchicum Steveni</i> <span class=\"cit\">Kunth</span>, which grows on the coast and in the lowland,^{4}) while today in Sarona near Jaffa the sea narcissus, <i>Pancratium maritimum</i> <span class=\"cit\">L.</span>, is taken for this Biblical plant."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 170,
+   "para": 58,
+   "text": "<i>Pancratium maritimum</i> <span class=\"cit\">L.</span> is today called <i>sūsan</i>^{5}) and probably corresponds best to the “<i>shoshana</i> of the valleys.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 170,
+   "para": 58,
+   "text": "Brüll <span class=\"cit\">(<i>Jahrbücher</i> 3, p. 144, n.)</span> takes <i>amakim</i> [valleys] here for a place name, which stands here beside Sharon, as in <span class=\"cit\">1 Chr 27:29</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 170,
+   "para": 59,
+   "text": "The Amora R. Yudan <span class=\"cit\">(Song of Songs Rabbah 2:1 §3; Bacher, <i>Palästinensische Amoräer</i>, vol. 3, p. 264)</span> takes — like the Peshitta — <i>ḥavatzelet</i> and <i>shoshana</i> for synonyms, and R. Samuel b. Meir joins this opinion in his commentary, <span class=\"cit\">ed. Jellinek</span>: כפל מלה [the word is doubled]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 170,
+   "para": 60,
+   "text": "The Mishnah mentions a special kind, <i>shoshanat ha-melekh</i> [lily of the king],^{6}) and means by it the white lily, since the same expression in [p. 171] Dioscorides means this one."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 171,
+   "para": 60,
+   "text": "Although this white lily came to the Greeks and Romans from Syria, I believe I must regard the Hebrew name as a translation of <i>krinon basilikon</i> [royal lily].^{1})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 171,
+   "para": 60,
+   "text": "The Syriac translation of Ben Sira 39:14 and 50:8 has the same expression. Since the Syrians waver in the explanation of this expression, which was foreign to them, it was probably retained from the Hebrew original."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 171,
+   "para": 60,
+   "text": "In the Hebrew text that has been found, the expression does not appear (50:8)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 171,
+   "para": 60,
+   "text": "Maimonides and Bar Seroshewai take the king’s <i>shoshana</i> to be <i>Anemone coronaria</i> <span class=\"cit\">L.</span>; they think of it for the same reason for which this plant is also taken to be <i>shoshana</i> in general."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 171,
+   "para": 60,
+   "text": "The explanation of the Jerusalem Talmud on the passage is unfortunately corrupt: it seems to have read <i>krinon</i> <span class=\"cit\">(Krauss, <i>Lehnwörter</i>, vol. 2, p. 540</span>; Yerushalmi Kilayim 5 <span class=\"cit\">(30a, line 56)</span>; not <i>kērinthon</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 171,
+   "para": 60,
+   "text": "R. Isaac b. Malkizedek of Siponto guesses the rose, but R. Samson of Sens rejects this explanation."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 171,
+   "para": 60,
+   "text": "The addition <i>ha-melekh</i> [of the king] led Solomon b. Samuel to שאה ספרם شاه اسفرم, <i>Ocimum basilicum</i> <span class=\"cit\">L.</span> [basil] <span class=\"cit\">(Bacher, by letter; compare Bacher, <i>Ein hebräisch-persisches Wörterbuch</i>, p. 66, Hebrew, no. 730; Löw, <i>Aramäische Pflanzennamen</i>, p. 152)</span>, and Buxtorf to the crown imperial, <i>Fritillaria</i>, of which Post <span class=\"cit\">(p. 804)</span> found five species in Palestine."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 171,
+   "para": 60,
+   "text": "It is a textbook example of philological pedantry when Rosenmüller, for Song 5:13 — his lips lilies, dripping with flowing myrrh — thinks of the <i>Fritillaria</i> and claims the little honey pits at the inner base of the perigone segments for the “flowing myrrh.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 171,
+   "para": 60,
+   "text": "A kind of <i>shoshana</i> that I mentioned in <i>Aramäische Pflanzennamen</i> <span class=\"cit\">(p. 389)</span> is to be deleted: in שושנת כרמל (Yerushalmi Sukkah 3 <span class=\"cit\">(53d, line 40)</span>) the word שושנת is only a dittography of the preceding שעוה [wax], as all the witnesses^{2}) have it. כרמל is corrupted from קרמל, קורמל, and that is the singular of קרמולין, a plant of the gourd family, which is probably a <i>Luffa</i> or rather a <i>Bryonia</i> [bryony] <span class=\"cit\">(see Cucurbitaceae)</span>, [p. 172]^{1}) since we know the Hebrew names of the other Cucurbitaceae of Palestine."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 172,
+   "para": 61,
+   "text": "The first among the flowers is the lily, and among the lilies the first is that of the valleys, for while the mountain lily withers easily, that of the valleys becomes ever fuller of sap.^{2})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 172,
+   "para": 61,
+   "text": "It is therefore the image of the pious, teaches R. Eleazar b. Pedat in the third century.^{3})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 172,
+   "para": 61,
+   "text": "Benaiah is like the lily by the brook (Second Targum to Esther 1 <span class=\"cit\">(ed. Cassel, p. 19)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 172,
+   "para": 61,
+   "text": "Even earlier R. Simeon b. Yoḥai had preached that the face of the pious will one day shine in a sevenfold radiance of joy like the lily, which is named here beside sun and moon, beside firmament and stars, beside the lightning and the golden lampstand of the sanctuary."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 172,
+   "para": 61,
+   "text": "In connection with this, the lily becomes for later kabbalists an image of the resurrection.^{4})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 172,
+   "para": 62,
+   "text": "A pictorial representation of the lily (a lily sculpture in Tortosa: <span class=\"cit\">Ritter, vol. 17, p. 864</span>) seems to be intended on the shekels and half-shekels that are ascribed to Simon the Hasmonean, and recently to the revolt of 66–70 <span class=\"cit\">(Schürer, vol. 1, p. 636; <i>Revue des études juives</i>, <i>Actes</i>, p. CCIII)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 172,
+   "para": 62,
+   "text": "Bonavia wants to recognize the white lily, the Madonna lily, in an Assyrian drawing <span class=\"cit\">(<i>The Flora of the Assyrian Monuments</i>, 1894, p. 31)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 172,
+   "para": 62,
+   "text": "From the Middle Ages the lilies in the coats of arms of Jewish noble families should be mentioned <span class=\"cit\">(<i>Revue des études juives</i> 15, p. 123; <i>Jewish Encyclopedia</i>, s.v. Coat of Arms)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 172,
+   "para": 63,
+   "text": "As a symbolic title of Hebrew books the lily occurs many times, for example <i>Shoshan Sodot</i> [Lily of Secrets], <i>Shoshan Edut</i> [Lily of Testimony], <i>Shoshan Emek</i> [Lily of the Valley], <i>Shoshan ha-Refuot</i> [Lily of Remedies], <i>Shoshanei Leket</i> [Gathered Lilies], <i>Shoshanim</i> [Lilies], <i>Shoshanim le-David</i> [Lilies of David], <i>Shoshanat ha-Melekh</i> [Lily of the King] <span class=\"cit\">(<i>Revue des études juives</i> 71, p. 106)</span>. <i>Shoshanat ha-Amakim</i> [Lily of the Valleys] and <i>Shoshanat Yaakov</i> [Lily of Jacob] are each the title of five books."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 172,
+   "para": 64,
+   "text": "As a family name, Lilien [lilies] became known through the well-known illustrator."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 173,
+   "para": 65,
+   "text": "[p. 173]^{1}) <i>Shoshana</i> is feminine; therefore the beloved woman is compared to it, but the beloved man to the masculine apple tree <span class=\"cit\">(R. Samuel b. Meir on the Song of Songs, ed. Jellinek)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 173,
+   "para": 65,
+   "text": "Hence Susanna became a woman’s name, occurring earliest with the heroine of the Book of Susanna.^{2})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 173,
+   "para": 65,
+   "text": "The name has traveled far (<span class=\"cit\"><i>Jewish Quarterly Review</i> 14, 1901, p. 113</span>: <i>Sosana</i>, <i>Sūsana</i> on old Greek-Jewish epitaphs; in Vienna in 1641: <span class=\"cit\">Wachstein, <i>Wiener Grabschriften</i>, vol. 1, p. 208</span>) and has been preserved many times in modern languages (Spanish <i>Azucena</i> [lily], <span class=\"cit\">Grünbaum, <i>Jüdisch-spanische Chrestomathie</i>, pp. 29, 33; Brüll, <i>Jahrbücher</i> 8, p. 171</span>; German <i>Suse</i>, <span class=\"cit\"><i>Monatsschrift für Geschichte und Wissenschaft des Judentums</i> 55, pp. 450, 461</span>; and French <i>Susanne</i>, <i>Suzanne</i>; Hungarian <i>Zsuzsanna</i>, <i>Osanna</i> around 1425, <span class=\"cit\"><i>Magyar Nyelvőr</i> 43, p. 257; <i>Oklevél-szótár</i>, 1038</span>, with several pet forms), but in the most recent times it has had to give way to the English <i>Lily</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 173,
+   "para": 65,
+   "text": "As a family name, Ibn Shushan^{3}) belongs here, while the Gaon Sheshna^{4}) and the father of the Gaon Amram, who had the same name, probably belong to the Biblical proper name Sheshan."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 173,
+   "para": 65,
+   "text": "Among plants, two bear the name in German: <i>Keusche Susanna</i> [chaste Susanna] (<i>Polemonium coeruleum</i> <span class=\"cit\">L.</span>) and <i>Susannenkraut</i> [Susanna’s herb] (<i>Veronica latifolia</i> <span class=\"cit\">L.</span>, <span class=\"cit\">Leunis</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 173,
+   "para": 66,
+   "text": "The city of Susa (<i>Shushan</i>)^{5}) has its name, according to the contemporaries of Alexander [p. 174] the Great, from the lily, which is called <i>sūson</i> in Persia <span class=\"cit\">(Athenaeus 12, 513 f., and Schweighaeuser on the passage)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 66,
+   "text": "The “royal lily,” <i>krinon basilikon</i>, is called in Syriac, according to the gloss in Dioscorides, <i>sasa</i>, in the Vienna manuscripts <i>sala</i>, which is probably also only a distortion of <i>sūsan</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 67,
+   "text": "The royal lily of Dioscorides is the white lily, <i>Lilium candidum</i> <span class=\"cit\">L.</span>, and is identical with the <i>shoshanat ha-melekh</i> of the Mishnah."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 67,
+   "text": "Dioscorides reports that the lilies best suited for ointments grew in Syria and Pisidia, and that the finest lily ointment came from Phoenicia and Egypt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 67,
+   "text": "The ointment brought its native name, <i>susinon myron</i> [lily ointment], with it to Greece and Rome.^{1})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 68,
+   "text": "Israel is like the lily."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 68,
+   "text": "Abin carries this comparison through in many parallels.^{2})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 68,
+   "text": "As the lily withers in the heat of the sun but blossoms afresh in the dew, so Israel is withered, and blossoms only when the shadow of Esau passes away and God becomes like dew for Israel (Hos 14:6)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 68,
+   "text": "As the lily perishes in its fragrance, so Israel in the practice of the commandments."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 68,
+   "text": "As the lily exists for the sake of its fragrance, so the pious for the sake of the redemption."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 68,
+   "text": "As the lily appears on the table of kings at the beginning and at the end of the meal, so Israel in this world and in the world to come."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 68,
+   "text": "As the lily among the plants, so Israel is recognizable (Isa 61:9) among the peoples."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 68,
+   "text": "As the lily is prepared for the Sabbath and festivals, so Israel is prepared for the future redemption."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 69,
+   "text": "The lily among the thornbushes^{3}) (Song 2:2) is, according to Ḥanan of Sepphoris, the one who recites the blessings in the house of mourning or of a wedding, or the Shema and its blessings in a gathering of the ignorant <span class=\"cit\">(Bacher, <i>Palästinensische Amoräer</i>, vol. 3, p. 675)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 69,
+   "text": "The lily among thornbushes is also Rebecca, who remained pure in evil surroundings <span class=\"cit\">(loc. cit., vol. 2, p. 243)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 69,
+   "text": "Similarly the sons of Korah (Midrash Tehillim 45:1)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 174,
+   "para": 69,
+   "text": "The image is used many times: Israel is as hard to bring out of Egypt as the lily out of thornbushes <span class=\"cit\">(Bacher, [p. 175] vol. 2, p. 76, Eleazar b. Pedat)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 69,
+   "text": "After the entry into the Holy Land it stands in the same relation to the natives <span class=\"cit\">(Bacher, vol. 3, p. 358, Berekhiah)</span>, and finally at the future redemption, when the thorny thicket must be cleared away before the lily can be plucked <span class=\"cit\">(Bacher, vol. 3, p. 78, Aibo)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 69,
+   "text": "The holy singer prays for Israel, the lily among thorns, which is pricked all over; hence the heading of the psalm, <i>al shoshanim</i> [on lilies] (Rashi on Ps 69:1)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 69,
+   "text": "In spite of the pricks, the <i>shoshana</i> keeps its beauty and redness — here the rose is meant, following the Targum —: so Israel among the non-Jews (Rashi on Song 2:1;{tn:e} <span class=\"cit\"><i>Bet Talmud</i> 3, p. 47, in <i>Ha-Eshkol</i> 7, p. 107</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 69,
+   "text": "Israel says: If the Lord’s Shekhinah rests upon me, I am like the narcissus of Paradise, and my deeds are like the rose in its valley; but if the Shekhinah leaves me because of my sins, I am like the rose among thorns, whose petals are pricked and torn, as I am by the misery of the exile.^{1}) Hence the plea for redemption: Gather up the lily from the thorns (<span class=\"cit\"><i>pizmon</i> for the 17th of Tammuz</span>: מחדק לקוט שושן, <span class=\"cit\">see Abudraham, ed. Prins, p. 75, note</span>), and Gabirol’s image for Abraham: In the thorny thicket he blossomed like a lily (<span class=\"cit\">Prins, p. 17</span>: במשוכת חדק פרח כשושן; <span class=\"cit\">Kämpf, <i>Nichtandalusische Poesie</i>, p. 168, Hebrew</span>: שושן בן חדק [a lily, son of the thorn])."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 70,
+   "text": "In the Zohar, too — referred to the rose —: Israel among the multitude is like the rose among the thorns, above which it rises (Zohar 1:13 f.;{tn:f} 3:37b), or Israel is the unique rose among the flowers of the earth (2:189b)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 70,
+   "text": "Joseph Solomon Delmedigo:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 71,
+   "text": "Orchard of Pomegranates the book is called,{tn:g}"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 72,
+   "text": "The rose is overgrown by the thorn, unrecognized —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 73,
+   "text": "<span class=\"cit\">(Geiger, <i>Melo Chofnajim</i>, p. 8, Hebrew)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 74,
+   "text": "Al-Ḥarizi, too, probably means the rose when he rhymes <span class=\"cit\">(<i>Taḥkemoni</i> 1, fol. 4a)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 75,
+   "text": "Let the pious people crown him,{tn:h}"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 76,
+   "text": "The pride of the sons of David,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 77,
+   "text": "The rose under the thorn —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 78,
+   "text": "He sets right what is tangled."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 79,
+   "text": "Let your (good) works be full of sap like the lily: so Aḥa of Lydda explains the heading of the eightieth psalm (<span class=\"cit\">Bacher, loc. cit., vol. 3, p. 145</span>, from Midrash Tehillim 80)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 175,
+   "para": 79,
+   "text": "The same teacher explains: When these eyes rest deep upon me, I practice good works, full of sap [p. 176] like the lily of the depth, and strike up the song out of the depth (Ps 130:1; <span class=\"cit\">Bacher, loc. cit., p. 149</span>, from Song of Songs Rabbah 2:1)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 79,
+   "text": "Abba bar Kahana has the Community say: God loves me even when I am sunk in the depths of distress; but when He frees me, my shoots and songs (<i>shir</i> [song] = <i>Sharon</i>), full of sap like lilies, come to light.^{1})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 80,
+   "text": "Lily of the depth: that is Naḥshon b. Amminadab, who ventured fearlessly into the sea ahead of all."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 80,
+   "text": "Israel became a lily of the depth when it beheld God at the sea <span class=\"cit\">(Yalkut ha-Makhiri on Ps 69:1)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 80,
+   "text": "For the Zohar this depth is the primal depth, the primal ground of all being (1:221a; 3:107a)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 81,
+   "text": "“Hedged with lilies” (Song 7:3) is once referred to the words of the Teaching (<span class=\"cit\">Bacher, loc. cit., vol. 3, p. 265</span>, from Midrash Tehillim 2:20;{tn:i} Song of Songs Rabbah 7:3), and otherwise to the Sanhedrin, the seventy elders who sit as if on a round threshing floor (<span class=\"cit\">Bacher, loc. cit., vol. 3, p. 545</span>; Targum on the Song of Songs; Avot DeRabbi Natan 2, beginning; Yelammedenu in the <i>Arukh</i>, <span class=\"cit\">Grünhut, <i>Sefer ha-Likkutim</i>, vol. 5, p. 92b</span>; Tanḥuma, Devarim 3; Genesis Rabbah 74:15; Zohar 3:233a; Ibn Ezra on the passage)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 81,
+   "text": "The psalm heading <i>shoshan edut</i> [lily of testimony] (Ps 60:1) is referred to the same, as are the headings of Pss 45, 69 and 80 in Targum and Midrash. On Ps 45 Rashi explains in detail that the song is meant for the scholars, who are tender and beautiful like the lily and full of good works, like this flower full of sap."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 81,
+   "text": "Elsewhere the hedge of lilies is also seen as the fence of the Law, which encloses Israel and, although airy and light, is not broken down (Sanhedrin 37a; <span class=\"cit\">Bacher, loc. cit., vol. 3, p. 609</span>; Pesikta Rabbati <span class=\"cit\">(fol. 35a–b)</span>; Rashi on the passage)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 81,
+   "text": "The great aggadist Levi finds an allusion to the red lily in this Bible verse (<span class=\"cit\">Bacher, loc. cit., vol. 2, p. 387</span>; Midrash Tehillim 2:12 <span class=\"cit\">(79, n. 1, ed. Buber)</span>; Song of Songs Rabbah and Avot DeRabbi Natan 2, beginning; Leviticus Rabbah 12 and 19; Pesikta Rabbati <span class=\"cit\">(fol. 35b; Friedmann on the passage)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 82,
+   "text": "Al-Ḥarizi sings <span class=\"cit\">(<i>Taḥkemoni</i>, fol. 62b)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 83,
+   "text": "The flowers in beds, hedged with lilies,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 84,
+   "text": "Drive care out of hearts full of sorrow"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 85,
+   "text": "When tears of the dew moisten the cheek."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 86,
+   "text": "She laughs and weeps always, without fail,{tn:j}"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 87,
+   "text": "The daughter of the vine; her death is my life:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 88,
+   "text": "Joy blossoms for me when she is slain."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 176,
+   "para": 89,
+   "text": "My beloved has gone down into his garden to the beds of balsam, to pasture in the gardens and to gather lilies [p. 177] (Song 6:2)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 89,
+   "text": "My beloved — God — went down into his garden — the world — to the beds of balsam — to Israel —, to pasture in the gardens — the peoples of the world — and to gather lilies — the pious, whom God removes from their midst in death."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 89,
+   "text": "So R. Simeon b. Lakish expounds the verse of Scripture in a funeral oration <span class=\"cit\">(Bacher, vol. 1, p. 401)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 89,
+   "text": "Elsewhere the garden is seen as the synagogues and houses of study, from which the pious are taken away (Song of Songs Rabbah on the passage)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 89,
+   "text": "In the Targum, as always, it is referred to the rose: Like one who gathers roses from the beds, God gathered up Israel in Babylon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 89,
+   "text": "God gathers up the merits of Israel as it studies the Torah, to enter them in His book of remembrance (Rashi on the passage)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 89,
+   "text": "Who pastures among roses: the deeds of the pious who march out against Amalek under Joshua are like the rose (Targum on Song 2:16; <span class=\"cit\"><i>Ha-Eshkol</i> 7, pp. 107, 114</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 90,
+   "text": "The following stanza of Judah Halevi is based on this verse of the Song of Songs <span class=\"cit\">(vol. 2, no. 23, line 13)</span>:{tn:k}"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 91,
+   "text": "Pasture in the garden,^{1}) then climb upward too,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 92,
+   "text": "Gather lilies,^{2}) bend down to them,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 93,
+   "text": "Take hold of palms^{3}) in their branches —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 94,
+   "text": "Peacefully on En-Gedi’s cluster of henna^{4})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 95,
+   "text": "Rests the shady bower of my glory."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 96,
+   "text": "His lips “<i>shoshanim</i>”: the lips of those who study (<i>sheshonim</i>), of the sages who occupy themselves with the Torah (Song 5:13; <i>Zohar Ḥadash</i> <span class=\"cit\">(65c)</span>; <i>Tikkunim</i> <span class=\"cit\">(fol. 78a)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 97,
+   "text": "Enoch is carried off from the earth in his lifetime, as one plucks the lily before it loses its fragrance (Zohar 1:56b; a more complicated kabbalistic interpretation: Zohar 3:263a)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 98,
+   "text": "Wreaths of lilies are due to the king (Midrash Tehillim 45:1; also <span class=\"cit\">Yalkut ha-Makhiri; Ziegler, <i>Die Königsgleichnisse des Midrasch</i>, p. 9</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 98,
+   "text": "A king discovers in his orchard, which has run completely wild, a <i>shoshana shel vered</i>, probably then a rose blossom, and for the sake of the one flower refrains from rooting out the garden: thus God showed forbearance toward the whole human race for the sake of Israel <span class=\"cit\">(Ziegler, loc. cit., p. 291)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 177,
+   "para": 99,
+   "text": "Ḥanokh Zundel Luria, in his reflections of natural philosophy on <i>Perek Shirah</i>, which appeared in 1842 <span class=\"cit\">(fol. 51b, Pressburg [p. 178])</span>, explains the verse of Scripture “I will be like the dew to Israel, let it blossom like the lily” as follows."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 99,
+   "text": "Let us be receptive to the divine call to repentance, as the lily is receptive to the dew that falls on it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 99,
+   "text": "The naturalists assume that the fragrance of the blossoms (<i>shoshanim</i> in the wider sense) comes from the dew."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 99,
+   "text": "The dew, it is true, falls on all plants alike; but to the lily, destined for fragrance, the Creator has given the flower cup that opens upward, so that it may take up the dewdrops, while in other plants these strike the outer side and, instead of being absorbed, fall to the ground."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 99,
+   "text": "But in the <i>shoshana</i> the dewdrop turns into fragrance."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 99,
+   "text": "Therefore Israel is called <i>ḥavatzelet</i>, that is, the blossom still folded into a green bud, which, however, through the dew of the divine word, blossoms into the colorful <i>shoshana</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 99,
+   "text": "Luria is probably thinking of the rosebud enclosed in the sepals."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 99,
+   "text": "He then explains further that the green covering is the body, and the enclosed, folded blossom the soul, “which, purified in suffering, casts off the covering and blossoms in repentance and good works.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 100,
+   "text": "For comparison, let the following be quoted from the Bible lexicon of Péter Bod <span class=\"cit\">(<i>Leksikon</i>, 1746, s.v. <i>liliom</i>)</span>, a Hungarian Protestant writer (born 1712): The lily is a symbol of the Church."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 100,
+   "text": "Like the lily among thorns: just as the lily is dearer to us than the thorns, so the Church is dearer than the company of unbelievers."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 100,
+   "text": "As the lily is wounded by the thorns, so the Church is wounded by the unbelievers."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 100,
+   "text": "But above all the lily is an emblem of the individual believer."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 100,
+   "text": "“Your belly a heap of grain hedged with lilies”: in your congregation the rich and healthy food of the soul is surrounded by believers who are fragrant with faith and good deeds."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 100,
+   "text": "Lily oil is beneficial to women in childbed, that is, the fragrant and powerful knowledge of Christ, with which He revives His Church in its distress and enables it to bear many sons even in suffering!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 101,
+   "text": "The Church’s symbolism of the lily <span class=\"cit\">(<i>Die Lilie, eine mittelfränkische Dichtung</i> [The Lily, a Middle Franconian poem], about the second half of the 12th century, ed. Paul Wüst, Berlin, Weidmann, 1909)</span>, which rests in part on the Jewish one, still echoes strongly in Delitzsch’s commentary on the Song of Songs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 101,
+   "text": "The symbolic meaning of the lily in the Christian world goes back to the images of the Song of Songs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 178,
+   "para": 101,
+   "text": "According to Paracelsus the lily comes, like wheat, from Paradise <span class=\"cit\">(Meyer, [p. 179] <i>Geschichte der Botanik</i>, vol. 4, p. 430)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 101,
+   "text": "Heavenly purity was seen in the lily — the Madonna lily of the English — and the angel of the Annunciation is depicted with lily blossoms without stamens."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 101,
+   "text": "Herman Christ gives <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 22, pp. 65 f.)</span> a short survey of the representations of the white lily in pictures of the Annunciation to Mary."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 101,
+   "text": "He finds the oldest in Simone Martini (died 1344) and Lippo Memmi (1357), Leonardo da Vinci (1519) — Botticelli, too, paints the archangel with the lily — in Hubert and Jan van Eyck (1432), in Hans Holbein the Elder (1524) and others."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 102,
+   "text": "An anonymous commentary on the Song of Songs <span class=\"cit\">(ed. Matthews, <i>Steinschneider-Festschrift</i>, p. 168)</span> has the Shulammite say modestly: I am like the autumn crocus of Sharon, like the lily (rose) of the valleys, surrounded by equally beautiful lilies, drenched like them by the moisture of the valley: not more beautiful than other women."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 102,
+   "text": "To this he replies: No, you are like the <i>shoshana</i> among thorns."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 102,
+   "text": "This means a red flower that grows among the grain — perhaps the corn poppy! — Job 31:40 — whose beauty and redness do not come near the <i>shoshana</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 102,
+   "text": "So the maidens who surround you do not attain your beauty."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 102,
+   "text": "Without adornment and paint you are more beautiful than they!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 103,
+   "text": "Jewish poetry, dependent on the vocabulary and images of the Bible, uses <i>shoshana</i> in the sense of the Bible and the Aggadah, so that in the synagogue poets, and in the Karaites too, <i>shoshana</i> stands for Israel without further explanation.^{1}) So in the well-known Ḥanukkah song of one Mordecai <span class=\"cit\">(<i>Jewish Encyclopedia</i>, s.v. <i>Ma'oz Tzur</i>)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 104,
+   "text": "All the oil became unclean from corpses,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 105,
+   "text": "Yet, as a sign for the lilies,{tn:l}"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 106,
+   "text": "The last of the little jugs had to suffice."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 107,
+   "text": "One Benjamin sings for the Sabbath that is a new moon:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 108,
+   "text": "From sun and moon let the lilies’ blossom learn"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 109,
+   "text": "The times, all the terms, near and far:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 110,
+   "text": "The signs of the feasts are the great stars."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 179,
+   "para": 111,
+   "text": "Simeon b. Isaac writes for the day of the Fast of Esther <span class=\"cit\">(Baer, prayer book, p. 614)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 111,
+   "text": "[p. 180]^{1}) The hereditary enemy arose to awaken the raging,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 112,
+   "text": "He wanted to destroy the lily’s blossoms! —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 113,
+   "text": "To the king he offered — to be kept in the treasury —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 114,
+   "text": "About a hundred talents: they turned to disgrace.{tn:m}"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 115,
+   "text": "Tobiah b. Eliezer <span class=\"cit\">(<i>Midrash Lekach Tov</i>, ed. Buber, vol. 1, p. 68; Zunz, <i>Synagogale Poesie</i>, p. 194)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 116,
+   "text": "Help us, O King, do not wander: stay with us!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 117,
+   "text": "Be willing that the despondent lily put forth shoots,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 118,
+   "text": "Let wakeful love overpower the fragrance of Lebanon!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 119,
+   "text": "Kalir already rhymes <span class=\"cit\">(<i>Kerovot</i> for Purim)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 120,
+   "text": "The prophets — Omnipotence shows them their misery,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 121,
+   "text": "That the lilies of the thorns may serve it in reverence."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 122,
+   "text": "The glorious crown set itself upon her head,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 123,
+   "text": "To bring up from the depth her who is hedged with lilies."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 124,
+   "text": "<i>Musaf</i>, Yom Kippur:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 125,
+   "text": "That"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 126,
+   "text": "The lilies might adorn themselves without blemish,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 127,
+   "text": "The drawn swords return to the sheath"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 128,
+   "text": "At the ardent entreaty of the enraptured."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 129,
+   "text": "Join the ranks of those blessed with purity,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 130,
+   "text": "Do not count among those beguiled by delusion,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 131,
+   "text": "Trust in the refuge of the oppressed."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 132,
+   "text": "How the Biblical turns of phrase and images dominate the imagination of the Jewish poets can be shown strikingly by the example of the <i>shoshana</i> in the greatest of them, Judah Halevi."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 132,
+   "text": "Where he mentions <i>shoshana</i> beside the rose — <i>varad</i> — he certainly means the lily <span class=\"cit\">(vol. 1, no. 137, line 17, p. 200)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 133,
+   "text": "The delicious fruits of my garden,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 134,
+   "text": "They know no rest:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 135,
+   "text": "Rose and lily, closely joined,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 136,
+   "text": "They never part."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 137,
+   "text": "An airy garment that was given to the poet is compared to the white lily <span class=\"cit\">(vol. 1, no. 122, line 6, p. 181)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 138,
+   "text": "Could it take the brightness from the sun?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 139,
+   "text": "Has it borrowed the blossom of the lily?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 140,
+   "text": "The red lip, compared to the <i>shoshana</i>, probably means the fire lily, but the rose may also be meant <span class=\"cit\">(vol. 2, p. 323, line 13)</span>, although this is improbable in writers who spoke Arabic."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 141,
+   "text": "Do not compare the lip to the fire lily,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 180,
+   "para": 142,
+   "text": "The noble lip, whose color does not fade."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 143,
+   "text": "[p. 181]^{1}) “Ruby lips, pearl teeth, eyes with the flashes of the arrow, the splendor of the temples like red lilies” <span class=\"cit\">(vol. 2, no. 18, line 3, p. 13)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 144,
+   "text": "Anxious little dove of the distant fields,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 145,
+   "text": "Sing, cooing, your ardent wishes,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 146,
+   "text": "For the song that wells up from the depth"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 147,
+   "text": "Will rend clouds and veils:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 148,
+   "text": "The Lord brings near the day that fulfills"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 149,
+   "text": "What was promised to the lily of the valleys!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 150,
+   "text": "<span class=\"cit\">(<i>Divan</i>, vol. 3, p. 253.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 151,
+   "text": "The Biblical image, his lips are lilies <span class=\"cit\">(Song 5:13)</span>, in the combination לחי שושן [lily cheek], is popular not only with him <span class=\"cit\">(vol. 2, p. 54, line 23; Brody, notes, p. 172; <i>Tarshish</i>, pp. 44, 45; Gabirol: Brody and Albrecht, p. 38, no. 36, line 3)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 151,
+   "text": "The petal itself is regarded as a cheek, לחי: She laughs at my tear, as the lily does now, though a cloud’s tear wets its cheek too <span class=\"cit\">(vol. 2, p. 234, line 17)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 151,
+   "text": "The poet greets the approaching spring <span class=\"cit\">(vol. 1, no. 113, line 1, p. 171)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 152,
+   "text": "The cloud takes pity on the thirsting meadow:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 153,
+   "text": "Like tears of love"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 154,
+   "text": "Its dew already sinks upon lily cheeks."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 155,
+   "text": "In another place <span class=\"cit\">(vol. 1, no. 25, line 6, p. 34; Brody, notes, p. 66, a parallel from Al-Ḥarizi)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 156,
+   "text": "Like manna on the lily cheek, the tears gathered up."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 157,
+   "text": "Then, further, lily already stands directly in place of the lip: “the hair begins to weave its fine web around the lily” <span class=\"cit\">(vol. 2, no. 112, line 11, p. 321)</span>. “My beloved has gone down to his garden ..... to graze in the gardens and to pick lilies” <span class=\"cit\">(Song 6:2)</span> supplies, in its last two clauses, a popular mosaic formula for clothing thoughts."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 157,
+   "text": "The sages of Tyre are <span class=\"cit\">(vol. 1, no. 68, line 53, p. 97)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 158,
+   "text": "Friends who pick the lily of prudence,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 159,
+   "text": "Brothers who graze in the field of insight.^{2})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 160,
+   "text": "The beloved is called upon <span class=\"cit\">(vol. 2, p. 30, line 12)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 161,
+   "text": "In her gardens graze, friend, let your mind not delay,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 162,
+   "text": "To the bed of love, to pick lilies, go forth."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 181,
+   "para": 163,
+   "text": "“To pick lilies,” alternating with “to graze in gardens,” forms the refrain of a song for the wedding Sabbath <span class=\"cit\">(vol. 2, no. 52, [p. 182] p. 51)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 163,
+   "text": "The Biblical and aggadic image “like the lily among the thorns, so is Israel among the nations” echoes in the poem of homage to Samuel ha-Nagid <span class=\"cit\">(vol. 1, no. 61, line 14, p. 86)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 164,
+   "text": "Your protection shelters them from tribes that enslave them,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 165,
+   "text": "As thorns intertwine with lilies."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 166,
+   "text": "Abraham and Terah <span class=\"cit\">(vol. 3, p. 279)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 167,
+   "text": "On the sour grape the noble cluster blossomed,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 168,
+   "text": "The lily gleams in the thistle leaves."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 169,
+   "text": "Similarly to Aaron Alemani in the farewell poem <span class=\"cit\">(vol. 1, no. 80, last line, p. 116)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 170,
+   "text": "And separate lions from lambs,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 171,
+   "text": "And lilies from torn-off thorns."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 172,
+   "text": "<i>Shoshan</i> and <i>ḥavatzelet</i> are combined, as in the Song of Songs: “lily of loveliness and autumn crocus of beauty” <span class=\"cit\">(vol. 1, no. 91, line 1, p. 133)</span>, and similarly: “lily of the valleys and myrtle of Sharon” <span class=\"cit\">(vol. 2, no. 60, line 2, p. 288)</span>, as a recasting of Song 2:1."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 173,
+   "text": "The verse of the Psalms, “Those who sow in tears shall reap with jubilation” <span class=\"cit\">(126:5)</span>, is varied in a wedding song <span class=\"cit\">(vol. 2, p. 277, line 33)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 174,
+   "text": "Those that you scattered weeping in the time of separation,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 175,
+   "text": "The lilies, pick today amid loud jubilation."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 176,
+   "text": "“May Israel blossom like the lily” <span class=\"cit\">(Hos 14:6)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 176,
+   "text": "The beginning of a wedding song <span class=\"cit\">(vol. 2, p. 43)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 177,
+   "text": "May the bridegroom blossom like the lily in the midst of his merry friends."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 178,
+   "text": "Escaped unharmed from sea and foes, —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 179,
+   "text": "Tall palm tree that has gained"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 180,
+   "text": "Shoots and clusters, to sun yourself."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 181,
+   "text": "When the monster is minded"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 182,
+   "text": "To be hostile to you: its fame has melted away."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 183,
+   "text": "And in the garden, spun round with leaves,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 184,
+   "text": "The delights of love await you;"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 185,
+   "text": "He who grazes among lilies"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 186,
+   "text": "Is envied by tens of thousands."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 186,
+   "text": "<span class=\"cit\">(Vol. 3, p. 113.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 187,
+   "text": "The poet laments the daughter who died young as <span class=\"cit\">(vol. 2, p. 137, line 16)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 188,
+   "text": "A lily, picked before its time."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 189,
+   "text": "His friend’s song is celebrated dithyrambically, and there it says, among other things <span class=\"cit\">(vol. 1, p. 17, line 33)</span>:^{1})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 190,
+   "text": "Were it picked from the garden’s beds,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 182,
+   "para": 191,
+   "text": "It would be lilies that were picked."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 192,
+   "text": "[p. 183] Moses ibn Ezra sees in the “hosts of the height,” the “stars of the evening,” lilies in the blossoming garden.^{1})"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 193,
+   "text": "From a different circle let Philipp Nicolai (1551–1608) be quoted: <i>Ein geistlich Brautlied den gläubigen Seelen</i> [a spiritual bridal song for the believing souls]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 194,
+   "text": "O my pearl, you precious crown,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 195,
+   "text": "true Son of God and of Mary,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 196,
+   "text": "a highborn king:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 197,
+   "text": "my heart calls you a <i>Lilium</i> [lily],"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 198,
+   "text": "Your sweet Gospel"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 199,
+   "text": "is pure milk and honey."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 200,
+   "text": "Pomegranates in the lily garden are, in Moses ibn Ezra, the breasts of the bride <span class=\"cit\">(Brody and Albrecht, p. 70, line 35)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 200,
+   "text": "The spring wind strews lilies in the garden <span class=\"cit\">(loc. cit., p. 64, line 27)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 200,
+   "text": "Abraham ibn Ezra, in a way unusual for him, grows indignant over Kalir’s opening words שושן עמק אימה [lily of the valley, the awe-inspiring one] <span class=\"cit\">(Sachs, <i>Machsor</i>, vol. 4, p. 269)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 201,
+   "text": "See the lilies of the valley trembling, afraid,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 202,
+   "text": "Full of longing to celebrate the day of consecration,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 203,
+   "text": "See before you trunk and branches together,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 204,
+   "text": "To consecrate to you today, in penitence, the strength of life."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 205,
+   "text": "To him, says Ibn Ezra <span class=\"cit\">(on Eccl 5:1)</span>, Hebrew is like a city without a protecting wall; he exchanges masculines and feminines, says שושן עמק instead of שושנת, and adds to it the adjective איומה [awe-inspiring]!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 205,
+   "text": "Besides, he adds, misunderstanding the poetic image, how can one ascribe fear and terror to the lily, when only the attributes “picked,” “fresh and green” or “withered” befit it?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 205,
+   "text": "“His lips are lilies” refers, according to Ibn Ezra <span class=\"cit\">(on Song 5:13)</span>, to the angels who are sent to man, like Gabriel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 205,
+   "text": "In his work the summer boasts <span class=\"cit\">(Rosin, vol. 1, p. 106, lines 40 f.)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 206,
+   "text": "That it has blossoms, fruits, leaves,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 207,
+   "text": "And that it has lilies, henna, aloes,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 208,
+   "text": "Like a bride resplendent in her garment!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 209,
+   "text": "Menaḥem di Lonzano (died 1608 in Jerusalem) sings <span class=\"cit\">(<i>Shtei Yadot</i>, fol. 75b)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 210,
+   "text": "What ails you, autumn crocus of Sharon,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 211,
+   "text": "Lily of the valleys, fragrant through and through"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 183,
+   "para": 212,
+   "text": "With frankincense, our best?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 212,
+   "text": "[p. 184]^{1}) Enchantingly beautiful and without blemish, you:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 213,
+   "text": "Whence the fear, whence the trembling"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 214,
+   "text": "Before the remnants of your people?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 215,
+   "text": "So hasten then, hind, daughter of Judah,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 216,
+   "text": "Return in haste to your cities,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 217,
+   "text": "To the highest of our strongholds."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 218,
+   "text": "Peering through the window I saw, I looked,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 219,
+   "text": "I cried out in jubilation: the time of salvation"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 220,
+   "text": "Has come for the oppressed!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 221,
+   "text": "The winter has vanished, the spring is in blossom,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 222,
+   "text": "The turtledove’s tender cooing"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 223,
+   "text": "Sounds for Judah’s festivals."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 224,
+   "text": "Captive daughter of Zion, loosen"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 225,
+   "text": "The heavy chains! Garments of splendor"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 226,
+   "text": "Befit our guests!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 227,
+   "text": "God is your Lord, make pilgrimage to him,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 228,
+   "text": "Bow down before his holy hall,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 229,
+   "text": "When you come here from the West,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 230,
+   "text": "And, drunk with love, rejoice in Him,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 231,
+   "text": "Delighting in the riches of peace,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 232,
+   "text": "Which enemies do not poison."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 233,
+   "text": "Meir Wiener <span class=\"cit\">(<i>Die Lyrik der Kabbala</i>, 1920, p. 87)</span> gives Lonzano’s poem in a well-meant but inadequate rendering."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 233,
+   "text": "His translation begins:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 234,
+   "text": "What ails you, lily of the heath, caressed rose of the plain,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 235,
+   "text": "Tender, beautiful, without fault, that you hesitate to come into our house?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 236,
+   "text": "The Biblical <i>shoshana</i> has kept its charm even today."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 236,
+   "text": "Widmann has the “saint” say <span class=\"cit\">(<i>Der Heilige und die Tiere</i>, 4)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 237,
+   "text": "Susanna flowers I see blooming purple"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 238,
+   "text": "And think that they surely take little trouble"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 239,
+   "text": "To weave this royal dress of theirs,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 240,
+   "text": "By which Solomon’s splendor and glory"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 184,
+   "para": 241,
+   "text": "Are far outshone."
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 528)</span>: — <b>161</b>: It gives me special satisfaction that Prof. O. Warburg, in his exhaustive treatise “Heimat und Geschichte der Lilie” [home and history of the lily] <span class=\"cit\">(offprint from Fedde, <i>Repertorium</i>, Beiheft 56, pp. 167–204)</span>, decides for the equation <i>shoshana</i> = white lily <span class=\"cit\">(p. 194)</span>. He reports <span class=\"cit\">(p. 180)</span> that <i>Lilium candidum</i> was found wild in Palestine for the first time on 24 June 1925. <i>Flora</i>, vol. 2, p. 165, is to be corrected accordingly.",
+   "page": 161
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 528)</span>: — <b>163</b>, line 20: See <span class=\"cit\">vol. 2, p. 526</span>.",
+   "page": 163
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "The new Menora dictionary <span class=\"cit\">(1921, vol. 2, p. 119)</span> gives for hyacinth יקנטה, for tulip צבעוני.",
+   "page": 163
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{3})",
+   "text": "For Hungarian <i>gy</i> from initial <i>j</i>: <span class=\"cit\"><i>Magyar Nyelvőr</i> 44, pp. 54 f.</span> <i>Gyukli</i> from German <i>Jacke</i> [jacket], <span class=\"cit\"><i>Magyar Tájszótár</i>, s.v.</span>",
+   "page": 163
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 528)</span>: — <b>164</b>, line 19: See <span class=\"cit\">vol. 2, p. 526</span>. — Tulip (?) on a gravestone. <span class=\"cit\">Sándor Wolf, <i>Eisenstadt</i>, p. liv</span>. — Ha-Reubeni takes <i>Tulipa praecox</i> <span class=\"cit\">Ten.</span> to be the <i>ḥavatzelet ha-Sharon</i>.",
+   "page": 164
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 528)</span>: — <b>165</b>: <span class=\"cit\">Warburg, “Lilie,” p. 177</span>. — <i>Lilium candidum</i> in Upper Galilee: <span class=\"cit\">Eig in Dalman, <i>Arbeit und Sitte</i>, vol. 1, p. 651</span>. For the royal lily Dalman concedes <i>Lilium candidum</i>.",
+   "page": 165
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "<span class=\"cit\"><i>Zeitschrift des Deutschen Palästina-Vereins</i> 22, p. 79</span>: “It is remarkable that the inhabitants of the Holy Land whom I know and heard on the question put another flower in the foreground: the crown anemone. The reason is in any case the incomparably glowing blood color, heightened by the blue-black knob of the stamens in the center of the corolla, and the occurrence of the flower in great throngs ... It is the most conspicuous flower of Palestine. Yet I am reluctant to extend the word <i>krina</i> [lilies] beyond the domain of the Liliiflorae.” Although once, among the Syrians and in Maimonides too, <i>shaqāʾiq en-noʿmān</i>, anemone, occurs for ܫܘܫܢܬ ܡܠܟܐ, שושנת המלך [lily of the king] <span class=\"cit\">(<i>Aramäische Pflanzennamen</i>, p. 380)</span>, the newer edition of Gesenius’s dictionary has rightly deleted Furrer’s <i>Anemone coronaria</i>, which the earlier ones had. The fully established Arabic name <i>shaqāʾiq en-noʿmān</i> alone excludes this combination. On <i>A. cor.</i> see <span class=\"cit\">Post, p. 36</span>, who gives the Arabic name <span class=\"cit\">(Berggren, manuscript of the Deutsche Morgenländische Gesellschaft, s.v. <i>Anémone</i>; <i>Aramäische Pflanzennamen</i>, pp. 201, 380)</span>.",
+   "page": 165
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{3})",
+   "text": "Moreover, already on the report of Dioscorides (see below) one should not have doubted the occurrence of the lily in northern Palestine. The contrary statements of Leunis <span class=\"cit\">(§ 718)</span> and others are to be corrected; but on the other hand Hamburger, too <span class=\"cit\">(<i>Real-Encyclopädie</i>, s.v. <i>Lilie</i>)</span>, must be put right when he says, quite without reason, that the white lily “takes the first rank” in the valleys of Palestine.",
+   "page": 165
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{4})",
+   "text": "<span class=\"cit\">Lagarde, <i>Mittheilungen</i>, vol. 2, pp. 15 ff.; the dictionaries, s.v.; <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 46, pp. 117, 247.</span> The comparison with <i>shayish</i>, white marble, <i>shesh</i>, white cloth, <i>yashish</i>, old man <span class=\"cit\">(Meier, <i>Wurzelwörterbuch</i>, p. 81; Fürst and others)</span> is mistaken <span class=\"cit\">(Lagarde, <i>Mittheilungen</i>, vol. 2, p. 20)</span>. The combination of ܫܘܫܢ with <i>sūsan</i> is mistaken <span class=\"cit\">(Lagarde, loc. cit., p. 19)</span>; Joret, <i>Les plantes dans l’antiquité</i> <span class=\"cit\">(pp. xix, 163, 400)</span>, has several inaccuracies. [Erman, 29 August 1908: I believe that <i>shūshan</i> is a loanword from <i>sššn</i>, from a time when this had already been assimilated to <i>uswasn</i>. When it was taken over, which may have been caused by the ornamental use of the lotus, the word was then transferred to a native plant.] Coptic <i>shōshen</i> <span class=\"cit\">(Tschirch, vol. 1, p. 2470)</span>.",
+   "page": 165
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "Abraham ibn Ezra. <span class=\"cit\">Bacher, <i>Abraham Ibn Esra als Grammatiker</i>, p. 167.</span> See further below.",
+   "page": 166
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "<span class=\"cit\">Levy, <i>Targumwörterbuch</i></span>: “Lily, in general a flower provided with a calyx.” Levy means the corolla; the lily has no calyx.",
+   "page": 166
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{3})",
+   "text": "<span class=\"cit\">Schulthess, s.v.</span> ܫܘܫܢܬܐ, from Hos 14:6, Matt 6:28; ܫܘܫܢ, Susanna, Luke 8:3.",
+   "page": 166
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{4})",
+   "text": "ܫܘ̈ܫܢܐ [lilies], <span class=\"cit\">Budge, <i>The Book of Medicines</i>, vol. 1, p. 316, line 12</span>. ܫܘܫܢܬܐ ܕܫܝܢܐ, <span class=\"cit\">Syriac translation of Galen, pp. 39, 278</span>: <i>krinon</i> [lily]. ܡܫܚܐ ܕܫܘ̈ܫܢܐ [oil of lilies], <i>sūsinon</i> [lily ointment], <span class=\"cit\">Bar Bahlul, cols. 1318, 1741; Payne Smith</span>. Bar Bahlul puts ܫܘܫܢܐ ܐܪ̈ܓܘܢܝܬܐ [purple lilies] with ܡܥܝ̈ܠܬܐ [?]; hence this in Brun: <i>lilium</i> [lily].",
+   "page": 166
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{5})",
+   "text": "<span class=\"cit\">Maclean</span>: <i>shushana</i>, a lily. ܣܘܣܢܝ, dark purple. <i>saúsan</i>, <span class=\"cit\">Duval, <i>Les dialectes néo-araméens de Salamas</i>, p. 125, line 21</span>. <span class=\"cit\">Audo</span>: a plant with a bulb-like root and a white blossom.",
+   "page": 166
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{6})",
+   "text": "<span class=\"cit\">Fraenkel, <i>Aramäische Fremdwörter</i>, p. 143.</span> According to Delitzsch there are also two Assyrian plant names that should perhaps be mentioned, <i>shishnu</i> and <i>shīshānu</i>. <span class=\"cit\">Delitzsch, <i>Assyrisches Handwörterbuch</i>, p. 694</span>, <i>sheshanu</i>; <span class=\"cit\">Zimmern, <i>Akkadische Fremdwörter</i>, p. 58; Holma, <i>Kleine Beiträge</i>, p. 94</span>.",
+   "page": 166
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{7})",
+   "text": "<span class=\"cit\">Hübschmann, <i>Armenische Grammatik</i>, vol. 1, part 2, p. 314.</span>",
+   "page": 166
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{8})",
+   "text": "<span class=\"cit\">Lagarde, <i>Mittheilungen</i>, vol. 2, p. 18.</span>",
+   "page": 166
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{9})",
+   "text": "50:8. For פרח לבנון [blossom of Lebanon] in the same verse I conjecture פרח לבן [white blossom] <span class=\"cit\">(<i>Aramäische Pflanzennamen</i>, p. 319)</span>. In support of this, in Targum Yerushalmi on Gen 30:37 (for מקל לבנה [a rod of poplar] in the text), for חטר דפרח לבן [rod of white blossom] one should probably read חטר לבן דפרח [white rod of blossom]. In the similar description of the splendor of the sanctuary, Gabirol says <span class=\"cit\">(<i>Abudraham</i>, ed. Prins, p. 68)</span>: Happy the eye that has seen the lily of Sharon!",
+   "page": 166
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 528)</span>: — <b>167</b>, line 22: See <span class=\"cit\">vol. 2, p. 526</span>.",
+   "page": 167
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "Hence in modern Hebrew: No rose without thorns: אין שושנה בלא חוחים <span class=\"cit\">(<i>Ha-Kerem</i> 5648 [1887/88], p. 225)</span>.",
+   "page": 167
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{3})",
+   "text": "Today <i>Aloë vera</i> <span class=\"cit\">L.</span> is widespread in Palestine as an ornament of graves <span class=\"cit\">(Post, p. 783)</span>, but the grave plant of the Greeks, <i>Asphodelus ramosus</i> <span class=\"cit\">L. (see p. 154)</span>, also grows in Palestine.",
+   "page": 167
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 528)</span>: — <b>168</b>, line 6: See <span class=\"cit\">vol. 2, p. 526</span>.",
+   "page": 168
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "Midrash Tehillim and <i>Yalkut ha-Makhiri</i> on Ps 45:1; <span class=\"cit\"><i>Levy-Festschrift</i>, p. 241</span>, from Shabbat 30b; Pesachim 117a; Yalkut Shimoni on Kings, 227.{tn:n}",
+   "page": 168
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "So by comparison with Zohar 3:233b.",
+   "page": 169
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 528)</span>: — <b>170</b>: Ha-Reubeni, by letter: Others take <i>Pancratium maritimum</i> to be the <i>ḥavatzelet ha-Sharon</i>. In this sense modern Palestinian Hebrew, misled by Post, uses this word, which one often hears as a market cry. Ha-Reubeni stresses that <i>Pancr. mar.</i> is called <i>zanbaq</i>. In a lecture of 1924 <span class=\"cit\">(<i>Torreya</i>, New York, 25, March–April 1925)</span> Ha-Reubeni proposed <i>Anthemis</i> for the lilies of the field. He writes to me that in the neighborhood of Nineveh the Jews call the <i>Anthemis</i> <i>bebbuna ḥvara</i>, the white flower.",
+   "page": 170
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "3:233a, b. Compare Isaac ibn Sahula. <span class=\"cit\">Salfeld, <i>Hohelied</i>, p. 160.</span>",
+   "page": 170
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{3})",
+   "text": "סומקא כוורדא [red as the rose]. The <i>shoshana</i> is white and red <span class=\"cit\">(<i>Tikkunim</i>, fol. 43b)</span>.",
+   "page": 170
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{4})",
+   "text": "<span class=\"cit\">Post, p. 809</span>: <i>Narcissus Tazetta</i> <span class=\"cit\">L.</span> for <i>ḥavatzelet</i> — <span class=\"cit\">Post, p. 776: Furrer in Schenkel, <i>Bibel-Lexikon</i></span> — is as good as excluded by the history of the name narcissus <span class=\"cit\">(Post, pp. 174, 265)</span>.{tn:o}",
+   "page": 170
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{5})",
+   "text": "<span class=\"cit\">Ascherson and Schweinfurth, p. 149; <i>Zeitschrift des Deutschen Palästina-Vereins</i> 22, p. 68; Fonck, p. 56; Post, p. 777</span>: <i>Pancratium illyricum</i>, <span class=\"cit\">Forskål, p. 209</span>: <i>susann</i>.",
+   "page": 170
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{6})",
+   "text": "<span class=\"cit\">Harkavy, Festschrift, p. 72</span>: πορφυροῦν [purple].",
+   "page": 170
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "Mishnah Kilayim 5:8; Tosefta Kilayim 3 <span class=\"cit\">(p. 78, line 2)</span>. That the more specific Greek expression was adopted in Palestine is not surprising, by the analogy of <i>damaskēna</i> [damson plum], <i>kedros</i> [cedar], <i>nikolaos</i> [a kind of date], <i>persica</i> [peach] for native cultivated plants. Audo and Cardahi mistakenly take the royal lily to be <i>Nymphaea</i>.",
+   "page": 171
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "כשעוה וכקרמל [like wax and like <i>qarmel</i>], Tosefta Negaim 1 <span class=\"cit\">(p. 618, line 16)</span> and all the earlier editions of the Yerushalmi. The Tosefta also has the variant קורמן. R. Samson on Mishnah Negaim 11:4: וכקורמון; R. Asher on Sukkah <span class=\"cit\">(fol. 24c, Jerusalem)</span>: וכקורמיכ.<br>As L. Grünhut writes to me on 22 November 1907, some editions of the Targum read קרמולין for קרסולין in Isa 34:13, Hos 9:6. This reading, which is in any case wrong, is unknown to me. I had already marked קרסולין itself as suspect <span class=\"cit\">(<i>Aramäische Pflanzennamen</i>, p. 357)</span>. It is probably an old error for קרצובין or *קרטובין.",
+   "page": 171
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 528)</span>: — <b>172</b>, line 18: Bruno Meissner, 17 December 1923: <i>Lilium candidum</i> is represented on Assyrian reliefs of Ashurbanipal. Perhaps there was also a plant name <i>shushannu</i>, but this is uncertain.",
+   "page": 172
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "<span class=\"cit\">Bacher, <i>Palästinensische Amoräer</i>, vol. 2, p. 492, n. 3.</span> הרטיבו [make full of sap], Midrash Tehillim 80, beginning; מרטיבים [full of sap], Leviticus Rabbah 23:6; Song of Songs Rabbah 2:1 (§§1, 2, 3), 2:2 (§6); Rashi on Ps 45:1; Seliḥah 81 for the fifth of the days of penitence: כשיעזב דרכו כשושנה לרטוב [when he forsakes his way, to be full of sap like the lily].",
+   "page": 172
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{3})",
+   "text": "<span class=\"cit\">Bacher, loc. cit., p. 76</span>, from Song of Songs Rabbah 2:1; Midrash Tehillim 3 <span class=\"cit\">(§20, ed. Buber)</span>.{tn:p} Compare also ברכת בתולים [the blessing of virginity], <span class=\"cit\">Juglandaceae, walnut, p. 55</span>. The lily of the valleys = the soul: <span class=\"cit\"><i>Beḥinat Olam</i>, p. 52, ed. Hirschfeld</span>.",
+   "page": 172
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{4})",
+   "text": "<span class=\"cit\">Bacher, <i>Tannaiten</i>, vol. 2, pp. 3, 146.</span> Sifrei Devarim 10, 47; <span class=\"cit\">Midrash Tannaim, ed. Hoffmann, pp. 6, 23</span>; <span class=\"cit\">Pesikta de-Rav Kahana, fol. 179b</span>; Buber on Midrash Tehillim 11:6 and on <i>Yalkut ha-Makhiri</i>, Ps 80:1. Worked into a poem in <span class=\"cit\">Sachs, <i>Stimmen vom Jordan und Euphrat</i>, vol. 2, p. 63</span>, who here too, however, as always, puts rose for <i>shoshana</i>. <span class=\"cit\">Gamaliel di Monselice, <i>Pirkei Shirah</i>, fol. 96a, ed. Mantua.</span>",
+   "page": 172
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 528)</span>: — <b>173</b>: Judith, see <span class=\"cit\">vol. 2, p. 526</span>. — <span class=\"cit\">Maarsen, הערות בפי׳ הרמב״ן [notes on the commentary of Nahmanides], offprint from <i>Ha-Tzofeh</i>, p. 20</span>. — On the proper name <i>Shoshan</i>: Joseph b. <i>Shoshan</i>, <span class=\"cit\"><i>Revue des Études Juives</i> 84, pp. 19, 25</span>. — In Hungarian the pet name <i>Suska</i> is formed from the female name <i>Zsuzsanna</i>, and from it <i>suskás</i> = <i>effeminatus</i> [effeminate] <span class=\"cit\">(<i>Magyar Nyelv</i> 23, p. 54)</span>. — Among the Arabs Beirut is called the lily of Lebanon <span class=\"cit\">(<i>Sefer ha-Shanah</i>, vol. 1, p. 279)</span>.",
+   "page": 173
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "<span class=\"cit\">Lagarde, <i>Mittheilungen</i>, vol. 2, p. 21.</span> <i>Sūsanna</i>, <span class=\"cit\"><i>Onomastica</i> 56:19; 66:2; 179:34, ed. Lagarde</span>: <i>krinon</i>, <i>lilium</i> [lily]. The sister of Jeremiah <span class=\"cit\">(Nestle, <i>Vitae Prophetarum</i>, p. 51; Pitra, <i>Analecta Sacra</i>, vol. 2, p. 256)</span> = שושנה בת חלקיה [Susanna, daughter of Hilkiah], <span class=\"cit\"><i>Sefer Yuḥasin</i>, p. 238b, ed. London</span>; <span class=\"cit\"><i>Seder ha-Dorot</i>, year 3521 [241/240 BCE],{tn:q} vol. 1, p. 125, ed. Warsaw</span>; <span class=\"cit\">Jellinek, <i>Bet ha-Midrasch</i>, vol. 6, pp. 126 ff.</span> The Jewish sources are passed over in the article “Susanna” in the <i>Jewish Encyclopedia</i>.<br><span class=\"cit\">Fischer, <i>Daniel und die 3 Männer</i>, pp. 78 f.</span> Representations of Susanna are listed by Kisa, <i>Das Glas im Altertum</i> <span class=\"cit\">(vol. 3, pp. 872 f.)</span>. A glass bowl from the 4th century, <span class=\"cit\">fig. 369, p. 891</span>: with a long garment and half-raised arms. The two trees beside her indicate the garden in which she was held captive. This is incorrect: they are the trees from the trial! The legend of Susanna — says Kisa <span class=\"cit\">(p. 675)</span> — was, apart from its moral tendency, used by early Christian craftsmen, like the representations of Venus, to decorate toilet vessels.",
+   "page": 173
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{3})",
+   "text": "<span class=\"cit\"><i>Gallia Judaica</i>, p. 15; <i>Revue des Études Juives</i> 15, p. 122.</span> A suicide, Ibn Shoshan of Toledo: <span class=\"cit\"><i>Sefer Yuḥasin</i>, p. 230, ed. London</span>. On the Sassoon family: <span class=\"cit\"><i>Jewish Encyclopedia</i>, s.v. Bensasson; <i>Zeitschrift für hebräische Bibliographie</i> 1907, p. 100; Daiches, <i>The Jews in Babylonia</i> (1910), p. 20, n.</span> = שׂשׂוֹן [joy]! The Xusen family, a physician in 1380: <span class=\"cit\"><i>Zeitschrift für hebräische Bibliographie</i> (1914), p. 83, no. 394</span>.",
+   "page": 173
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{4})",
+   "text": "שישנא, <span class=\"cit\">Neubauer, <i>Mediaeval Jewish Chronicles</i>, vol. 1, p. 62, line 16; <i>Eshkol</i>, vol. 1, p. 8, line 5, ed. Auerbach</span>; ששנא, ששנאי, <span class=\"cit\">Neubauer, loc. cit., p. 187, line 26; vol. 2, p. 230, lines 17, 15; <i>Revue des Études Juives</i> 67, p. 289; <i>Zeitschrift für hebräische Bibliographie</i> 12, p. 51, lines 9, 15; Müller, <i>Mafteaḥ</i>, p. 63; <i>Arukh</i>, s.v.</span>",
+   "page": 173
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{5})",
+   "text": "<span class=\"cit\">Lagarde, <i>Mittheilungen</i>, vol. 2, p. 16.</span> So also in cuneiform. Biblical שושן [Susa] and from it שושנכיא [men of Susa], Ezra 4:9, and <span class=\"cit\">Gesenius, s.v.</span> Mishnah: Middot 1:3, Kelim 17:9. Talmud: see <span class=\"cit\">Jastrow, s.v.; Neubauer, <i>La géographie du Talmud</i>, p. 381</span>. In the riddle poem <span class=\"cit\">(Rosin, <i>Reime und Gedichte</i>, vol. 1, p. 145, n. 9)</span> עיר אסתר [Esther’s city] stands for lily.",
+   "page": 173
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "Theophrastus in Athenaeus 15 <span class=\"cit\">(689d)</span>, and Schweighaeuser on the passage. <span class=\"cit\">Hippocrates, vol. 2, p. 561, ed. Kühn</span>; from it <span class=\"cit\">Galen, vol. 19, p. 82</span>. — <span class=\"cit\">Galen, vol. 6, p. 220; vol. 19, p. 743.</span> Paul of Aegina, Stephanus of Byzantium and Eustathius in <span class=\"cit\">Dioscorides, vol. 2, p. 368</span>. <span class=\"cit\">Salmasius, <i>Exercitationes Plinianae</i>, p. 861, and <i>De homonymis hyles iatricae</i>, pp. 22, 23.</span> <i>Susinum</i> [lily ointment], <span class=\"cit\">Pliny, <i>Natural History</i> 13.2</span>.",
+   "page": 174
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "<span class=\"cit\">Bacher, <i>Palästinensische Amoräer</i>, vol. 3, p. 411</span>, from Leviticus Rabbah 23:6; Song of Songs Rabbah 2:2 (§6). The Midrash’s comparisons with the lily are worked into a poem in <span class=\"cit\">Sachs, <i>Stimmen vom Jordan und Euphrat</i>, vol. 2, pp. 159 f., and the note to it, p. 297</span>.",
+   "page": 174
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{3})",
+   "text": "חוֹחים is not, say, a thorn or prickle, but a thornbush.",
+   "page": 174
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "Targum on Song 2:1, 2. Song of Songs Zuta <span class=\"cit\">(p. 25, ed. Buber)</span>: If the rose sins, the wind shakes the thornbushes so that they prick it.",
+   "page": 175
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "<span class=\"cit\">Bacher, loc. cit., vol. 2, p. 498</span>, from Midrash Tehillim 1:20;{tn:r} Song of Songs Rabbah 2:1. Similarly <span class=\"cit\">Bacher, vol. 3, p. 384</span>; Song of Songs Rabbah, Berekhiah; Song of Songs Zuta <span class=\"cit\">(p. 25, ed. Buber)</span>.",
+   "page": 176
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "The face.",
+   "page": 177
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "The lips.",
+   "page": 177
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{3})",
+   "text": "The slender body.",
+   "page": 177
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{4})",
+   "text": "The breasts.",
+   "page": 177
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "ראשון אמצת לפרח שושנים [you made the first (month) strong for the flower of the lilies] — פרחי שושנה [flowers of the lily], Musaf, <i>ha-Ḥodesh</i>; שושנת העמקים [the lily of the valleys], Seliḥah no. 7, second day. — השושנה [the lily], Seliḥah no. 19, sixth day. — לחפש זכות קרוים שושנה [to seek out the merit of those who are called lily], Seliḥah 37, eve of Rosh Hashanah. — שושנת חוחים [lily of the thorns], Seliḥah 79, fifth day of penitence. — <span class=\"cit\"><i>Magyar Zsidó Szemle</i> 26, p. 33, n.</span>: They are the lilies, שארית ישראל תמימי דרך [the remnant of Israel, those whose way is blameless]. <span class=\"cit\">Poznanski, <i>Reshit Hityashvut ha-Kara'im</i>, p. 10.</span>",
+   "page": 179
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 528)</span>: — <b>180</b>, line 6 from below: <span class=\"cit\">Joseph, <i>Giv'at Sha'ul</i>, p. 198</span>: <i>shoshannim</i> = <i>veradim</i> [roses]; <span class=\"cit\">p. 297</span>: <i>shoshan ḥasadim</i> [lily of kindnesses].",
+   "page": 180
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 529)</span>: — <b>181</b>, line 10: <span class=\"cit\">Joseph, <i>Giv'at Sha'ul</i>, pp. 87, 136</span>.",
+   "page": 181
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{2})",
+   "text": "For the sake of the rhyme Samuel ha-Nagid combines lilies with בצר [to gather grapes] instead of with לקט [to pick] <span class=\"cit\">(Brody and Albrecht, p. 33, no. 26, line 4)</span>. For the sake of a wordplay the Biblical <i>sugah ba-shoshannim</i> [hedged with lilies] also turns up in him <span class=\"cit\">(p. 33, no. 27, line 5)</span>.",
+   "page": 181
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "Compare <span class=\"cit\">vol. 2, p. 231, line 5; vol. 1, no. 70, line 28, p. 100</span>.",
+   "page": 182
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "^{1})",
+   "text": "<span class=\"cit\">Manuscript of the <i>Divan</i>, Brody, vol. 1, notes, p. 205; <i>Ha-Goren</i> 7, p. 67, n. 35.</span> Already Gabirol <span class=\"cit\">(Dukes, <i>Shirei Shelomo</i>, p. 55, no. 53)</span>: the sky a flower bed, the stars lilies. <span class=\"cit\">Brody and Albrecht, p. 39.</span>",
+   "page": 183
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 529)</span>: — <b>184</b>: <i>Muscari</i>: illustration, <span class=\"cit\">Schlechtendal, 5th ed., vol. 3, p. 146</span>.",
+   "page": 184
+  }
+ ],
+ "warnings": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "So in the print. The verse on the high priest, with <i>shoshan</i> beside <i>netz</i>, is Ben Sira 50:8; the lily of 46:12 stands in the praise of the judges."
+  },
+  {
+   "id": "b",
+   "text": "So in the print; probably chapter 6 is meant, where sections 36 and 37 deal with the blessings over fragrant plants."
+  },
+  {
+   "id": "c",
+   "text": "So in the print; the second passage on the flower that changes its color stands in Zohar 3:107a."
+  },
+  {
+   "id": "d",
+   "text": "Löw’s leaves are those of another edition. In the usual pagination the passages cited here as 29b and 24a stand on fols. 27a and 22a."
+  },
+  {
+   "id": "e",
+   "text": "In Rashi’s commentary the words stand at Song 2:2."
+  },
+  {
+   "id": "f",
+   "text": "So in the print; probably 137 is meant instead of 13. The comparison of Israel among the multitude with the rose among the thorns stands in the portion Toledot of the Zohar."
+  },
+  {
+   "id": "g",
+   "text": "Probably Moses Cordovero’s work on the Kabbalah, <i>Pardes Rimmonim</i>; the title means “orchard of pomegranates.”"
+  },
+  {
+   "id": "h",
+   "text": "In the Hebrew (gate 1) these lines praise the prince Josiah: “the glory of the people of righteousness, like a lily among thorns.”"
+  },
+  {
+   "id": "i",
+   "text": "In the text on Sefaria the words stand in Midrash Tehillim 2:12, the section that Löw cites below for Levi."
+  },
+  {
+   "id": "j",
+   "text": "In the Hebrew (gate 49) it is the flower bed that laughs and weeps; the daughter of the vine, the wine, comes only in the next line."
+  },
+  {
+   "id": "k",
+   "text": "Here and below, volume, number, page and line without a title refer to Brody’s edition of Judah Halevi’s <i>Divan</i>."
+  },
+  {
+   "id": "l",
+   "text": "The Hebrew says: “and from what was left of the jars a miracle was done for the lilies,” that is, for Israel."
+  },
+  {
+   "id": "m",
+   "text": "The Hebrew has no lily here: the enemy thought to cut off “the flowers of delight” and to weigh out money for the treasury against “the hundred talents of the sockets,” the silver given for the Tabernacle (Exod 38:27)."
+  },
+  {
+   "id": "n",
+   "text": "In the current text the words stand in section 226."
+  },
+  {
+   "id": "o",
+   "text": "So in the print; probably Löw’s own <i>Aramäische Pflanzennamen</i> is meant, where p. 174 treats the <i>ḥavatzelet</i> and p. 265 the narcissus."
+  },
+  {
+   "id": "p",
+   "text": "So in the print; probably Psalm 1, section 20, is meant, as in the note to p. 176."
+  },
+  {
+   "id": "q",
+   "text": "In the text of <i>Seder ha-Dorot</i> on Sefaria the story of Susanna stands under the year 3330 [432/431 BCE]."
+  },
+  {
+   "id": "r",
+   "text": "On Sefaria the passage is Midrash Tehillim 1:18."
+  }
+ ],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "II",
+  "section": 5404,
+  "title": "Liliaceae",
+  "pages": [
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   144,
+   145,
+   146,
+   147,
+   148,
+   149,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157,
+   158,
+   159,
+   160,
+   161,
+   162,
+   163,
+   164,
+   165,
+   166,
+   167,
+   168,
+   169,
+   170,
+   171,
+   172,
+   173,
+   174,
+   175,
+   176,
+   177,
+   178,
+   179,
+   180,
+   181,
+   182,
+   183,
+   184,
+   185,
+   186,
+   187,
+   188,
+   189,
+   190,
+   191,
+   192,
+   193,
+   194,
+   195,
+   196,
+   197,
+   198,
+   199,
+   200,
+   201,
+   202,
+   203,
+   204,
+   205,
+   206,
+   207
+  ],
+  "itkin_srefs_count": 500,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}

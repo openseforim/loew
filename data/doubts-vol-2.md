@@ -17,9 +17,10 @@ with the text cited, words without an explanation.
 | Labiatae (Mint Family), 2: Hyssop | 84–106 | 91 | 40 |
 | Lauraceae (Laurel Family) | 107–124 | 68 | 32 |
 | Liliaceae (Lily Family), 1: Onion and Leek | 125–138 | 60 | 27 |
-| Liliaceae (Lily Family), 2: Garlic and Aloe | 138–152 | 55 | 33 |
+| Liliaceae (Lily Family), 2: Garlic and Aloe | 138–152 | 56 | 33 |
 | Liliaceae (Lily Family), 3: Asphodel and Autumn Crocus | 152–160 | 42 | 20 |
-| Total | | 584 | 268 |
+| Liliaceae (Lily Family), 4: The Lily | 160–184 | 39 | 48 |
+| Total | | 624 | 316 |
 
 ## Iridaceae (Iris Family): Iris and Saffron (pp. 1–28)
 
@@ -642,7 +643,8 @@ with the text cited, words without an explanation.
 - p. 142, ¶16: `ܩܢܝܐ[?] ܕܢܚܝܪܐ`: The scan has ܛܪܦܐ (Serto); so also Payne Smith col. 2340. The English has ܛܪܦܐ[?]. Corrected in the German: `ܩܢܝܐ[?] -> ܛܪܦܐ`.
 - p. 142, ¶16: `قصبة الانف`: The print has قضبة with a dot; قصبة (so Payne Smith col. 2340, and the transcription) is meant. No fix.
 - p. 142, ¶16: `ܫܘܦܬܐ ... ارنبة; ܛܪܦܐ ... قصبة الانف`: Payne Smith col. 2340 (from K.) gives the Arabic glosses the other way round: ܫܘܦܬܐ ܕܢܚܝܪܐ = قصبة الانف (imbrex nasi), ܛܪܦܐ ܕܢܚܝܪܐ = أرنبة الانف. Löw or the printer probably exchanged them. Left as printed; no translator's note.
-- p. 140, ¶8: `Pf. 410¹)`: The raised 1) after 410 is the mark of the footnote “šūm ha-ze’ēb”, not a part of the number. Corrected in the German: `410¹), -> 410note mark 1),`.
+- p. 140, ¶8: `Pf. 410¹)`: The raised 1) after 410 is the mark of the footnote “šūm ha-ze’ēb”, not a part of the number. Corrected in the German: `410¹), -> 410note mark 2),`.
+- p. 140, ¶8: `tūm^{2})`: Mark 2 of the page; it is 3 here, because the addendum of vol. IV has the first number. Corrected in the German: `<i>tūm</i>note mark 2 -> <i>tūm</i>note mark 3`.
 - p. 140, ¶10: `vor dem^{3})`: No mark here in the print; it belongs to “Pf. 410” in para 8. Corrected in the German: `vor demnote mark 3 [p. 141] -> vor dem [p. 141]`.
 - p. 141, ¶12: `³ J. Dem. III 50, ₁₃. ₁₅`: So in the print; the Tosefta is meant (Zuckermandel p. 50). Translator's note.
 - p. 141, ¶12: `¹⁷ b. 19ᵇ`: The quotation of Mishnah Eduyot 2:6 (crushed garlic) stands in Shabbat 19a in the Vilna edition; the discussion runs on to 19b. Left as printed.
@@ -762,3 +764,88 @@ with the text cited, words without an explanation.
 - p. 155, note 3: `ܕܐܣܦܩܐ[?] ܠܠܐ[?]`: The print has, from right to left, the word for paste and then of shoemakers. Corrected in the German: `ܕܐܣܦܩܐ[?] ܠܠܐ[?] -> ܬܬܐ ܕܐܫܟ̈ܦܐ`.
 - p. 155, note 3: `ܚܡܘܠܐ[?]`: So the print; Bar Bahlul col. 1429 has this entry with the note that S corrects it. Corrected in the German: `ܚܡܘܠܐ[?] -> ܥܝܙܘܢܐ`.
 - p. 155, note 3: `ܚܡܘܪܐ[?]`: The print has nun (ʿirona), as Löw's own romanization below. Corrected in the German: `ܚܡܘܪܐ[?] -> ܥܝܪܘܢܐ`.
+
+## Liliaceae (Lily Family), 4: The Lily (pp. 160–184)
+
+- p. 162, ¶10: `ܢܪܩܣܘܣ[?]`: The scan (Serto type) has ܢܪܩܝܣ. Corrected in the German: `ܢܪܩܣܘܣ[?] -> ܢܪܩܝܣ`.
+- p. 162, ¶10: `ܚܙ̈ܪܐ[?]`: The scan has ܚܪ̈ܨܢܐ; Löw names Syriac ḥarṣānā for Ornithogalum also elsewhere in vol. II. Corrected in the German: `ܚܙ̈ܪܐ[?] -> ܚܪ̈ܨܢܐ`.
+- p. 162, ¶10: `ܚܠܒܙܪܐ[?]`: The scan has ܚܠܒܝܨܐ (ḥelbīṣā, a known name of Ornithogalum in Löw). Corrected in the German: `ܚܠܒܙܪܐ[?] -> ܚܠܒܝܨܐ`.
+- p. 162, ¶11: `ܬܘܡܘܡܬܐ[?]`: The scan has ܬܘܡܘܬܐ. Corrected in the German: `ܬܘܡܘܡܬܐ[?] -> ܬܘܡܘܬܐ`.
+- p. 162, ¶11: `ܬܘܡܒܪ̈ܬܐ[?]`: The print has ܬܘܡܟܪ̈ܬܐ: the letter ends above in a round knob, as the kaph of ܡܠܟܐ in the note on p. 165; the beth of ܬܝܒܬܐ and ܥܒܕܝ on the same page has none. Löw also has ܬܘܡܟܪܬܐ elsewhere in the Flora. Corrected in the German: `ܬܘܡܒܪ̈ܬܐ[?] -> ܬܘܡܟܪ̈ܬܐ`.
+- p. 162, ¶12: `ܒܕ[?]`: The scan has ܥܒܕܝ (they that make). Corrected in the German: `ܒܕ[?] -> ܥܒܕܝ`.
+- p. 162, ¶12: `ܬܡܥܬܐ[?]`: The scan has ܬܝܒܬܐ (vomiting), the sense of emetikos. Corrected in the German: `ܬܡܥܬܐ[?] -> ܬܝܒܬܐ`.
+- p. 163, ¶31: `ܝܘܩܢܬܐ[?]`: The scan has ܝܩܘܢܬܐ. Corrected in the German: `ܝܘܩܢܬܐ[?] -> ܝܩܘܢܬܐ`.
+- p. 163, ¶31: `ܝܘܩܢܐ[?]`: The scan has ܝܩܘܢܕܐ, as the text (assimilation of the t) requires. Corrected in the German: `ܝܘܩܢܐ[?] -> ܝܩܘܢܕܐ`.
+- p. 163, ¶31: `Ber. r. 79, 7 Theod. ... דייקינטין`: So in the print. Theodor's edition has ודייקינתייה, the usual printed text ודיקניתא; דייקינטין is the form that Löw calls inexact, from the Revue des études juives. The English follows this.
+- p. 165, ¶43: `Nach Syn. III 17`: So in the print. The Lilium section of the Synopsis begins at III 171 and Löw cites III 174 below; a digit has probably fallen out. The Synopsis is not on disk.
+- p. 166, ¶45: `Sirach (46, 12`: So in the print. The verse on the high priest is Ben Sira 50:8; translator's note.
+- p. 166, ¶46: `durch des*)`: The scan has no note mark here. The text that the transcription hangs on it (note 19) is the end of note 3 of p. 165 (note 9 of the chapter), printed at the foot of p. 166. The mark goes out, and note 19 is joined to note 9 (next entry). Corrected in the German: `durch des*) -> durch des`.
+- p. 165, note 9: `mehrfache Ungenauig-`: The end of the note stands on p. 166 (see the entry before). The words are those of note 19 in piece 4.3: if its English is changed there, change it here too. Corrected in the German: `mehrfache Ungenauig- -> mehrfache Ungenauigkeiten. [E<small>RMAN</small> 29. VIII. 1908: Ich glaube <i>šūšan</i> ist Lehnwort aus <i>sššn</i> aus einer Zeit, wo man dies schon zu <i>uswasn</i> assimiliert hatte. Bei der Herübernahme, die durch die ornamentale Verwendung des Lotus verursacht sein kann, hat man das Wort dann auf eine einheimische Pflanze übertragen.] Koptisch <i>šōšen</i> (T<small>SCHIRCH</small> 1, 2470).`.
+- p. 168, ¶50: `Ber. VII 36 n. 113`: So in the print. Rosh on Berakhot chapter 6 deals with this matter; probably VI 36. Translator's note.
+- p. 168, ¶51: `die Staubfäden —.`: The quotation from Ibn Ezra has no closing mark in the print. The English closes it after the next sentence: Ibn Ezra on Song 5:13 (on disk) also refers the lilies to the scent, שושנים. בטוב הריח.
+- p. 168, ¶53: `3, 170ᵃ`: So in the print. The passage is Zohar 3:107a; translator's note.
+- p. 170, ¶57: `Tikkunim 29ᵇ`: Leaves of another edition (current: 27a; the next, 24a, is 22a); translator's note.
+- p. 170, ¶58: `Colchicum Steveni Knuth`: So in the print; the author of the name is Kunth, as Löw has it in the chapter on the autumn crocus. The English has the right form.
+- p. 161, ¶5: `[p. 161]^{1})`: addendum of vol. IV: not compared
+- p. 163, ¶22: `[p. 163]^{1})`: addendum of vol. IV: not compared
+- p. 164, ¶32: `[p. 164]^{1})`: addendum of vol. IV: not compared
+- p. 165, ¶43: `[p. 165]^{1})`: addendum of vol. IV: not compared
+- p. 167, ¶46: `[p. 167]^{1})`: addendum of vol. IV: not compared
+- p. 168, ¶50: `[p. 168]^{1})`: addendum of vol. IV: not compared
+- p. 170, ¶56: `[p. 170]^{1})`: addendum of vol. IV: not compared
+- p. 167, ¶48: `Sommerröschen`: So in the print. It renders שושנת השמש [of the sun], so probably Sonnenröschen (Helianthemum) is meant, a name that Löw has elsewhere in the Flora. English: sun rose.
+- p. 168, ¶50: `der die Blätter in Öl`: Leaves or petals: Emden's Migdal Oz and Lindau were not found on disk. English: leaves.
+- p. 171, ¶60: `שאהּ`: The print has no point in the last letter. Corrected in the German: `שאהּ -> שאה`.
+- p. 171, ¶60: `sie scheint krinon gelautet zu haben`: Yerushalmi Kilayim 5:7 on disk (Sefaria) reads קרינון, that is krinon. Löw's sentence is about an older text; no change.
+- p. 172, ¶62: `Coast of Arms`: So in the print; the English has Coat of Arms.
+- p. 172, ¶63: `-'ēdūt̠`: The print has the sign for ayin, not an apostrophe. Corrected in the German: `-'ēdūt̠ -> -ʿēdūt̠`.
+- p. 172, ¶63: `-'ēmek`: The print has the sign for ayin, not an apostrophe. Corrected in the German: `-'ēmek -> -ʿēmek`.
+- p. 172, ¶63: `ha'ămāḳīm`: The print has the sign for ayin, not an apostrophe. Corrected in the German: `ha'ămāḳīm -> haʿămāḳīm`.
+- p. 172, ¶63: `ja'ăḳōb`: The print has the sign for ayin, not an apostrophe. Corrected in the German: `ja'ăḳōb -> jaʿăḳōb`.
+- p. 175, ¶69: `Narzisse des Paradieses`: The Targum on disk (Song 2:1) reads כרקום, saffron crocus; Löw follows the reading נרקס, which he quotes in vol. II, p. 204 (Narcissus). No change.
+- p. 175, ¶69: `Raši HL 2, 1`: The words stand in Rashi on Song 2:2; translator's note.
+- p. 175, ¶69: `Exils.^{1)}`: The mark of the note “Targum HL 2, 1. 2” belongs here; see para 79. Corrected in the German: `Exils.^{1)} -> Exils.note mark 1`.
+- p. 175, ¶79: `saftvoll^{1}) [p. 176]`: The scan has no footnote mark at this place: the mark was hung on the end of the page. The print has it at Exils (para 69). Corrected in the German: `saftvollnote mark 1 [p. 176] -> saftvoll [p. 176]`.
+- p. 175, ¶70: `Sohar 1, 13 f.`: So in the print. Probably fol. 137: the words stand in the portion Toledot; translator's note.
+- p. 176, ¶79: `Vorschein.^{1)}`: The mark of the note “Bacher a. O. 2, 498” belongs here; see para 89. Corrected in the German: `Vorschein.^{1)} -> Vorschein.note mark 1`.
+- p. 176, ¶89: `pflücken^{1}) [p. 177]`: The scan has no footnote mark at this place: the mark was hung on the end of the page. The print has it at Vorschein (para 79). Corrected in the German: `pflückennote mark 1 [p. 177] -> pflücken [p. 177]`.
+- p. 176, ¶81: `M. Till. 2, 20`: So in the print; in the text on Sefaria R. Judan's words stand in 2:12. Buber's section number is not checked. Translator's note.
+- p. 176, ¶81: `M. Till. 2, 12. 79 n. 1 Buber`: So in the print; it is not clear what 79 counts (note 79?). Buber's edition is not on disk.
+- p. 177, ¶91: `Garten,^{1)}`: The mark of the note “Das Angesicht” belongs here; see para 99. Corrected in the German: `Garten,^{1)} -> Garten,note mark 1`.
+- p. 177, ¶92: `Lilien^{2)}`: The mark of the note “Die Lippen” belongs here; see para 99. Corrected in the German: `Lilien^{2)} -> Liliennote mark 2`.
+- p. 177, ¶93: `Palmen^{3)}`: The mark of the note “Der schlanke Leib” belongs here; see para 99. Corrected in the German: `Palmen^{3)} -> Palmennote mark 3`.
+- p. 177, ¶94: `Henna-Traube^{4)}`: The mark of the note “Die Brüste” belongs here; see para 99. Corrected in the German: `Henna-Traube^{4)} -> Henna-Traubenote mark 4`.
+- p. 177, ¶99: `Preß-^{1})^{2})^{3})^{4}) [p. 178]`: The scan has no footnote mark at this place: the mark was hung on the end of the page. The print has it at the verses of Judah Halevi (paras 91-94). Corrected in the German: `Preß-note mark 1note mark 2note mark 3note mark 4 [p. 178] -> Preß- [p. 178]`.
+- p. 177, ¶96: `Sohar chadasch 65ᶜ; Tikkunim 78ᵃ`: The play on sheshonim stands in Zohar Ḥadash (Aḥarei Mot; Midrash Ruth). It was not found in the Tikkunei Zohar; at about this leaf (Tikkun 38, which Cordovero cites as fol. 78b) stands another passage, on the five leaves of the lily among the thorns.
+- p. 179, ¶103: `steht.^{1)}`: The mark of the note “ראשון אמצת” belongs here; see para 111. Corrected in the German: `steht.^{1)} -> steht.note mark 1`.
+- p. 179, ¶111: `614):^{1}) [p. 180]`: The scan has no footnote mark at this place: the mark was hung on the end of the page. The print has it at steht (para 103). Corrected in the German: `614):note mark 1 -> 614):`.
+- p. 180, ¶114: `An hundert Talente`: Löw's free verse. The selicha (Siddur Ashkenaz, Fast of Esther, אתה האל עושה פלאות) reads: ודמה להכרית פרחי עדנים, זמם לשקול לגנזי אדונים, חליפי מאת ככרי אדנים. Translator's note.
+- p. 180, ¶120: `Die Propheten, ihr Elend die Allmacht zeigt ihnen`: The syntax and the pronouns are ambiguous (whose misery; whom the lilies serve). Kalir's Hebrew is not on disk.
+- p. 180, ¶137: `duftiges Gewand`: Taken as “airy”; “fragrant” is possible. The Hebrew is not on disk.
+- pp. 172, 173, 180, 181, ¶61: `Nachtrag (Bd. IV, S. 528)`: addendum of vol. IV: not compared
+- p. 175, ¶71: `Park der Granaten das Buch wird genannt`: Probably Cordovero's Pardes Rimmonim (translator's note says probably). Geiger's Melo Chofnajim, with Delmedigo's Hebrew, is not on disk.
+- p. 183, ¶205: `Adjektivum אימה!`: The print has איומה here (and אימה in the quotation above it). Ibn Ezra on Eccl 5:1 has אויימה. Corrected in the German: `Adjektivum אימה! -> Adjektivum איומה!`.
+- p. 183, ¶193: `Philipp Nicolai (1551—1608)`: So in the print. Nicolai was born in 1556 (general knowledge; no translator’s note).
+- p. 184, ¶212: `[p. 184]^{1})`: The mark belongs to the addendum on Muscari (vol. IV, p. 529) and is hung on the start of the page, here in the middle of the poem. No fix.
+- p. 166, note 13: `ܫܘ̈ܫܢܐ [?], B`: The transcription agrees with the print; only the mark goes. Corrected in the German: `ܫܘ̈ܫܢܐ [?], B<small> -> ܫܘ̈ܫܢܐ, B<small>`.
+- p. 166, note 13: `ܫܘܫܢܬܐ ܕܡܠܟܐ [?]`: The second word is ܕܫܝܢܐ in the print (dalath, shin, yudh, nun, alaph), not ܕܡܠܟܐ. The sense (“of peace”, cultivated) is not given in the English. Corrected in the German: `ܫܘܫܢܬܐ ܕܡܠܟܐ [?] -> ܫܘܫܢܬܐ ܕܫܝܢܐ`.
+- p. 166, note 13: `ܫܘ̈ܫܢܐ ܕܣܘܣܝܢܐ [?]`: The print has ܡܫܚܐ ܕܫܘ̈ܫܢܐ, oil of lilies; so also Löw, Aramäische Pflanzennamen, p. 380, from Bar Bahlul. Corrected in the German: `ܫܘ̈ܫܢܐ ܕܣܘܣܝܢܐ [?] -> ܡܫܚܐ ܕܫܘ̈ܫܢܐ`.
+- p. 166, note 13: `ܡܣܬܟܠܬܐ [?]`: Read on the enlarged scan as ܡܥܝ̈ܠܬܐ (mim, ʿe, yudh with seyame, lamadh, taw, alaph; the small tooth could also be a nun). Not found as a head word in Payne Smith or in Bar Bahlul (cols. 1125–1128 were read), so the mark stays. Corrected in the German: `ܡܣܬܟܠܬܐ [?] -> ܡܥܝ̈ܠܬܐ [?]`.
+- p. 166, note 14: `ܣܘܣܣܢܝ [?]`: The print has one semkath in the middle: ܣܘܣܢܝ. Corrected in the German: `ܣܘܣܣܢܝ [?] -> ܣܘܣܢܝ`.
+- p. 167, note 21: `אין שושנה, בלא חוחים`: The print has no comma (a speck under the he). Corrected in the German: `שושנה, בלא -> שושנה בלא`.
+- p. 168, note 24: `Jalk. Kön. 227`: On disk the words stand in section 226; translator's note.
+- p. 168, note 24: `Midr. und Machiri, Ps. 45, 1`: The wordplay shoshanim / sheshonim was not found in Midrash Tehillim 45 on disk; the Makhiri was not opened.
+- p. 170, note 28: `Tikkunim 43ᵇ`: The text on disk has no leaf numbers; the white and red shoshana stands in Tikkunei Zohar in several places.
+- p. 170, note 29: `P. 174. 265`: So in the print; probably Pf. (Aramäische Pflanzennamen): seen there, p. 174 is the article Colchicum with ḥavatzelet, p. 265 Narcissus. Translator’s note.
+- p. 171, note 33: `וכקורמיכ`: So in the print, with a kaf at the end. The Tosefot ha-Rosh on Sukkah (Otzaria text) has וכקורמיל, so a lamed is probably meant. “Jerusalem” is taken as the place of the edition.
+- p. 171, note 33: `קרמל`: The Tosefta on disk (Negaim 1:3) has קורמן, the variant that Löw names. The sense of the word is Löw's question in paragraph 60; no gloss.
+- p. 172, note 36: `M. Till. 3. § 20 Buber`: So in the print; probably 1, § 20, as in the note to p. 176. On disk (Sefaria) the words are 1:18. Translator's notes.
+- p. 172, note 37: `M. Till. 11, 6`: On disk (Sefaria) the seven groups of the righteous stand in 11:7; Löw follows Buber's count.
+- p. 173, note 39: `Jahr 3521`: So in the print. In the text on disk the story stands under the year 3330; translator's note.
+- p. 173, notes 39, 40: `Juchasin 238ᵇ, 230 London`: Sefer Yuḥasin is not in the Sefaria folder: not checked.
+- p. 179, note 52: `Selicha Nr. 7, 19, 37, 79; note 35: Selicha 81`: The numbers are those of an edition that is not on disk. Musaf for ha-Ḥodesh was found (Siddur Sefard); no. 37 is there as לחפש זכות כנויים קרואים שושנה. The Hebrew of Selicha 81 was not found: its gloss follows the words only.
+- p. 181, ¶161: `In ihren Gärten`: “Her” or “their”; the Hebrew is not on disk. Taken as the bride's.
+- p. 182, ¶163: `Samuel ha-Nagid`: A contemporary of Judah Halevi, so not the poet Samuel ha-Nagid of note 55; probably Samuel b. Ḥananiah in Egypt (general knowledge; no translator's note).
+- p. 183, ¶207: `Aloë`: In a list of fragrant plants beside henna: rendered “aloes” (the Biblical word, not the aloe plant). The Hebrew is not on disk.
+- p. 184, ¶223: `zu Juda's Festen`: “Festivals” or “strongholds” (as in paragraph 217). The Hebrew is not on disk.
+- pp. 161-184, notes 1, 2, 5, 6, 20, 23, 26, 34, 38, 53, 54, 58: `Nachtrag (Bd. IV, S. 528, 529)`: addendum of vol. IV: not compared

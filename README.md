@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 58%: Vol. I; Vol. II, pp. 1–160; Vol. IV, chapters 1–40
+- **Status:** In progress · about 59%: Vol. I; Vol. II, pp. 1–184; Vol. IV, chapters 1–40
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -108,6 +108,7 @@ are cut into chapters of the site (`PARTS` in `scripts/segments.py`).
 | Liliaceae (Lily Family), 1: Onion and Leek | 125–138 | 217 | [folder](data/entries/ii-liliaceae-1/) |
 | Liliaceae (Lily Family), 2: Garlic and Aloe | 138–152 | 220 | [folder](data/entries/ii-liliaceae-2/) |
 | Liliaceae (Lily Family), 3: Asphodel and Autumn Crocus | 152–160 | 131 | [folder](data/entries/ii-liliaceae-3/) |
+| Liliaceae (Lily Family), 4: The Lily | 160–184 | 401 | [folder](data/entries/ii-liliaceae-4/) |
 
 Made in the same way as volume I; [data/doubts-vol-2.md](data/doubts-vol-2.md) lists the open places.
 
