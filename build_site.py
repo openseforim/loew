@@ -1175,8 +1175,11 @@ def abbreviations_html() -> str:
     table = json.loads((ROOT / "abbreviations.json").read_text(encoding="utf-8"))["items"]
     basis = {"Löw list": "Löw", "general knowledge": "general", "unknown": "?"}
     kinds = {"general": "General", "source": "Primary source", "bibliography": "Bibliography"}
+    def raised(abbr: str) -> str:  # "Hehn^{8}" -> the number of the edition, raised
+        return re.sub(r" ?\^\{(\d+)\}", r"<sup>\1</sup>", html.escape(abbr))
+
     rows = "".join(
-        f'<tr><td>{html.escape(r["abbr"])}</td><td>{html.escape(r["expansion"] or "—")}</td>'
+        f'<tr><td>{raised(r["abbr"])}</td><td>{html.escape(r["expansion"] or "—")}</td>'
         f'<td>{kinds[r["kind"]]}</td><td>{basis[r["basis"]]}</td><td>{", ".join(r["pages"])}</td></tr>'
         for r in sorted(table.values(), key=lambda r: r["abbr"].casefold()))
     body = f"""{header("abbreviations.html")}
