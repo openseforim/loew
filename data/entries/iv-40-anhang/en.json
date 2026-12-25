@@ -782,7 +782,7 @@
    "marker": "",
    "page": 472,
    "para": 92,
-   "text": "1. <i>krinon</i> <span class=\"cit\">(<i>Flora</i>, vol. 2, pp. 165, 207)</span>, 2. <i>leirion</i>."
+   "text": "1. <i>krinon</i>{tn:a} <span class=\"cit\">(<i>Flora</i>, vol. 2, pp. 165, 207)</span>, 2. <i>leirion</i>."
   },
   {
    "type": "body",
@@ -964,7 +964,7 @@
    "marker": "",
    "page": 473,
    "para": 102,
-   "text": "12. <i>pitys</i>, <i>Pinus Pinea</i> <span class=\"cit\">L.</span>, stone pine, <i>arza</i> <span class=\"cit\">(<i>Flora</i>, vol. 1, pp. 20, 28, 42)</span>."
+   "text": "12. <i>pitys</i>, <i>Pinus Pinea</i> <span class=\"cit\">L.</span>, stone pine, <i>arza</i> <span class=\"cit\">(<i>Flora</i>, vol. 1, pp. 20, 28, 42)</span>{tn:b}."
   },
   {
    "type": "body",
@@ -1062,14 +1062,14 @@
    "marker": "",
    "page": 474,
    "para": 113,
-   "text": "23. <i>schinon</i>, <i>Pistacia Lentiscus</i> <span class=\"cit\">L.</span>, mastic tree, <i>ilana dekia</i> <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 196)</span>."
+   "text": "23. <i>schinon</i>{tn:c}, <i>Pistacia Lentiscus</i> <span class=\"cit\">L.</span>, mastic tree, <i>ilana dekia</i> <span class=\"cit\">(<i>Flora</i>, vol. 1, p. 196)</span>."
   },
   {
    "type": "body",
    "marker": "",
    "page": 474,
    "para": 114,
-   "text": "24. <i>melon</i>, <i>Pirus Malus</i> <span class=\"cit\">L.</span>, apple, <i>ḥabbusha, ḥazzura</i> <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 2)</span>."
+   "text": "24. <i>melon</i>, <i>Pirus Malus</i> <span class=\"cit\">L.</span>, apple, <i>ḥabbusha, ḥazzura</i> <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 2)</span>{tn:d}."
   },
   {
    "type": "body",
@@ -1356,7 +1356,7 @@
    "marker": "",
    "page": 476,
    "para": 144,
-   "text": "2. In Aramaic form: עטדה [boxthorn], בטחיה (plural) [watermelons], בצליא (plural) [onions], הלאה, read, following the word of the text, <i>ela</i> [terebinth]; הלבניה [galbanum], כובין [thorns], כתנה, כתנים [flax], לבן TW <i>livne</i>, לוז, לוזין [almond], סופה [reed], סניה [bramble], סערה, סעריה, סערין (plural) [barley], עדשוי [lentils], קשואיה (plural) [cucumbers], שוכין (plural) (Arabic!) TW <i>kotz, kotzim</i> [thorns]; תומיה (plural) [garlic]."
+   "text": "2. In Aramaic form: עטדה [boxthorn], בטחיה (plural) [watermelons], בצליא (plural) [onions], הלאה, read, following the word of the text, <i>ela</i> [terebinth]; הלבניה [galbanum], כובין [thorns], כתנה, כתנים [flax], לבן TW{tn:e} <i>livne</i>, לוז, לוזין [almond], סופה [reed], סניה [bramble], סערה, סעריה, סערין (plural) [barley], עדשוי [lentils], קשואיה (plural) [cucumbers], שוכין (plural) (Arabic!) TW <i>kotz, kotzim</i> [thorns]; תומיה (plural) [garlic]."
   },
   {
    "type": "body",
@@ -1426,7 +1426,7 @@
    "marker": "",
    "page": 476,
    "para": 148,
-   "text": "<i>adoriu</i>: Dioscorides <span class=\"cit\">(vol. 1, p. 281, ed. Sprengel; vol. 2, p. 209, ed. Wellmann)</span>{tn:a}, <i>gingidion</i>. Perhaps Syriac אדלא? <span class=\"cit\">(<i>Aramäische Pflanzennamen</i>, p. 114)</span> —"
+   "text": "<i>adoriu</i>: Dioscorides <span class=\"cit\">(vol. 1, p. 281, ed. Sprengel; vol. 2, p. 209, ed. Wellmann)</span>{tn:f}, <i>gingidion</i>. Perhaps Syriac אדלא? <span class=\"cit\">(<i>Aramäische Pflanzennamen</i>, p. 114)</span> —"
   },
   {
    "type": "body",
@@ -2238,7 +2238,7 @@
    "marker": "",
    "page": 480,
    "para": 154,
-   "text": "The 88 Punic plant names in alphabetical order:{tn:b}"
+   "text": "The 88 Punic plant names in alphabetical order:{tn:g}"
   },
   {
    "type": "body",
@@ -2870,10 +2870,30 @@
  "trans_notes": [
   {
    "id": "a",
-   "text": "So Löw prints it; <i>gingidion</i> stands in vol. 1, p. 209, of Wellmann’s edition (see no. 79 of the Punic list below)."
+   "text": "The numbers that begin here follow the order in which the plants stand in the poem translated above."
   },
   {
    "id": "b",
+   "text": "The volume is wrong: these pages of vol. 1 are about eye paint and truffles. Probably vol. 3 is meant, where the conifers are treated and p. 42 has the stone pine."
+  },
+  {
+   "id": "c",
+   "text": "In the poem above this is the “rush” from the field of Perses: the translation takes the word as the name of the rush, Löw here as that of the mastic tree."
+  },
+  {
+   "id": "d",
+   "text": "Probably p. 212 is meant, where the section on the apple begins; p. 2 is about melons."
+  },
+  {
+   "id": "e",
+   "text": "TW here and below probably stands for <i>Textwort</i>, the word of the Hebrew Bible that the translation renders."
+  },
+  {
+   "id": "f",
+   "text": "So Löw prints it; <i>gingidion</i> stands in vol. 1, p. 209, of Wellmann’s edition (see no. 79 of the Punic list below)."
+  },
+  {
+   "id": "g",
    "text": "In this list, a volume and page without a title refer to Wellmann’s edition of Dioscorides."
   }
  ],

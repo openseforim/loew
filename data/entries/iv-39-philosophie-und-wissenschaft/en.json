@@ -61,7 +61,7 @@
    "marker": "",
    "page": 431,
    "para": 2,
-   "text": "<i>h)</i> Jacob Albalag."
+   "text": "<i>h)</i> Jacob Albalag{tn:a}."
   },
   {
    "type": "body",
@@ -670,7 +670,7 @@
    "marker": "",
    "page": 436,
    "para": 22,
-   "text": "The transition from plant to animal is formed by the coral <span class=\"cit\">(<i>Emunah Ramah</i>, p. 31; Albo 3:1:3, p. 5, ed. Husik)</span>,{tn:a} which is Aristotelian."
+   "text": "The transition from plant to animal is formed by the coral <span class=\"cit\">(<i>Emunah Ramah</i>, p. 31; Albo 3:1:3, p. 5, ed. Husik)</span>,{tn:b} which is Aristotelian."
   },
   {
    "type": "heading",
@@ -2854,7 +2854,7 @@
    "marker": "",
    "page": 453,
    "para": 105,
-   "text": "Our Sages also established how many species of plants there are, and teach that the herbs are 1290 in number (according to the <i>Sefer Yetzirah</i> there are 2100), corresponding to the word <i>eretz</i> [earth].{tn:b}"
+   "text": "Our Sages also established how many species of plants there are, and teach that the herbs are 1290 in number (according to the <i>Sefer Yetzirah</i> there are 2100), corresponding to the word <i>eretz</i> [earth].{tn:c}"
   },
   {
    "type": "body",
@@ -2896,7 +2896,7 @@
    "marker": "",
    "page": 453,
    "para": 105,
-   "text": "Likewise there are 10 kinds of cedar, and our Sages say: When the Holy One — blessed be He — said at the creation of the trees “after their kinds,” the herbs drew a conclusion with regard to themselves: If God prescribes “after their kinds” to the trees, which do not appear in a mixture and are recognizable by their fruits, how much more does this hold for us!{tn:c}"
+   "text": "Likewise there are 10 kinds of cedar, and our Sages say: When the Holy One — blessed be He — said at the creation of the trees “after their kinds,” the herbs drew a conclusion with regard to themselves: If God prescribes “after their kinds” to the trees, which do not appear in a mixture and are recognizable by their fruits, how much more does this hold for us!{tn:d}"
   },
   {
    "type": "body",
@@ -3001,7 +3001,7 @@
    "marker": "",
    "page": 454,
    "para": 111,
-   "text": "17th century. Tobias Cohen of Metz <span class=\"cit\">(Zunz, <i>Gesammelte Schriften</i>, vol. 1, p. 193)</span> comes to speak of remedies too in his medical work <i>Ma'aseh Tuviyah</i> [Work of Tobias], printed in 1697,{tn:d} and in an appendix treats 40 plants as foods and remedies."
+   "text": "17th century. Tobias Cohen of Metz <span class=\"cit\">(Zunz, <i>Gesammelte Schriften</i>, vol. 1, p. 193)</span> comes to speak of remedies too in his medical work <i>Ma'aseh Tuviyah</i> [Work of Tobias], printed in 1697,{tn:e} and in an appendix treats 40 plants as foods and remedies."
   },
   {
    "type": "body",
@@ -3540,7 +3540,7 @@
    "marker": "",
    "page": 459,
    "para": 131,
-   "text": "At the end he adds two plant names: סלרין, <span class=\"cit\">Leviticus Rabbah 34</span>,{tn:e} which, however, he already omits, rightly, in the German translation <span class=\"cit\">(p. 319)</span>, and sage, Arabic <i>miryamīyye</i>, common in the land, especially toward Hebron."
+   "text": "At the end he adds two plant names: סלרין, <span class=\"cit\">Leviticus Rabbah 34</span>,{tn:f} which, however, he already omits, rightly, in the German translation <span class=\"cit\">(p. 319)</span>, and sage, Arabic <i>miryamīyye</i>, common in the land, especially toward Hebron."
   },
   {
    "type": "body",
@@ -3603,7 +3603,7 @@
    "marker": "",
    "page": 459,
    "para": 134,
-   "text": "To characterize Duschak’s method, [p. 460] let a single example, from p. 63, be quoted verbatim: “<span class=\"cit\">Eruvin 53a</span>{tn:f} states: R. Ashi says, the Sabbath distance is measured with a cord of אפסקימא . . . ."
+   "text": "To characterize Duschak’s method, [p. 460] let a single example, from p. 63, be quoted verbatim: “<span class=\"cit\">Eruvin 53a</span>{tn:g} states: R. Ashi says, the Sabbath distance is measured with a cord of אפסקימא . . . ."
   },
   {
    "type": "body",
@@ -3785,7 +3785,7 @@
    "marker": "",
    "page": 461,
    "para": 143,
-   "text": "The newly awakened life in Palestine has furthered botany through Aaron Aaronsohn <span class=\"cit\">(died 1918{tn:g}; <i>Encyclopaedia Judaica</i>, vol. 1, p. 92; <i>Ha-Sadeh</i> [The Field] 9, p. 608)</span> <span class=\"cit\">(see below)</span>."
+   "text": "The newly awakened life in Palestine has furthered botany through Aaron Aaronsohn <span class=\"cit\">(died 1918{tn:h}; <i>Encyclopaedia Judaica</i>, vol. 1, p. 92; <i>Ha-Sadeh</i> [The Field] 9, p. 608)</span> <span class=\"cit\">(see below)</span>."
   },
   {
    "type": "body",
@@ -5012,30 +5012,34 @@
  "trans_notes": [
   {
    "id": "a",
-   "text": "In Albo’s <i>Sefer ha-Ikkarim</i> (3:1) the coral stands between the mineral and the plant; what stands between the plant and the animal is the sea sponge."
+   "text": "A slip for Isaac Albalag, as the heading of the section and the text there have it (pp. 445 f.)."
   },
   {
    "id": "b",
-   "text": "The letters of ארץ, with the <i>alef</i> counted as a thousand (<i>elef</i>): 1000 + 200 + 90 = 1290."
+   "text": "In Albo’s <i>Sefer ha-Ikkarim</i> (3:1) the coral stands between the mineral and the plant; what stands between the plant and the animal is the sea sponge."
   },
   {
    "id": "c",
-   "text": "Chullin 60a; the verse that the Prince of the World speaks is Ps 104:31."
+   "text": "The letters of ארץ, with the <i>alef</i> counted as a thousand (<i>elef</i>): 1000 + 200 + 90 = 1290."
   },
   {
    "id": "d",
-   "text": "So Löw prints it here; elsewhere in the <i>Flora</i> he gives 1707 as the year of the book (vol. 3, pp. 374, 387, 405)."
+   "text": "Chullin 60a; the verse that the Prince of the World speaks is Ps 104:31."
   },
   {
    "id": "e",
-   "text": "סלרין is not a plant: the <i>Arukh</i> (s.v. סלרין) quotes it from Leviticus Rabbah and explains it as the wages of a worker."
+   "text": "So Löw prints it here; elsewhere in the <i>Flora</i> he gives 1707 as the year of the book (vol. 3, pp. 374, 387, 405)."
   },
   {
    "id": "f",
-   "text": "So Löw prints it (“Erubin 53, 1”), quoting Duschak; the words stand in Eruvin 58a."
+   "text": "סלרין is not a plant: the <i>Arukh</i> (s.v. סלרין) quotes it from Leviticus Rabbah and explains it as the wages of a worker."
   },
   {
    "id": "g",
+   "text": "So Löw prints it (“Erubin 53, 1”), quoting Duschak; the words stand in Eruvin 58a."
+  },
+  {
+   "id": "h",
    "text": "So Löw prints it; Aaronsohn died in May 1919, as the biography that Löw quotes below (p. 463) says."
   }
  ],

@@ -1489,7 +1489,7 @@
    "marker": "",
    "page": 359,
    "para": 130,
-   "text": "<span class=\"cit\">Vol. 2, p. 151</span>:"
+   "text": "<span class=\"cit\">Vol. 2, p. 151</span>{tn:c}:"
   },
   {
    "type": "body",
@@ -1517,7 +1517,7 @@
    "marker": "",
    "page": 359,
    "para": 134,
-   "text": "We want to eat nothing, only with the blood!{tn:c}"
+   "text": "We want to eat nothing, only with the blood!{tn:d}"
   },
   {
    "type": "body",
@@ -1748,7 +1748,7 @@
    "marker": "",
    "page": 360,
    "para": 166,
-   "text": "Judah b. Isaac ben Shabbetai — first half of the 13th century — in <i>Minḥat Yehudah ha-nashim</i>{tn:d} <span class=\"cit\">(ed. Constantinople, 1543 (?), fol. 14a = <i>Taam Zekenim</i>, p. 8)</span>:"
+   "text": "Judah b. Isaac ben Shabbetai — first half of the 13th century — in <i>Minḥat Yehudah ha-nashim</i>{tn:e} <span class=\"cit\">(ed. Constantinople, 1543 (?), fol. 14a = <i>Taam Zekenim</i>, p. 8)</span>:"
   },
   {
    "type": "body",
@@ -1832,7 +1832,7 @@
    "marker": "",
    "page": 361,
    "para": 178,
-   "text": "Was the red thread tied to the hand, or was it to the lip?"
+   "text": "Was the red thread tied to the hand{tn:f}, or was it to the lip?"
   },
   {
    "type": "body",
@@ -1867,7 +1867,7 @@
    "marker": "",
    "page": 361,
    "para": 183,
-   "text": "To be cited here are: Judg 9:2,{tn:e} 1 Kgs 14:9{tn:f} = 2 Chr 25:18; further the axe and the trees (Genesis Rabbah 5, end; <span class=\"cit\"><i>Beit ha-Midrash</i>, vol. 2, p. 25, <i>Midrash Konen</i>; Sachs, <i>Stimmen vom Jordan und Euphrat</i>, vol. 2, p. 111: the shaft to the iron; Grimm, <i>Märchen</i>, <i>Anmerkungen</i>, vol. 4, pp. 318, 337, 413; B. Heller</span>); and also Hadrian and the old man who plants trees (Leviticus Rabbah 25:5)."
+   "text": "To be cited here are: Judg 9:2,{tn:g} 1 Kgs 14:9{tn:h} = 2 Chr 25:18; further the axe and the trees (Genesis Rabbah 5, end; <span class=\"cit\"><i>Beit ha-Midrash</i>, vol. 2, p. 25, <i>Midrash Konen</i>; Sachs, <i>Stimmen vom Jordan und Euphrat</i>, vol. 2, p. 111: the shaft to the iron; Grimm, <i>Märchen</i>, <i>Anmerkungen</i>, vol. 4, pp. 318, 337, 413; B. Heller</span>); and also Hadrian and the old man who plants trees (Leviticus Rabbah 25:5)."
   },
   {
    "type": "body",
@@ -1944,7 +1944,7 @@
    "marker": "",
    "page": 361,
    "para": 188,
-   "text": "Hillel and Shammai understood the language of the palms (Tractate Soferim 16;{tn:g} <span class=\"cit\">Müller on the passage, p. 219 German, also Geonic material from <i>Teshuvot ha-Geonim</i>, ed. Lyck, no. 33, p. 13, Sherira and Mar Abraham; Kohut, <i>Aruch completum</i>, vol. 6, p. 31; Scheftelowitz, <i>Altpalästinischer Bauernglaube</i>, p. 20</span>)."
+   "text": "Hillel and Shammai understood the language of the palms (Tractate Soferim 16;{tn:i} <span class=\"cit\">Müller on the passage, p. 219 German, also Geonic material from <i>Teshuvot ha-Geonim</i>, ed. Lyck, no. 33, p. 13, Sherira and Mar Abraham; Kohut, <i>Aruch completum</i>, vol. 6, p. 31; Scheftelowitz, <i>Altpalästinischer Bauernglaube</i>, p. 20</span>)."
   },
   {
    "type": "body",
@@ -2035,7 +2035,7 @@
    "marker": "",
    "page": 362,
    "para": 195,
-   "text": "Symbolic language of plants, for example Rabbi’s hints by means of radish etc.: <span class=\"cit\">B. Heller, <i>Bedeutung des Antarromans</i>, p. 41</span>."
+   "text": "Symbolic language of plants, for example Rabbi’s hints by means of radish{tn:j} etc.: <span class=\"cit\">B. Heller, <i>Bedeutung des Antarromans</i>, p. 41</span>."
   },
   {
    "type": "heading",
@@ -2112,7 +2112,7 @@
    "marker": "",
    "page": 363,
    "para": 201,
-   "text": "And truly, we gave David grace from us: O you mountains, sing praise with him, and you birds!{tn:h} <span class=\"cit\">(Geiger, <i>Was hat Mohammed</i>, p. 183)</span>."
+   "text": "And truly, we gave David grace from us: O you mountains, sing praise with him, and you birds!{tn:k} <span class=\"cit\">(Geiger, <i>Was hat Mohammed</i>, p. 183)</span>."
   },
   {
    "type": "body",
@@ -2211,7 +2211,7 @@
    "type": "footnote",
    "kind": "addendum",
    "marker": "^{1})",
-   "text": "Addendum <span class=\"cit\">(vol. 4, p. 586)</span>: <b>358</b>: Naphtali Herz Imber, translator into Hebrew of the famous English rendering of the wine songs of Omar Khayyam: הכוס מאת המשורר הפרסי ... אמר קיים מתורגם עברית מאת נפתלי הערץ אימבער „בעל התקוה“ [The Cup, by the Persian poet ... Omar Khayyam, translated into Hebrew by Naphtali Herz Imber, “author of <i>Hatikvah</i>”]. The Rubaiyat of Omar Khayyam .... New-York — 1905 — XIV + 42 pp. With a foreword by Joseph Jacobs and a poem (also on wine) dedicated to the translator by G. A. Kohut. Page IX contains a poem of 5 stanzas (הגביע [The Goblet]) on wine by Imber himself. Page X a poetic dedication to Omar by Imber, with an English rendering. Then follows a poem with the heading למלאות הגליון [To fill the sheet], a translation of Carmen Sylva’s הגפן בוכיה [The vine weeps]. A second Hebrew translation of the English original of Edward FitzGerald, by Joseph Massel, appeared in Manchester. — Joseph Ezobi (13th century, <span class=\"cit\"><i>Encyclopaedia Judaica</i>, vol. 6, p. 778</span>) in <i>Ka'arat Kesef</i> <span class=\"cit\">(fols. 16b and 21a)</span>:{tn:i}",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 586)</span>: <b>358</b>: Naphtali Herz Imber, translator into Hebrew of the famous English rendering of the wine songs of Omar Khayyam: הכוס מאת המשורר הפרסי ... אמר קיים מתורגם עברית מאת נפתלי הערץ אימבער „בעל התקוה“ [The Cup, by the Persian poet ... Omar Khayyam, translated into Hebrew by Naphtali Herz Imber, “author of <i>Hatikvah</i>”]. The Rubaiyat of Omar Khayyam .... New-York — 1905 — XIV + 42 pp. With a foreword by Joseph Jacobs and a poem (also on wine) dedicated to the translator by G. A. Kohut. Page IX contains a poem of 5 stanzas (הגביע [The Goblet]) on wine by Imber himself. Page X a poetic dedication to Omar by Imber, with an English rendering. Then follows a poem with the heading למלאות הגליון [To fill the sheet], a translation of Carmen Sylva’s הגפן בוכיה [The vine weeps]. A second Hebrew translation of the English original of Edward FitzGerald, by Joseph Massel, appeared in Manchester. — Joseph Ezobi (13th century, <span class=\"cit\"><i>Encyclopaedia Judaica</i>, vol. 6, p. 778</span>) in <i>Ka'arat Kesef</i> <span class=\"cit\">(fols. 16b and 21a)</span>:{tn:l}",
    "page": 358
   },
   {
@@ -2234,30 +2234,42 @@
   },
   {
    "id": "c",
-   "text": "A play on the prohibition “You shall not eat with the blood” (Lev 19:26): here the blood of the grape is meant."
+   "text": "Not a page of the <i>Flora</i>: this reference and “Vol. 2, p. 199” below probably belong to Yellin’s edition of the poems of Todros Abulafia, named above."
   },
   {
    "id": "d",
-   "text": "The book is usually called <i>Minḥat Yehudah Sone ha-Nashim</i>, “The Offering of Judah, the Hater of Women.”"
+   "text": "A play on the prohibition “You shall not eat with the blood” (Lev 19:26): here the blood of the grape is meant."
   },
   {
    "id": "e",
-   "text": "So Löw prints it; Jotham’s fable of the trees stands in Judg 9:8–15."
+   "text": "The book is usually called <i>Minḥat Yehudah Sone ha-Nashim</i>, “The Offering of Judah, the Hater of Women.”"
   },
   {
    "id": "f",
-   "text": "So Löw prints it; the message of the thornbush to the cedar stands in 2 Kgs 14:9."
+   "text": "At the birth of the twins of Tamar the midwife tied a red thread to the hand of Zerah (Gen 38:28–30). The Hebrew text below, with its word זרה, probably plays on his name."
   },
   {
    "id": "g",
-   "text": "In the text of Soferim 16:9 it is only Hillel who understands the talk of trees and herbs."
+   "text": "So Löw prints it; Jotham’s fable of the trees stands in Judg 9:8–15."
   },
   {
    "id": "h",
-   "text": "This second verse is Koran 34:10."
+   "text": "So Löw prints it; the message of the thornbush to the cedar stands in 2 Kgs 14:9."
   },
   {
    "id": "i",
+   "text": "In the text of Soferim 16:9 it is only Hillel who understands the talk of trees and herbs."
+  },
+  {
+   "id": "j",
+   "text": "Avodah Zarah 10a: Antoninus asked how to deal with the great men of Rome who troubled him, and Rabbi (Judah ha-Nasi) pulled up one radish before him each day, as a hint to remove them one by one."
+  },
+  {
+   "id": "k",
+   "text": "This second verse is Koran 34:10."
+  },
+  {
+   "id": "l",
    "text": "Löw prints two short poems by Ezobi here, in German and in Hebrew (vol. 4, p. 587). In English: “Avoid the wisdom of the Greeks in a wide curve, / Take yourself far away from its gloomy nearness — / Like the nazirite go around its vineyard, / It comes from Sodom’s vine, from Gomorrah’s grapes!” And: “Desist! Do not press rashly into God’s garden! / Do not climb the palm, do not reach for its foliage! / Many pressed forward and did not reach the cluster of dates, / A fall was the end, and uprooting in the garden!”"
   }
  ],

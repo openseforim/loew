@@ -1013,7 +1013,7 @@
    "marker": "",
    "page": 387,
    "para": 45,
-   "text": "Imitations of apples and pomegranates appear as Torah ornaments <span class=\"cit\">(Leopold Löw, <i>Gesammelte Schriften</i>, vol. 5, p. 25; Maimonides, <i>Responsa</i>, no. 88; <i>Kiryat Sefer</i> 8, p. 226: from the 14th century in Italy)</span>; <i>rimmonim</i> [pomegranates] is in later times <span class=\"cit\">(2, p. 200; 7, p. 12)</span> simply the name of the little crowns set upon the Torah."
+   "text": "Imitations of apples and pomegranates appear as Torah ornaments <span class=\"cit\">(Leopold Löw, <i>Gesammelte Schriften</i>, vol. 5, p. 25; Maimonides, <i>Responsa</i>, no. 88; <i>Kiryat Sefer</i> 8, p. 226: from the 14th century in Italy)</span>; <i>rimmonim</i> [pomegranates] is in later times <span class=\"cit\">(2, p. 200; 7, p. 12)</span>{tn:b} simply the name of the little crowns set upon the Torah."
   },
   {
    "type": "body",
@@ -1160,7 +1160,7 @@
    "marker": "",
    "page": 388,
    "para": 53,
-   "text": "The most frequent on more recent gravestones too is the rue{tn:b} or rosette, mostly of five petals, for example on Portuguese gravestones <span class=\"cit\">(<i>Frankfurter Jahrbuch</i> 21, p. 303; leaves, crowns of foliage, roses, p. 305; Wachstein, <i>Eisenstadt</i>, vol. 1, pp. XXVIII, XXXVI, XLII, L ff., LXVI)</span>."
+   "text": "The most frequent on more recent gravestones too is the rue{tn:c} or rosette, mostly of five petals, for example on Portuguese gravestones <span class=\"cit\">(<i>Frankfurter Jahrbuch</i> 21, p. 303; leaves, crowns of foliage, roses, p. 305; Wachstein, <i>Eisenstadt</i>, vol. 1, pp. XXVIII, XXXVI, XLII, L ff., LXVI)</span>."
   },
   {
    "type": "body",
@@ -1251,7 +1251,7 @@
    "marker": "",
    "page": 388,
    "para": 55,
-   "text": "The last appears quite late, despite its supposed mention in the Psalm,{tn:c} and comes from non-Jewish circles."
+   "text": "The last appears quite late, despite its supposed mention in the Psalm,{tn:d} and comes from non-Jewish circles."
   },
   {
    "type": "body",
@@ -1951,7 +1951,7 @@
    "marker": "",
    "page": 393,
    "para": 76,
-   "text": "j. Documents."
+   "text": "j. Documents.{tn:e}"
   },
   {
    "type": "body",
@@ -2405,11 +2405,19 @@
   },
   {
    "id": "b",
-   "text": "The German <i>Raute</i> is both the plant rue and the lozenge. Here Löw means the plant: in <i>Flora</i>, vol. 3, p. 320, he writes that pictures of rue were taken over on Jewish gravestones as mere ornament from non-Jewish circles, and that they were suitable because the five-part end blossoms do not show the form of a cross."
+   "text": "Not pages of the <i>Flora</i>: probably volumes 2 and 7 of the journal <i>Kiryat Sefer</i>, named just before."
   },
   {
    "id": "c",
+   "text": "The German <i>Raute</i> is both the plant rue and the lozenge. Here Löw means the plant: in <i>Flora</i>, vol. 3, p. 320, he writes that pictures of rue were taken over on Jewish gravestones as mere ornament from non-Jewish circles, and that they were suitable because the five-part end blossoms do not show the form of a cross."
+  },
+  {
+   "id": "d",
    "text": "Psalm 137:2, where the exiles hang their harps on the willows of Babylon."
+  },
+  {
+   "id": "e",
+   "text": "In the list at the head of the chapter this is <i>h)</i>. The headings in the text pass over that letter, so from here on they are one ahead of the list."
   }
  ],
  "meta": {

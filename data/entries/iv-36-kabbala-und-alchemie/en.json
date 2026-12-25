@@ -124,7 +124,7 @@
    "marker": "",
    "page": 401,
    "para": 7,
-   "text": "You must therefore eat these wild onions (תומי ברא), so that you may be healed."
+   "text": "You must therefore eat these wild onions (תומי ברא){tn:c}, so that you may be healed."
   },
   {
    "type": "body",
@@ -327,7 +327,7 @@
    "marker": "",
    "page": 402,
    "para": 11,
-   "text": "For this an invented Yerushalmi passage from Shekalim is cited, in which on Eccl 7:12, “wisdom preserves its man,” it is supposed to say: R. Eleazar teaches: כגון עתירי דבי מרקיעיא דהוו פקיעי בטבע קרושין דדהייבא ובקליתא דכספין מגי סבסגין.{tn:c}"
+   "text": "For this an invented Yerushalmi passage from Shekalim is cited, in which on Eccl 7:12, “wisdom preserves its man,” it is supposed to say: R. Eleazar teaches: כגון עתירי דבי מרקיעיא דהוו פקיעי בטבע קרושין דדהייבא ובקליתא דכספין מגי סבסגין.{tn:d}"
   },
   {
    "type": "body",
@@ -385,6 +385,10 @@
   },
   {
    "id": "c",
+   "text": "The Aramaic word means garlic, as Löw himself has it in vol. 2, p. 148."
+  },
+  {
+   "id": "d",
    "text": "The beginning says: “such as the rich men of the house of מרקיעיא, who were expert in …”; there follow words on gold and silver. The last two words are not clear."
   }
  ],

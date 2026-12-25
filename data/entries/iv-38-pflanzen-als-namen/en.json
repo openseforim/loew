@@ -1370,7 +1370,7 @@
    "marker": "",
    "page": 420,
    "para": 36,
-   "text": "The spilled drop of blood falls to the earth and a flower springs up; around a persecuted human being the bark of a tree closes protectively” — Isaiah, whom, like Jamshid, a cedar swallows! — “and human pain is soothed in the quiet plant; but conversely the flower bud also opens, or the tree’s covering is loosened, and birds escape, and human beings, changed back again, come forth from it.”"
+   "text": "The spilled drop of blood falls to the earth and a flower springs up; around a persecuted human being the bark of a tree closes protectively” — Isaiah, whom, like Jamshid, a cedar swallows!{tn:a} — “and human pain is soothed in the quiet plant; but conversely the flower bud also opens, or the tree’s covering is loosened, and birds escape, and human beings, changed back again, come forth from it.”"
   },
   {
    "type": "body",
@@ -1475,7 +1475,7 @@
    "marker": "",
    "page": 421,
    "para": 38,
-   "text": "<i>aran, arnan, ornan, oren</i> — a species of pine <span class=\"cit\">(Noth, p. 320; H., p. 382)</span>.{tn:a} I take <i>oren</i> to be laurel. —"
+   "text": "<i>aran, arnan, ornan, oren</i> — a species of pine <span class=\"cit\">(Noth, p. 320; H., p. 382)</span>.{tn:b} I take <i>oren</i> to be laurel. —"
   },
   {
    "type": "body",
@@ -1517,7 +1517,7 @@
    "marker": "",
    "page": 421,
    "para": 40,
-   "text": "<i>gera</i> <span class=\"cit\">(stranger? Genesis Rabbah 93, p. 1164, ed. Theodor{tn:b})</span>, carob seed?"
+   "text": "<i>gera</i> <span class=\"cit\">(stranger? Genesis Rabbah 93, p. 1164, ed. Theodor{tn:c})</span>, carob seed?"
   },
   {
    "type": "body",
@@ -2252,7 +2252,7 @@
    "marker": "",
    "page": 423,
    "para": 57,
-   "text": "בר מקטיא <span class=\"cit\">(Klein, <i>Tziyon</i>, Jerusalem, 5630,{tn:c} vol. 1, no. 1, p. 4)</span>. —"
+   "text": "בר מקטיא <span class=\"cit\">(Klein, <i>Tziyon</i>, Jerusalem, 5630,{tn:d} vol. 1, no. 1, p. 4)</span>. —"
   },
   {
    "type": "body",
@@ -2280,7 +2280,7 @@
    "marker": "",
    "page": 423,
    "para": 57,
-   "text": "ברסיסין, סיסי <span class=\"cit\">(H, pp. 392, 294{tn:d})</span>. —"
+   "text": "ברסיסין, סיסי <span class=\"cit\">(H, pp. 392, 294{tn:e})</span>. —"
   },
   {
    "type": "body",
@@ -3640,18 +3640,22 @@
  "trans_notes": [
   {
    "id": "a",
-   "text": "So Löw prints it; elsewhere in this section he cites Noth’s list of plant names as p. 230, which is probably meant here too."
+   "text": "Yevamot 49b: Isaiah, pursued by King Manasseh, spoke a divine name and was swallowed up in a cedar. The cedar was sawn through, and he died."
   },
   {
    "id": "b",
-   "text": "So Löw prints it; in the current editions the derivation of the name Gera from <i>ger</i> [stranger] stands in Genesis Rabbah 94:8."
+   "text": "So Löw prints it; elsewhere in this section he cites Noth’s list of plant names as p. 230, which is probably meant here too."
   },
   {
    "id": "c",
-   "text": "So Löw prints it; 5690 [1929/30] is probably meant."
+   "text": "So Löw prints it; in the current editions the derivation of the name Gera from <i>ger</i> [stranger] stands in Genesis Rabbah 94:8."
   },
   {
    "id": "d",
+   "text": "So Löw prints it; 5690 [1929/30] is probably meant."
+  },
+  {
+   "id": "e",
    "text": "So Löw prints it; p. 394 is probably meant, since the study runs over pp. 37–48 and 381–395."
   }
  ],

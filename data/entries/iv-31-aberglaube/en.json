@@ -166,7 +166,7 @@
    "marker": "",
    "page": 342,
    "para": 11,
-   "text": "Red has an apotropaic effect: <span class=\"cit\"><i>Flora</i>, vol. 1, p. 235; vol. 3, pp. 274, 343, 518</span>. The following, as already mentioned several times, have the same effect: asphodel <span class=\"cit\">(vol. 2, p. 147)</span>, <i>etrog</i> [citron] <span class=\"cit\">(vol. 3, p. 311)</span>, hazel <span class=\"cit\">(vol. 1, p. 618)</span>, garlic <span class=\"cit\">(vol. 2, p. 147)</span>, madder <span class=\"cit\">(vol. 3, p. 274)</span>, the myrtle of the lulav <span class=\"cit\">(vol. 2, p. 267)</span>, rue <span class=\"cit\">(vol. 3, pp. 274, 319)</span>, onion <span class=\"cit\">(vol. 2, pp. 130, 147)</span> and the call <i>leḥayyim</i> [to life] <span class=\"cit\">(vol. 1, p. 142)</span>."
+   "text": "Red has an apotropaic effect: <span class=\"cit\"><i>Flora</i>, vol. 1, p. 235; vol. 3, pp. 274, 343, 518</span>. The following, as already mentioned several times, have the same effect: asphodel <span class=\"cit\">(vol. 2, p. 147)</span>{tn:c}, <i>etrog</i> [citron] <span class=\"cit\">(vol. 3, p. 311)</span>, hazel <span class=\"cit\">(vol. 1, p. 618)</span>, garlic <span class=\"cit\">(vol. 2, p. 147)</span>, madder <span class=\"cit\">(vol. 3, p. 274)</span>, the myrtle of the lulav <span class=\"cit\">(vol. 2, p. 267)</span>, rue <span class=\"cit\">(vol. 3, pp. 274, 319)</span>, onion <span class=\"cit\">(vol. 2, pp. 130, 147)</span> and the call <i>leḥayyim</i> [to life] <span class=\"cit\">(vol. 1, p. 142)</span>."
   },
   {
    "type": "body",
@@ -271,14 +271,14 @@
    "marker": "",
    "page": 343,
    "para": 17,
-   "text": "From it he formed horsemen like those of Angias and like those of the Egyptians, put them all into the water, took palm branches and worked a spell, so that the one side was defeated."
+   "text": "From it he formed horsemen like those of Angias{tn:d} and like those of the Egyptians, put them all into the water, took palm branches and worked a spell, so that the one side was defeated."
   },
   {
    "type": "body",
    "marker": "",
    "page": 343,
    "para": 17,
-   "text": "Menasseh ben Israel <span class=\"cit\">(<i>Nishmat Ḥayyim</i>, p. 184)</span>{tn:c} reports that to this day it is the custom on the western islands, when people want to learn something from the devil, that one of them drinks the herb פיאוטה (peony? <span class=\"cit\"><i>Flora</i>, vol. 3, p. 124</span>), becomes intoxicated, falls down unconscious and is possessed by the demon, and one can question him."
+   "text": "Menasseh ben Israel <span class=\"cit\">(<i>Nishmat Ḥayyim</i>, p. 184)</span>{tn:e} reports that to this day it is the custom on the western islands, when people want to learn something from the devil, that one of them drinks the herb פיאוטה (peony? <span class=\"cit\"><i>Flora</i>, vol. 3, p. 124</span>), becomes intoxicated, falls down unconscious and is possessed by the demon, and one can question him."
   },
   {
    "type": "body",
@@ -299,7 +299,7 @@
    "marker": "",
    "page": 343,
    "para": 18,
-   "text": "On <span class=\"cit\"><i>Flora</i>, vol. 1, p. 216, last line</span>:{tn:d} Magic with linseed according to Yerushalmi Sanhedrin 7 <span class=\"cit\">(25d, line 46)</span>: A father asks the sages to pray for his son, who has no children."
+   "text": "On <span class=\"cit\"><i>Flora</i>, vol. 1, p. 216, last line</span>:{tn:f} Magic with linseed according to Yerushalmi Sanhedrin 7 <span class=\"cit\">(25d, line 46)</span>: A father asks the sages to pray for his son, who has no children."
   },
   {
    "type": "body",
@@ -418,7 +418,7 @@
    "marker": "",
    "page": 344,
    "para": 23,
-   "text": "Among Jews we meet the herb that revives the dead in the Midrash (Genesis Rabbah 22:8{tn:e} <span class=\"cit\">and Theodor on the passage</span>; Leviticus Rabbah 22:4 [because of this story Reifmann mistakenly takes the <i>shamir</i> worm for a plant]; Ecclesiastes Rabbah 5:8 <span class=\"cit\">(ed. Romm, fol. 15c)</span>; Tanḥuma, Chukat 1, also ed. Buber; Numbers Rabbah 18:22), in Pseudo-Ben Sira <span class=\"cit\">(<i>Alphabet</i>, ed. Steinschneider, p. 6b; B. Heller, <i>Encyclopaedia Judaica</i>, vol. 2, p. 454)</span> and in the <i>Sefer ha-Ma'asiyyot</i> <span class=\"cit\">(Gaster, <i>The Exempla of the Rabbis</i>, London and Leipzig, 1924, no. 381)</span>."
+   "text": "Among Jews we meet the herb that revives the dead in the Midrash (Genesis Rabbah 22:8{tn:g} <span class=\"cit\">and Theodor on the passage</span>; Leviticus Rabbah 22:4 [because of this story Reifmann mistakenly takes the <i>shamir</i> worm for a plant]; Ecclesiastes Rabbah 5:8 <span class=\"cit\">(ed. Romm, fol. 15c)</span>; Tanḥuma, Chukat 1, also ed. Buber; Numbers Rabbah 18:22), in Pseudo-Ben Sira <span class=\"cit\">(<i>Alphabet</i>, ed. Steinschneider, p. 6b; B. Heller, <i>Encyclopaedia Judaica</i>, vol. 2, p. 454)</span> and in the <i>Sefer ha-Ma'asiyyot</i> <span class=\"cit\">(Gaster, <i>The Exempla of the Rabbis</i>, London and Leipzig, 1924, no. 381)</span>."
   },
   {
    "type": "body",
@@ -950,7 +950,7 @@
    "marker": "",
    "page": 347,
    "para": 41,
-   "text": "Kohut and Zimmels give as the oldest [p. 348] halakhic source the decision of Rabbenu Tam (1000–1071){tn:f} that the tree birds must be slaughtered if one wants to eat them."
+   "text": "Kohut and Zimmels give as the oldest [p. 348] halakhic source the decision of Rabbenu Tam (1000–1071){tn:h} that the tree birds must be slaughtered if one wants to eat them."
   },
   {
    "type": "body",
@@ -1155,18 +1155,26 @@
   },
   {
    "id": "c",
-   "text": "The passage stands in <i>Nishmat Ḥayyim</i>, part 3, chapter 17."
+   "text": "That page is about garlic. Löw treats the asphodel in vol. 2 from p. 152 on."
   },
   {
    "id": "d",
-   "text": "So Löw prints it; the magic with linseed is mentioned in vol. 2, p. 216, as he himself cites it above."
+   "text": "In this legend Angias is the king of Africa."
   },
   {
    "id": "e",
-   "text": "The text of Genesis Rabbah has in this passage only the proverb “Do no good to the wicked, and no evil will reach you”; the story of the herb that ends with this proverb stands in Leviticus Rabbah 22:4."
+   "text": "The passage stands in <i>Nishmat Ḥayyim</i>, part 3, chapter 17."
   },
   {
    "id": "f",
+   "text": "So Löw prints it; the magic with linseed is mentioned in vol. 2, p. 216, as he himself cites it above."
+  },
+  {
+   "id": "g",
+   "text": "The text of Genesis Rabbah has in this passage only the proverb “Do no good to the wicked, and no evil will reach you”; the story of the herb that ends with this proverb stands in Leviticus Rabbah 22:4."
+  },
+  {
+   "id": "h",
    "text": "So Löw prints it; Rabbenu Tam (Jacob b. Meir) lived about 1100–1171."
   }
  ],

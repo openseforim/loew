@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 46%: Vol. I, pp. 1–657; Vol. IV, chapters 1–40
+- **Status:** In progress · about 48%: Vol. I, pp. 1–707; Vol. IV, chapters 1–40
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -83,6 +83,8 @@ printed paragraph. The translation stays close to the German; citations are inli
 | Gentianaceae (Gentian Family) | 652–653 | 30 | [folder](data/entries/i-gentianaceae/) |
 | Geraniaceae (Geranium Family) | 654 | 43 | [folder](data/entries/i-geraniaceae/) |
 | Guttiferaceae (St John's Wort Family) | 655–657 | 68 | [folder](data/entries/i-guttiferaceae/) |
+| Graminaceae (Grass Family), 1: Reeds | 658–686 | 682 | [folder](data/entries/i-graminaceae-1/) |
+| Graminaceae (Grass Family), 2: Oats, Scented and Wild Grasses | 686–707 | 406 | [folder](data/entries/i-graminaceae-2/) |
 
 The German is Itkin's transcription with our corrections ([data/german-corrections.json](data/german-corrections.json)); every page
 was compared with the scans. The English is by Claude (Anthropic); a second Claude instance compared each piece with the German.

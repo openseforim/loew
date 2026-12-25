@@ -656,7 +656,7 @@
    "marker": "",
    "page": 406,
    "para": 16,
-   "text": "<i>Eliasapfel</i> [Elijah’s apple]: <i>Citrullus coloq.</i>, mistakenly for Elisha;"
+   "text": "<i>Eliasapfel</i> [Elijah’s apple]: <i>Citrullus coloq.</i>, mistakenly for Elisha{tn:b};"
   },
   {
    "type": "body",
@@ -1622,7 +1622,7 @@
    "marker": "",
    "page": 410,
    "para": 43,
-   "text": "On Sura 2:57{tn:b} Zamakhsharī and Bayḍāwī remark: the rod of Moses came from a myrtle tree of Paradise, from where Adam had taken it with him."
+   "text": "On Sura 2:57{tn:c} Zamakhsharī and Bayḍāwī remark: the rod of Moses came from a myrtle tree of Paradise, from where Adam had taken it with him."
   },
   {
    "type": "body",
@@ -1867,7 +1867,7 @@
    "marker": "",
    "page": 412,
    "para": 52,
-   "text": "But people have also thought of many another prickly plant, for example Dalman of safflower ^{b)}, in Jerusalem of <i>Lycium ruthenicum</i> <span class=\"cit\">L.</span> ^{d)}, the Syrians of <i>avveznaye</i> ^{c)}, in Germany of the sweetbriar ^{e)} <span class=\"cit\">(<i>Flora</i>, ^{a)} vol. 1, p. 394; ^{c)} p. 415; ^{d)} p. 593; ^{b)} vol. 3, p. 136; ^{e)} p. 205)</span>.{tn:c}"
+   "text": "But people have also thought of many another prickly plant, for example Dalman of safflower ^{b)}, in Jerusalem of <i>Lycium ruthenicum</i> <span class=\"cit\">L.</span> ^{d)}, the Syrians of <i>avveznaye</i> ^{c)}, in Germany of the sweetbriar ^{e)} <span class=\"cit\">(<i>Flora</i>, ^{a)} vol. 1, p. 394; ^{c)} p. 415; ^{d)} p. 593; ^{b)} vol. 3, p. 136; ^{e)} p. 205)</span>.{tn:d}"
   },
   {
    "type": "body",
@@ -2070,7 +2070,7 @@
    "marker": "",
    "page": 414,
    "para": 60,
-   "text": "Famous trees are: the tree of the wood of the cross, and the tree of Abraham in the valley of Mamre, which already in Josephus’ time was held to be as old as the world <span class=\"cit\">(<i>Jewish War</i> 4.9.7; <i>Antiquities</i> 10.10.4)</span>{tn:d} and under which world dominion was promised to Abraham."
+   "text": "Famous trees are: the tree of the wood of the cross, and the tree of Abraham in the valley of Mamre, which already in Josephus’ time was held to be as old as the world <span class=\"cit\">(<i>Jewish War</i> 4.9.7; <i>Antiquities</i> 10.10.4)</span>{tn:e} and under which world dominion was promised to Abraham."
   },
   {
    "type": "body",
@@ -2244,14 +2244,18 @@
   },
   {
    "id": "b",
-   "text": "Löw counts the verses here as Flügel’s edition of the Koran does; in the usual count this is Sura 2:60, where Moses strikes the rock with his rod."
+   "text": "It was a disciple of Elisha who gathered the bitter wild gourds for the pot (2 Kgs 4:38–41). Löw treats the story under the colocynth, vol. 1, pp. 538 f."
   },
   {
    "id": "c",
-   "text": "So Löw prints the letters. In vol. 1, p. 394, he speaks of Dalman and safflower, and in vol. 3, p. 136, of Christ’s thorn; the letters a) and b) in this list have changed places."
+   "text": "Löw counts the verses here as Flügel’s edition of the Koran does; in the usual count this is Sura 2:60, where Moses strikes the rock with his rod."
   },
   {
    "id": "d",
+   "text": "So Löw prints the letters. In vol. 1, p. 394, he speaks of Dalman and safflower, and in vol. 3, p. 136, of Christ’s thorn; the letters a) and b) in this list have changed places."
+  },
+  {
+   "id": "e",
    "text": "So Löw prints it; the oak of Abraham near Hebron stands in Antiquities 1.10.4, as Löw himself cites it in vol. 1, p. 623."
   }
  ],
