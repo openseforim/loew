@@ -108,7 +108,8 @@ FALSE_MARKS = {21: [(24, "wurde.†)", "wurde.")],  # a dagger at the foot of th
                22: [(2, "*)", "*\u2060)")],  # stars of the plants that grow in Palestine
                29: [(159, "(</i>ʿanbarīje*)", "(</i>ʿanbarīje)"), (604, "ist†)", "ist")],
                30: [(49, "berichtet:†)", "berichtet:")],
-               33: [(415, "28*)", "28*\u2060)")]}
+               33: [(415, "28*)", "28*\u2060)")],
+               41: [(31, "anzuschließen.†)", "anzuschließen.")]}
 RAISED = "⁰¹²³⁴⁵⁶⁷⁸⁹"
 
 
