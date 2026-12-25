@@ -1,0 +1,71 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 301,
+   "para": 1,
+   "text": "Oxalidaceae."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 301,
+   "para": 2,
+   "text": "Oxalis, Sauerklee-Arten in Palästina verzeichnet Jerus. Catal. LVIII:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 301,
+   "para": 3,
+   "text": "O. cernua Thunb., D. 383. Auch in Egypten AS. 54."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 301,
+   "para": 4,
+   "text": "O. corniculata L., P. 196: <i>ḥammaḍ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 301,
+   "para": 4,
+   "text": "In Egypten <i>ḥamḍ</i>, <i>ḥommeiḍ</i> AS. 54, nach S. 33 auch: <i>ḥamḍa-ḥelua</i>, <i>ʿadba</i>; 101 nach Forsk. <i>ḥemṣa</i>, lies <i>ḥommeiḍa</i>; 169 in Jemen <i>ḥómoḍa</i>, <i>ḥomēḍ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 301,
+   "para": 5,
+   "text": "Eine aramäische Bezeichnung kann ich nicht nachweisen (siehe Rumex unter Chenopod. Anhang Polygonaceae)."
+  }
+ ],
+ "notes": [],
+ "abbrevs": {
+  "AS.": "Ascherson und Schweinfurth, Illustration de la flore d’Égypte (Le Caire 1887, Supplément 1889)",
+  "P.": "George E. Post, Flora of Syria, Palestine, and Sinai (Beirut 1896)"
+ },
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "II",
+  "section": 70,
+  "title": "Oxalidaceae",
+  "pages": [
+   301
+  ],
+  "itkin_srefs_count": 0,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+ }
+}

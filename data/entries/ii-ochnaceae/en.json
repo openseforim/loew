@@ -1,0 +1,50 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 283,
+   "para": 1,
+   "text": "Ochnaceae (Ochna Family)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 283,
+   "para": 2,
+   "text": "<span class=\"cit\">Engler-Prantl, p. 139.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 283,
+   "para": 3,
+   "text": "<i>Ochna inermis</i> <span class=\"cit\">(Forsk.) Schwf. (Schweinfurth, p. 168)</span>: <i>bizzé, hezimbil</i>, but also, like <i>O. parvifolia</i> <span class=\"cit\">Vahl. (Schweinfurth, p. 148)</span>: <i>benāt, ʻuyūn en-nemr</i> [the leopard’s eyes]."
+  }
+ ],
+ "notes": [],
+ "warnings": [],
+ "trans_notes": [],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "II",
+  "section": 65,
+  "title": "Ochnaceae",
+  "pages": [
+   283
+  ],
+  "itkin_srefs_count": 0,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}

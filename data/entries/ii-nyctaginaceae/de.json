@@ -1,0 +1,92 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 279,
+   "para": 1,
+   "text": "Nyctaginaceae."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 279,
+   "para": 2,
+   "text": "In Palästina und Syrien: Mirabilis Jalapa L. und drei Arten Boerhaavia, P. 673, D. 1449—1452."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 279,
+   "para": 3,
+   "text": "Boerhaavia plumbaginea Cav. var. glabrata Boiss., in Pal.: <i>duwēinat el-fār, lewāja.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 279,
+   "para": 3,
+   "text": "Arab. nach S. 130: <i>choẓāra, charad, ‘orḳos.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 279,
+   "para": 4,
+   "text": "B. repens L., <i>muddeid</i> AS. 135, <i>maddēṭ</i> S. 9, <i>chaḍīr, chaḍār, roḳāma, uǵef</i> S. 130."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 279,
+   "para": 5,
+   "text": "B. verticillata Poir., beim Toten Meere."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 279,
+   "para": 6,
+   "text": "Bougainvillea spectabilis Willd., in Egypten <i>ǵehennamīe</i> AS. 135, S. 9."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 279,
+   "para": 7,
+   "text": "Mirabilis Jalapa L., in Pal. kult. und wild, <i>itmāni, šebb el-lēl</i> (Forsk.) <i>zahr el-lēl, uard el-lēl</i> S. 147."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 279,
+   "para": 8,
+   "text": "Aramäische Bezeichnungen kann ich nicht nachweisen."
+  }
+ ],
+ "notes": [],
+ "abbrevs": {
+  "P.": "George E. Post, Flora of Syria, Palestine, and Sinai (Beirut 1896)",
+  "AS.": "Ascherson und Schweinfurth, Illustration de la flore d’Égypte (Le Caire 1887, Supplément 1889)"
+ },
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "II",
+  "section": 63,
+  "title": "Nyctaginaceac",
+  "pages": [
+   279
+  ],
+  "itkin_srefs_count": 0,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+ }
+}

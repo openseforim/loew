@@ -29,7 +29,15 @@ with the text cited, words without an explanation.
 | Meliaceae (Mahogany Family) | 251 | 7 | 1 |
 | Menispermaceae (Moonseed Family) | 252 | 1 | 0 |
 | Musaceae (Banana Family) | 253–256 | 12 | 1 |
-| Total | | 900 | 423 |
+| Myrtaceae (Myrtle Family): Myrtle and Clove | 257–279 | 42 | 52 |
+| Nyctaginaceae (Four-o’clock Family) | 279 | 1 | 1 |
+| Nymphaeaceae (Water-lily Family) | 280–283 | 15 | 9 |
+| Ochnaceae (Ochna Family) | 283 | 0 | 0 |
+| Onagraceae (Willowherb Family) | 284–285 | 4 | 3 |
+| Orchidaceae (Orchid Family) | 296–298 | 15 | 5 |
+| Orobanchaceae (Broomrape Family) | 299–301 | 7 | 12 |
+| Oxalidaceae (Wood-sorrel Family) | 301 | 0 | 1 |
+| Total | | 984 | 506 |
 
 ## Iridaceae (Iris Family): Iris and Saffron (pp. 1–28)
 
@@ -1210,3 +1218,168 @@ with the text cited, words without an explanation.
 - p. 256, ¶21: `ܟܪܢܒܐ`: The same word as above, from Bar Bahlul, col. 85. Corrected in the German: `aus ܟܪܢܒܐ, كرنب -> aus ܩܪܝܒܐ, كرنب`.
 - p. 256, ¶21: `ܩܛܠܐ ܕܐܪܥܐ[?]`: The print has “killer of wolves”. Corrected in the German: `Verwechslung von ܩܛܠܐ ܕܐܪܥܐ[?] -> Verwechslung von ܩܛܠ ܕܐܒܐ`.
 - p. 256, ¶21: `ܩܛܠܐ ܐܒܘܗܝ`: The print has no alaph at the end of the first word. Corrected in the German: `ܩܛܠܐ ܐܒܘܗܝ -> ܩܛܠ ܐܒܘܗܝ`.
+
+## Myrtaceae (Myrtle Family): Myrtle and Clove (pp. 257–279)
+
+- p. 257, ¶1: `marks [p. 257], [p. 258], [p. 259], [p. 261], [p. 262], [p. 263], [p. 266] with ^{1})`: addendum of vol. IV (pp. 533–534): not compared
+- p. 257, ¶5: `Eugenia caryophyllata Tumb`: So in the print, for Thunb. (Thunberg); the English has Thunb.
+- p. 257, ¶7: `S. 168 cháḍer, cháḍes; p. 258: S. 176 cháḍes, cháḍer`: Löw gives two different pages of Schweinfurth for the same words; Schweinfurth was not compared, so it is open which is right.
+- p. 258, ¶15: `Maim. ed. Kroner 41 i`: The letter i is not explained; it is kept in the English.
+- p. 258, ¶16: `j. Az. II 42ᶜ15`: The leaf 42c is in chapter 3 (3:1), and the word is there; the English has “[read 3:1]”.
+- p. 259, ¶18: `Or zarua II 328, Rabija 132₁₅`: Or Zarua, vol. 2, no. 328, and Rokeaḥ (laws of Havdalah) have the quotation from the Yerushalmi with אסא דהושענא. 132₁₅ is taken as page and line of the Rabija; that edition was not compared.
+- p. 260, ¶21: `ܡܣܡܣܐ [?]`: The print has ܒܣ̈ܡܐ (spices), with the plural dots. Corrected in the German: `ܡܣܡܣܐ [?] -> ܒܣ̈ܡܐ`.
+- p. 260, ¶21: `Sergius (Gal.-Üb. 282 … List 140`: The print does not close the parenthesis; the English closes it after col. 2052. “B. Hebr. List” is Gottheil’s A List of Plants … of Gregorius Bar ʿEbraya (1886), as in the other chapters; no. 140 was not compared.
+- p. 260, ¶23: `ܓܒܠ [?] ܢܩܡܘܣ [?]`: The print has ܓܕܠ ܢܦܫܗ; so also Bar Bahlul, p. 452 (a kind of myrtle), and Payne Smith, col. 654, who reads a present participle. The gloss “plaiting itself” is ours; Bar Bahlul’s Arabic, as Payne Smith prints it, has “it rears itself”. Corrected in the German: `ܓܒܠ [?] ܢܩܡܘܣ [?] -> ܓܕܠ ܢܦܫܗ`.
+- p. 260, ¶23: `oder ܓܒܠ [?]`: The print has ܓܕܝܠ. Corrected in the German: `oder ܓܒܠ [?] -> oder ܓܕܝܠ`.
+- p. 260, ¶23: `ܓܘܪܡܣܓܕܐ [?]`: The print has ܓܘܪܣܛܪܐ; so also Bar Bahlul, p. 452. Corrected in the German: `ܓܘܪܡܣܓܕܐ [?] -> ܓܘܪܣܛܪܐ`.
+- p. 260, ¶26: `Raši, Chul.`: Rashi on Chullin 127a speaks of a fire of myrtle wood and magic, without the seven years; the fire of seven years is in Rashi on Chagigah 27a and Sanhedrin 63b, without the myrtle. Löw’s sentence joins the two.
+- p. 261, ¶28: `viel schmackhaften roten und weißen Beeren`: So in the print, perhaps for “vielen schmackhaften”; the English has “many tasty”.
+- p. 261, ¶28: `Die Beeren sitzen … dichter als die Blätter ⁷)`: The words are in Mishnah Sukkah 3:2, which is no. 6 of the list, not no. 7 (3:4); the English has “[read ⁶)]”.
+- p. 261, ¶29: `תמרות ¹)`: No. 1 is Berakhot 43b, where the word does not stand; it stands in nos. 8 and 11; translator’s note.
+- p. 261, ¶29: `ܡܘܪܛܕܐ [?] (?)`: The print has ܩܛܪܢܐ; so also Payne Smith, cols. 2050, 3592. The (?) is Löw’s own and stays. Corrected in the German: `ܡܘܪܛܕܐ [?] (?) -> ܩܛܪܢܐ (?)`.
+- p. 262, ¶32: `Mar Samuel`: Sukkah 32b has Rav Judah for the three leaves in one whorl; translator’s note.
+- p. 263, ¶33: `Manhig 66 ³¹)`: It is open whether 31 is Löw’s source no. 31 or a note or paragraph of the Manhig; kept as printed.
+- p. 263, ¶35: `41 ₄`: The small 4 (paragraph or note of the responsum) is kept as printed.
+- p. 264, ¶36: `Peßak. u-Ketab. 257`: The question on the wild myrtle is no. 259 in the text on Sefaria, and it takes R. Ephraim’s words literally, against what Löw says of Isserlein; translator’s note. Another passage of Isserlein may be meant.
+- p. 264, ¶39: `1913 II. 1. Nr. 5`: It is open whether II. 1. is a date (1 February) or a volume; kept as printed.
+- p. 265, ¶39: `Vinca minor L,`: So in the print, with a comma for the period.
+- p. 265, ¶40: `¹⁹) after the symbols of the myrtle`: No. 19 is Sotah 49b, where there is nothing of the kind; translator’s note.
+- p. 265, ¶40: `Mytenreiser`: So in the print, for Myrtenreiser.
+- p. 266, ¶44: `B. r. 11, 4`: The rest from hell on the Sabbath is in 11:5 in the text on Sefaria; translator’s note.
+- p. 267, ¶47: `ṣpreche[?]`: The print has spreche, with a speck under the s. Corrected in the German: `ṣpreche[?] -> spreche`.
+- p. 267, ¶47: `שקדל`: The word is taken as the Hebrew-letter form of Schachtel (box); Coronel’s text was not compared.
+- p. 270, ¶63: `عَضْيَبَة[?]`: scan: the vowels stand otherwise. Corrected in the German: `عَضْيَبَة[?] -> عَضَيْبَة`.
+- p. 272, ¶79: `(—^{16)}) Midr`: scan: only the bracket of the raised number stands here, not a second one. Corrected in the German: `(—^{16)}) Midr -> (—^{16)} Midr`.
+- p. 275, ¶181: `ܩܪܢܦܠ[?]`: scan; the same form in Bar Bahlul, col. 1849, and Payne Smith, col. 3755. Corrected in the German: `ܩܪܢܦܠ[?] -> ܩܪܦܠܘܢ`.
+- p. 275, ¶181: `ܐܪܦܠ[?]`: scan; so in Payne Smith, col. 3755. Corrected in the German: `ܐܪܦܠ[?] -> ܐܪܦܠܘܢ`.
+- p. 275, ¶182: `ܩܪܢܦܠ[?]`: scan; so in Bar Bahlul, col. 1849. Corrected in the German: `ܩܪܢܦܠ[?] -> ܩܪܦܠܘܢ`.
+- p. 276, ¶183: `ܡܣܪܢܬܐ[?]`: scan; so in Payne Smith, col. 2692. Corrected in the German: `ܡܣܪܢܬܐ[?] -> ܣܥܪܝܬܐ`.
+- p. 276, ¶185: `קיסר`: scan: the last letter is a vav, the same as in ארוס beside it. Corrected in the German: `mischnisch קיסר -> mischnisch קיסו`.
+- p. 276, ¶186: `ܩܠܦܬܐ ܕܩܪܢܦܠ[?]`: scan: “bark of spices,” another word in the print. Corrected in the German: `ܕܩܪܢܦܠ[?] -> ܕܒܣ̈ܡܐ`.
+- p. 276, ¶188: `ܡܝܟܓ[?]`: scan; so in Maclean, p. 173. Corrected in the German: `ܡܝܟܓ[?] -> ܡܝܚܓ`.
+- p. 276, ¶188: `ܡܝܟܐ[?]`: scan; so in Maclean, p. 173. Corrected in the German: `ܡܝܟܐ[?] -> ܡܝܚܐ`.
+- p. 278, ¶196: `כגלין`: scan: nun, not kaf; Asher b. Jehiel and Heller have נגלין. Corrected in the German: `= כגלין -> = נגלין`.
+- p. 278, ¶196: `כגלין`: scan: nun, not kaf; second place in the paragraph. Corrected in the German: `Glosse כגלין -> Glosse נגלין`.
+- p. 278, ¶200: `PINSḲER`: scan: the dot is a speck. Corrected in the German: `INSḲER -> INSKER`.
+- p. 270, note 10: `עלי הדם`: the title is “Leaves of myrtle”; the page of the addendum was not seen. Corrected in the German: `עלי הדם -> עלי הדס`.
+- p. 270, ¶66: `zwei Gleichnisse der Midrasch`: So in the print; “des Midrasch” is meant.
+- p. 271, ¶69: `mirtillo`: So in the print; Löw corrects it to mortella in vol. IV, p. 590 (compared with the scan). See note 12.
+- p. 271, ¶70: `rīḥān`: So in the print; Löw corrects it to raiḥān in vol. II, p. 530 (line 14). See note 13, where the correction is given in brackets.
+- p. 276, ¶192: `al-Abbāsī`: Löw corrects this name in vol. II, p. 530 (line 8 from below): Abbasī. See note 18.
+- p. 277, ¶192: `Wašša bei ZDMG.`: So in the print; Löw corrects it to “bei Jacob” in vol. II, p. 530. See note 20.
+- p. 278, ¶196: `Nr. 760`: The responsum of David ibn Abi Zimra on the blessing over cinnamon and cloves is no. 740 in the edition on Sefaria (vol. 2; read by the reviewer); the Venice edition was not seen. Translator's note.
+- p. 278, ¶196: `17. Jahrh.`: So in the print; Löw has the 16th century in vol. 1, p. 754, and the year of death 1589 in vol. 1, p. 758, and vol. 3, p. 263. Translator's note.
+- p. 278, ¶201: `in der ersten Hälfte des 17. Jahrh.`: So in the print; Löw dates the son of Samson Morpurgo to 1712 in vol. 3, p. 268. Translator's note.
+- p. 273, note 16: `II Nr. 64 Z. p. 65`: The line number is missing in the print. The poem in the text is given as no. 64, p. 290.
+- p. 276, note 19: `202. 267. 189 f.`: So in the print; probably a slip for 207: note 22 has 202. 207, and so has Fischer-Benzon's index for nelchin.
+- p. 268, note 2: `starb 883/4; 1262`: Doubtful dates: al-Azharī is usually said to have died in 370 AH = 980/1 and aṣ-Ṣaghānī in 650 AH = 1252. This rests on general knowledge only, so there is no translator's note. Löw has the same years again in vol. IV. Addendum: the page was not seen.
+- p. 277, note 20: `זירופלא`: Rashi on Gittin 68b has גירופלא on Sefaria, as a gloss on חילפי ימא. Addendum of vol. IV: the page was not seen.
+- p. vol. IV, note 1: `Nachtrag`: addendum of vol. IV (p. 533): not compared
+- p. vol. IV, note 2: `Nachtrag`: addendum of vol. IV (p. 533): not compared
+- p. vol. IV, note 4: `Nachtrag`: addendum of vol. IV (p. 533): not compared
+- p. vol. IV, note 5: `Nachtrag`: addendum of vol. IV (p. 533): not compared
+- p. vol. IV, note 6: `Nachtrag`: addendum of vol. IV (p. 534): not compared
+- p. vol. IV, note 7: `Nachtrag`: addendum of vol. IV (p. 534): not compared
+- p. vol. IV, note 8: `Nachtrag`: addendum of vol. IV (p. 534): not compared
+- p. vol. IV, note 10: `Nachtrag`: addendum of vol. IV (p. 534): not compared
+- p. vol. IV, note 13: `Nachtrag`: addendum of vol. IV (p. 534): not compared
+- p. vol. IV, note 17: `Nachtrag`: addendum of vol. IV (p. 534): not compared
+- p. vol. IV, note 18: `Nachtrag`: addendum of vol. IV (p. 534): not compared
+- p. vol. IV, note 20: `Nachtrag`: addendum of vol. IV (p. 534): not compared
+- p. vol. IV, note 23: `Nachtrag`: addendum of vol. IV (p. 534): not compared
+- p. 270, ¶61: `עצבונית,*)`: The mark of note 11. The print has *) in the text and 1) at the note; the note itself is counted as 2) of the page here, so the mark must be the same, or the link is lost. Corrected in the German: `עצבונית,*) -> עצבונית,note mark 2`.
+- p. 271, ¶70: `erhalten.^{1)}`: The true mark of note 14 (Lonsano) stands here in the print. Corrected in the German: `erhalten.^{1)} -> erhalten.note mark 3`.
+- p. 271, ¶79: `nicht zu^{3}) [p. 272]`: No mark in the print here; note 14 belongs to “erhalten,” para. 70. Corrected in the German: `zunote mark 3 [p. 272] -> zu [p. 272]`.
+- p. 272, ¶91: `Myrte,^{1)}`: The true mark of note 15 (Moses ibn Ezra) stands here in the print. Corrected in the German: `Myrte,^{1)} -> Myrte,note mark 1`.
+- p. 272, ¶104: `Der^{1}) [p. 273]`: No mark in the print here; note 15 belongs to “Myrte,” para. 91. Corrected in the German: `Dernote mark 1 [p. 273] -> Der [p. 273]`.
+- p. 275, ¶180: `śrīpuṣpa`: scan: an acute accent on the i, not a stroke; the English keeps the usual form. Corrected in the German: `śrīpuṣpa -> śrípuṣpa`.
+- p. 276, ¶188: `mihaḳ`: scan: with an accent on the i. Corrected in the German: `<i>mihaḳ</i> -> <i>míhaḳ</i>`.
+- p. 270, ¶63: `S., Sp.`: So in the print; Jaub. et Spach is meant: so Löw writes the same plant in vol. 3, pp. 398 and 399, with the same page of Schweinfurth. The English adds it in brackets.
+- p. 268, note 1: `I 6, 26`: Hasade, vol. 1, no. 6, p. 26: Löw cites it so elsewhere (vol. 1: “Hasade 1, 6, 34,” “I 6, 34”). The English has it. Addendum: the page was not seen.
+- p. 268, note 1: `saǵarat kīna`: šaǵarat (tree) is meant; the English has the right form. “Quinine tree” is the dictionary sense of the two words. Addendum: the page was not seen.
+- p. 278, ¶196: `הכופר והגרופלין וקנמון`: Shibbolei ha-Leket 160 on Sefaria has על הכופר ועל הגרופולי ועל הקנמון; Beit Yosef, Oraḥ Ḥayyim 202, has הכופרא וגירוכלין וקנמון. The sense is the same; Löw's wording is that of another print.
+- p. 278, ¶199: `הבושם הנקרא בערב קרנפל`: Not found in the Abudarham on Sefaria, also with loose spelling. Löw cites the edition of Prins (additions to Abudarham), which is not on disk.
+- p. 277, ¶196: `Piske Toßafoth Ber. 118`: Checked 25-Dec-2026: Piskei Tosafot on Berakhot 118 (Sefaria) has גירו"פלא among the spices without a blessing.
+
+## Nyctaginaceae (Four-o’clock Family) (p. 279)
+
+- p. 279, ¶4: `chaḏīr, chaḏār`: The print has a dot below the d, not a line; Schweinfurth’s own spelling is chaddır (dd = ḍ). Corrected in the German: `chaḏīr, chaḏār -> chaḍīr, chaḍār`.
+- p. 279, ¶1: `Addendum on Pisonia aculeata`: The addendum of vol. IV p. 534 (“279: Nyctag. Dazu: Pisonia aculeata L.”) hangs on the page mark [p. 279], which stands in the myrtle chapter. It belongs to this family. Translator’s note.
+
+## Nymphaeaceae (Water-lily Family) (pp. 280–283)
+
+- p. 280, note 1: `Addendum, note 1`: addendum of vol. IV (p. 534): not compared, the scan is not on disk; the words agree with the transcription in the corpus. Seen on the scans of vol. II: p. 530 (Berichtigungen, section 75 of the corpus) corrects S. 280 Z. 14, al-nailī etc.; p. 527 has Schweinfurth’s remark on Nymphaea Lotus (read in the corpus). Translator’s notes and 1e.
+- p. 281, note 4: `Addendum, note 4`: addendum of vol. IV (p. 534): not compared, the scan is not on disk; the words agree with the transcription in the corpus. The sign ʿ in the leaf number stands for a raised c, as in the other chapters (j Ber. II 5ʿ = 5c): read as 1c. Parḥon is not on disk.
+- p. 282, note 8: `Addendum, note 8`: addendum of vol. IV (p. 534): not compared, the scan is not on disk; the words agree with the transcription in the corpus.
+- p. 280, ¶5: `Diosk. I 479 II 142 Spr.`: So in the print. The second number is Wellmann’s (compare I 478 Spr. II 141 W. in para 7); the English gives it so.
+- p. 280, ¶6: `auch ܢܝܢܘܦܠ[?]`: The print has nirufal. Bar Bahlul 1245, n. 16 agrees; Payne Smith 2361 refers to the same form. Corrected in the German: `auch ܢܝܢܘܦܠ[?] -> auch ܢܝܪܘܦܠ`.
+- p. 280, ¶6: `verschrieben ܢܝܢܘܦܣܘ[?], ܢܝܢܘܦܠ[?]`: Read on the print and in Bar Bahlul 1245, n. 16. Corrected in the German: `verschrieben ܢܝܢܘܦܣܘ[?], ܢܝܢܘܦܠ[?] -> verschrieben ܢܝܪܦܘܣ, ܢܝܪܦܘܠ`.
+- p. 281, ¶7: `ܟܪܒܠ[?] ܕܡܝܐ`: The print has nun and alaph at the end; Payne Smith 1809 has the same form from Galen, for nymphaia. Corrected in the German: `ܟܪܒܠ[?] ܕܡܝܐ -> ܟܪܒܢܐ ܕܡܝܐ`.
+- p. 281, ¶7: `ܟܪܒܐ ܕܝܡܐ[?] (Gabriel)`: The first letter in the print is ʿe: “willow of the sea”. Bar Bahlul 1460 has the same words, as one of the names of حبّ العروس (the bride’s seed). Corrected in the German: `ܟܪܒܐ ܕܝܡܐ[?] -> ܥܪܒܐ ܕܝܡܐ`.
+- p. 281, ¶7: `(ܢܝܢܘܦܠ[?])`: As in para 6. Corrected in the German: `(ܢܝܢܘܦܠ[?]) -> (ܢܝܪܘܦܠ)`.
+- p. 281, ¶7: `verschrieben ܢܝܢܘܦܠ[?], ܢܝܢܘܦܣܘ[?]`: As in para 6; Bar Bahlul 1245, n. 16. Corrected in the German: `verschrieben ܢܝܢܘܦܠ[?], ܢܝܢܘܦܣܘ[?] -> verschrieben ܢܝܪܦܘܠ, ܢܝܪܦܘܣ`.
+- p. 281, ¶7: `ܐܘܣܘܣܝܢ[?]`: The print has usbid; Payne Smith 77 has it from Bar Ali. Corrected in the German: `ܐܘܣܘܣܝܢ[?] -> ܐܘܣܒܝܕ`.
+- p. 281, ¶7: `in ܐܘܣܘܣ[?]`: Read on the print; Bar Bahlul 75 and Payne Smith 77 agree. Corrected in the German: `in ܐܘܣܘܣ[?] -> in ܐܘܣܘ`.
+- p. 281, ¶7: `„Königslilie“ 1960)`: The print closes a bracket that it never opened. The English opens it before the number.
+- p. 281, ¶10: `j. Dem. I 22ᵇ ₆₆ קוטנין שלמטה מהן`: These words are not in Yerushalmi Demai on disk (2:1 there quotes only the first part of the Mishnah); they are in Tosefta Maasrot 3. Translator’s note.
+- p. 281, ¶10: `קוטעין^{3}), Ratner`: The bracket after LAA. is closed only by the footnote mark. So in the print; the English keeps it.
+- p. 281, note 6: `קוסין[?]`: The print has a tet. Corrected in the German: `קוסין[?] -> קוטין`.
+- p. 281, note 6: `T. Ter. I 29 ₁`: The passage is Tosefta Terumot 3:6 on disk, not chapter 1. Translator’s note.
+- p. 282, note 11: `ܟܒܘܬܐ`: The print has a yodh after the kaph. Corrected in the German: `ܟܒܘܬܐ -> ܟܝܒܘܬܐ`.
+- p. 283, ¶12: `Die eigentümliche Form der Kapsel`: In the print a new paragraph begins here (top of p. 283); the transcription runs it on.
+- p. 283, ¶12: `ܩܢܐ ܕܙܒܘܪܝܬܐ[?]`: The print has d-debborita, as in the Targum. Corrected in the German: `ܩܢܐ ܕܙܒܘܪܝܬܐ[?] -> ܩܢܐ ܕܕܒܘܪܝܬܐ`.
+
+## Onagraceae (Willowherb Family) (pp. 284–285)
+
+- p. 284, note 1: `Addendum, note 1`: addendum of vol. IV (p. 534): not compared, the scan is not on disk; the words agree with the transcription in the corpus. It points to the Berichtigungen of vol. II, p. 530 (section 75 of the corpus), seen on the scan: “S. 284 Z. 14: Nightshade.” Translator’s note.
+- p. 284, ¶2: `ܩܝܪܩܝܐ[?]`: The print has a transcription of kirkaia with two alaphs at the end. Payne Smith 3613 has other spellings of the word. Corrected in the German: `277 ܩܝܪܩܝܐ[?] -> 277 ܩܝܪܩܐܐ`.
+- p. 284, ¶2: `ܩܝܪܩܝܘܐ[?]`: The print has he and two alaphs at the end. Corrected in the German: `BB. ܩܝܪܩܝܘܐ[?] -> BB. ܩܝܪܩܗܐܐ`.
+- p. 284, ¶4: `Bṭ.[?]`: Right in the print. Corrected in the German: `Bṭ.[?] 2, 194 -> Bṭ. 2, 194`.
+- p. 284, ¶4: `V. und Frtg. Men. Circaea`: “Men.” is read as Meninski (Thesaurus). Checked in Vullers II 572: he has the word as a seed and, from Freytag, as “cassia aschrek”, and does not name Circaea; so Circaea is probably from Meninski, who is not on disk.
+- p. 285, ¶19: `ܘܪܕܐ ܕܚܠܦܐ[?]`: The print has “willow blossom”. Corrected in the German: `ܘܪܕܐ ܕܚܠܦܐ[?] -> ܗܒܒܐ ܕܥܪܒܐ`.
+- p. 284, ¶7: `augustifolium; also augustifolia (para 22), Anatolium (para 14), Nightstade (para 4), nnd (para 19)`: So in the print (angustifolium, angustifolia, Anatolicum, Nightshade, und are meant). The names stay as printed in the English.
+
+## Orchidaceae (Orchid Family) (pp. 296–298)
+
+- p. 296, note 1: `Addendum, note 1`: addendum of vol. IV (p. 535): not compared, the scan is not on disk; the words agree with the transcription in the corpus. It points to the Berichtigungen of vol. II, p. 530 (section 75 of the corpus), seen on the scan: “S. 296 Z. 4 v. u.: ṯaʻlab.” Translator’s note.
+- p. 296, ¶4: `ܐܫܟ̈ܐ ܕܟܠܒܐ`: The print has the construct form without d-; so also Payne Smith 407. Corrected in the German: `b) ܐܫܟ̈ܐ ܕܟܠܒܐ -> b) ܐܫ̈ܟܝ ܟܠ̈ܒܐ`.
+- p. 296, ¶4: `ܩܘܣܩܘܣܬܐ[?]`: Read on the print; Bar Bahlul 1749 agrees. Corrected in the German: `ܩܘܣܩܘܣܬܐ[?] -> ܩܘܩܣܝܬܐ`.
+- p. 296, ¶4: `LA. ܩܘܣܩܣܬܐ[?]`: Read on the print. The bracket before LA. is not closed there; the English closes it after the variant. Corrected in the German: `LA. ܩܘܣܩܣܬܐ[?] -> LA. ܩܘܩܝܣܬܐ`.
+- p. 296, ¶4: `zu ܩܘܣܩܘܣ[?]`: Read on the print. Corrected in the German: `zu ܩܘܣܩܘܣ[?] -> zu ܩܘܩܝܣ`.
+- p. 296, ¶4: `BB. 93 ܩܘܣܩܘܣ̄[?], ܐܘܪܟܘܣ[?]`: The print has orchis, a letter with a stroke, quqis; Bar Bahlul 93 has the same gloss. The letter with the stroke is one of his abbreviations (probably “another copy”). Corrected in the German: `93 ܩܘܣܩܘܣ̄[?], ܐܘܪܟܘܣ[?] -> 93 ܐܘܪܟܝܣ ܨ̄ ܩܘܩܝܣ`.
+- p. 296, ¶5: `g) ܐܫܟ̈ܐ ܕܬܥܠܐ[?]`: The print has the construct form without d-. Corrected in the German: `g) ܐܫܟ̈ܐ ܕܬܥܠܐ[?] -> g) ܐܫ̈ܟܝ ܬܥܠܐ`.
+- p. 296, ¶5: `f) ܬܠܬ[?] ܛܪ̈ܦܐ[?]`: The print has a yodh at the end of the first word. Corrected in the German: `f) ܬܠܬ[?] ܛܪ̈ܦܐ[?] -> f) ܬܠܬܝ ܛܪ̈ܦܐ`.
+- p. 296, ¶5: `ܘܬܠܬ[?] ܛܪ̈ܦܘܗܝ[?]`: The first letter in the print is dalath. Corrected in the German: `ܘܬܠܬ[?] ܛܪ̈ܦܘܗܝ[?] -> ܕܬܠܬ ܛܪ̈ܦܘܗܝ`.
+- p. 296, ¶5: `= ܐܫܟ̈ܐ ܕܬܥܠܐ[?] (last)`: The print has here a final lamadh and no alaph; Payne Smith 407 has this form too, from Galen, for triphyllon. Corrected in the German: `= ܐܫܟ̈ܐ ܕܬܥܠܐ[?] -> = ܐܫ̈ܟܝ ܬܥܠ`.
+- p. 296, ¶5: `للحى والميت`: The print has alif at the beginning. Corrected in the German: `للحى والميت -> الحى والميت`.
+- p. 296, ¶5: `Diosk. I 475, II 553 Spr.`: Both numbers are given as Sprengel’s, as printed (vol. 2 = his commentary).
+- p. 296, ¶7: `ܓܘܢܕܣܓ[?]`: Read on the print; Bar Bahlul 469 agrees. Corrected in the German: `ܓܘܢܕܣܓ[?] -> ܓܘܢܣܩ`.
+- p. 296, ¶7: `Lg. gA. 27 p. gund i sag`: “p.” is read as “persisch”: it stands directly before the Persian words, and Löw writes no p. after a page number.
+- p. 297, ¶8: `ܒܘܙܝܕܐܢ[?]`: The print has no alaph; Bar Bahlul 364 agrees, and Payne Smith 463 (Bar Ali, Bar Bahlul: orchis morio). Corrected in the German: `ܒܘܙܝܕܐܢ[?] -> ܒܘܙܝܕܢ`.
+- p. 296, note 2: `ܐܢܩܘܢܘܣ[?], ܐܢܩܘܪܘܣ[?], ܐܢܩܘܪܘܣ[?]`: Read on the print; Bar Bahlul 208 has the second form in the text and the third in his n. 26, with the sense “dog’s testicles”. Corrected in the German: `ܐܢܩܘܢܘܣ[?], ܐܢܩܘܪܘܣ[?], ܐܢܩܘܪܘܣ[?] -> ܐܢܝܡܝܢܘܣ, ܐܢܝܡܐܢܘܣ, ܐܢܝܡܝܐܢܘܣ`.
+- p. 296, ¶6: `antropophorus; also Cephalantera (para 15), Tinaea (para 58)`: So in the print (anthropophorus, Cephalanthera, Tinea are meant). The names stay as printed.
+- p. 298, ¶62: `صخلب, سخلب`: So in the print, with خ; the usual form is سحلب.
+
+## Orobanchaceae (Broomrape Family) (pp. 299–301)
+
+- p. 299, note 1: `Addendum, note 1`: addendum of vol. IV (p. 536): not compared, the scan is not on disk; the words agree with the transcription in the corpus.
+- p. 300, note 2: `Addendum, note 2`: addendum of vol. IV (p. 536): not compared, the scan is not on disk; the words agree with the transcription in the corpus.
+- p. 301, note 6: `Addendum, note 6`: addendum of vol. IV (p. 536): not compared, the scan is not on disk; the words agree with the transcription in the corpus. It speaks of Oxalis and belongs to the next chapter (Oxalidaceae, same page). The print of p. 301 has no mark for it. It stays here; translator’s note, and one in the next chapter.
+- p. 301, note 5: `Correction, note 5`: Compared with the scan of vol. IV, p. 590: right.
+- p. 299, note 1: `Art. arab. כמא`: Hebrew letters after “arab.” in the transcription. The addenda of vol. IV give Arabic and Persian words in Hebrew letters elsewhere too (to p. 81: שאה אספרם), so this may be the print; Arabic كمأ, truffle, is meant. Not compared: the scan of p. 536 is not on disk.
+- p. 299, note 1: `Phelipea (notes) / Phelipaea (text)`: Two spellings, as transcribed; both kept.
+- p. 299, ¶17: `Reut.. P.`: So in the print, with two periods.
+- p. 300, ¶38: `العبد — / القع —`: The word زبّ of the line before is meant to be repeated here (dash); so in the print.
+- p. 300, ¶41: `زب رباح,²)`: A second call to the page’s note 2 (note 4 of this piece). So in the print; kept as it is.
+- p. 300, ¶44: `welche der Wurzel`: So in the print; “welcher” (the part) is meant.
+- p. 301, ¶45: `ܚܢܩܠܐ[?], ܚܢܩܬܠܐ[?]`: Read on the print; Bar Bahlul 509 agrees, and Payne Smith 760 (both forms, orobanche). Corrected in the German: `ܚܢܩܠܐ[?], ܚܢܩܬܠܐ[?] -> ܓܥܩܠܐ, ܓܥܩܝܠܐ`.
+- p. 301, ¶45: `Bṭ. 1, 48 zu اسد العدس 250, حشيشة الاسد 309, خانق الكرسنّة 344, unrichtig دعفيلا[?] 420`: The English takes each number with the name before it, and 250 as the place of jaʿqīl itself: this agrees with the order of the Arabic alphabet in Ibn al-Bayṭār (alif 48, jim 250, ḥa 309, kha 344, dal 420). His book is not on disk.
+- p. 301, ¶45: `ܐܘܪܘܒܢܟܐ[?]`: The print has no nun: beth, kaph, alaph. Corrected in the German: `ܐܘܪܘܒܢܟܐ[?] -> ܐܘܪܘܒܟܐ`.
+- p. 301, ¶45: `ܥܣܢܐ[?] ܕܐܪܝܐ`: The print has “root”. Corrected in the German: `ܥܣܢܐ[?] ܕܐܪܝܐ -> ܥܩܪܐ ܕܐܪܝܐ`.
+- p. 301, ¶45: `ܐܪܝܐ ܕܚܘܡܨܐ[?]`: Read on the print; Bar Bahlul 95 agrees (lion of the beans, glossed “lion of the lentils, or the bean”). Corrected in the German: `ܐܪܝܐ ܕܚܘܡܨܐ[?] -> ܐܪܝܐ ܕܓܘܡܐ`.
+- p. 301, ¶45: `ܐܪܝܐ ܕܐܦܕܐ[?]`: Read on the print. Corrected in the German: `ܐܪܝܐ ܕܐܦܕܐ[?] -> ܐܪܝܐ ܕܐܪܥܐ`.
+- p. 301, note 7: `قَعْبَل`: The last vowel of the b in the print is both a and i.
+
+## Oxalidaceae (Wood-sorrel Family) (p. 301)
+
+- p. 301, ¶4: `Addendum on the names of Oxalis`: The addendum of vol. IV p. 536 ("301 Z. 5 vu.", Hess on the names of Oxalis) belongs to this chapter, but it hangs on the broomrapes as their note 6, because both chapters stand on p. 301. It stays there; translator’s notes in both chapters say so.

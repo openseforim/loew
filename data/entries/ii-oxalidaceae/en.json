@@ -1,0 +1,76 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 301,
+   "para": 1,
+   "text": "Oxalidaceae (Wood-sorrel Family).{tn:a}"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 301,
+   "para": 2,
+   "text": "The species of <i>Oxalis</i>, wood sorrel, in Palestine are listed in the <span class=\"cit\"><i>Jerusalem Catalogue</i>, p. LVIII</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 301,
+   "para": 3,
+   "text": "<i>O. cernua</i> <span class=\"cit\">Thunb. (Dinsmore, no. 383)</span>. Also in Egypt <span class=\"cit\">(Ascherson-Schweinfurth, p. 54)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 301,
+   "para": 4,
+   "text": "<i>O. corniculata</i> <span class=\"cit\">L. (Post, p. 196)</span>: <i>ḥammaḍ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 301,
+   "para": 4,
+   "text": "In Egypt <i>ḥamḍ</i>, <i>ḥommeiḍ</i> <span class=\"cit\">(Ascherson-Schweinfurth, p. 54)</span>; according to <span class=\"cit\">Schweinfurth, p. 33</span>, also <i>ḥamḍa-ḥelua</i> [sweet-sour], <i>ʿadba</i>; <span class=\"cit\">p. 101</span>, after Forskål, <i>ḥemṣa</i>, read <i>ḥommeiḍa</i>; <span class=\"cit\">p. 169</span>, in Yemen <i>ḥómoḍa</i>, <i>ḥomēḍ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 301,
+   "para": 5,
+   "text": "I cannot document an Aramaic name (see <i>Rumex</i> under Chenopodiaceae, appendix Polygonaceae)."
+  }
+ ],
+ "notes": [],
+ "warnings": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "Löw’s addendum to this chapter (vol. 4, p. 536), with J. J. Hess’s remarks on the Arabic names of <i>Oxalis</i>, stands among the notes of the preceding chapter, on the broomrapes."
+  }
+ ],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "II",
+  "section": 70,
+  "title": "Oxalidaceae",
+  "pages": [
+   301
+  ],
+  "itkin_srefs_count": 0,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}
