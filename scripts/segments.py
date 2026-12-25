@@ -92,7 +92,7 @@ def dump(rows: list[dict], path: Path) -> None:
 
 CORRECTIONS = X.ROOT / "data" / "german-corrections.json"
 # the first page of a section that begins in the middle of a page: Itkin's text has no page mark there (read on the scans)
-START_PAGE = {1: "V", 4: 47, 14: 290, 15: 290, 16: 298, 20: 321, 25: 337, 26: 337}
+START_PAGE = {1: "V", 4: 47, 14: 290, 15: 290, 16: 298, 20: 321, 25: 337, 26: 337, 63: 279, 65: 283, 70: 301}
 
 # a section that is too long for one page of the site: number of the part -> (section, first paragraph, last paragraph).
 # The part has its own number everywhere (corrections, de.json, SECTION_WORDS), and its paragraphs count from 1.
@@ -102,7 +102,8 @@ PARTS = {501: (5, 1, 180), 502: (5, 181, 370), 503: (5, 371, 491), 504: (5, 492,
          4801: (48, 1, 283), 4802: (48, 284, 434), 4803: (48, 435, 572), 4804: (48, 573, 672), 4805: (48, 673, 781),
          4806: (48, 782, 965), 4807: (48, 966, 1055),
          5201: (52, 1, 199), 5202: (52, 200, 295),
-         5401: (54, 1, 110), 5402: (54, 111, 212), 5403: (54, 213, 282), 5404: (54, 283, 523), 5405: (54, 524, 588), 5406: (54, 589, 704)}
+         5401: (54, 1, 110), 5402: (54, 111, 212), 5403: (54, 213, 282), 5404: (54, 283, 523), 5405: (54, 524, 588), 5406: (54, 589, 704),
+         7101: (71, 1, 108), 7102: (71, 109, 197), 7103: (71, 198, 322), 7104: (71, 323, 388)}
 MARK = re.compile(r"(?:\*{1,3}|†{1,2}|\^\{\d{1,2}\})\)")
 
 
@@ -113,7 +114,9 @@ FALSE_MARKS = {21: [(24, "wurde.†)", "wurde.")],  # a dagger at the foot of th
                29: [(159, "(</i>ʿanbarīje*)", "(</i>ʿanbarīje)"), (604, "ist†)", "ist")],
                30: [(49, "berichtet:†)", "berichtet:")],
                33: [(415, "28*)", "28*\u2060)")],
-               41: [(31, "anzuschließen.†)", "anzuschließen.")]}
+               41: [(31, "anzuschließen.†)", "anzuschließen.")],
+               62: [(67, "Wenn Myrte^{2})", "Wenn Myrte")],  # p. 270
+               71: [(132, "d*)", "d*\u2060)")]}  # d* is a place in the list of sources, p. 322
 RAISED = "⁰¹²³⁴⁵⁶⁷⁸⁹"
 
 
