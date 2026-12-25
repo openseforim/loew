@@ -187,7 +187,7 @@
    "marker": "",
    "page": 140,
    "para": 8,
-   "text": "In Assyrian <span class=\"cit\">(Justi, <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 51, p. 243)</span> <i>shūmu</i> is often mentioned, often in bunches (<i>gīdīl</i>, <span class=\"cit\">loc. cit., p. 244; in Delitzsch, <i>Assyrisches Handwörterbuch</i>, pp. 195 and 587, 649</span>, wrongly: onion)."
+   "text": "In Assyrian <span class=\"cit\">(Justi, <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 51, p. 243)</span> <i>shūmu</i> is often mentioned, often in bunches (<i>gidīl</i>, <span class=\"cit\">loc. cit., p. 244; in Delitzsch, <i>Assyrisches Handwörterbuch</i>, pp. 195 and 587, 649</span>, wrongly: onion)."
   },
   {
    "type": "body",
@@ -635,7 +635,7 @@
    "marker": "",
    "page": 145,
    "para": 43,
-   "text": "How popular <i>Allium</i> species were among the Jews can be seen from a tradition in Jerome <span class=\"cit\">(on Zech 14:11, vol. 5, p. 271, ed. 1516)</span>, not found in Jewish sources but clearly Jewish, who says of the Jewish idea of a messianic meal: <i>Hae Judaei iuxta litteram somniant … et pro huius vitae continentia brevique ieiunio, bulbos sibi et vulvas et anes phasidis et attagenem, nequaquam Ionicum, sed Iudaicum repromittunt …</i> [These things the Jews dream of according to the letter … and in return for the abstinence of this life and a short fast they promise themselves bulbs and sows’ wombs and birds of the Phasis (pheasants) and francolin, by no means Ionian, but Jewish …]"
+   "text": "How popular <i>Allium</i> species were among the Jews can be seen from a tradition in Jerome <span class=\"cit\">(on Zech 14:11, vol. 5, p. 271, ed. 1516)</span>, not found in Jewish sources but clearly Jewish, who says of the Jewish idea of a messianic meal: <i>Haec Judaei iuxta litteram somniant … et pro huius vitae continentia brevique ieiunio, bulbos sibi et vulvas et aues phasidis et attagenem, nequaquam Ionicum, sed Iudaicum repromittunt …</i> [These things the Jews dream of according to the letter … and in return for the abstinence of this life and a short fast they promise themselves bulbs and sows’ wombs and birds of the Phasis (pheasants) and francolin, by no means Ionian, but Jewish …]"
   },
   {
    "type": "body",
@@ -677,7 +677,7 @@
    "marker": "",
    "page": 146,
    "para": 44,
-   "text": "The Arabs find the smell of garlic pleasant, the smell of onions unpleasant (73. 80. 126)."
+   "text": "The Arabs find the smell of garlic pleasant, the smell of onions unpleasant (73. 80. 126).{tn:g}"
   },
   {
    "type": "body",
@@ -1391,7 +1391,7 @@
    "marker": "",
    "page": 151,
    "para": 97,
-   "text": "<span class=\"cit\">D. H. Müller, <i>Mehri</i> II (Soqotri texts, 1905), pp. 34 f.</span>: in the description of the island of Soqoṭrā, Hamdānī says that the Socotran aloe, صبر السقطرى, is named after it; translated: <i>ṭaif</i>, which Müller renders as myrrh; yet on <span class=\"cit\">p. 292a</span> he also translates this word correctly as aloe."
+   "text": "<span class=\"cit\">D. H. Müller, <i>Mehri</i> II (Soqotri texts, 1905), pp. 34 f.</span>: in the description of the island of Soqoṭrā, Hamdānī says that the Socotran aloe, الصبر السقطرى, is named after it; translated: <i>ṭaif</i>, which Müller renders as myrrh; yet on <span class=\"cit\">p. 292a</span> he also translates this word correctly as aloe."
   },
   {
    "type": "body",
@@ -1553,7 +1553,7 @@
    "type": "footnote",
    "kind": "addendum",
    "marker": "^{1})",
-   "text": "Addendum <span class=\"cit\">(vol. 4, p. 526)</span>: <b>140</b>, line 30: <i>gidil.</i> Horovitz: Koran 2:58 <i>fūm</i>, with a change of <i>f</i> and <i>t</i>, like חנתׄ[?] and חנף[?].",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 526)</span>: <b>140</b>, line 30: <i>gidīl.</i> Horovitz: Koran 2:58 <i>fūm</i>, with a change of <i>f</i> and <i>t</i>, like חנתׄ[?] and חנף[?].",
    "page": 140
   },
   {
@@ -1630,7 +1630,7 @@
    "type": "footnote",
    "kind": "footnote",
    "marker": "^{2})",
-   "text": "כקליפת השום [like the skin of garlic], <span class=\"cit\"><i>Revue des Études Juives</i> 70, p. 102</span>; Joseph Ibn Abitur. Like onion peel: <span class=\"cit\">R. Isaac b. Sheshet, no. 375;{tn:g} <i>Schwarz-Festschrift</i>, p. 490</span>.",
+   "text": "כקליפת השום [like the skin of garlic], <span class=\"cit\"><i>Revue des Études Juives</i> 70, p. 102</span>; Joseph Ibn Abitur. Like onion peel: <span class=\"cit\">R. Isaac b. Sheshet, no. 375;{tn:h} <i>Schwarz-Festschrift</i>, p. 490</span>.",
    "page": 147
   },
   {
@@ -1718,6 +1718,10 @@
   },
   {
    "id": "g",
+   "text": "On p. 526 of this volume Horovitz notes that the collections of hadith discuss whether eating garlic is undesirable or even forbidden. The Prophet is said to have disliked it and to have forbidden entering the mosque directly after eating it."
+  },
+  {
+   "id": "h",
    "text": "The responsum (no. 375) in fact has כקליפת השום, “like the skin of garlic.”"
   }
  ],

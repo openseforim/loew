@@ -2189,7 +2189,7 @@
    "marker": "",
    "page": 124,
    "para": 107,
-   "text": "<i>Moringaceae</i> <span class=\"cit\">Br.</span> in North Africa and the East Indies <span class=\"cit\">(Uphof, p. 149)</span>. <i>bān</i>, Arabic, the seed of <i>M. pterygosperma</i> <span class=\"cit\">Gaert.</span>, <i>M. aptera, M. arabica</i> <span class=\"cit\">Pers.</span>, native in Egypt and on the Dead Sea."
+   "text": "<i>Moringaceae</i> <span class=\"cit\">Br.</span> in North Africa and the East Indies <span class=\"cit\">(Uphof, p. 149)</span>. <i>bān</i>, Arabic, the seed of <i>M. pterygosperma</i> <span class=\"cit\">Gaert.</span>, <i>M. aptera, M. arabica</i> <span class=\"cit\">Pers.</span>, native in Egypt and on the Dead Sea.{tn:g}"
   },
   {
    "type": "body",
@@ -2450,6 +2450,10 @@
   {
    "id": "f",
    "text": "The list of ten kinds of cedar begins at Bava Batra 80b."
+  },
+  {
+   "id": "g",
+   "text": "On p. 525 of this volume Schweinfurth adds that <i>M. pterygosperma</i> is a separate Indian species with quite different fruits. In the eastern desert of Egypt the tree is always called <i>yesser</i>; his Bedouin did not know the name <i>ban</i>, or used it only for the seeds."
   }
  ],
  "meta": {

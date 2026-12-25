@@ -523,7 +523,7 @@
    "marker": "",
    "page": 188,
    "para": 37,
-   "text": "The Arab physicians: بصل القى [vomiting onion] <span class=\"cit\">(Ibn al-Bayṭār, vol. 1, p. 144; Steinschneider, <i>Heilmittelnamen der Araber</i>, no. 285; Dioscorides, vol. 2, p. 483, ed. Sprengel)</span> — but for <i>bulbus vomitorius</i> [emetic bulb] they also have بصل الزير <span class=\"cit\">(Berggren, p. 835; Steinschneider, no. 283)</span>."
+   "text": "The Arab physicians: بصل القى [vomiting onion] <span class=\"cit\">(Ibn al-Bayṭār, vol. 1, p. 144; Steinschneider, <i>Heilmittelnamen der Araber</i>, no. 285; Dioscorides, vol. 2, p. 483, ed. Sprengel)</span> — but for <i>bulbus vomitorius</i> [emetic bulb] they also have بصل الزيز <span class=\"cit\">(Berggren, p. 835; Steinschneider, no. 283)</span>."
   },
   {
    "type": "heading",
@@ -1168,7 +1168,7 @@
    "type": "footnote",
    "kind": "footnote",
    "marker": "^{2})",
-   "text": "<i>robāḥ</i> ربح, <i>Simia caudata</i> [tailed monkey]? <span class=\"cit\">Forskål, <i>Descriptiones animalium</i>, p. III</span> (<i>robāh</i>, Turkish, fox?)",
+   "text": "<i>robāḥ</i> ربح, <i>Simia caudata</i> [tailed monkey]? <span class=\"cit\">Forskål, <i>Descriptiones animalium</i>, p. III</span> (<i>robāh</i>, Turkish, fox?){tn:e}",
    "page": 188
   },
   {
@@ -1203,7 +1203,7 @@
    "type": "footnote",
    "kind": "footnote",
    "marker": "^{3})",
-   "text": "[Landauer: unfortunately badly transmitted. <i>Dikdukei Soferim</i> is not yet sufficient; דלא הוי גרמידא [that is not a cubit] is certain, of course, but the verb חצב seems to be wrong. What L.{tn:e} offers on קטב [the demon Ketev] can hardly be upheld.]",
+   "text": "[Landauer: unfortunately badly transmitted. <i>Dikdukei Soferim</i> is not yet sufficient; דלא הוי גרמידא [that is not a cubit] is certain, of course, but the verb חצב seems to be wrong. What L.{tn:f} offers on קטב [the demon Ketev] can hardly be upheld.]",
    "page": 190
   },
   {
@@ -1217,7 +1217,7 @@
    "type": "footnote",
    "kind": "footnote",
    "marker": "^{1})",
-   "text": "<span class=\"cit\">Ascherson, in Rohlfs, <i>Kufra</i> (1881), pp. 4, 52, no. 379</span>: On <i>Urginea Scilla</i> <span class=\"cit\">Steinheil</span>: <span class=\"cit\">Smyth, in Beechey, p. 73</span>, makes the odd statement that near Lebda the crops are protected from the wind by thinly planted rows of this plant. Later Ascherson says in the work of Durand and Barratte now in course of publication, <i>Florae Tripolitanae Prodromus</i>: <i>Smyth rapporte la coutume de planter la Scille clairsemée sur la lisière des champs, dans la région de Lebda. Cette assertion est confirmée par M. Krause. M. M. Barbey et Ascherson ont constaté le même fait aux limites de l’Égypte et de la Palestine</i> [Smyth reports the custom of planting squill thinly along the edge of the fields, in the region of Lebda. This statement is confirmed by Mr. Krause. Messrs. Barbey and Ascherson have observed the same fact at the borders of Egypt and Palestine]. In the <span class=\"cit\"><i>Florula Rhinocolurea</i> (<i>Supplément à l’Illustration de la Flore d’Egypte</i>), vol. 2 (1889), p. 805</span>, too, Ascherson says: <i>Urginea maritima</i> <span class=\"cit\">(L.) Baker</span>: <i>buṣṣeyl</i>, <i>cult pour marquer les limites des champs: el-Grādy, el-Kharūbah. Je ne l’ai pas vu spontané (A l’Ouest d’el-Arīsh Barbey: spontané?)</i> [cultivated to mark the borders of the fields: el-Grādy, el-Kharūbah. I have not seen it growing wild (west of el-Arīsh, Barbey: wild?)]. In the same work, <span class=\"cit\">p. 786</span>: “<i>L’usage curieux de planter des bouquets de Scilla sur les limites des champs</i>” [the curious custom of planting clumps of <i>Scilla</i> on the borders of the fields].<br><span class=\"cit\">Ascherson and Graebner, <i>Synopsis</i>, vol. 3, p. 222</span>: On the Riviera people still believe today that it protects the trees planted in it, especially figs and pomegranates, from vermin. Perhaps connected with this is the strange custom that in Tripolitania, at the border{tn:f} of Egypt and Palestine, the banks that form the divisions of the fields are planted with squill.",
+   "text": "<span class=\"cit\">Ascherson, in Rohlfs, <i>Kufra</i> (1881), pp. 4, 52, no. 379</span>: On <i>Urginea Scilla</i> <span class=\"cit\">Steinheil</span>: <span class=\"cit\">Smyth, in Beechey, p. 73</span>, makes the odd statement that near Lebda the crops are protected from the wind by thinly planted rows of this plant. Later Ascherson says in the work of Durand and Barratte now in course of publication, <i>Florae Tripolitanae Prodromus</i>: <i>Smyth rapporte la coutume de planter la Scille clairsemée sur la lisière des champs, dans la région de Lebda. Cette assertion est confirmée par M. Krause. M. M. Barbey et Ascherson ont constaté le même fait aux limites de l’Égypte et de la Palestine</i> [Smyth reports the custom of planting squill thinly along the edge of the fields, in the region of Lebda. This statement is confirmed by Mr. Krause. Messrs. Barbey and Ascherson have observed the same fact at the borders of Egypt and Palestine]. In the <span class=\"cit\"><i>Florula Rhinocolurea</i> (<i>Supplément à l’Illustration de la Flore d’Egypte</i>), vol. 2 (1889), p. 805</span>, too, Ascherson says: <i>Urginea maritima</i> <span class=\"cit\">(L.) Baker</span>: <i>buṣṣeyl</i>, <i>cult pour marquer les limites des champs: el-Grādy, el-Kharūbah. Je ne l’ai pas vu spontané (A l’Ouest d’el-Arīsh Barbey: spontané?)</i> [cultivated to mark the borders of the fields: el-Grādy, el-Kharūbah. I have not seen it growing wild (west of el-Arīsh, Barbey: wild?)]. In the same work, <span class=\"cit\">p. 786</span>: “<i>L’usage curieux de planter des bouquets de Scilla sur les limites des champs</i>” [the curious custom of planting clumps of <i>Scilla</i> on the borders of the fields].<br><span class=\"cit\">Ascherson and Graebner, <i>Synopsis</i>, vol. 3, p. 222</span>: On the Riviera people still believe today that it protects the trees planted in it, especially figs and pomegranates, from vermin. Perhaps connected with this is the strange custom that in Tripolitania, at the border{tn:g} of Egypt and Palestine, the banks that form the divisions of the fields are planted with squill.",
    "page": 191
   },
   {
@@ -1255,10 +1255,14 @@
   },
   {
    "id": "e",
-   "text": "L. is probably Jacob Levy, whose dictionary Löw cites in the next note. It has an article on קטב, the name of a demon in the same passage of Pesachim."
+   "text": "On p. 526 of this volume Horovitz answers: both رُبَّاح and رُبَح are names of the ape, probably from Persian روباه [<i>rūbāh</i>, fox], which has also passed into Turkish."
   },
   {
    "id": "f",
+   "text": "L. is probably Jacob Levy, whose dictionary Löw cites in the next note. It has an article on קטב, the name of a demon in the same passage of Pesachim."
+  },
+  {
+   "id": "g",
    "text": "So in the print; probably “and at the border” is meant. Ascherson, quoted above, speaks of two separate regions."
   }
  ],

@@ -103,7 +103,7 @@
    "marker": "",
    "page": 1,
    "para": 8,
-   "text": "The white, pure white-flowering <i>Iris florentina</i> was found wild by me for the first time in 1889, on the heights of the Shibau (2400 m) in Yemen [p. 2]^{1})."
+   "text": "The white, pure white-flowering <i>Iris florentina</i> was found wild by me for the first time in 1889, on the heights of the Shibān (2400 m) in Yemen{tn:a} [p. 2]^{1})."
   },
   {
    "type": "body",
@@ -614,7 +614,7 @@
    "marker": "",
    "page": 5,
    "para": 33,
-   "text": "5. <i>Iris Florentina</i> <span class=\"cit\">L.</span>, <span class=\"cit\"><i>Synopsis</i>, p. 487</span>: southern Arabia. —"
+   "text": "5. <i>Iris Florentina</i> <span class=\"cit\">L.</span>, <span class=\"cit\"><i>Synopsis</i>, p. 487</span>: southern Arabia.{tn:b} —"
   },
   {
    "type": "body",
@@ -775,7 +775,7 @@
    "marker": "",
    "page": 6,
    "para": 35,
-   "text": "27. بربيت: 18,{tn:a} <span class=\"cit\">Schweinfurth, p. 221</span>: <i>borbēt.</i>"
+   "text": "27. بربيت: 18,{tn:c} <span class=\"cit\">Schweinfurth, p. 221</span>: <i>borbēt.</i>"
   },
   {
    "type": "body",
@@ -1041,7 +1041,7 @@
    "marker": "",
    "page": 7,
    "para": 71,
-   "text": "Near Hebron <span class=\"cit\">(Ritter, vol. 16, p. 219)</span>, south of Hebron <span class=\"cit\">(vol. 14, p. 219)</span>{tn:b}, near Aleppo a <i>Gladiolus</i> with large red flowers <span class=\"cit\">(vol. 17, pp. 1715, 1720)</span>, in the pasture land near Suweidiye <span class=\"cit\">(p. 1230)</span>."
+   "text": "Near Hebron <span class=\"cit\">(Ritter, vol. 16, p. 219)</span>, south of Hebron <span class=\"cit\">(vol. 14, p. 219)</span>{tn:d}, near Aleppo a <i>Gladiolus</i> with large red flowers <span class=\"cit\">(vol. 17, pp. 1715, 1720)</span>, in the pasture land near Suweidiye <span class=\"cit\">(p. 1230)</span>."
   },
   {
    "type": "body",
@@ -1111,7 +1111,7 @@
    "marker": "",
    "page": 7,
    "para": 77,
-   "text": "Sanskrit <i>haridra</i>, Persian <i>zerdjūb</i> (both literally yellow wood), Hindustani <i>haldī</i>, Arabic (from the Sanskrit?) <i>hurd</i> and <i>kurkum</i>."
+   "text": "Sanskrit <i>haridra</i>, Persian <i>zerdčub</i> (both literally yellow wood), Hindustani <i>haldī</i>, Arabic (from the Sanskrit?) <i>hurd</i> and <i>kurkum</i>."
   },
   {
    "type": "body",
@@ -1146,7 +1146,7 @@
    "marker": "",
    "page": 8,
    "para": 77,
-   "text": "Even now the root is still used for dyeing yellow, whereas the brilliant yellow of oriental carpets is produced by the stigmas of saffron <span class=\"cit\">(Kerner, vol. 1, p. 664)</span>. In Song 4:13,{tn:c} as in the incense of the Jerusalem Temple <span class=\"cit\">(Keritot 6a; Yerushalmi Yoma 4, 41d, line 29)</span>, <i>karkom</i> is named beside Indian spices, and in this connection it denotes not the native saffron but the Indian <i>Curcuma</i>, turmeric, also called yellow ginger or Indian saffron <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 220; L. Löw, <i>Gesammelte Schriften</i>, vol. 3, p. 415)</span>."
+   "text": "Even now the root is still used for dyeing yellow, whereas the brilliant yellow of oriental carpets is produced by the stigmas of saffron <span class=\"cit\">(Kerner, vol. 1, p. 664)</span>. In Song 4:13,{tn:e} as in the incense of the Jerusalem Temple <span class=\"cit\">(Keritot 6a; Yerushalmi Yoma 4, 41d, line 29)</span>, <i>karkom</i> is named beside Indian spices, and in this connection it denotes not the native saffron but the Indian <i>Curcuma</i>, turmeric, also called yellow ginger or Indian saffron <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 220; L. Löw, <i>Gesammelte Schriften</i>, vol. 3, p. 415)</span>."
   },
   {
    "type": "body",
@@ -1202,7 +1202,7 @@
    "marker": "",
    "page": 8,
    "para": 78,
-   "text": "Honigberger: Arabic <i>kurkum</i>, <i>ʿuruq eṣ-ṣifr</i> [the yellow roots], Persian <i>zerdejob</i> <span class=\"cit\">(Vullers, vol. 2, p. 126: <i>zardjōb</i>)</span>, Indian <i>heldi</i>, French <i>souchet</i>, English <i>turmeric</i>."
+   "text": "Honigberger: Arabic <i>kurkum</i>, <i>ʿuruq eṣ-ṣifr</i> [the yellow roots], Persian <i>zerdejob</i> <span class=\"cit\">(Vullers, vol. 2, p. 126: <i>zardčōb</i>)</span>, Indian <i>heldi</i>, French <i>souchet</i>, English <i>turmeric</i>."
   },
   {
    "type": "body",
@@ -1335,14 +1335,14 @@
    "marker": "",
    "page": 10,
    "para": 84,
-   "text": "<i>mitkarkemot</i> [turning saffron-yellow], <span class=\"cit\">Midrash Tehillim 18:29 (p. 157, ed. Buber) = <i>Pugio fidei</i> in Theodor, Genesis Rabbah, p. 479, n.</span>; Parḥon: <i>morikot</i> [turning yellow]; <span class=\"cit\">Yalkut Shimoni, Samuel II, 162 (fol. 25c)</span>. <i>mekurkemet</i>, <span class=\"cit\">Barzeloni on <i>Sefer Yetzirah</i>, p. 251</span>. Moses Kimḥi, on Job 6:6 <span class=\"cit\">(p. 80, ed. Schwarz)</span>, calls the yolk of the egg המכורכם שבתוך הביצה [the saffron-yellow part within the egg]; ܡܟܪܟܡܬ ܓܘܢܐ [saffron-yellow in color], <span class=\"cit\">Bar Bahlul 851, n. 22</span>.{tn:d}"
+   "text": "<i>mitkarkemot</i> [turning saffron-yellow], <span class=\"cit\">Midrash Tehillim 18:29 (p. 157, ed. Buber) = <i>Pugio fidei</i> in Theodor, Genesis Rabbah, p. 479, n.</span>; Parḥon: <i>morikot</i> [turning yellow]; <span class=\"cit\">Yalkut Shimoni, Samuel II, 162 (fol. 25c)</span>. <i>mekurkemet</i>, <span class=\"cit\">Barzeloni on <i>Sefer Yetzirah</i>, p. 251</span>. Moses Kimḥi, on Job 6:6 <span class=\"cit\">(p. 80, ed. Schwarz)</span>, calls the yolk of the egg המכורכם שבתוך הביצה [the saffron-yellow part within the egg]; ܡܟܪܟܡܬ ܓܘܢܐ [saffron-yellow in color], <span class=\"cit\">Bar Bahlul 851, n. 22</span>.{tn:f}"
   },
   {
    "type": "body",
    "marker": "",
    "page": 10,
    "para": 85,
-   "text": "New Hebrew formations in Ben Yehuda: כַרכֻמִּי [saffron-colored], כרכמיות, כרכמות [saffron color] (not: copper-colored! <span class=\"cit\">Kroner, Maimonides, p. 114, n. 46</span>), saffron-yellow felt, the Jewish badge <span class=\"cit\">(<i>Shevet Yehudah</i> in Graetz, vol. 7, p. 163, n.; <i>Shulḥan Arukh</i>, Yoreh De'ah 44:2;{tn:e} <i>Beit Yosef</i>, loc. cit.; <i>Hagahot Asheri</i> from <i>Halakhot Gedolot</i>; <i>Shakh</i> ad loc. = <i>gel</i> [yellow])</span>, <span class=\"cit\">(כרכֻמִּית, Kaufmann, <i>Die Sinne</i>, p. 116, n.)</span>."
+   "text": "New Hebrew formations in Ben Yehuda: כַרכֻמִּי [saffron-colored], כרכמיות, כרכמות [saffron color] (not: copper-colored! <span class=\"cit\">Kroner, Maimonides, p. 114, n. 46</span>), saffron-yellow felt, the Jewish badge <span class=\"cit\">(<i>Shevet Yehudah</i> in Graetz, vol. 7, p. 163, n.; <i>Shulḥan Arukh</i>, Yoreh De'ah 44:2;{tn:g} <i>Beit Yosef</i>, loc. cit.; <i>Hagahot Asheri</i> from <i>Halakhot Gedolot</i>; <i>Shakh</i> ad loc. = <i>gel</i> [yellow])</span>, <span class=\"cit\">(כרכֻמִּית, Kaufmann, <i>Die Sinne</i>, p. 116, n.)</span>."
   },
   {
    "type": "body",
@@ -1412,7 +1412,7 @@
    "marker": "",
    "page": 11,
    "para": 87,
-   "text": "A field planted with saffron (<i>sadeh mele'ah karkom</i> [a field full of saffron], <span class=\"cit\">Yerushalmi Bava Batra 2, 15a, lines 42–45;{tn:f} Yerushalmi Sanhedrin 2, 20c, line 11; Bava Kamma 81a–b; Yerushalmi Berakhot 2, 5d, line 5, here less correctly מין־</span>) was considered especially valuable."
+   "text": "A field planted with saffron (<i>sadeh mele'ah karkom</i> [a field full of saffron], <span class=\"cit\">Yerushalmi Bava Batra 2, 15a, lines 42–45;{tn:h} Yerushalmi Sanhedrin 2, 20c, line 11; Bava Kamma 81a–b; Yerushalmi Berakhot 2, 5d, line 5, here less correctly מין־</span>) was considered especially valuable."
   },
   {
    "type": "body",
@@ -1769,14 +1769,14 @@
    "marker": "",
    "page": 14,
    "para": 97,
-   "text": "The Targum here took <i>pukh</i> to be the precious stone emerald (ברקת = זעפרן, <span class=\"cit\">Targum Pseudo-Jonathan, Lev 15:19; Midrash Lekach Tov, Exod 28:10, ed. Buber</span>).{tn:g}"
+   "text": "The Targum here took <i>pukh</i> to be the precious stone emerald (ברקת = זעפרן, <span class=\"cit\">Targum Pseudo-Jonathan, Lev 15:19; Midrash Lekach Tov, Exod 28:10, ed. Buber</span>).{tn:i}"
   },
   {
    "type": "body",
    "marker": "",
    "page": 14,
    "para": 97,
-   "text": "It is followed by Zeraḥiah of Barcelona <span class=\"cit\">(p. 293, ed. Schwarz)</span>, Isaiah di Trani{tn:h} <span class=\"cit\">(p. 67, ed. Schwarz)</span>, and as late as 1833 by Simḥah Aryeh of Hrubieszów in his commentary on the passage."
+   "text": "It is followed by Zeraḥiah of Barcelona <span class=\"cit\">(p. 293, ed. Schwarz)</span>, Isaiah di Trani{tn:j} <span class=\"cit\">(p. 67, ed. Schwarz)</span>, and as late as 1833 by Simḥah Aryeh of Hrubieszów in his commentary on the passage."
   },
   {
    "type": "body",
@@ -2161,7 +2161,7 @@
    "marker": "",
    "page": 17,
    "para": 110,
-   "text": "1. <span class=\"cit\">Fischer-Guthe (D⁴)</span> marks a ruin Kurkume south of Beth Shean; in van de Velde: <i>kurkemiyyeh</i> [<span class=\"cit\">Robinson, <i>Neuere biblische Forschungen</i>, p. 416</span>: the ruin <i>el-kurkumeh</i> on a small plain sown with wheat. S. Klein].{tn:i}"
+   "text": "1. <span class=\"cit\">Fischer-Guthe (D⁴)</span> marks a ruin Kurkume south of Beth Shean; in van de Velde: <i>kurkemiyyeh</i> [<span class=\"cit\">Robinson, <i>Neuere biblische Forschungen</i>, p. 416</span>: the ruin <i>el-kurkumeh</i> on a small plain sown with wheat. S. Klein].{tn:k}"
   },
   {
    "type": "body",
@@ -2455,7 +2455,7 @@
    "marker": "",
    "page": 20,
    "para": 127,
-   "text": "It is an echo of Adret’s doubts when later authorities forbade saffron on Passover and did not want to permit knife handles dyed with saffron on Passover <span class=\"cit\">(<i>Leket Yosher</i> 1, p. 75; <i>Shulḥan Arukh</i>, Oraḥ Ḥayyim 467:8; <i>Magen Avraham</i>)</span>, while it is unclear why Israel Isserlein abstained from saffron on the ten days of repentance <span class=\"cit\">(<i>Leket Yosher</i> 1, p. 19)</span>.{tn:j}"
+   "text": "It is an echo of Adret’s doubts when later authorities forbade saffron on Passover and did not want to permit knife handles dyed with saffron on Passover <span class=\"cit\">(<i>Leket Yosher</i> 1, p. 75; <i>Shulḥan Arukh</i>, Oraḥ Ḥayyim 467:8; <i>Magen Avraham</i>)</span>, while it is unclear why Israel Isserlein abstained from saffron on the ten days of repentance <span class=\"cit\">(<i>Leket Yosher</i> 1, p. 19)</span>.{tn:l}"
   },
   {
    "type": "body",
@@ -2602,7 +2602,7 @@
    "marker": "",
    "page": 21,
    "para": 133,
-   "text": "Saffron juice, <i>opos krokinos</i> <span class=\"cit\">Bar Bahlul</span> = ܟ̄ ܥܒܝܕܐ = ز̄ معمول [prepared saffron].{tn:k} <span class=\"cit\">Duval-Berthelot, vol. 2, pp. 17 f.</span>; ܥܨܪܐ ܕܟ̄ <i>liqueur de safran</i> [liquor of saffron], <span class=\"cit\">pp. 34 f.</span>; Daud el-Anṭākī, 16th century <span class=\"cit\">(Tschirch, vol. 1/2, p. 593)</span>. — ܩܪܩܘܡܓܡܐ = ܟ̄ ܡܡܕܟܐ <span class=\"cit\">Duval-Berthelot, Syriac, p. 47</span>, <i>safran macéré</i> [macerated saffron], <span class=\"cit\">p. 85</span>; ܟܪܘܩܡܓܡܐ <span class=\"cit\">Duval-Berthelot, vol. 2, p. 11</span>, read ܩ̄."
+   "text": "Saffron juice, <i>opos krokinos</i> <span class=\"cit\">Bar Bahlul</span> = ܟ̄ ܥܒܝܕܐ = ز̄ معمول [prepared saffron].{tn:m} <span class=\"cit\">Duval-Berthelot, vol. 2, pp. 17 f.</span>; ܥܨܪܐ ܕܟ̄ <i>liqueur de safran</i> [liquor of saffron], <span class=\"cit\">pp. 34 f.</span>; Daud el-Anṭākī, 16th century <span class=\"cit\">(Tschirch, vol. 1/2, p. 593)</span>. — ܩܪܩܘܡܓܡܐ = ܟ̄ ܡܡܕܟܐ <span class=\"cit\">Duval-Berthelot, Syriac, p. 47</span>, <i>safran macéré</i> [macerated saffron], <span class=\"cit\">p. 85</span>; ܟܪܘܩܡܓܡܐ <span class=\"cit\">Duval-Berthelot, vol. 2, p. 11</span>, read ܩ̄."
   },
   {
    "type": "body",
@@ -2749,7 +2749,7 @@
    "marker": "",
    "page": 23,
    "para": 141,
-   "text": "He says that the Jews in Venice must wear saffron-yellow hats, כובעי כורכמין, and makes the witty remark on this that for the year 1496, in which he writes, it is hinted at in the numerical value of the word ראיהם (256 + 240 = 1496) in the verse <span class=\"cit\">Isa 61:9</span>: All <i>who see them</i> recognize them by it.{tn:l}"
+   "text": "He says that the Jews in Venice must wear saffron-yellow hats, כובעי כורכמין, and makes the witty remark on this that for the year 1496, in which he writes, it is hinted at in the numerical value of the word ראיהם (256 + 240 = 1496) in the verse <span class=\"cit\">Isa 61:9</span>: All <i>who see them</i> recognize them by it.{tn:n}"
   },
   {
    "type": "body",
@@ -3387,7 +3387,7 @@
    "type": "footnote",
    "kind": "addendum",
    "marker": "^{1})",
-   "text": "Addendum <span class=\"cit\">(vol. 4, p. 520)</span>: <b>13</b>, line 14: On the Sabbath one may put saffron into food, for with food, coloring does not matter <span class=\"cit\">(<i>Levush</i> and <i>Shulḥan Arukh</i>, Oraḥ Ḥayyim 320:19, 20)</span>. Saffron in the matzah: <span class=\"cit\"><i>Magen Avraham</i>, Oraḥ Ḥayyim 455:9</span>;{tn:m} <span class=\"cit\"><i>Shibbolei ha-Leket</i>, p. 62</span>. — Line 20: Still wrongly saffron! <span class=\"cit\"><i>Monatsschrift für Geschichte und Wissenschaft des Judentums</i> 69, p. 90, line 2 from the bottom</span>. Only <span class=\"cit\">Alexander Schorr, <i>Tevu'ot Shor</i>, Yoreh De'ah 38:2</span>, arrives at the right distinction.",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 520)</span>: <b>13</b>, line 14: On the Sabbath one may put saffron into food, for with food, coloring does not matter <span class=\"cit\">(<i>Levush</i> and <i>Shulḥan Arukh</i>, Oraḥ Ḥayyim 320:19, 20)</span>. Saffron in the matzah: <span class=\"cit\"><i>Magen Avraham</i>, Oraḥ Ḥayyim 455:9</span>;{tn:o} <span class=\"cit\"><i>Shibbolei ha-Leket</i>, p. 62</span>. — Line 20: Still wrongly saffron! <span class=\"cit\"><i>Monatsschrift für Geschichte und Wissenschaft des Judentums</i> 69, p. 90, line 2 from the bottom</span>. Only <span class=\"cit\">Alexander Schorr, <i>Tevu'ot Shor</i>, Yoreh De'ah 38:2</span>, arrives at the right distinction.",
    "page": 13
   },
   {
@@ -3507,54 +3507,62 @@
  "trans_notes": [
   {
    "id": "a",
-   "text": "The numbering continues that of the list of species. The numbers that stand directly after an Arabic name (here 18, below 22, 5, 16, 23 and so on) are the numbers of the species in that list."
+   "text": "The text has “Schibaus”; Löw corrects the name on p. 530 of this volume. On p. 524 Schweinfurth adds that the irises grown in quantity in the old-fashioned Arab gardens of Egypt are the same as those that he found wild there."
   },
   {
    "id": "b",
-   "text": "So in the print; probably vol. 14, p. 1100, is meant, the page that Löw gives above for the iris and gladiolus of Kurnub, south of Hebron."
+   "text": "On p. 524 of this volume Schweinfurth reports that W. R. Dykes (1913) calls the pure white iris of Yemen <i>I. albicans</i>, and that the <i>I. Florentina</i> of European gardens is a form of <i>I. germanica</i>. He also connects three drawings of irises in the temple of Karnak, from the time of Thutmose III, with <i>I. Florentina</i>."
   },
   {
    "id": "c",
-   "text": "The word stands in Song 4:14."
+   "text": "The numbering continues that of the list of species. The numbers that stand directly after an Arabic name (here 18, below 22, 5, 16, 23 and so on) are the numbers of the species in that list."
   },
   {
    "id": "d",
-   "text": "In Duval's edition of Bar Bahlul these words stand in the entry on jaundice (col. 852, n. 22), not of the yolk of an egg."
+   "text": "So in the print; probably vol. 14, p. 1100, is meant, the page that Löw gives above for the iris and gladiolus of Kurnub, south of Hebron."
   },
   {
    "id": "e",
-   "text": "Only the first reference (<i>Shevet Yehudah</i>) belongs to the badge. In Yoreh De'ah 44:2 and in the <i>Beit Yosef</i> there, כרכומי [saffron-yellow] describes the color of the fluid in an animal's kidney."
+   "text": "The word stands in Song 4:14."
   },
   {
    "id": "f",
-   "text": "The passage is in chapter 5 of the tractate (5:1), not in chapter 2."
+   "text": "In Duval's edition of Bar Bahlul these words stand in the entry on jaundice (col. 852, n. 22), not of the yolk of an egg."
   },
   {
    "id": "g",
-   "text": "In Midrash Lekach Tov the equation stands at Exod 28:17. Targum Pseudo-Jonathan on Lev 15:19 has the word זעפרנא, but for the color of blood, not for the stone."
+   "text": "Only the first reference (<i>Shevet Yehudah</i>) belongs to the badge. In Yoreh De'ah 44:2 and in the <i>Beit Yosef</i> there, כרכומי [saffron-yellow] describes the color of the fluid in an animal's kidney."
   },
   {
    "id": "h",
-   "text": "Löw prints “Jos. Trani”; the commentary on Job in Schwarz's edition is that of Isaiah di Trani, whom Löw names correctly elsewhere."
+   "text": "The passage is in chapter 5 of the tractate (5:1), not in chapter 2."
   },
   {
    "id": "i",
-   "text": "The remarks in square brackets signed “S. Klein” are printed so by Löw: they are additions by S. Klein, one of them dated 1918, not by the translator."
+   "text": "In Midrash Lekach Tov the equation stands at Exod 28:17. Targum Pseudo-Jonathan on Lev 15:19 has the word זעפרנא, but for the color of blood, not for the stone."
   },
   {
    "id": "j",
-   "text": "The passage is on p. 129 of Leket Yosher, not on p. 19: “He does not willingly eat saffron on all the ten days of repentance.”"
+   "text": "Löw prints “Jos. Trani”; the commentary on Job in Schwarz's edition is that of Isaiah di Trani, whom Löw names correctly elsewhere."
   },
   {
    "id": "k",
-   "text": "ܟ̄ (Syriac) and ز̄ (Arabic) with a line above are Löw's abbreviations here for the word “saffron,” kurkema and zaʿfarān."
+   "text": "The remarks in square brackets signed “S. Klein” are printed so by Löw: they are additions by S. Klein, one of them dated 1918, not by the translator."
   },
   {
    "id": "l",
-   "text": "The sum is misprinted: 256 stands for the Jewish year 5256, and 256 + 1240 gives 1496. The value 286, given just below, belongs to the spelling כרכום; כרכם, as printed there, is only 280."
+   "text": "The passage is on p. 129 of Leket Yosher, not on p. 19: “He does not willingly eat saffron on all the ten days of repentance.”"
   },
   {
    "id": "m",
+   "text": "ܟ̄ (Syriac) and ز̄ (Arabic) with a line above are Löw's abbreviations here for the word “saffron,” kurkema and zaʿfarān."
+  },
+  {
+   "id": "n",
+   "text": "The sum is misprinted: 256 stands for the Jewish year 5256, and 256 + 1240 gives 1496. The value 286, given just below, belongs to the spelling כרכום; כרכם, as printed there, is only 280."
+  },
+  {
+   "id": "o",
    "text": "In the usual numbering the remark of Magen Avraham on saffron stands at 455:19."
   }
  ],

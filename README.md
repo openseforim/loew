@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 63%: Vol. I; Vol. II, pp. 1–285 and 3 later chapters; Vol. IV, chapters 1–40
+- **Status:** In progress · about 65%: Vol. I; Vol. II, pp. 1–333; Vol. IV, chapters 1–40
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -123,9 +123,12 @@ are cut into chapters of the site (`PARTS` in `scripts/segments.py`).
 | Nymphaeaceae (Water-lily Family) | 280–283 | 49 | [folder](data/entries/ii-nymphaeaceae/) |
 | Ochnaceae (Ochna Family) | 283 | 3 | [folder](data/entries/ii-ochnaceae/) |
 | Onagraceae (Willowherb Family) | 284–285 | 31 | [folder](data/entries/ii-onagraceae/) |
+| Oleaceae (Olive Family) | 286–295 | 161 | [folder](data/entries/ii-oleaceae/) |
 | Orchidaceae (Orchid Family) | 296–298 | 74 | [folder](data/entries/ii-orchidaceae/) |
 | Orobanchaceae (Broomrape Family) | 299–301 | 51 | [folder](data/entries/ii-orobanchaceae/) |
 | Oxalidaceae (Wood-sorrel Family) | 301 | 6 | [folder](data/entries/ii-oxalidaceae/) |
+| Palmaceae (Palm Family), 1: Kinds, Lands and Names | 302–317 | 280 | [folder](data/entries/ii-palmae-1/) |
+| Palmaceae (Palm Family), 2: The Tree and Its Leaves | 317–333 | 230 | [folder](data/entries/ii-palmae-2/) |
 
 Made in the same way as volume I; [data/doubts-vol-2.md](data/doubts-vol-2.md) lists the open places.
 

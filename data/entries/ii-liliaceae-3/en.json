@@ -915,7 +915,7 @@
    "marker": "",
    "page": 160,
    "para": 70,
-   "text": "<i>Helleboros leukos</i> [white hellebore] of Dioscorides, according to the <i>Synopsis</i> <span class=\"cit\">(vol. 3, p. 12)</span>: “<i>Helleborus</i>” refers to similar physiological and toxicological effects."
+   "text": "<i>Helleboros leukos</i> [white hellebore] of Dioscorides,{tn:h} according to the <i>Synopsis</i> <span class=\"cit\">(vol. 3, p. 12)</span>: “<i>Helleborus</i>” refers to similar physiological and toxicological effects."
   }
  ],
  "notes": [
@@ -1026,6 +1026,10 @@
   {
    "id": "g",
    "text": "Löw’s version is free. The Hebrew (gate 48) has “the lilies of the lips and the <i>ḥavatzelet</i> of the eyes.”"
+  },
+  {
+   "id": "h",
+   "text": "On p. 527 of this volume Löw suggests that this may be the foreign plant יחנון of Shabbat 54b, a chip of which was put into the nose of a sheep to make it sneeze (see p. 224)."
   }
  ],
  "meta": {
