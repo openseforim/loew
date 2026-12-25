@@ -41,7 +41,8 @@ with the text cited, words without an explanation.
 | Palmaceae (Palm Family), 1: Kinds, Lands and Names | 302–317 | 21 | 22 |
 | Palmaceae (Palm Family), 2: The Tree and Its Leaves | 317–333 | 66 | 22 |
 | Palmaceae (Palm Family), 3: Blossom, Dates and Baskets | 333–353 | 103 | 41 |
-| Total | | 1246 | 456 |
+| Palmaceae (Palm Family), 4: Symbol and Lore | 353–362 | 1 | 28 |
+| Total | | 1247 | 484 |
 
 ## Iridaceae (Iris Family): Iris and Saffron (pp. 1–28)
 
@@ -1540,3 +1541,34 @@ with the text cited, words without an explanation.
 - p. 350, ¶108: `j. Meg. I 80ᵇ₄₀`: Not found: the common text of Yerushalmi Megillah 1 has no סל. Kept.
 - p. 351, ¶116: `כופש, T. X 671₃₁`: Tosefta Tahorot 10:6 in the common text has כיפש.
 - p. 343, note 7: `נפתו`: So in the print (vol. IV, p. 538); Job 15:32 has וכפתו. The German stays, the English has the right word.
+
+## Palmaceae (Palm Family), 4: Symbol and Lore (pp. 353–362)
+
+- p. 354, ¶10: `ed. Grünhut`: The words on the children of Tamar were not found in Song of Songs Rabbah on disk; Grünhut's edition (another midrash on the Song) is not on disk.
+- p. 354, ¶10: `B. r. 40 p. 387 Theod.`: Theodor counts chapter 40; in the common editions the passage is 41:1. Given so in the English. Some of the features that Löw gives here and in par. 11-12 (tables and lamps, windfall fruit, the wilderness, thorns, higher than the other trees, the charitable) stand in Numbers Rabbah 3:1, not in Genesis Rabbah.
+- p. 355, ¶12: `MPs. 92, 11 … סילין`: The common text has סילין in Midrash Tehillim and סולין in Numbers Rabbah 3:1; Löw rejects the second. No change.
+- p. 356, ¶17: `Hg. 643 ₁₄. ₁₅ … f. 31 Dyhrnf.`: Page and line of Hildesheimer's edition, not compared (only the Jerusalem edition is on disk). Sheiltot 100 has פירי דפרדיסא (looked up).
+- p. 357, ¶19: `das Gott selbst`: So in the print, for daß; translated so.
+- p. 357, ¶19: `unser Weisen`: So in the print; Löw corrects it to unserer (note 1).
+- p. 358, ¶26: `ohn a ẓōl`: The print has z, perhaps with a speck below it; the sense (number) does not change.
+- p. 358, ¶35: `driber`: Taken as “therefore” (the pious are like the palm, so it sings the verse of the righteous man); “about it” is also possible.
+- p. 358, ¶40: `Pesikta 180ᵃ`: Found: Pesikta DeRav Kahana 27:2, R. Avin's parable of the two who go to the judge. By the page map on disk this section begins on 180b of Buber's edition, not 180a; the page itself is not compared, so no note.
+- p. 358, ¶40: `M. Ps. 102. 118`: The victory with the lulav stands in Midrash Tehillim 118:1 (and also, with the runners in the circus, in Psalm 17); the passage on Psalm 102 only has the taking of the lulav in praise.
+- p. 359, ¶42: `חליק״א`: The Seder Rav Amram is not on disk; the sense of the word is open, as Löw's note says.
+- p. 359, ¶42: `Toßaf. Pes. 116ᵃ`: Tosafot name the date only through the verse “I will climb the palm” (Song 7:9), from a geonic responsum. No change.
+- p. 359, ¶43: `Schibbole 266`: The words (תמרי תמו עונותינו) stand in Shibbolei ha-Leket, section 283 (Rosh Hashanah). 266 is the page of Buber's edition, which Löw also cites for the same custom in the chapters on the lily family (leek) and the pomegranate; the page itself is not compared.
+- p. 359, ¶43: `R. Ascher, Rh. Anf.`: Not found: Rosh on Rosh Hashanah on disk does not have the dates. The nearest text is the Ran at the end of Rosh Hashanah (תמרי יתמו עונותינו), in the name of the Geonim. The row cut was moved: the print puts this reference before the sentence on dreams.
+- p. 359, ¶45: `V. r. 15, 8; M. Ps. 22`: The common texts have other wording: דאכיל בהדי קורא ילקי בהדי קילא; Midrash Tehillim: אכלתון בקורא ליקתון בקולתא; the variant that Löw gives is near Yalkut, Nach 1056 (אכלתון קורא לקון בקילא).
+- p. 359, ¶48: `קינא דשרכי`: Löw does not translate; the bracket follows Rashi (trees that bear no fruit). “Clump” is right for קינא: Rashi on Bava Kamma 58b explains it as three palms beside one another; Tosafot on 92b take it as “place” (the place of idlers).
+- p. 360, ¶48: `Bk. 139ᵇ`: So in the print. Bava Kamma has no leaf 139; the word stands in Bava Batra 139a, and the gloss אדם בטל is Rashbam's there. Translator's note.
+- p. 360, ¶48: `Kaftor 121ᵇ; Maim. Kil. 3, 4`: Kaftor va-Feraḥ: seen in the machine-read text of Luncz's edition (chapter 57, PDF page 384; also Blumenfeld part 2, PDF page 413): שדאכי, on Shabbat 85b, explained as broad leaves that cling to the ground and grow into one another. So it is a parallel for the spelling, not for Eruvin 100b; the leaf 121b of Edelmann's edition is not compared. Maimonides on Kilayim 3:4 has שראכי in the common Hebrew text too. שדאכי is in Halakhot Gedolot (Jerusalem edition), at the parallel of Eruvin 100b.
+- p. 360, ¶51: `וסריה`: So in the print; the common text of Yoma 79b has וסריח. Löw's sense is “and more.”
+- p. 360, ¶52: `daß Innere`: So in the print, for das.
+- p. 360, ¶52: `1. אשכחת`: A variant to the first word (אכל), a form of “to find”; the source of the variant (Dikdukei Soferim) is not on disk.
+- p. 360, ¶54: `Bernstein 312; 70`: Numbers of the proverbs, not pages (looked up: pp. 24* and 8*). Bernstein's spelling differs (essrojg, dus ganze geld, b'ruchu; zebrochener).
+- p. 360, ¶57: `קנס חריות`: Kovetz al Yad 8 is not on disk; the bracket is the literal sense.
+- p. 361, ¶65: `T. Chag. II 234₁`: The Tosefta tells of the discourse, but not of the fire and the trees; these are in Bavli Chagigah 14b.
+- p. 361, ¶65: `P. Naase Adam S. IV n. p. 2ᵇ ed. Jellinek`: Read as Donnolo's commentary (Perush) on “Let us make man” (Gen 1:26), edited by Jellinek; the book is not on disk, so page and note are not compared.
+- p. 361, ¶65: `Soferim 16, 8`: On disk the words are in the ninth paragraph of chapter 16, and they are said of Hillel. Translator's note.
+- p. 362, ¶66: `Zunz gV. 100 Marmorstein`: The full stop is missing in the print after 100; the row was cut there.
+- p. 362, ¶66: `סח`: So in the print, in Marmorstein's words; the verse has שיח (Gen 2:5; Genesis Rabbah 13:2).

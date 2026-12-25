@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 66%: Vol. I; Vol. II, pp. 1–353; Vol. IV, chapters 1–40
+- **Status:** In progress · about 66%: Vol. I; Vol. II, pp. 1–362; Vol. IV, chapters 1–40
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -130,6 +130,7 @@ are cut into chapters of the site (`PARTS` in `scripts/segments.py`).
 | Palmaceae (Palm Family), 1: Kinds, Lands and Names | 302–317 | 280 | [folder](data/entries/ii-palmae-1/) |
 | Palmaceae (Palm Family), 2: The Tree and Its Leaves | 317–333 | 230 | [folder](data/entries/ii-palmae-2/) |
 | Palmaceae (Palm Family), 3: Blossom, Dates and Baskets | 333–353 | 367 | [folder](data/entries/ii-palmae-3/) |
+| Palmaceae (Palm Family), 4: Symbol and Lore | 353–362 | 175 | [folder](data/entries/ii-palmae-4/) |
 
 Made in the same way as volume I; [data/doubts-vol-2.md](data/doubts-vol-2.md) lists the open places.
 
