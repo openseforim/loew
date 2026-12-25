@@ -358,6 +358,35 @@ VOL2_DOCS = [
      "pages": list(range(505, 524)), "source": "itkin", "title": "Papilionaceae (Legume Family), 9: Cowpea; Arabic Names",
      "short": "Vol. II: Legume Family, 9", "sub": "Volume II, pp. 505–523"},
 ]
+VOL3_DOCS = [
+    {"slug": "iii-pedaliaceae", "kind": "entry", "entry": "iii-pedaliaceae", "vol": "III",
+     "pages": list(range(1, 12)), "source": "itkin", "title": "Pedaliaceae (Sesame Family)",
+     "short": "Vol. III: Sesame Family", "sub": "Volume III, pp. 1–11"},
+    {"slug": "iii-phytolaccaceae", "kind": "entry", "entry": "iii-phytolaccaceae", "vol": "III",
+     "pages": list(range(12, 13)), "source": "itkin", "title": "Phytolaccaceae (Pokeweed Family)",
+     "short": "Vol. III: Phytolaccaceae", "sub": "Volume III, p. 12"},
+    {"slug": "iii-pinaceae-1", "kind": "entry", "entry": "iii-pinaceae-1", "vol": "III",
+     "pages": list(range(13, 27)), "source": "itkin", "title": "Pinaceae (Pine Family), 1: The Cedar",
+     "short": "Vol. III: Pine Family, 1", "sub": "Volume III, pp. 13–26"},
+    {"slug": "iii-pinaceae-2", "kind": "entry", "entry": "iii-pinaceae-2", "vol": "III",
+     "pages": list(range(26, 41)), "source": "itkin", "title": "Pinaceae (Pine Family), 2: Cypress, Juniper, Fir",
+     "short": "Vol. III: Pine Family, 2", "sub": "Volume III, pp. 26–40"},
+    {"slug": "iii-pinaceae-3", "kind": "entry", "entry": "iii-pinaceae-3", "vol": "III",
+     "pages": list(range(40, 49)), "source": "itkin", "title": "Pinaceae (Pine Family), 3: Pine; Related Families",
+     "short": "Vol. III: Pine Family, 3", "sub": "Volume III, pp. 40–48"},
+    {"slug": "iii-piperaceae", "kind": "entry", "entry": "iii-piperaceae", "vol": "III",
+     "pages": list(range(49, 63)), "source": "itkin", "title": "Piperaceae (Pepper Family)",
+     "short": "Vol. III: Pepper Family", "sub": "Volume III, pp. 49–62"},
+    {"slug": "iii-plantaginaceae", "kind": "entry", "entry": "iii-plantaginaceae", "vol": "III",
+     "pages": list(range(63, 65)), "source": "itkin", "title": "Plantaginaceae (Plantain Family)",
+     "short": "Vol. III: Plantaginaceae", "sub": "Volume III, pp. 63–64"},
+    {"slug": "iii-platanaceae", "kind": "entry", "entry": "iii-platanaceae", "vol": "III",
+     "pages": list(range(65, 68)), "source": "itkin", "title": "Platanaceae (Plane-Tree Family)",
+     "short": "Vol. III: Platanaceae", "sub": "Volume III, pp. 65–67"},
+    {"slug": "iii-plumbaginaceae", "kind": "entry", "entry": "iii-plumbaginaceae", "vol": "III",
+     "pages": list(range(68, 70)), "source": "itkin", "title": "Plumbaginaceae (Leadwort Family)",
+     "short": "Vol. III: Plumbaginaceae", "sub": "Volume III, pp. 68–69"},
+]
 VOL4_DOCS = [
     {"slug": "iv-vorwort", "kind": "entry", "entry": "iv-vorwort", "vol": "IV", "pages": [],
      "source": "itkin", "title": "Preface", "title_de": "Vorwort",
@@ -1132,6 +1161,7 @@ SECTION_WORDS = {1: 420, 2: 18040, 3: 833, 4: 228, 501: 12118, 502: 13139, 503: 
                  5401: 5480, 5402: 5564, 5403: 3122, 5404: 9146, 5405: 3758, 5406: 4435, 55: 3881, 56: 258, 57: 2819, 58: 9034, 59: 321, 60: 120, 61: 1380,
                  62: 8656, 63: 89, 64: 1201, 65: 26, 66: 420, 67: 4119, 68: 874, 69: 1033, 70: 69, 7101: 6224, 7102: 6303, 7103: 8145, 7104: 3656,
                  72: 4663, 7301: 6519, 7302: 6041, 7303: 4726, 7304: 6948, 7305: 6339, 7306: 7946, 7307: 7371, 7308: 5260, 7309: 6861,
+                 78: 4183, 79: 88, 8001: 5416, 8002: 5669, 8003: 3066, 81: 5430, 82: 413, 83: 726, 84: 796,
                  115: 539, 116: 2873, 117: 6439, 118: 4247, 119: 1161, 120: 4245, 121: 2924, 122: 372, 123: 261, 124: 458, 125: 1239, 126: 888, 127: 2453, 128: 2857,
                  129: 14869, 130: 7143, 131: 2540, 132: 7281, 133: 4407, 134: 9690, 135: 9175, 136: 3706, 137: 2355,
                  138: 3407, 139: 13162, 140: 5027, 141: 4341, 142: 940, 143: 484, 144: 4986, 145: 3144, 146: 3453,
@@ -1156,7 +1186,7 @@ def plain_reference_lines(page: str) -> str:
 def percent_done() -> int:
     """The share of the words in the chapters that are whole and aligned (the sample pages are not counted)."""
     done = 0
-    for d in VOL1_DOCS + VOL2_DOCS + VOL4_DOCS:
+    for d in VOL1_DOCS + VOL2_DOCS + VOL3_DOCS + VOL4_DOCS:
         de = DATA / "entries" / d["entry"] / "de.json"
         if (de.parent / "en.json").exists():
             section = json.loads(de.read_text(encoding="utf-8"))["meta"]["section"]
@@ -1191,6 +1221,7 @@ def index_html() -> str:
                 "title": f'{html.escape(d["title"])} ({html.escape(pg)})'}
     v1_built = [d for d in VOL1_DOCS if (DATA / "entries" / d["entry"] / "en.json").exists()]
     v2_built = [d for d in VOL2_DOCS if (DATA / "entries" / d["entry"] / "en.json").exists()]
+    v3_built = [d for d in VOL3_DOCS if (DATA / "entries" / d["entry"] / "en.json").exists()]
     v4_built = [d for d in VOL4_DOCS if (DATA / "entries" / d["entry"] / "en.json").exists()]
     groups = []
     if v1_built:
@@ -1199,6 +1230,9 @@ def index_html() -> str:
     if v2_built:
         groups.append({"title": None, "sections": [{"label": "Volume II — Plant Families",
                                                     "items": [v1_item(d) for d in v2_built]}]})
+    if v3_built:
+        groups.append({"title": None, "sections": [{"label": "Volume III — Plant Families",
+                                                    "items": [v1_item(d) for d in v3_built]}]})
     groups.append({"title": None, "sections": [{"label": "Sample plant entries (Volumes I–III)",
                                                 "items": [item(d) for d in DOCS]}]})
     if v4_built:
@@ -1410,7 +1444,7 @@ def main():
     check_status()
     (OUT / "index.html").write_text(index_html(), encoding="utf-8")
     (OUT / "abbreviations.html").write_text(abbreviations_html(), encoding="utf-8")
-    for d in DOCS + VOL1_DOCS + VOL2_DOCS + VOL4_DOCS + CONTENTS:
+    for d in DOCS + VOL1_DOCS + VOL2_DOCS + VOL3_DOCS + VOL4_DOCS + CONTENTS:
         if d["kind"] == "entry" and not (DATA / "entries" / d["entry"] / "en.json").exists():
             print(f"skip docs/{d['slug']}.html (no translation yet)")
             continue

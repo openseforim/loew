@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 70%: Vol. I; Vol. II, pp. 1–452; Vol. IV, chapters 1–40
+- **Status:** In progress · about 73%: Vol. I; Vol. II, pp. 1–523; Vol. IV, chapters 1–40
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -137,6 +137,10 @@ are cut into chapters of the site (`PARTS` in `scripts/segments.py`).
 | Papilionaceae (Legume Family), 3: Cassia, Tamarind, Camelthorn | 407–419 | 206 | [folder](data/entries/ii-papilionaceae-3/) |
 | Papilionaceae (Legume Family), 4: Tragacanth, Chickpea, Licorice | 419–437 | 287 | [folder](data/entries/ii-papilionaceae-4/) |
 | Papilionaceae (Legume Family), 5: Grass Pea and Lentil | 437–452 | 256 | [folder](data/entries/ii-papilionaceae-5/) |
+| Papilionaceae (Legume Family), 6: Lupin, Lucerne, Broom | 452–473 | 334 | [folder](data/entries/ii-papilionaceae-6/) |
+| Papilionaceae (Legume Family), 7: Clover, Fenugreek, Vetch | 473–491 | 307 | [folder](data/entries/ii-papilionaceae-7/) |
+| Papilionaceae (Legume Family), 8: The Broad Bean | 492–505 | 234 | [folder](data/entries/ii-papilionaceae-8/) |
+| Papilionaceae (Legume Family), 9: Cowpea; Arabic Names | 505–523 | 383 | [folder](data/entries/ii-papilionaceae-9/) |
 
 Made in the same way as volume I; [data/doubts-vol-2.md](data/doubts-vol-2.md) lists the open places.
 
