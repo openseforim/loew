@@ -233,6 +233,23 @@ ITKIN_CREDIT = (
     '(<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>); '
     'all <code>[?]</code> readings and footnotes checked against the Frankfurt UB IIIF scans.'
 )
+VOL2_DOCS = [
+    {"slug": "ii-iridaceae", "kind": "entry", "entry": "ii-iridaceae", "vol": "II",
+     "pages": list(range(1, 29)), "source": "itkin", "title": "Iridaceae (Iris Family): Iris and Saffron",
+     "short": "Vol. II: Iridaceae", "sub": "Volume II, pp. 1–28"},
+    {"slug": "ii-juglandaceae", "kind": "entry", "entry": "ii-juglandaceae", "vol": "II",
+     "pages": list(range(29, 65)), "source": "itkin", "title": "Juglandaceae (Walnut Family), with Nutmeg",
+     "short": "Vol. II: Juglandaceae", "sub": "Volume II, pp. 29–64"},
+    {"slug": "ii-labiatae-1", "kind": "entry", "entry": "ii-labiatae-1", "vol": "II",
+     "pages": list(range(65, 85)), "source": "itkin", "title": "Labiatae (Mint Family), 1: The Names",
+     "short": "Vol. II: Mint Family, 1", "sub": "Volume II, pp. 65–84"},
+    {"slug": "ii-labiatae-2", "kind": "entry", "entry": "ii-labiatae-2", "vol": "II",
+     "pages": list(range(84, 107)), "source": "itkin", "title": "Labiatae (Mint Family), 2: Hyssop",
+     "short": "Vol. II: Mint Family, 2", "sub": "Volume II, pp. 84–106"},
+    {"slug": "ii-lauraceae", "kind": "entry", "entry": "ii-lauraceae", "vol": "II",
+     "pages": list(range(107, 125)), "source": "itkin", "title": "Lauraceae (Laurel Family)",
+     "short": "Vol. II: Lauraceae", "sub": "Volume II, pp. 107–124"},
+]
 VOL4_DOCS = [
     {"slug": "iv-vorwort", "kind": "entry", "entry": "iv-vorwort", "vol": "IV", "pages": [],
      "source": "itkin", "title": "Preface", "title_de": "Vorwort",
@@ -991,6 +1008,7 @@ SECTION_WORDS = {1: 420, 2: 18040, 3: 833, 4: 228, 501: 12118, 502: 13139, 503: 
                  6: 6364, 7: 2898, 8: 2690, 9: 1207, 10: 701, 1101: 13155, 1102: 10780, 12: 2346, 13: 1232, 14: 97, 15: 3314, 16: 55, 17: 6817, 18: 1701, 19: 412, 20: 74,
                  21: 4386, 22: 522, 23: 1256, 24: 101, 25: 14, 26: 22, 27: 8626, 28: 1984, 2901: 15044, 2902: 7966, 2903: 10068, 30: 5822, 31: 516, 32: 631, 3301: 14368, 3302: 9052, 34: 10835, 35: 11964,
                  36: 164, 37: 656, 38: 604, 39: 174, 40: 1008, 41: 7176, 42: 8825, 43: 6171, 44: 287, 45: 369, 46: 424, 47: 1037, 4801: 11521, 4802: 8569, 4803: 9108, 4804: 7127, 4805: 7496, 4806: 13941, 4807: 4150,
+                 50: 10340, 51: 13771, 5201: 7539, 5202: 8842, 53: 6561,
                  115: 539, 116: 2873, 117: 6439, 118: 4247, 119: 1161, 120: 4245, 121: 2924, 122: 372, 123: 261, 124: 458, 125: 1239, 126: 888, 127: 2453, 128: 2857,
                  129: 14869, 130: 7143, 131: 2540, 132: 7281, 133: 4407, 134: 9690, 135: 9175, 136: 3706, 137: 2355,
                  138: 3407, 139: 13162, 140: 5027, 141: 4341, 142: 940, 143: 484, 144: 4986, 145: 3144, 146: 3453,
@@ -1000,7 +1018,7 @@ SECTION_WORDS = {1: 420, 2: 18040, 3: 833, 4: 228, 501: 12118, 502: 13139, 503: 
 def percent_done() -> int:
     """The share of the words in the chapters that are whole and aligned (the sample pages are not counted)."""
     done = 0
-    for d in VOL1_DOCS + VOL4_DOCS:
+    for d in VOL1_DOCS + VOL2_DOCS + VOL4_DOCS:
         de = DATA / "entries" / d["entry"] / "de.json"
         if (de.parent / "en.json").exists():
             section = json.loads(de.read_text(encoding="utf-8"))["meta"]["section"]
@@ -1034,11 +1052,15 @@ def index_html() -> str:
         return {"href": f'{d["slug"]}.html', "n": "",
                 "title": f'{html.escape(d["title"])} ({html.escape(pg)})'}
     v1_built = [d for d in VOL1_DOCS if (DATA / "entries" / d["entry"] / "en.json").exists()]
+    v2_built = [d for d in VOL2_DOCS if (DATA / "entries" / d["entry"] / "en.json").exists()]
     v4_built = [d for d in VOL4_DOCS if (DATA / "entries" / d["entry"] / "en.json").exists()]
     groups = []
     if v1_built:
         groups.append({"title": None, "sections": [{"label": "Volume I — Plant Families",
                                                     "items": [v1_item(d) for d in v1_built]}]})
+    if v2_built:
+        groups.append({"title": None, "sections": [{"label": "Volume II — Plant Families",
+                                                    "items": [v1_item(d) for d in v2_built]}]})
     groups.append({"title": None, "sections": [{"label": "Sample plant entries (Volumes I–III)",
                                                 "items": [item(d) for d in DOCS]}]})
     if v4_built:
@@ -1240,7 +1262,7 @@ def main():
     check_status()
     (OUT / "index.html").write_text(index_html(), encoding="utf-8")
     (OUT / "abbreviations.html").write_text(abbreviations_html(), encoding="utf-8")
-    for d in DOCS + VOL1_DOCS + VOL4_DOCS + CONTENTS:
+    for d in DOCS + VOL1_DOCS + VOL2_DOCS + VOL4_DOCS + CONTENTS:
         if d["kind"] == "entry" and not (DATA / "entries" / d["entry"] / "en.json").exists():
             print(f"skip docs/{d['slug']}.html (no translation yet)")
             continue

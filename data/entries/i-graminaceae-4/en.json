@@ -1,0 +1,2331 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 729,
+   "para": 1,
+   "text": "<b><i>Oryza sativa</i> <span class=\"cit\">L.</span></b> [p. 730]^{1})"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 730,
+   "para": 2,
+   "text": "Rice."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 730,
+   "para": 3,
+   "text": "Illustration: <span class=\"cit\">(Paravicini, <i>Vegetationsbilder: Tropische Nutzpflanzen</i> 3, plates 11, 12)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 730,
+   "para": 3,
+   "text": "Wild in India, in tropical Australia and Africa <span class=\"cit\">(<i>Synopsis</i>, pp. 10, 12)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 730,
+   "para": 3,
+   "text": "<span class=\"cit\">(Hehn, 8th ed., p. 510.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 730,
+   "para": 4,
+   "text": "1. <i>Linguistic matters</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 730,
+   "para": 4,
+   "text": "In Mishnaic Hebrew rice is called אֹרֶז, Hebraized after a favorite noun form <span class=\"cit\">(Tosefta Berakhot 4, p. 9, lines 6, 22; Yerushalmi Berakhot 6, 10b, line 10; Berakhot 37a; Mishnah Peah 8:3; Demai 2:1; Tosefta Demai 2, p. 47, line 9; Mishnah Sheviit 2:7, 2:10; Yerushalmi Terumot 1, 40d, line 5; Mishnah Ḥallah 1:4, 3:7, 3:10, 4:3; Tosefta Ḥallah 2, p. 98, line 22; Tosefta Nedarim 4, p. 279, line 17; Mishnah Bava Metzia 3:7; Bava Metzia 40a; Mishnah Tevul Yom 1:1; Tosefta Tevul Yom 1, p. 684, line 15; Pesachim 35a; Rosh Hashanah 13b)</span>. (אורז [for iris?] in <span class=\"cit\">Tosefta Sheviit 5, p. 68, line 6; Yerushalmi Sheviit 7, 37b, line 28</span> will be incorrect.) In Palestinian Aramaic — as so often, under the influence of Hebrew — it is the same <span class=\"cit\">(Yerushalmi Terumot 2, 41d, line 26, בשלון אירז [cooked rice])</span>, אורזא <span class=\"cit\">(Yerushalmi Shabbat 3, 6b, line 23; so read also in Yerushalmi Maasrot 1, 49b, line 19)</span>, less correctly אוריזא <span class=\"cit\">(Targum Yerushalmi on Num 15:19, ed. Ginsburger, where דוחינא [millet] also stands)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 730,
+   "para": 4,
+   "text": "In Samaritan the word is not attested, for the variants כארז קליף [like husked rice] and כעורז <span class=\"cit\">Exod 16:31</span> for כזרע <span class=\"cit\">Num 11:7</span> (Targum: כזרע גד [like coriander seed]) are “only a genuinely Samaritan miswriting,” but one which occasioned the translation of the Samareitikon, ὡς σπέρμα ὀρύζης [like a seed of rice]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 730,
+   "para": 4,
+   "text": "<span class=\"cit\">(S. Kohn in <i>Monatsschrift</i> 38, p. 5.</span> The Septuagint does not have ὄρυζα for גד, despite <span class=\"cit\">Kohut, vol. 1, p. 277a, and Krauss, <i>Lehnwörter</i>, s.v.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 730,
+   "para": 4,
+   "text": "The Jewish Babylonian form is ארוזא <span class=\"cit\">(Pesachim 50b, last line; the Munich manuscript wrongly אורז; 114b; <i>Teshuvot ha-Geonim</i>, ed. Lyck, no. 45, p. 18a; <i>Shibbolei ha-Leket</i>, ed. Buber, no. 126; wrongly <i>Toratan shel Rishonim</i>, vol. 2, p. 5, line 5: ארוזין)</span>, from which the Arabic ارُزّ is probably borrowed. (ارز and رزّ: <span class=\"cit\">Bar Ali, Bar Bahlul; Maimonides on Mishnah Demai 2:1; <i>Kolbo</i>, fol. 19d; <i>Orḥot Ḥayyim</i>, fol. 37c, no. 5</span>. Armenian <i>oriz</i>: <span class=\"cit\">Hübschmann, p. 369; Lagarde, <i>Gesammelte Abhandlungen</i>, pp. 24, 224</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 730,
+   "para": 4,
+   "text": "<span class=\"cit\">D. H. Müller, <i>Mehri</i>, vol. 3, p. 93, no. 34; p. 126, no. 1</span>: <i>iróz</i>, <i>írehoz</i>.) ארזנאי — against the <i>Arukh</i>, which has preserved this correct variant in place of פרתינאי <span class=\"cit\">Taanit 24b</span> — is not <i>rice</i> but Arsinoë, the great emporium for grain."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 730,
+   "para": 4,
+   "text": "It means “<i>wheat from Arsinoë</i>.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 730,
+   "para": 4,
+   "text": "(Compare שב חיטי ארזנייתא [seven grains of <i>arzanya</i> wheat] <span class=\"cit\">Gittin 70a, line 2</span>. Arsinoë as an emporium for grain: <span class=\"cit\">Wessely, <i>Die Stadt Arsinoë</i>, p. 48</span>.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 730,
+   "para": 4,
+   "text": "Wellhausen cites Mandaic וארזיא from the <span class=\"cit\">Thesaurus, p. 213, line 16</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 730,
+   "para": 4,
+   "text": "[Nöldeke remarks on this by letter: The passage <span class=\"cit\">Sidra Rabba, vol. 1, p. 213, lines 15–16</span> runs: Be a true Nasoraean בדמו עכארא מסדרא ד̌אביד בארקא ומאסיק וארזיא בגאוא, like the orderly plowman who works the earth and brings up seeds in it (makes them grow). וארזיא is on no account “<i>rice</i>”; a <i>particular</i> crop would be out of place here, and besides, the form <i>warzē</i> would fit neither ὄρυζα nor <i>vrīhi</i>. וארזיא is without doubt the Persian وَرْز, which, strikingly, has kept the initial <i>w</i> even in New Persian, but beside it has the regular بَرْز."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 730,
+   "para": 4,
+   "text": "The [p. 731] form with و, like the verb ورزيدن [to work, to till], seems to be more in favor than بَرْزيدن، بَرْز.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 731,
+   "para": 5,
+   "text": "As a legitimate Syriac form I can recognize only ܪܘܙܐ*)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 731,
+   "para": 5,
+   "text": "ܐܪܘܙܐ, cited once, from Bar Kepha, is the Jewish Babylonian form of the word, while ܐܘܪܘܙܐ <span class=\"cit\">Payne Smith, col. 93</span> (and of course also in the <span class=\"cit\">small Payne Smith, p. 533</span>) is only the transcribed Greek word. ܩܠܦ̈ܐ ܕܪܘܙܐ <i>écorces de riz</i> [rice husks]: <span class=\"cit\">Duval and Berthelot, vol. 2, p. 55</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 731,
+   "para": 6,
+   "text": "ܪܐܙܐ too, <span class=\"cit\">Barhebraeus, <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 40, p. 451</span>**), in Brockelmann, is to be doubted, although in view of Neo-Syriac ܪ̤ܙ̈ܐ <i>riza</i>, <span class=\"cit\">Maclean</span>, it is possible. ܪܽܙܐ, <span class=\"cit\">Karmsedinaya in Payne Smith, cols. 3846, 3876</span>, is wrong."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 731,
+   "para": 7,
+   "text": "All these forms go back to the Greek."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 731,
+   "para": 7,
+   "text": "[Nöldeke by letter: ارُزّة, a rice dish, rice porridge."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 731,
+   "para": 7,
+   "text": "It occurs in <span class=\"cit\">al-Ṭabarī, vol. 1, p. 2127, line 17</span>, at an event of the year 19 AH [640 CE]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 731,
+   "para": 7,
+   "text": "So too in a poem of the 3rd century AH [9th century CE]: <span class=\"cit\">al-Masʿūdī, vol. 8, p. 401</span>. From the early Abbasid period al-Baihaqī <span class=\"cit\">(ed. Schwally)</span> has two passages with ارزّة, rice dish: <span class=\"cit\">p. 554, line 13</span>, where the cook prepares this dish for the Barmakid Yaḥyā with naphtha instead of coconut oil, and <span class=\"cit\">p. 591, last line, and p. 592, line 2</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 731,
+   "para": 8,
+   "text": "رُزّ as a by-form of أُرُزّ is found already in al-Jauharī."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 731,
+   "para": 8,
+   "text": "He also has the curious form رُنْز, and this is attested by al-Jawālīqī <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 33, p. 217)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 731,
+   "para": 8,
+   "text": "This form with <i>n</i> <i>does make it questionable whether the Aramaic and Arabic forms come from the Greek</i>. Al-Jawālīqī, loc. cit., has the forms أُرُزّْ أُرُزٌّ أُرُزٌ أُرْز رُزٌّ رُنْز. (آرُز, which Freytag still gives, is probably wrong. أَرُزٌ is not in al-Jawālīqī, and the <i>Lisān</i> does not have the two forms either.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 731,
+   "para": 9,
+   "text": "The ζ of the Greek and Semitic forms points to <i>Iranian</i> mediation; for there Indian <i>h</i> becomes ز, or in some cases ج (so regularly after <i>n</i>).]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 731,
+   "para": 10,
+   "text": "Although rice growing had already advanced as far as the Euphrates in the Persian period <span class=\"cit\">(Hehn, 8th ed., p. 505)</span>, this Indian plant (Maimonides, <span class=\"cit\"><i>Beri’ut</i>, p. 16</span>, knows that rice is eaten in India) came to Syria only in the time after Alexander, just as rice [p. 732]^{1}) spread only slowly — no doubt owing to the difficulty of growing it — and came to Europe only through the Spanish Arabs <span class=\"cit\">(Hehn, p. 506)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 732,
+   "para": 10,
+   "text": "According to Gustav Oppert, ὄρυζα is borrowed directly from the Dravidian <i>ariśi</i>, which means “husked” <span class=\"cit\">(Kohut, <i>Studies</i>, p. 398; <i>Synopsis</i>, vol. 2, part 1, p. 675)</span>, while the original form <i>vrîhi</i> appears in Persian بِرِنْج <span class=\"cit\">(Lagarde, <i>Gesammelte Abhandlungen</i>, pp. 24, 224</span>; אלברנג: <span class=\"cit\">Barzillai, <i>Yetzirah</i>, pp. 230, 348</span>; פירינג: Tobias Cohen, see below), which, transcribed in Syriac, gives ܒܪܢܓ̰ <span class=\"cit\">(Bar Bahlul, p. 432; p. 285, n. 16</span>; ܘܪܘܢܝܐ, <span class=\"cit\">p. 668; Payne Smith)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 732,
+   "para": 10,
+   "text": "[Nöldeke by letter: “بِرِنْج needs no documentation."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 732,
+   "para": 10,
+   "text": "<i>Shāhnāma</i> (passages for گرنج: <span class=\"cit\">۱۳۸۳, second line from below; ۱۳۸۴, line 3; ۱۳۹, line 11</span>.{tn:a} Quite near the last passage, however, <span class=\"cit\">line 5 from below</span>, برنج."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 732,
+   "para": 10,
+   "text": "Our texts of the <i>Shāhnāma</i> are not such that one could place any reliance on them in such matters, but the text of Muwaffaq is very good."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 732,
+   "para": 10,
+   "text": "(Syrian Gypsies: <i>birinj</i>, <span class=\"cit\">Seetzen, vol. 2, p. 185</span>.) <span class=\"cit\">۱۳۸۳ f. (ed. Macan)</span> has instead گُرِنْج, which is phonetically just as legitimate, since from initial <i>vi</i> both <i>bi</i> and <i>gu</i> can arise in New Persian."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 732,
+   "para": 10,
+   "text": "Near by, <span class=\"cit\">۱۳۸۹</span>, stands برنج, but گرنج occurs more often in the <i>Shāhnāma</i> than برنج, and the equal standing of both forms for Firdausī’s land and time is assured by the fact that in Muwaffaq, <span class=\"cit\">p. 6, second line from below</span>, s.v. أَرُزْ, rice is called كُرنج, while <span class=\"cit\">p. 54, line 4</span>, بِرِنْج كابِلى [Kabul rice] stands as a rubric (under the letter <i>b</i>), and after it once more, in the same line, برنج كابلى."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 732,
+   "para": 10,
+   "text": "In my opinion an Indian form with a nasal must lie behind this form."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 732,
+   "para": 10,
+   "text": "For <i>vrinhi</i>, <i>birinj</i>, <i>gurinj</i> would be entirely regular; not for <i>vrihi</i>.”]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 732,
+   "para": 11,
+   "text": "Until now the gloss ܬܡܙ ܒܨ برنج <span class=\"cit\">(Bar Bahlul, p. 2071)</span> was unexplained. It is a miswritten <i>temn</i>, <i>temen</i>, the word of obscure origin now usual for rice in central Arabia."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 732,
+   "para": 11,
+   "text": "<span class=\"cit\">(Vollers, <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 50, p. 629.</span> Rice in Arabia: <span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 49, p. 714.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 732,
+   "para": 11,
+   "text": "[Nöldeke by letter: “The modern تُمَّن is probably from India."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 732,
+   "para": 11,
+   "text": "On no account Semitic."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 732,
+   "para": 11,
+   "text": "It is in use in ʿIrāq <span class=\"cit\">[<i>Zeitschrift für Semitistik</i> 5, p. 136]</span> and in Arabia itself."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 732,
+   "para": 11,
+   "text": "The glossary to Socin’s <i>Diwan aus Centralarabien</i> has <span class=\"cit\">(vol. 3, p. 251)</span> <i>timmā̤n</i>, rice, also <i>temēmene</i> (diminutive = تُمَيْمنه), and refers among others to <span class=\"cit\">Doughty, vol. 1, p. 153</span>: <i>temmn</i>, river rice from Mesopotamia. De Goeje, in the glossary to the geographers <span class=\"cit\">(vol. 4, p. 198)</span>, puts together with this word the expression تمونة, usual in Khūzistān for a very small weight. That did not seem probable to me; but when I looked up the cited passage, <span class=\"cit\">al-Muqaddasī, p. 417, line 13</span>, and found there that al-Muqaddasī himself adds: وهى الارزّة [and that is the rice grain] (in Codex C, which gives another recension of the book, made by the author himself: ارزة يسمونها تمونه [a rice grain, which they call <i>tamūna</i>]), I had to agree with him. De Goeje also cites <span class=\"cit\">Ibn Ḥauqal, p. 179, line 9</span>, but this citation is unfortunately wrong.”]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 733,
+   "para": 12,
+   "text": "[p. 733] Neo-Syriac: <i>rúzza</i>, <i>rizza</i>, <span class=\"cit\">Socin, <i>Neuaramäische Dialekte</i>, pp. 143, 162, 167</span>; <i>tzirya</i>, <span class=\"cit\">p. 113</span>; <i>rózza</i>, <span class=\"cit\">Duval, <i>Salamas</i>, p. 115</span>; <i>ruzia</i>, <span class=\"cit\">Bergsträsser, <i>Maʿlūla</i>, pp. 22, 51</span>; <i>ruzya</i>, plural, <span class=\"cit\"><i>Maʿlūla</i> Glossary, p. 78</span>; <i>riza</i>, <span class=\"cit\">Maclean</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 733,
+   "para": 12,
+   "text": "In addition ܟܠܬܘܟ, <span class=\"cit\">Maclean</span>: rice field, rice stubble; <i>cháltuk</i>, rice, <span class=\"cit\">Duval, <i>Salamas</i>, p. 14</span>; <i>rizza</i>, <span class=\"cit\">p. 12</span>. شلتوك, <span class=\"cit\">Vullers, vol. 1, p. 315; vol. 2, p. 457</span>: <i>oryza folliculis nondum spoliata</i> [rice not yet stripped of its husks]. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 733,
+   "para": 12,
+   "text": "Unhusked rice: Iraqi Arabic <i>shilīb</i> <span class=\"cit\">(<i>Zeitschrift für Semitistik</i> 5, p. 136)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 733,
+   "para": 13,
+   "text": "Of glosses in foreign languages in rabbinic literature these are to be mentioned: <i>riso</i>, <span class=\"cit\">R. Isaac Siponto on Mishnah Peah 8:3; Sheviit 2:7</span>; ריש, <span class=\"cit\"><i>Kolbo</i>, fol. 19d</span>; רייז, <span class=\"cit\"><i>Levush</i> and <i>Magen Avraham</i>, Oraḥ Ḥayyim 208:7</span>. In <span class=\"cit\"><i>Adam ve-Ḥavvah</i>, fol. 141d</span>, <i>orez</i> and <i>doḥan</i> are מיגו and פניזו."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 733,
+   "para": 14,
+   "text": "2. <i>History</i>.*)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 733,
+   "para": 14,
+   "text": "R. Yoḥanan b. Nuri, who took an interest in other special questions of botany and halakhah too, wanted rice to be counted among the species of grain, but could not carry his opinion against the majority of the scholars."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 733,
+   "para": 14,
+   "text": "Yet his opposition shows that there was no old, unassailable practice for the classification of rice."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 733,
+   "para": 14,
+   "text": "He and his great contemporary R. Akiva <span class=\"cit\">(Tosefta Bava Metzia 3, p. 376, line 25)</span> are the first whose names occur in connection with rice; it is therefore not probable that rice was grown in Palestine much earlier, say already about the middle of the first century BCE <span class=\"cit\">(<i>Jewish Encyclopedia</i>, s.v. Botany, p. 334)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 733,
+   "para": 14,
+   "text": "With the beginning of the first century, to which one generation before R. Akiva takes us, it now agrees very well that Strabo reports that rice is grown in Lower Syria too."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 733,
+   "para": 14,
+   "text": "The words καὶ ἡ κάτω δὲ Συρία φύει [and Lower Syria grows it too] in <span class=\"cit\">Strabo 15.1.18</span> are held by Hehn, rightly as it seems, to be an addition of Strabo’s to the report of Aristobulus, a companion of Alexander the Great, on rice growing in Bactria, Babylonia and Susis."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 733,
+   "para": 15,
+   "text": "I therefore cannot join in Wellhausen’s**) very ingenious and seductive conjecture, however welcome evidence for rice in Sirach would be to me."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 733,
+   "para": 15,
+   "text": "To the historical reason is added that rice does not give the right image and that ῥεῦμα [stream] fits badly with the standing, marshy water in which the rice crop thrives."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 734,
+   "para": 16,
+   "text": "[p. 734] Muslim popular belief about the origin of rice: <span class=\"cit\"><i>Flora</i>, vol. 2, p. 205; Dähnhardt, vol. 1, p. 316</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 734,
+   "para": 17,
+   "text": "3. <i>The plant and its use</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 734,
+   "para": 17,
+   "text": "Palestinian rice had a special quality already in the Mishnaic period; it was, as it seems, of a special whiteness, which occurred elsewhere only in the region of Antioch*); yet the rice of Antioch too is said to have been more reddish**)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 734,
+   "para": 17,
+   "text": "Al-Muqaddasī mentions rice from Beisān [Beth Shean] <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 7, pp. 155, 217)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 734,
+   "para": 18,
+   "text": "On the growing of rice the Mishnah reports incidentally that in the Sabbatical year one may indeed puddle in the crop with mud — that is probably what ממרס means — but not cut off the leaves — מכסחין <span class=\"cit\">(Mishnah Sheviit 2:10)</span> — in order to further the forming of the grain."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 734,
+   "para": 18,
+   "text": "The rice crop, like the crops of the companions of rice in Tannaitic terminology — durra, millet and sesame — does not ripen all at one time but in patches; therefore its relation to the Sabbatical year is determined not, like that of the species of grain, by the first stage of ripeness, but by the striking of roots."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 734,
+   "para": 18,
+   "text": "According to another view, recourse was had to the striking of roots because the average degree of ripeness cannot well be determined in rice."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 734,
+   "para": 18,
+   "text": "<span class=\"cit\">(Mishnah Sheviit 2:7; R. Samson of Sens on the passage; Yerushalmi Sheviit 2, 34a, lines 3, 11; Sifra, Behar, p. 105c; Rabad on the passage; Rosh Hashanah 13b.</span> פרכין is not “pulse that is shelled” <span class=\"cit\">[Levy]</span>; R. Isaac Siponto renders it by ערוגות, beds. R. Ḥananel has in mind here the beds into which the rice fields are divided by the dikes.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 734,
+   "para": 19,
+   "text": "The <i>shrinkage</i> for husked rice is reckoned, as for wheat, at 2.5% a year, while for barley and durra it comes to 5%, for unhusked rice, for emmer and linseed to 10% <span class=\"cit\">(Mishnah Bava Metzia 3:7; Tosefta Bava Metzia 3, p. 376, line 23; Bava Metzia 40a)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 734,
+   "para": 20,
+   "text": "Rice is husked (אינן קלופין [not husked], <span class=\"cit\">Tosefta Tevul Yom 1, p. 684, line 15</span>; שאינו קלוף [that is not husked], <span class=\"cit\">Bava Metzia 40a</span>. שעורה של אורז [rice barley] is supposed to denote unhusked rice, but the expression seems rather to refer to the <i>panicle</i>: <span class=\"cit\">Mishnah Peah 8:3; Yerushalmi Terumot 1, 40d, line 5</span>) and so it comes onto the market."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 734,
+   "para": 20,
+   "text": "It is eaten chiefly in the cooked [p. 735] state (מבושל־חי [cooked–raw] <span class=\"cit\">Mishnah Peah 8:3; Yerushalmi Terumot 2, 41d, line 27</span>; בשלון אורז [cooked rice] <span class=\"cit\">Yerushalmi Terumot, ibid.; Mishnah Tevul Yom 1:1</span>; ארוזא כד מבשל [rice when it is cooked] <span class=\"cit\"><i>Teshuvot ha-Geonim</i>, ed. Lyck, no. 45, p. 18a</span>), and on Passover too, since it does not count as a species of grain <span class=\"cit\">(Pesachim 114b</span>: תבשיל [cooked dish]; <span class=\"cit\">R. Ḥananel</span>: אורז מבושל [cooked rice]), nor is it a proper bread crop."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 20,
+   "text": "In Palestine four ways of preparing it by cooking are known (טריף – שליק – ברור – בול, <span class=\"cit\">Yerushalmi Berakhot 6, 10b; Serillo and Frankel on the passage; Azulai, <i>Kikar la-Aden</i>, p. 164b</span>), and it did not escape notice that cooked rice keeps its heat for a strikingly long time (פינכא דאורזא [the dish of rice], <span class=\"cit\">Yerushalmi Maasrot 1, 49b, line 19; Yerushalmi Shabbat 3, 6b, line 23</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 21,
+   "text": "A proper bread crop rice, as has been said, is not; yet bread too was baked from rice flour, sometimes with the addition of wheat flour <span class=\"cit\">(Mishnah Ḥallah 3:7, 3:10; Tosefta Ḥallah 2, p. 98, line 22</span> (read ומן [and of], not או מן [or of]); <span class=\"cit\">Yerushalmi Ḥallah 3, 59a, line 13</span>; פת אורז [rice bread], <span class=\"cit\">Berakhot 37a; Löwy, <i>Technologie und Terminologie der Müller und Bäcker</i>, p. 46</span>; ܠܚܡܐ ܕܪܘܙܐ [rice bread], <span class=\"cit\">Bar Bahlul, p. 824</span>; עיסת אורז [rice dough], <span class=\"cit\">Mekhilta, ed. Hoffmann, p. 19</span>), but it was not allowed to be used as matzah <span class=\"cit\">(Mishnah Ḥallah 3:7; Mekhilta, ed. Hoffmann, p. 19; Pesachim 35a)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 21,
+   "text": "What is baked from rice flour can then be cooked again <span class=\"cit\">(Tosefta Berakhot 4, p. 9, line 6; Yerushalmi Berakhot 6, 10b, line 10)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 22,
+   "text": "S. Fraenkel, 22 October 1908: <span class=\"cit\">Yāqūt, vol. 1, p. 638, line 19, to p. 639, line 6</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 22,
+   "text": "Arab conquerors come into the region of the later Basra and find two baskets there."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 22,
+   "text": "The one contains dates, the other ارز بقشره [rice in its husk]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 22,
+   "text": "The latter is unknown to the Arabs; they fear that it is poison."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 22,
+   "text": "At last a girl advises them to cook it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 22,
+   "text": "In the cooking it splits and reveals its red grain."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 22,
+   "text": "Then she says: now it is turning white, and so on, until the whole husk had come away; then they throw it into the dish."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 23,
+   "text": "4. <i>Halakhic matters</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 23,
+   "text": "The halakhah, despite the objection of R. Yoḥanan b. Nuri, counts rice not among the species of grain but among the so-called seeds <span class=\"cit\">(Tosefta Berakhot 4, p. 9, line 6; Yerushalmi Berakhot 6, 10b, line 10</span>: זרעונים [seeds])."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 23,
+   "text": "It stands close to pulse."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 23,
+   "text": "(Beside קטניות [pulse]: <span class=\"cit\">Mekhilta, ed. Friedmann, p. 8b, line 12; Mekhilta on Deuteronomy, ed. Hoffmann, vol. 1, p. 14</span>; קיטני: <span class=\"cit\">Targum Yerushalmi on Num 15:19 and Ginsburger on the passage</span>.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 23,
+   "text": "It is not counted as grain <span class=\"cit\">(Tosefta Nedarim 4, p. 279, line 17; Yerushalmi Nedarim 6, 39c, line 61; Nedarim 55b)</span>, for its dough does not leaven (לידי מצה וחמץ [to matzah and leaven], so also <span class=\"cit\">Yerushalmi Pesachim 2, 29b, line 14</span>, but <span class=\"cit\">Mekhilta, ed. Hoffmann, p. 19</span>, influenced by <span class=\"cit\">Pesachim 35a</span>: חימוץ [leavening]); it passes into decay instead. (לידי סרחון [to decay]: <span class=\"cit\">Mekhilta, p. 8b; Mekhilta on Deuteronomy, loc. cit.; Sifrei Bamidbar 110, p. 31a; 146, p. 54b; Yerushalmi Pesachim 2, 29b, line 14</span>.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 23,
+   "text": "With durra, millet and sesame it forms a standing series, which is subject, as a special group, to the same halakhic treatment <span class=\"cit\">(Mishnah Sheviit 2:7; Yerushalmi Sheviit 2, 34a, line 10; Mishnah Ḥallah 1:4; Mekhilta, p. 8b, line 12; p. 9a, line 12; Sifrei, loc. cit.; Mekhilta on Deuteronomy, ed. Hoffmann, vol. 1, p. 14; <i>Aramäische Pflanzennamen</i>, p. 103)</span> and is not subject to the dough offering <span class=\"cit\">(Mishnah Ḥallah 4:3; Tosefta Ḥallah 2, p. 98, line 29)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 735,
+   "para": 23,
+   "text": "Yet in Khuzistan rice was made subject to the dough offering, no doubt because there it took the place of the proper [p. 736]^{1}) bread crop."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 736,
+   "para": 23,
+   "text": "<span class=\"cit\">(Pesachim 50b, last line, 51a</span>: בי הוזאי, also הוזאי = ܗܘܙܝܐ [the people of Khuzistan], <span class=\"cit\">Payne Smith, s.v.; Berliner, <i>Beiträge</i>, p. 35; <i>Jewish Encyclopedia</i>, s.v. Shushan.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 736,
+   "para": 24,
+   "text": "Durra stands nearest to rice; in Syriac too ܪܘܙܐ ܘܕܘܚܢܐ [rice and millet] are named together."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 736,
+   "para": 24,
+   "text": "<span class=\"cit\">(Payne Smith, col. 3846; Audo, pp. 492, 493.</span> Buckwheat, Hungarian <i>tatárka</i>, taken for a kind of rice: <span class=\"cit\"><i>Paḥad Yitzḥak</i>, ש, p. 184a.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 736,
+   "para": 24,
+   "text": "Yet durra stands a shade lower in esteem, as the blessing over rice shows; this is to be ascribed to the greater nutritive value of rice or to the impression made by the opposition of R. Yoḥanan b. Nuri."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 736,
+   "para": 24,
+   "text": "In other matters too a separate position belongs to rice <span class=\"cit\">(Tosefta Avodah Zarah 4, p. 467, line 8)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 736,
+   "para": 25,
+   "text": "The halakhah had occasion to concern itself with rice in order to establish whether the crop belongs to the various dues, and the relation of the produce to Levitical purity <span class=\"cit\">(Tosefta Avodah Zarah 4, p. 467, line 8; Büchler, <i>Am ha-Aretz</i>, p. 125 n.)</span>, to Passover, to the dough offering, and to the blessings*) that belong to it in the various forms in which it can be eaten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 736,
+   "para": 25,
+   "text": "R. Solomon ibn Adret ate rice on Passover, as his pupil Joshua ibn Shuaib in Saragossa testifies, while in France it was held — as now generally — to be forbidden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 736,
+   "para": 25,
+   "text": "On the authority of Adret, Netanel Trabotto in Modena (d. 1653) permitted rice in time of famine <span class=\"cit\">(Medini, <i>Sedei Ḥemed</i>, vol. 18, appendix, p. 3a)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 736,
+   "para": 25,
+   "text": "The question also came up whether one may use rice on the last day of the festival <span class=\"cit\">(<i>Birkei Yosef</i>, Oraḥ Ḥayyim 463:5)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 736,
+   "para": 25,
+   "text": "The latest question on this, whether one may cook rice for a sick person on Passover, was put to David Hoffmann in Berlin <span class=\"cit\">(<i>Melammed le-Ho'il</i>, p. 113)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 736,
+   "para": 26,
+   "text": "In halakhah the possibility of imitating rice with prepared wheat is discussed with regard to Passover <span class=\"cit\">(Zimtbaum, אור לפארו, p. 69b, on Oraḥ Ḥayyim 453)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 736,
+   "para": 26,
+   "text": "Rice in almond milk after meat dishes is treated by Medini <span class=\"cit\">(<i>Sedei Ḥemed</i>, vol. 15, p. 9)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 736,
+   "para": 27,
+   "text": "5. <i>Rabbinic matters</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 736,
+   "para": 27,
+   "text": "Rashi, in his commentary on the Talmud, renders אורז by <i>mil</i>, millet, against which the Tosafot rightly object."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 736,
+   "para": 27,
+   "text": "But Rashi himself has the correct identification in a responsum: The kinds of rice, אורז, which are called ריש, <i>ríz</i>, are not forbidden on Passover and do not belong to the five species of grain; [p. 737]^{1}) nor is it true, according to the statement of people from rice-producing countries, that rice is cooked before it comes onto the market <span class=\"cit\">(<i>Pflanzennamen bei Raschi</i>, no. 69)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 28,
+   "text": "The mistaken report that rice is cooked in its homeland before it comes onto the market will go back to the fact that after husking it is dried or <i>kiln-dried</i>, because otherwise it would not be fit for shipping."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 29,
+   "text": "From a later time the physician Tobias Cohen gives the Latin and the Turkish name for rice: אוריזו <i>oryza</i> and פירינג׳, in the language of the Mishnah: אורז <span class=\"cit\">(p. 151a)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 30,
+   "text": "From more recent times a few lines on rice in Baruch Lindau (1788) are to be mentioned: he copies <span class=\"cit\">(p. 77a)</span> what he finds about rice in his source on natural history, and mentions the import from Italy and America and the making of arrack."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 31,
+   "text": "The Jewish traveler J. Saphir comes to speak of rice several times."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 31,
+   "text": "He describes it as the food of the people in India, which is also exported in quantity <span class=\"cit\">(vol. 2, p. 87)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 31,
+   "text": "The Parsis and the Chinese in India also live on rice <span class=\"cit\">(pp. 51, 112, 126)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 31,
+   "text": "Foods and drinks (arrack) are prepared from rice <span class=\"cit\">(p. 124)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 32,
+   "text": "6. <i>Folklore, custom</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 32,
+   "text": "Rice with meat plays a great part in Jewish cooking."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 32,
+   "text": "At the wedding feast the bridal couple are served chicken with rice (<i>Ḥosen-Huhn</i> [bridegroom’s chicken]) <span class=\"cit\">(Krauss, <i>Volksküche</i>, pp. 18, 36)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 32,
+   "text": "Bloch <span class=\"cit\">(<i>Shevilei Olam</i>, vol. 1, p. 57b)</span> reports on pilaf, rice with meat or with butter, onions, pepper and other spices, in the East Indies, and also on rice with meat broth, saffron, raisins, pulse, fried onions, butter and pepper <span class=\"cit\">(vol. 1, p. 37a)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 32,
+   "text": "On rice in the Caucasus <span class=\"cit\">(vol. 1, p. 26a)</span>, Siam <span class=\"cit\">(vol. 2, p. 89b)</span>, Malabar <span class=\"cit\">(p. 84a)</span>, Madras <span class=\"cit\">(p. 82b)</span>, the East Indies <span class=\"cit\">(p. 65b)</span>, where it is used for dressing silk and cotton fabrics, and also for gunpowder and for arrack <span class=\"cit\">(p. 66a)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 32,
+   "text": "In Sierra Leone it is the chief food <span class=\"cit\">(p. 95)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 33,
+   "text": "A humor magazine, <i>Risi-bisi</i> [rice and peas], appeared in Vienna in 1867 in Judeo-Spanish <span class=\"cit\">(<i>Jewish Encyclopedia</i>, vol. 9, p. 634; <i>Revue des Études Juives</i> 2, p. 323)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 34,
+   "text": "There is no place name from rice in the territory."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 35,
+   "text": "As a family name Rice occurs in America: Abraham Rice, rabbi in Baltimore (d. 1862); Isaac Rice, musician and chess master; Joseph Mayer Rice, physician and educator (b. 1857)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 35,
+   "text": "From Bohemia: the rabbis Jakob Reis <span class=\"cit\">(Schwab, <i>Répertoire</i>, p. 315)</span>, Leopold Reis and Max Reis."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 35,
+   "text": "A cantor Simon Reis in Oppenheim."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 737,
+   "para": 35,
+   "text": "In Hungary a family Reis in Hódmezővásárhely, Szentes, Szeged and elsewhere."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 36,
+   "text": "[p. 738]^{1}) 7. <i>Rice growing in Egypt</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 36,
+   "text": "Older reports on rice growing in Egypt were collected by Nordmeyer <span class=\"cit\">(Nordmeyer, <i>Calendarium Aegypti oeconomicum</i>, Göttingen, 1792, index, s.v. <i>oryza</i>)</span>, more recent ones by Ascherson and Schweinfurth, who have the following Arabic names: <i>ruzz yémeni</i>: <i>Oryza sativa</i> <span class=\"cit\">L.</span> var. <i>italica</i> <span class=\"cit\">Alef.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 36,
+   "text": "<i>r. genāwi</i>, <i>r. sebaʾīni</i>: var. <i>vulgaris</i> <span class=\"cit\">Kcke.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 36,
+   "text": "<i>r. ʿain-el-bint</i>, <i>r. rashīdi</i>: var. <i>erythroceros</i> <span class=\"cit\">Kcke.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 36,
+   "text": "<i>r. genāwi gharbāwi</i>: var. <i>ianthoceros</i> <span class=\"cit\">Kcke.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 36,
+   "text": "<i>r. fakhl</i>: var. <i>pyrocarpa</i> <span class=\"cit\">Alef.</span> <span class=\"cit\">(Ascherson and Schweinfurth, p. 779, after Körnicke)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 36,
+   "text": "<i>ruzz</i>, <i>aruzz</i>, rice <span class=\"cit\">(Ascherson and Schweinfurth, p. 166</span>; there also <i>jourraï</i>? and <i>shulleikh</i>, <i>Oryza australis</i> <span class=\"cit\">ABr.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 36,
+   "text": "<i>ruzz</i>, <i>Oryza sativa</i>, and <i>r. el-mâ</i> [water rice], <i>O. punctata</i>, are in <span class=\"cit\">R. Hartmann, <i>Naturgeschichtlich-medizinische Skizze der Nilländer</i>, p. 178)</span>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 738,
+   "para": 37,
+   "text": "Phalaris."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 38,
+   "text": "Canary grass."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 39,
+   "text": "The Mediterranean region, eastward as far as Mesopotamia <span class=\"cit\">(<i>Synopsis</i>, pp. 21 f.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 39,
+   "text": "In the territory six species <span class=\"cit\">(<i>Ha-Sadeh</i> 2, p. 360; 4, p. 4)</span>, named חפורית in Modern Palestinian Hebrew."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 39,
+   "text": "The naming rests on Zisik’s mistaken explanation of <span class=\"cit\">Pesikta de-Rav Kahana, ed. Buber, p. 100a (Tanḥuma, Re'eh 18; Tanḥuma, ed. Buber, Re'eh 17, n. 92; Yalkut Shimoni, Deuteronomy 897)</span>, where חפוריות stands beside קטניות [pulse]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 39,
+   "text": "<span class=\"cit\">Ben Yehuda, s.v.</span>, is also mistaken when he takes it for a grass of little value, like darnel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 39,
+   "text": "More correctly Dalman: a fruit of the ground."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 39,
+   "text": "<span class=\"cit\">Fleischer on Levy, vol. 2, p. 207b.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 40,
+   "text": "חפורה ܚܘܪܦܐ <span class=\"cit\">Payne Smith, col. 1380; Yevamot 63a; Bava Batra 124a</span>. חפורא <span class=\"cit\"><i>Halakhot Gedolot</i>, ed. Venice, ch. 6, fol. 7d, second line from below</span>, on חזין [green fodder]."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 738,
+   "para": 41,
+   "text": "Panicum."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 42,
+   "text": "Millet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 43,
+   "text": "<i>Panicum miliaceum</i> <span class=\"cit\">L.</span>, proso millet, true millet: Mishnaic <i>peraggim</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 44,
+   "text": "<i>Setaria italica</i> <span class=\"cit\">Kth.</span>, foxtail millet: Biblical and Mishnaic Hebrew <i>doḥan</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 45,
+   "text": "<i>Sorghum vulgare</i> <span class=\"cit\">Pers.</span>, sorghum, <i>Negerkorn</i> [guinea corn], durra: Mishnaic <i>shibbolet shu'al</i>.{tn:b}"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 46,
+   "text": "In the Mishnah rice, two species of millet and sesame form a special category of cultivated plants between grain and pulse <span class=\"cit\">(<i>Flora</i>, vol. 3, p. 7; Mishnah Sheviit 2:7; Yerushalmi Sheviit 2, 34a, line 10; Mishnah Ḥallah 1:4; Yerushalmi Peah 1, 16c, line 23; Mishnah Shabbat 2:2; Tosefta Shabbat 2, p. 111, line 30; Yerushalmi Shabbat 2, 4d, line 42; Shabbat 26a; Rosh Hashanah 13b; Mekhilta, ed. Friedmann, p. 8b, line 12; p. 9a, line 27; Sifra, Emor, p. 103a; Sifrei Bamidbar 110, p. 31a; 146, p. 54b (Corpus Tannaiticum ed., pp. 113, 193); Sifrei Devarim 105, p. 95b; Mekhilta on Deuteronomy, ed. Hoffmann, vol. 1, p. 14; Midrash Tannaim, p. 91)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 46,
+   "text": "Dioscorides too treats these four plants in the same order."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 46,
+   "text": "The Mishnah therefore has two species of millet, <i>doḥan</i> and <i>peraggim</i>, side by side, but the latter was mistakenly taken for poppy already in the Geonic period."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 738,
+   "para": 46,
+   "text": "<span class=\"cit\"><i>Flora</i>, vol. 2, p. 364; <i>Ha-Sadeh</i> 2, p. 91; 5, pp. 334, 404;</span> [p. 739] <span class=\"cit\">1, 5, p. 8.</span> Adeni too, on <span class=\"cit\">Mishnah Ḥallah 1:4</span>, gave Spanish <i>adormidera</i> = poppy for it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 47,
+   "text": "Rice and millet later take a special position in halakhah over against the five recognized species of grain <span class=\"cit\">(Berakhot 37a; Eruvin 81a; Pesachim 35a; <i>Halakhot Gedolot</i>, ed. Hildesheimer, p. 54; and Maimonides, Mishneh Torah, Blessings 5:10,{tn:c} with <i>Kesef Mishneh</i> on the passage)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 47,
+   "text": "Mandelkern, <span class=\"cit\">s.v. <i>doḥan</i></span>, says mistakenly that it is a species of <i>kitnit</i> [pulse]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 47,
+   "text": "Sanders makes the same mistake, <span class=\"cit\">s.v. <i>Hirse</i></span> [millet]!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 48,
+   "text": "<i>doḥan</i> *) — Assyrian <i>dukhnu</i> <span class=\"cit\">(Zimmern, <i>Akkadische Fremdwörter</i>, p. 55; Augapfel, <i>Babylonische Rechtsurkunden</i>, p. 105)</span> — is recognized as Proto-Semitic and will therefore not originally have denoted the African sorghum <span class=\"cit\">(Jacob, <i>Beduinenleben</i>, pp. 28, 227)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 49,
+   "text": "Biblical Hebrew: <span class=\"cit\">Ezek 4:9</span>. From a later time: <span class=\"cit\">Benjamin of Tudela, Hebrew p. 89, ed. Asher</span>: To the island of <i>Kish</i> are brought, from Mesopotamia, Persia and Yemen, barley, millet and <i>shifon</i> (“rye,” Asher)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 50,
+   "text": "<i>Arabic</i>: <i>dokhn</i>: ᵃ) <i>Panicum miliaceum</i> <span class=\"cit\">L.</span>: <span class=\"cit\">Ascherson and Schweinfurth, p. 160; Post; Fonck, p. 127</span>; also <i>dhura ḥamrā</i> [red durra], <span class=\"cit\">Dinsmore</span>. — ᵇ) <i>Setaria italica</i> <span class=\"cit\">Kth.</span>: <span class=\"cit\">Post; Fonck, loc. cit.</span> — ᶜ) <i>Sorghum vulgare</i> <span class=\"cit\">Pers.</span>: <span class=\"cit\">Leunis, p. 816; Hrozný, pp. 21, 25, 31 f., 33, 47</span>. Also <i>dhura bēḍa</i> [white durra], <span class=\"cit\"><i>Palästinajahrbuch</i> 6, p. 31</span>. — ᵈ) <i>Sorghum saccharatum</i> <span class=\"cit\">Alef.</span>: <span class=\"cit\">Ascherson and Schweinfurth, p. 163</span>; illustration: <span class=\"cit\">Schreber, vol. 1, pp. 129, 131</span>: grows in Syria, especially in the region around Aleppo, but also in northern Africa. — ᵉ) <i>Pennisetum spicatum</i> <span class=\"cit\">Kcke.</span>, pearl millet: in Central Africa."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 50,
+   "text": "<span class=\"cit\">(Ascherson and Schweinfurth, pp. 162 f.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 50,
+   "text": "Buschan <span class=\"cit\">(<i>Vorgeschichtliche Botanik</i>, pp. 64, 66)</span> takes Ezekiel’s <i>doḥan</i> for this."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 50,
+   "text": "The conjecture comes from <span class=\"cit\">De Candolle, p. 405</span>. <span class=\"cit\">Reinhardt, vol. 1, p. 48</span>, presents the matter as certain and believes mistakenly that <i>dokhn</i> in Arabic denotes only sorghum. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 50,
+   "text": "<span class=\"cit\">Schweinfurth, <i>Im Herzen von Afrika</i>, pp. 83, 195, 205, 464, 472</span>: <i>dukhn</i> = <i>Pennisetum</i> = <i>Penicillaria</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 51,
+   "text": "For the biblical and Mishnaic <i>doḥan</i> one will have to hold to one of the meanings of the Arabic <i>dokhn</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 52,
+   "text": "Celsius, and following him the later writers, for example <span class=\"cit\">Rosenmüller, p. 84</span>, declared the biblical word to be sorghum without more ado, on the strength of the Arabic <i>dokhn</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 52,
+   "text": "But this Arabic word has, as is well known, other meanings too, which are listed here."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 52,
+   "text": "I too upheld this identification in the <span class=\"cit\"><i>Jewish Encyclopedia</i>, vol. 10, p. 72</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 52,
+   "text": "Körnicke argued for it, and Riehm, Nowack, Schegg, <span class=\"cit\">Hrozný, pp. 25, 47</span>, and others joined him."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 739,
+   "para": 53,
+   "text": "Sorghum in Palestine: on the coast <span class=\"cit\">(Ritter, vol. 16, p. 38)</span>, near Gaza <span class=\"cit\">(p. 52)</span>, Haifa <span class=\"cit\">(p. 702)</span>, near Esdūd [Ashdod] <span class=\"cit\">(p. 94)</span>, near Jerusalem several varieties [p. 740] <span class=\"cit\">(p. 482)</span>, in the Ghūta <span class=\"cit\">(vol. 17, p. 1329)</span>, near Damascus <span class=\"cit\">(p. 1357)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 53,
+   "text": "<i>S. saccharatum</i> on the Orontes <span class=\"cit\">(p. 1001)</span>. <i>durra</i>: <span class=\"cit\"><i>Im Herzen von Afrika</i>, pp. 12, 15, 17 f., 73</span>. From it <i>merissa</i> beer, <span class=\"cit\">p. 26</span>. It is grown as the most important bread crop in the whole of Africa."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 54,
+   "text": "In שׂרה <span class=\"cit\">Isa 28:25</span> too, Sachau, following שׂורה in an inscription from Zenjirli <span class=\"cit\">(Cook, p. 112)</span>, looks for the biblical expression for durra, sorghum <span class=\"cit\">(Gesenius–Buhl, s.v.; Nöldeke, <i>Neue Beiträge</i>, p. 26 n.; Hrozný, pp. 20, 25 f., 28)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 55,
+   "text": "Against this: <span class=\"cit\"><i>Jerusalem</i>, yearbook 1916, p. 380</span>, where it is explained as = مشارة = לגנא [garden bed]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 55,
+   "text": "<span class=\"cit\">Lagarde, <i>Mittheilungen</i> 3, p. 205.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 56,
+   "text": "Why the Septuagint, and after it the Vulgate, found millet in נסמן <span class=\"cit\">Isa 28:25</span> is hard to say."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 56,
+   "text": "What has so far been put forward on this is inadequate <span class=\"cit\">(Buschan, <i>Vorgeschichtliche Botanik</i>, p. 69)</span>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 740,
+   "para": 57,
+   "text": "Sorghum vulgare <span class=\"cit\">Pers.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 58,
+   "text": "Durra, <i>Kafferkorn</i> [kaffir corn], <i>Negerkorn</i> [guinea corn], sorghum."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 59,
+   "text": "<span class=\"cit\">Schlechtendal, 5th ed., vol. 7, p. 79.</span> Synonyms: <i>Holcus Sorghum</i> <span class=\"cit\">L.</span>, <i>H. Durra</i> <span class=\"cit\">Forsk.</span>, <i>Andropogon Sorghum</i> <span class=\"cit\">Brotero</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 60,
+   "text": "It serves for bread, groats and clothes brushes."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 60,
+   "text": "Neo-Syriac, from Arabic: <i>dura</i> <span class=\"cit\">(Maʿlūla Glossary, p. 22)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 60,
+   "text": "The Syriac glossographers put <i>dura</i> for κέγχρος [millet] and ὄλυρα [emmer]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 60,
+   "text": "<span class=\"cit\">Reinhardt, vol. 1, pp. 451 f. (illustration)</span>: It is grown fairly often in Palestine and the Near East."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 61,
+   "text": "Durra among the Jews: <span class=\"cit\"><i>Paḥad Yitzḥak</i>, ק, p. 185a</span>: = פירמנטין: its use on Passover. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 61,
+   "text": "<span class=\"cit\"><i>Birkei Yosef</i>, Oraḥ Ḥayyim 205:1.</span> In more recent writings: <span class=\"cit\">Bloch, <i>Shevilei Olam</i>, vol. 2, pp. 21, 50, 90</span>: דורא, Indian grain: דגן הודו."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 61,
+   "text": "In Africa and Asia: <span class=\"cit\">Kahana, <i>Gelilot ha-Aretz</i>, p. 258</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 62,
+   "text": "<i>Today in Palestine</i>: <i>S. vulgare</i>: חציר סודני, Sudan grass, <span class=\"cit\"><i>Ha-Sadeh</i> 2, p. 193</span>; var. <i>technica</i>: דורת המטאטאים, broom durra, <span class=\"cit\">2, p. 280</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 62,
+   "text": "<i>S. exiguum</i>: חציר פלא, wonder grass, <span class=\"cit\">2, p. 193; 4, p. 5</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 62,
+   "text": "<i>Sorghum</i> *): דורה, <span class=\"cit\">1, 5, pp. 1, 6; 1, 6, p. 28</span>. Brooms: <span class=\"cit\">4, p. 261; 5, p. 512</span>. A blight on it: שדפון, <span class=\"cit\">3, p. 213</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 62,
+   "text": "Yield of Palestine in 1920: 30,353 <span class=\"cit\">(<i>Ha-Sadeh</i> 3, p. 428)</span>, in 1921: 15,000, in 1925: 27,200 tons <span class=\"cit\">(<i>HaOlam</i>, 1927, p. 110)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 63,
+   "text": "<i>doḥan</i>, millet, durra: <span class=\"cit\">Edelstein, <i>Me’ammer</i>, p. 58</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 64,
+   "text": "Saphir <span class=\"cit\">(pp. 87b, 58a)</span>: <i>durra</i> flour. <span class=\"cit\">P. 50a</span>: warm flat loaves of <i>durra</i> bread: not millet, but something else, like <i>durra</i> in Palestine <span class=\"cit\">(p. 40a)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 740,
+   "para": 65,
+   "text": "Körnicke by letter, 13 March 1905: “The <i>dochn</i> of the Bible in Babylon, and the treelike κέγχρος in that country in Herodotus, I have [p. 741] always taken for <i>sorghum</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 741,
+   "para": 65,
+   "text": "But it seems to have a more general meaning besides, like κέγχρος in Greek and <i>Hirse</i> [millet] in German."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 741,
+   "para": 65,
+   "text": "In Post it means both <i>Pan. miliaceum</i> and <i>P. italicum</i>, foxtail millet.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 741,
+   "para": 65,
+   "text": "Körnicke further stresses: “Greek ἔλυμος and μελίνη, Latin <i>panicum</i>, is foxtail millet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 741,
+   "para": 65,
+   "text": "The interpretation <i>milium</i> = ἔλυμος and μελίνη and the interpretation <i>panicum</i> = κέγχρος are quite wrong.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 741,
+   "para": 66,
+   "text": "<i>Syriac</i>: ᵃ) ܕܘܚܢܐ, ᵇ) ܦܪܓܐ, ᶜ) جاورس *), ᵈ) دخن, ᵉ) ذرة, ᶠ) ἔλυμος, ᵍ) ζεά, ʰ) κέγχρος, ⁱ) μελίνη, ᵏ) ὄλυρα.{tn:d}"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 741,
+   "para": 67,
+   "text": "<b>Bar Bahlul</b>: <b>ᵃ</b>) = ᵈ). — ᵃ) similarly ᶜ) ܓܘܪܣ <span class=\"cit\">(p. 539)</span>, = ᵇ) <span class=\"cit\">(p. 1604, n. 9)</span>, = ᶠ) <span class=\"cit\">(p. 632; Barhebraeus, <i>List of plants</i>, no. 76)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 741,
+   "para": 67,
+   "text": "Wrongly = ᵍ) <span class=\"cit\">(p. 671)</span> and ܟܘ̈ܢܬܐ [emmer] <span class=\"cit\">(p. 879)</span>. — = ⁱ) <span class=\"cit\">(p. 632; <i>List of plants</i>, no. 40)</span>. — <b>ᵇ</b>) read <i>peragga</i> (wrongly also <i>peraga</i>, <i>perge</i>) <span class=\"cit\">(pp. 1361, 1716)</span>; Ḥunayn = ᶜ) ʰ) <span class=\"cit\">(p. 1603; <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 47, p. 531)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 741,
+   "para": 67,
+   "text": "In addition, Codex S <span class=\"cit\">(p. 1716)</span>: ᵈ). — <b>ᶜ</b>) transcribed ܓܘܪܣ <span class=\"cit\">(p. 539)</span>, ܓܘܪܘܣ <span class=\"cit\">(p. 1361)</span>. = ʰ) ᵇ) <span class=\"cit\">(pp. 1716, 1603, Ḥunayn, 1361)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 741,
+   "para": 67,
+   "text": "Wrongly for ᵍ) <span class=\"cit\">(p. 671)</span>, for ܟܘ̈ܢܬܐ <span class=\"cit\">(p. 879)</span>. — خبز الجاورس [millet bread] <span class=\"cit\">(p. 633, line 8)</span>. — <b>ᵈ</b>) for ᵃ) <span class=\"cit\">(p. 539)</span>, for ᵇ) <span class=\"cit\">(p. 1716, n. 20)</span>, for ᵃ) ᵇ) <span class=\"cit\">(p. 1604, n. 9)</span>. Ḥunayn = ᵏ) <span class=\"cit\">(p. 63)</span>, for ʰ) <span class=\"cit\">(p. 1361)</span>. Wrongly for ᵍ) <span class=\"cit\">(pp. 671, 687)</span> and for ܫܝܙܩܐ <span class=\"cit\">(p. 1971, line 2)</span>. — <b>ᵉ</b>) = ʰ) <span class=\"cit\">(p. 1811)</span>, for ᵏ) <span class=\"cit\">(p. 63, second line from below)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 741,
+   "para": 67,
+   "text": "Wrongly for ܟܘ̈ܢܬܐ <span class=\"cit\">(p. 879)</span>, for ᵍ) <span class=\"cit\">(pp. 671, 676)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 741,
+   "para": 68,
+   "text": "<i>Neo-Syriac</i>: ܕܚܢܐ <i>dikhna</i>, millet; ܕܚܢܝܬܐ <i>dikhnuti</i>, a grain of millet, <span class=\"cit\">Maclean</span> (ܕܚܠܐ <i>dakhla</i>, grain, corn meal). <i>dikhna</i>, <span class=\"cit\">Duval, <i>Salamas</i>, p. 14</span>; <i>dikhna de rumáiz</i> = maize, <span class=\"cit\">loc. cit.</span> — ܚܪܘܪܝܐ <i>khrüryé</i>, <span class=\"cit\">Maclean</span>; ܓܠܘܪܐ, ܩܠܘܪܐ <i>kilora</i>, millet, <span class=\"cit\">Maclean, p. 279</span>: a loaf of millet bread."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 741,
+   "para": 69,
+   "text": "<i>dokhn</i>: sugar sorghum, <span class=\"cit\">Hrozný, p. 37 n.</span> In Aden, for pearl millet, مُسَيْبِل instead of دخن; in India بازرِى."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 741,
+   "para": 70,
+   "text": "Sorghum is the primeval African grain, the type of hoe cultivation, and was certainly first brought into cultivation in that continent."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 741,
+   "para": 70,
+   "text": "<i>S. halepense</i>, which is spread in the wild as far as southern Europe <span class=\"cit\">(Buschan, <i>Vorgeschichtliche Botanik</i>, p. 65)</span>, may be regarded as the ancestor of cultivated sorghum <span class=\"cit\">(Schweinfurth, <i>Im Herzen von Afrika</i>, p. 130</span>; on the growing of sorghum in Africa, [p. 742] <span class=\"cit\">pp. 12, 15, 17 f., 73</span>; <i>merissa</i> beer from it, <span class=\"cit\">p. 26</span>; flat loaves, “<i>kissere</i>,” leathery disks, <span class=\"cit\">pp. 132, 424; Hehn, p. 511)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 70,
+   "text": "In ancient Egypt, according to Schweinfurth, sorghum is not attested <span class=\"cit\">(Buschan, <i>Vorgeschichtliche Botanik</i>, p. 63)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 70,
+   "text": "It is said to be depicted on Pompeian wall paintings <span class=\"cit\">(Tschirch, vol. 1, p. 575)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 71,
+   "text": "Used for bread are, in the Sudan, <i>durra</i> or <i>taʿam</i> (Yemen), <i>meshelle</i> (Tigre) <span class=\"cit\">(<i>Zeitschrift für Ethnologie</i> 6 [1874], p. 324)</span>. In Hadhramaut <i>taʿām</i>, Mehri <i>ḥiṭṭāt</i>, millet; <i>dur</i>(<i>r</i>)<i>a</i> = <i>bambe</i> <span class=\"cit\">(D. H. Müller, <i>Mehri</i>, vol. 2, index)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 72,
+   "text": "The Arabic name <i>durra</i> can, according to Schweinfurth, be traced back in the literature to the 10th century."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 72,
+   "text": "In Egypt <i>durra beledhi</i>, “durra of the country,” is sorghum, <i>durra shāmī</i>, Syrian durra, is maize."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 72,
+   "text": "In Syria itself, where sorghum is hardly known and only seldom grown, it is called simply <i>durra</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 72,
+   "text": "In the eastern Sudan: <i>ʿēsh</i>, that is, bread <span class=\"cit\">(<i>Im Herzen von Afrika</i>, p. 130)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 73,
+   "text": "In Hungary sorghum is made into brooms and is mostly grown on the edges of the maize fields."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 73,
+   "text": "It is called <i>seprő-cirok</i>, that is, broom sorghum."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 74,
+   "text": "Well-founded objections to the identification of the biblical <i>doḥan</i> with sorghum have been raised by Nöldeke."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 74,
+   "text": "I cannot close my mind to these objections, and declare <i>doḥan</i> to be <i>Setaria italica</i> <span class=\"cit\">Kth.</span>, <i>foxtail millet</i> <span class=\"cit\">(Hrozný, pp. 31 ff.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 75,
+   "text": "Nöldeke, 1 November 1907: “Is ᵃ) <i>doḥan</i>, ᵇ) دخن really durra?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 75,
+   "text": "I should have thought that this grew only in tropical and the hottest subtropical countries."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 75,
+   "text": "Babylonia, to be sure, would probably be hot enough, but Palestine and Syria hardly."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 75,
+   "text": "On the language one more remark: that the correct form is ᶜ) ذُرَة, without doubling of the <i>r</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 75,
+   "text": "It stands for ذُرْءَةٌ, from √ذَرَأَ, Ethiopic <i>zarʾa</i>, which has nothing to do with ذرع, זרע [to sow], but is closely related to ذرى ܕܪܐ זרה [to scatter, to winnow]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 75,
+   "text": "But I will gladly believe that nowadays people often say <i>durra</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 75,
+   "text": "Secondary doublings in words that are too light do, after all, occur elsewhere.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 76,
+   "text": "Hrozný takes <i>durra</i> for a loanword from Sanskrit <i>durva</i> <span class=\"cit\">(pp. 19, 22, 25 f., 34, 37 n., 49, 52)</span>. In <i>Sorgho</i> the <span class=\"cit\"><i>Synopsis</i>, vol. 2, part 1, p. 45</span>, looks for a loanword from <i>durra</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 76,
+   "text": "<span class=\"cit\">Schweinfurth, <i>Im Herzen von Afrika</i>, p. 130</span>, holds <i>sorgho</i>, first attested about 1300, to be inexplicable and puzzling."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 76,
+   "text": "In South Tyrol Germanized to “<i>Sirch</i>,” South Slavic “<i>sirek</i>.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 76,
+   "text": "From it Hungarian <i>cirok</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 77,
+   "text": "Sorghum according to <span class=\"cit\">Post</span>: <i>dhura</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 77,
+   "text": "<i>S. annuum</i> <span class=\"cit\">Pers.</span>: <span class=\"cit\">Post</span>: <i>dhura</i>, <i>dhura bēḍa</i>, <i>edhra</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 77,
+   "text": "<span class=\"cit\">Ascherson and Schweinfurth, p. 165</span>: A cultivated species of sorghum, <i>S. vulgare</i> or <i>S. cernuum</i>: <i>dūra ʾawāye</i>, <i>dūra nīlīye</i>. <i>dura</i> = sorghum <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 27, p. 207)</span>; <i>durra</i>, <i>idra</i>, <span class=\"cit\">30, p. 138</span>: a bread crop on Carmel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 742,
+   "para": 77,
+   "text": "Syrian Gypsies: <i>surrāt</i> <span class=\"cit\">(Seetzen, vol. 2, p. 185)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 78,
+   "text": "[p. 743]^{1}) <span class=\"cit\">Ritter, vol. 16, p. 483</span>: Near Jerusalem: summer sorghum (<i>dura gaidi</i>), common (<i>d. saife</i>), autumn sorghum (<i>d. dimiri</i>), all varieties of <i>Holcus Sorghum</i> <span class=\"cit\">L.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 78,
+   "text": "<span class=\"cit\">Vol. 17, p. 1001</span>: On the west side of Kedes a species of <i>durra</i> grain is grown, similar to <i>S. saccharatum</i>, the chief food of the Nasarians [probably the Nuṣayris]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 79,
+   "text": "On ᵇ): Neo-Syriac <i>praghi</i>, <i>prighi</i>, millet, <span class=\"cit\">Maclean</span>, borrowed from Sanskrit <i>priyāngu</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 79,
+   "text": "Neo-Syriac <i>tahla</i>, from Arabic طهلة, <span class=\"cit\">Maclean</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 80,
+   "text": "<span class=\"cit\">De Candolle, pp. 401 f.</span>, is mistaken when he says that proso millet has no Hebrew name."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 81,
+   "text": "<i>peragga</i> <span class=\"cit\">(Nöldeke, <i>Syrische Grammatik</i>, § 68)</span>, <i>Panicum miliaceum</i> <span class=\"cit\">L.</span>, proso millet, in <span class=\"cit\">the Syriac translation of Galen, p. 276, the Syriac translation of Dioscorides, and Barhebraeus, <i>List of plants</i>, no. 177</span>, for κέγχρος."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 81,
+   "text": "Cardahi, correctly: it is smaller than <i>dukhna</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 81,
+   "text": "It is equated with <i>dukhna</i> by the glossographers, by Audo too."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 82,
+   "text": "<i>Mishnaic</i>: פרגים, plural, proso millet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 82,
+   "text": "Does the biblical פנג <span class=\"cit\">Ezek 27:17</span> *) also belong here?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 82,
+   "text": "(<i>Josippon</i>: בלסאם [balsam], <span class=\"cit\"><i>Monatsschrift</i> 43, p. 523</span>.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 82,
+   "text": "The Syriac translators found in it their <i>peragga</i>, the <i>peragim</i> of the Mishnah."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 82,
+   "text": "This combination would be no worse than all the other attempts at explanation, but the <i>r</i> of the Mishnaic word and its plural form speak against it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 82,
+   "text": "<span class=\"cit\">Cheminant, <i>Les prophéties d’Ézéchiel contre Tyr</i> (1912), p. 56 (<i>Magyar Zsidó Szemle</i> 43, p. 523)</span>, offers the misplaced conjecture דונג [wax]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 83,
+   "text": "פרגין, read <i>peraggim</i>: <span class=\"cit\">Bacher, Solomon b. Samuel, no. 879</span>: ارزن هندى [Indian millet]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 84,
+   "text": "In the Mishnah the species of grain <i>shibbolet shu'al</i> <span class=\"cit\">(Hrozný, pp. 30 ff.</span>: foxtail millet) stands before <i>shifon</i>, oats."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 84,
+   "text": "This name lived on in Jewish Babylonian Aramaic: <i>shubble ta'la</i> [fox’s ears] <span class=\"cit\">(Pesachim 35a; Menachot 70a; <i>Halakhot Gedolot</i>, p. 54, line 4; manuscripts in Rabbinovicz</span>; not שבלי, <span class=\"cit\"><i>Halakhot Gedolot</i>, p. 144, line 6</span>, and the editions of the Talmud; nor שבולי, <span class=\"cit\">Menachot, manuscript, and R. Gershom</span>, or שבילי or שבולי)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 85,
+   "text": "In English too foxtail millet is called <i>Fuchsschwanz</i> [foxtail], fox-tail grass <span class=\"cit\">(Post, p. 846)</span>, but “<i>Alopecurus</i>” is also so called <span class=\"cit\">(Post, p. 857)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 85,
+   "text": "In German, according to Sanders, the following are called <i>Fuchsschwanz</i> [foxtail]: ᵃ) <i>Alopecurus pratensis</i> <span class=\"cit\">L. (Oken, p. 392)</span>, ᵇ) <i>Amaranthus paniculatus</i> <span class=\"cit\">Regel</span>, ᶜ) <i>Lythrum salicaria</i> <span class=\"cit\">L.</span>, ᵈ) <i>Phleum pratense</i> <span class=\"cit\">L.</span>, ᵉ) <i>Syringa vulgaris</i> <span class=\"cit\">L.</span>, and ᶠ) <i>Trichomanes aquaticum</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 85,
+   "text": "<span class=\"cit\">Pritzel and Jessen, 2nd ed., pp. 22 f.</span>: ᵃ) also <i>Fuchswedel</i> [fox’s brush]. ᶜ) <i>Blauer Fuchsschwanz</i> [blue foxtail], <span class=\"cit\">p. 228</span>. ᵉ) <span class=\"cit\">P. 394.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 86,
+   "text": "The name fox’s ear or jackal’s ear can refer only to the form of the ear."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 86,
+   "text": "<i>Panicum italicum</i>, as mentioned, is called fox-tail grass in English too."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 86,
+   "text": "In Babylonia the Aramaic <i>shubble ta'la</i> is put for it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 743,
+   "para": 86,
+   "text": "Abraham, the son of Maimonides, says in the name of his [p. 744] father that the Arabic expression <i>sunbul eth-thaʿalab</i> [fox’s ear] does not, it is true, occur in the medical writings, but is otherwise not unknown, and that he had seen the plant <span class=\"cit\">(Letters of Maimonides, ed. Lichtenberg, vol. 1, p. 53c)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 744,
+   "para": 87,
+   "text": "Körnicke explains the fox’s ear *), named among the five species of grain of the Mishnah, as <i>Panicum italicum</i> <span class=\"cit\">L.</span> (<i>Setaria italica</i> <span class=\"cit\">P. B.</span>), foxtail millet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 744,
+   "para": 87,
+   "text": "Otherwise this plant would be missing among the plants of the Mishnah."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 744,
+   "para": 87,
+   "text": "It is the species grown in Hungary as a fodder plant under the name <i>mohar</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 744,
+   "para": 87,
+   "text": "Its likeness to a fox’s tail leaps to the eye."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 744,
+   "para": 87,
+   "text": "It is also grown, though in varieties with larger panicles, for its grains, as human food."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 744,
+   "para": 87,
+   "text": "It was grown much in the regions on the Black Sea and also in more southerly regions <span class=\"cit\">(Xenophon, <i>Anabasis</i>)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 744,
+   "para": 87,
+   "text": "In Thrace a people on the Black Sea was called Melinophagoi [millet eaters]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 744,
+   "para": 87,
+   "text": "The Syrian and Babylonian Jews could very well know it, because there too it is a food plant of some importance."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 744,
+   "para": 87,
+   "text": "Pliny writes <span class=\"cit\">(18.101)</span>: <i>Ponticae gentes nullum panico praeferunt cibum</i> [the Pontic peoples prefer no food to foxtail millet] — which is still the case today!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 744,
+   "para": 87,
+   "text": "Eichwald <span class=\"cit\">(<i>Reise</i>, 1825 and 1826)</span> mentions it in Imereti (the ancient Colchis) under the name <i>gomi</i> and says: “Besides maize they grow their <i>gomi</i>, from which they make a kind of soft cake or pudding, without which they cannot finish any meal.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 744,
+   "para": 88,
+   "text": "C. Koch, who traveled in the Pontic lands at the beginning of the 1840s, writes of it in 1848: “Very often grown in Mingrelia and Guria under the name <i>gomi</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 744,
+   "para": 88,
+   "text": "The seeds are used as bread, like ordinary millet, in the form of a polenta.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 744,
+   "para": 89,
+   "text": "Two notable German botanists of the 16th century, Cordus and Tabernaemontanus, also have the name fox’s ear for foxtail millet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 744,
+   "para": 89,
+   "text": "By <i>shu'al</i>, the fox, the jackal may, by the way, be meant just as well; its tail is likewise described as bushy in Brehm, which the two specimens in the [p. 745] Zoological Museum in Bonn confirm."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 89,
+   "text": "It is not, to be sure, so thickly bushy as in the fox."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 90,
+   "text": "It is a difficulty that in the Mishnah the fox’s ear is regarded as a bread grain, but the two species of millet, <i>doḥan</i> and <i>peraggim</i>, belong to the group of rice and sesame."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 90,
+   "text": "On this Körnicke remarks: “<i>dochn</i> (sorghum) and <i>peraggim</i> (<i>Panicum miliaceum</i>) are eaten as <i>porridge</i>, but foxtail millet as a pudding.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 91,
+   "text": "It is, to be sure, a long way from the pudding to dough that is subject to <i>ḥallah</i>!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 92,
+   "text": "As an analogy for the varying classification of a food plant Körnicke cites Columella, the most excellent among the <i>scriptores rei rusticae</i> [writers on agriculture]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 92,
+   "text": "He counts among the species of grain (<i>frumenta</i>) <i>triticum</i>, <i>far</i>, <i>hordeum</i> [wheat, emmer, barley], and says later: <i>Leguminum genera … et ordeum, quia ex eo ptisana</i> [the kinds of legumes … and barley, because from it comes barley groats]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 93,
+   "text": "The Yerushalmi reports expressly that experiments were made on whether certain species of grain can be brought to leaven by means of sourdough."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 93,
+   "text": "It was established by experiment that only the five species named in the Mishnah leaven <span class=\"cit\">(Yerushalmi Pesachim 2, 29b, line 13)</span>, while all other species do not become sour but stinking (באין לידי סירחון [they come to decay], which <span class=\"cit\">R. Gershom on Menachot 70b</span> wanted to explain as “swelling”)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 93,
+   "text": "There is a difference of opinion only with regard to <i>Glyceria fluitans</i>, קְרָמִית: R. Yoḥanan b. Nuri maintains that it leavens, and that this has been proved by experiment, but the scholars of the school say: it does not leaven, and <i>this</i> has been proved by experiment <span class=\"cit\">(loc. cit., lines 15 ff.; above, p. 706)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 94,
+   "text": "At my request Professor v. Degen, Court Councilor, was so kind as to have bread baked from foxtail millet flour, as a trial, in the Royal Hungarian Experiment Station."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 94,
+   "text": "I myself too had dough kneaded from the flour given to me for a trial; with the addition of yeast it swelled up, and when baked it gave a tolerably edible bread."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 94,
+   "text": "But since I must now recognize not foxtail millet but sorghum as the “fox’s ear,” a new experiment is unnecessary, since sorghum is recognized as a bread crop."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 95,
+   "text": "<i>Folklore</i>: On the Sabbath <i>Shirah</i> people scatter <i>kasha</i> for the birds <span class=\"cit\">(<i>Ta'amei ha-Minhagim</i>, 1896, fol. 75a, no. 37)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 95,
+   "text": "But that is not groats of true millet (<i>Panicum miliaceum</i> <span class=\"cit\">L.</span>) but buckwheat groats."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 95,
+   "text": "The same is meant when Petaḥyah <span class=\"cit\">(ed. Grünhut, Hebrew p. 2)</span> relates that the Tartars eat only rice and millet cooked in milk."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 96,
+   "text": "J. Robinson in Brody relates that on the Sabbath named people scatter buckwheat groats (<i>kasha</i>) for the birds in front of all the houses."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 745,
+   "para": 96,
+   "text": "The cause [p. 746] of the custom: When God sent manna to the Jews, he had it proclaimed that on the Sabbath no manna would fall, and that they should therefore gather a store for two days on Friday."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 746,
+   "para": 96,
+   "text": "To give Moses the lie, some evildoers scattered manna on Friday evening."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 746,
+   "para": 96,
+   "text": "But the birds were on the spot earlier than the people, and ate it all up."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 746,
+   "para": 96,
+   "text": "As a reward for their having spared Moses an embarrassment, people scatter <i>kasha</i> for them on the winter Sabbath mentioned, which in the hard winter time is no less welcome to them than the manna was to the Jews <span class=\"cit\">(<i>Am Urquell</i> 5, p. 228)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 746,
+   "para": 97,
+   "text": "<i>Proverbs</i>: <i>An aufgeklerter in a klejn schtedtel esst kasche mit chejlew</i> [an enlightened man in a small town eats kasha with forbidden fat]. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 746,
+   "para": 97,
+   "text": "<i>Wus chulojmt sich der hih’n? prosse</i> [what does the hen dream of? millet]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 746,
+   "para": 97,
+   "text": "<span class=\"cit\">(Bernstein, nos. 88, 1166.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 746,
+   "para": 98,
+   "text": "<i>In foreign languages</i>: <i>durra</i>, <span class=\"cit\"><i>Birkei Yosef</i>, Oraḥ Ḥayyim 205:1</span>; <i>arzan hindī</i> [Indian millet], <span class=\"cit\">Bacher, Solomon b. Samuel, no. 879</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 746,
+   "para": 99,
+   "text": "Romance: Rashi <i>panitz</i>, <i>panis</i> <span class=\"cit\">(<i>Pflanzennamen bei Raschi</i>, no. 92; <i>Shiltei ha-Gibborim</i> on Alfasi, Berakhot 6, fol. 26a, n. 4, ed. Romm)</span>. The <i>Arukh</i>: סורקו on שיצניתא, <span class=\"cit\">Kohut, vol. 8, p. 144</span>, <i>sorgo</i>, according to the Italian index to the <i>Arukh</i> by George A. Kohut. מיגו, <span class=\"cit\"><i>Birkei Yosef</i>, Oraḥ Ḥayyim 467:7</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 746,
+   "para": 99,
+   "text": "מיל, <span class=\"cit\">Berakhot 37a</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 746,
+   "para": 100,
+   "text": "German: הירז, <span class=\"cit\">Maharil, Laws of Passover, fol. 23b</span>; הירזן, <span class=\"cit\"><i>Small Arukh</i></span>; הירז, <span class=\"cit\"><i>Mishbetzot Zahav</i>, Yoreh De'ah 84</span>. <i>Hirse</i>, <span class=\"cit\"><i>Levush</i>, Oraḥ Ḥayyim 208:8</span>. Isaac Tyrnau."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 746,
+   "para": 100,
+   "text": "<span class=\"cit\"><i>Aramäische Pflanzennamen</i>, p. 102.</span> הירש, <span class=\"cit\">Schwarz, <i>Das heilige Land</i>, ed. Luncz, p. 385 n.</span>"
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 517)</span>: <b>730</b>: חולית, <i>ruzz</i> in the <i>Ḥule</i> country: <span class=\"cit\">Dalman, <i>Arbeit und Sitte</i>, vol. 1, p. 404</span>. — In the Mishnaic period, as in part still today, a reddish kind of rice was grown in the Ḥule <span class=\"cit\">(<i>Encyclopaedia Judaica</i>, s.v. Hule)</span>.",
+   "page": 730
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "<span class=\"cit\">Peshitta; the Syriac translation of Galen; Barhebraeus, <i>List of plants</i>, no. 97; Ḥunayn’s translation of Dioscorides, in Bar Bahlul, p. 668; Jacob of Edessa, <i>Orientalische Studien Theodor Nöldeke</i>, p. 572; Budge, <i>The Book of Medicines</i>, vol. 1, p. 318; Ahrens, <i>Physiologus</i>, no. LXIX, p. 38; <i>Kalilag und Damnag</i>; <i>Sindban</i>; Payne Smith; Bar Bahlul; Cardahi</span>: ܪܘܙ̈ܐ. [Nöldeke by letter: “For ܪܘܙܐ I also have <span class=\"cit\">Thomas of Marga, p. 269, line 22; p. 270, line 1</span>, according to which in Dēlum and Gēlūn [Dailam and Gīlān] bread was baked from ܪܘܙܐ, since there was no wheat and no barley there. I think that rice is still grown now in the lands south of the Caspian Sea.”] On ܐܪܘܙܐ, <span class=\"cit\">Bar Bahlul, p. 285, see Krauss, <i>Lehnwörter</i>, vol. 2, p. 26</span>.",
+   "page": 731
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "[Nöldeke by letter: “For the ܪܐܙܐ given here by Morales, Budge’s edition, <span class=\"cit\"><i>The Laughable Stories</i>, p. 123, no. 596</span>, has ܪܙܐ twice. In the Arabic source that Barhebraeus will have used there certainly stood رزّ.”]",
+   "page": 731
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 517)</span>: <b>732</b>: ברנג: <span class=\"cit\"><i>Zeitschrift für Semitistik</i> 7, p. 177</span>.",
+   "page": 732
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "<span class=\"cit\">Meyer, vol. 2, p. 246; Schrader, <i>Reallexikon</i>, p. 668; v. Lippmann, vol. 2, pp. 242, 276; Schweinfurth, <i>Im Herzen von Afrika</i>, pp. 131 f.</span>",
+   "page": 733
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "According to a communication by letter from S. Fraenkel, Wellhausen wants to read rice for rose in <span class=\"cit\">Sir 39:13</span>. I do not know whether W.’s conjecture has already been published, and I wrote the remarks on rice on the strength of Fraenkel’s communication. [Nöldeke by letter: “W.’s assumption is indeed doubtful. The Syriac text rearranges some things. Its ܐܪ̈ܙܐ [cedars] is probably connected with the confusion of לבנה [frankincense] and לבנן [Lebanon] in verse 14.”]",
+   "page": 733
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "חולת אנטוכיא <span class=\"cit\">(Yerushalmi Horayot 3, 48a, line 45; Yalkut Shimoni, Proverbs 956, from Leviticus Rabbah 5:4</span> — wrongly חולות — <span class=\"cit\">Deuteronomy Rabbah 4:8</span>: לחולתה של א׳ — so read); <span class=\"cit\">Tosefta Demai 2, p. 47, line 9; Yerushalmi Demai 2, 22d, line 11</span>; wrongly <span class=\"cit\">R. Samson of Sens on Mishnah Demai 2:1</span>: שבחולתא ושבאנט׳ and חילת א׳. The place בורן (בורו) named there has been identified by S. Klein. It is Beroë, the ancient name of Aleppo. <span class=\"cit\">Tosefta Moed Katan 2, p. 231b, line 19; Pesachim 50b; Yerushalmi Pesachim 4, 30d.</span> Variants: רורו, בירי, בירו, read בירוי. <span class=\"cit\">S. Klein, <i>Küstenstraße</i>, p. 8, n. 6</span>: בירון, read in the same way. חולית, “dune”: <span class=\"cit\">S. Klein in the Rabbinowitz memorial volume, Tel Aviv, 1924</span>; by letter, 2 June 1925. <span class=\"cit\">Maimonides on Mishnah Demai 2:1.</span> Rice growing near Tiberias: <span class=\"cit\">Buhle, <i>Calendarium Palaestinae oeconomicum</i>, Göttingen, 1785, p. 29</span>.",
+   "page": 734
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "<span class=\"cit\">Yerushalmi Demai 2, 22b, line 74</span>: אכתר הוא סימוק הוא [it is אכתר, it is reddish]. אכתר הוא will have to be regarded, with the marginal note, as a corruption of אנטוכיא [Antioch], despite <span class=\"cit\">Fleischer on Levy, vol. 1, p. 280</span>, and Azulai, who explains it as ירוק [green], and so is thinking of اخضر [green].",
+   "page": 734
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 517)</span>: <b>736</b>: <span class=\"cit\"><i>Yosif Ometz</i>, no. 400</span>: It is not known for certain whether אורז is rice and דוחן millet, or the other way round.",
+   "page": 736
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "<span class=\"cit\">Tosefta Berakhot 4, p. 9, line 6; Yerushalmi Berakhot 6, 10b, line 10; Berakhot 37a; Yehudai Gaon (Müller, <i>Mafteaḥ</i>, p. 29); <i>Teshuvot ha-Geonim</i>, ed. Lyck, no. 45, p. 18a; <i>Toratan shel Rishonim</i>, vol. 2, p. 5; <i>Halakhot Gedolot</i>, p. 54, and Hildesheimer on the passage; Maimonides, Mishneh Torah, Blessings 3:10; Tur and <i>Shulḥan Arukh</i>, with commentaries, Oraḥ Ḥayyim 208:7; <i>Eshkol</i>, vol. 1, p. 64; <i>Shibbolei ha-Leket</i>, no. 126; <i>Orḥot Ḥayyim</i>, fol. 37b; <i>Kolbo</i>, fol. 19d; <i>Torat Ḥayyim</i>, nos. 208 f., fols. 20b ff.</span>",
+   "page": 736
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 517)</span>: <b>737</b>, last line: Seeligman Reis, printer in Offenbach <span class=\"cit\">(<i>Frankfurter Realschule</i>, 1928, p. 123)</span>.",
+   "page": 737
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 517)</span>: <b>738</b>: <i>Setaria italica</i>: <i>dukhn</i>, <span class=\"cit\">Dalman, <i>Arbeit und Sitte</i>, vol. 1, p. 404</span>. — Among the Italic peoples proso millet, more rarely foxtail millet, was, according to <span class=\"cit\">Pliny 18.54</span>, also baked into bread, which, according to <span class=\"cit\">Columella 2.9.19</span>, could be eaten quite well as long as it was warm. Pliny even calls it <i>praedulcis</i> [very sweet] <span class=\"cit\">(18.100)</span>. In the Swiss pile dwellings, on the contrary, foxtail millet was used by preference for baking bread. That in Italy too it must have been used more generally as a bread grain in earlier times is proved by its name <i>panicum</i>, which is related to <i>panis</i> [bread], <i>pasci</i> [to feed] <span class=\"cit\">(Hoops, <i>Waldbäume</i>, p. 354)</span>. The millet loaves discovered in Robenhausen were made from foxtail millet (<i>P. ital.</i> <span class=\"cit\">L.</span>) <span class=\"cit\">(Hoops, p. 296)</span>. — <span class=\"cit\">Dalman, <i>Arbeit und Sitte</i>, vol. 1, p. 404</span>: to the summer sowing millet is added as a seldom grown crop (<i>P. mil.</i>, Arabic <i>dukhn, dhura ḥamra</i>), while of foxtail millet (<i>Setaria it.</i>, in Arabic also <i>dukhn</i>), which Post mentions, I have never seen or heard anything in Palestine. Sorghum, <i>Kafferkorn</i> [kaffir corn], <span class=\"cit\">Dalman, <i>Arbeit und Sitte</i>, vol. 1, p. 584</span>: <i>dhura</i>; <span class=\"cit\">p. 554</span>: <i>dhura bēḍā</i>; <i>S. annuum</i>, <span class=\"cit\">p. 404</span>: <i>dhura edhra, dhura bēḍa</i>.",
+   "page": 738
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Rabbinic derivative דוחני: <span class=\"cit\">Ben Yehuda, s.v., and p. 3679</span>, from the <i>Canon</i>.",
+   "page": 739
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "<i>S. halepense</i> <span class=\"cit\">Pers.</span>, after the Arabic, in Modern Palestinian Hebrew קֻצָב, <span class=\"cit\"><i>Ha-Sadeh</i> 2, p. 279; 3, p. 217</span>; כסב, <span class=\"cit\">4, p. 4</span>.",
+   "page": 740
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "ڭاورس <span class=\"cit\">(Vullers; Bar Bahlul, p. 1361</span>: الذرة المرّ, variant اَلُم; this in <span class=\"cit\">Vullers, vol. 1, p. 120</span> = ارزن = ڭاورس. هلوم, a loanword from ᶠ): so Bar Bahlul.) <span class=\"cit\">Lagarde, <i>Gesammelte Abhandlungen</i>, p. 27; <i>Aramäische Pflanzennamen</i>, p. 102.</span> Berggren, manuscript: <i>milium semine albo vel luteo</i> [millet with white or yellow seed] <span class=\"cit\">Tournef.</span>, millet, = ضرة. — Ritter: <i>jowarri</i>, <span class=\"cit\">vol. 6, p. 753; vol. 7, p. 394; vol. 8, pp. 230, 279, 364</span>. Perhaps there is a distortion of ᶜ) in ܟܫܘܪܓܐ, <span class=\"cit\"><i>Aramäische Pflanzennamen</i>, pp. 104, 422</span>, which Bar Ali has in <span class=\"cit\">Payne Smith, col. 1849</span>. Variant ܟܫܘܪܟܐ. Bar Bahlul does not know the word, but it is copied by Ferraria, Castellus, Cardahi, Audo, Brun and Brockelmann. [Nöldeke: “A simple <i>ṭesḥīf</i> [miswriting] would hardly lead from ܓܘܪܣܐ to ܟܫܘܪܓܐ. But in the end you are right after all. What sins the copyists have loaded upon themselves! I know Dante too little to know whether he assigns them a special chamber in hell: they would have deserved it!”]",
+   "page": 741
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 517)</span>: <b>743</b>: J. J. Hess, 16 April 1928: <i>dhēl el-ḥuṣnī</i>, <span class=\"cit\">Velonowski, p. 4; Musil, <i>Arabia Deserta</i>, New York, 1927, p. 596</span>: tail of the fox = <i>Trit. orientale</i> <span class=\"cit\">L.</span> — <i>dhēl</i>, not <i>dhīl</i>! — תֹעל, תֹעאל [<i>thaʿal</i>, <i>thaʿāl</i>] is after all probably only the fox. The jackal in central Arabia and Syria is called <i>wāwī</i>, in the classical language אבן אוי [<i>ibn āwā</i>].",
+   "page": 743
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "<span class=\"cit\"><i>Revue des Études Juives</i> 17, p. 120</span>: <i>meaira</i> (<i>melarzo</i>) ? ?",
+   "page": 743
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Körnicke, 13 March 1905: “I have always held <i>Aegilops</i> to be out of the question in this matter, because the grains are so firmly enclosed by husks that they cannot be loosened. In the most extreme famine, to be sure, crushed together with the husks, it would still give a good food, perhaps better than tree bark in the far north of Scandinavia and Finland. In outward appearance no ear of <i>Aegilops</i> has any likeness to any part of the fox or the jackal.”",
+   "page": 744
+  }
+ ],
+ "warnings": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "In Western figures: pp. 1383, 1384, 139 (so printed; a digit is probably missing) and, below, again 1383 and 1389."
+  },
+  {
+   "id": "b",
+   "text": "Löw’s view in this chapter is not uniform. On pp. 743–745 he argues with Körnicke that the “fox’s ear” is foxtail millet, but at the end of that discussion he gives this up for sorghum, as here."
+  },
+  {
+   "id": "c",
+   "text": "So Löw prints it. The ruling on rice and millet stands in Mishneh Torah, Blessings 3:10, the place that Löw gives in his note on the blessings over rice (p. 736)."
+  },
+  {
+   "id": "d",
+   "text": "The raised letters stand for the names in this list, also in the next paragraph, in the note on ᶜ), and at “On ᵇ)” on p. 743. Elsewhere in the chapter they count anew."
+  }
+ ],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 4804,
+  "title": "Graminaceae",
+  "pages": [
+   658,
+   659,
+   660,
+   661,
+   662,
+   663,
+   664,
+   665,
+   666,
+   667,
+   668,
+   669,
+   670,
+   671,
+   672,
+   673,
+   674,
+   675,
+   676,
+   677,
+   678,
+   679,
+   680,
+   681,
+   682,
+   683,
+   684,
+   685,
+   686,
+   687,
+   688,
+   689,
+   690,
+   691,
+   692,
+   693,
+   694,
+   695,
+   696,
+   697,
+   698,
+   699,
+   700,
+   701,
+   702,
+   703,
+   704,
+   705,
+   706,
+   707,
+   708,
+   709,
+   710,
+   711,
+   712,
+   713,
+   714,
+   715,
+   716,
+   717,
+   718,
+   719,
+   720,
+   721,
+   722,
+   723,
+   724,
+   725,
+   726,
+   727,
+   728,
+   729,
+   730,
+   731,
+   732,
+   733,
+   734,
+   735,
+   736,
+   737,
+   738,
+   739,
+   740,
+   741,
+   742,
+   743,
+   744,
+   745,
+   746,
+   747,
+   748,
+   749,
+   750,
+   751,
+   752,
+   753,
+   754,
+   755,
+   756,
+   757,
+   758,
+   759,
+   760,
+   761,
+   762,
+   763,
+   764,
+   765,
+   766,
+   767,
+   768,
+   769,
+   770,
+   771,
+   772,
+   773,
+   774,
+   775,
+   776,
+   777,
+   778,
+   779,
+   780,
+   781,
+   782,
+   783,
+   784,
+   785,
+   786,
+   787,
+   788,
+   789,
+   790,
+   791,
+   792,
+   793,
+   794,
+   795,
+   796,
+   797,
+   798,
+   799,
+   800,
+   801,
+   802,
+   803,
+   804,
+   805,
+   806,
+   807
+  ],
+  "itkin_srefs_count": 1000,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}

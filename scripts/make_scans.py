@@ -334,7 +334,7 @@ def main() -> None:
     import build_site
 
     targets: list[tuple[str, int | str]] = []
-    by_slug = {d["slug"]: d for d in build_site.VOL1_DOCS + build_site.VOL4_DOCS + build_site.DOCS}
+    by_slug = {d["slug"]: d for d in build_site.VOL1_DOCS + build_site.VOL2_DOCS + build_site.VOL4_DOCS + build_site.DOCS}
 
     if args.all_vol1:
         for d in build_site.VOL1_DOCS:

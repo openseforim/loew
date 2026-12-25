@@ -1,0 +1,4862 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 765,
+   "para": 1,
+   "text": "Secale cereale L."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 765,
+   "para": 2,
+   "text": "<i>Roggen.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 3,
+   "text": "Syn. II 717. H<small>EHN</small> 562 ff. B<small>USCHAN</small>, Vorg. Bot. 50."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 4,
+   "text": "„Den Roggen“, sagt M<small>AURIZIO</small> (Die Getreide-Nahrung 142) „kannten die Alten nicht als Brotfrucht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 4,
+   "text": "Dem durch Weizenbrot verwöhnten Griechen erschien das Roggenbrot der Thrazier und Makedonier übelriechend und schwarz."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 4,
+   "text": "Den Römern galt der Roggen als Unkraut, das nur in Verbindung mit Spelz genießbar war.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 4,
+   "text": "Es heißt bei Galen, wie noch ngr. <i>briza</i> (L<small>ENZ</small> 259. H<small>EHN</small> 558)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 5,
+   "text": "Der Roggen hat eine weite Verbreitung von West- und Nordeuropa bis nach Zentralarabien."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 5,
+   "text": "Er zieht sich bereits in Südeuropa in die Gebirge zurück."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 5,
+   "text": "Auch in den Kolonien ist er eingeführt, wenn auch nirgends von besonderer Bedeutung (G<small>RADMANN</small>, Dinkel 105)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 6,
+   "text": "Der egyptisch-semitischen Welt blieb er fremd (H<small>EHN</small> 562)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 7,
+   "text": "Ich habe beim Hafer — oben 687 — auseinandergesetzt, warum ich das mišnische <i>šīfōn</i> nicht für Roggen, sondern für Hafer halte."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 7,
+   "text": "Es ist sehr natürlich, daß man unter den Getreidearten der Mišna in der franko-germanischen Schule den Roggen, das Hauptbrotkorn Mitteleuropas finden wollte und in <i>šīfōn</i> auch fand (Pf. bei Raši 77)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 7,
+   "text": "Das ist seit R. Gēršōm, Raši und Aruch unbestritten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 7,
+   "text": "Mußafia: Es ist eine Getreideart, aus der man in nördlichen Gegenden täglich das dem Weizenbrote vorgezogene Brot bereitet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 7,
+   "text": "Von Raši bis zu I<small>SRAEL</small> L<small>IPSCHÜTZ</small> galt <i>šīfōn</i> für Roggen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 7,
+   "text": "Roggenmehl R. M. b. Baruch Budapest 397."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 8,
+   "text": "Noch im Menora-WB. und bei L<small>ASER</small>-T<small>ORCZYNER</small> heißt der Roggen ph. <i>šippōn.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 9,
+   "text": "Im Weltkrieg hatte man in Deutschland keine Aussicht, für die <i>maṣṣōt</i> den von Mhril vorgeschriebenen Weizen zu bekommen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 765,
+   "para": 9,
+   "text": "Am 24. XII. 1914 fragte mich das Rabbinat in Frankfurt a. M., ob nach den halachischen Autoritäten <i>šīfōn</i> Roggen sei und darum die <i>maṣṣōt</i> aus dessen Mehl hergestellt werden dürften."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 10,
+   "text": "[p. 766] Anfrage und Antwort waren wegen der Militärzensur nicht hebräisch, sondern deutsch."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 10,
+   "text": "Ich bestätigte, daß die europäischen halachischen Autoritäten <i>šīfōn</i> für Roggen hielten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 10,
+   "text": "Die Militärverwaltung gestattete aber schließlich die Verwendung einer bestimmten Quantität von Weizenmehl."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 11,
+   "text": "Die Juden zu Peine, Bezirk Hildesheim, hatten um 1621 zur Erhaltung zweier Windhunde des Grundherrn jährlich sechs Malter Roggen zu liefern. MS. 43, 572."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 12,
+   "text": "A<small>ARONSOHN</small> schrieb mir am 27. VII. 1911: „Ich habe unter dem Getreide bei Damaskus Secale cereale, auf dem Hermōn Secale montanum gefunden und halte Rašis Übersetzung für <i>šīfōn</i>: seigle, d. h. Roggen, für richtig."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 12,
+   "text": "Östlich von Damaskus fand ich Secale cereale fast auf jedem Weizenfelde."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 12,
+   "text": "Die Araber säen Hafer nicht, er wächst spontan unter dem Weizen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 12,
+   "text": "Sie wissen, daß das Brot durch ihn schwarz wird, kümmern sich aber meist nicht darum."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 12,
+   "text": "Doch habe ich von fleißigen Bauern gehört, daß sie ihn vor der Reife ausraufen und als Viehfutter verwenden, also genau, wie Plinius 18, 10 über Secale sagt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 12,
+   "text": "Manche nennen die Pflanze <i>subēla</i>, also ganz unser שבולת שועל (Avena), andere aber <i>ḏunēba.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 12,
+   "text": "Letzteres ist die richtige Benennung."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 12,
+   "text": "Auch diese Bezeichnung wird bei uns für Avena gebraucht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 12,
+   "text": "Aber bei Baalbek fand ich wieder Secale cereale und hier nennt man es schon <i>šīfōn.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 12,
+   "text": "In ganz Coelesyrien fand ich es in den Weizenfeldern und man berichtete mir darüber dasselbe, wie bei Damaskus, nur daß es hier überall <i>šīfōn</i>, bezw. — da die Libanonbewohner die Vokale gern dehnen — <i>šufaun</i> heißt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 12,
+   "text": "Also heißt in Coelesyrien und dem östlichen Libanon der Roggen <i>šīfōn.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 12,
+   "text": "Auf dem westlichen Libanon fand ich keinen Roggen.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 13,
+   "text": "A<small>ARONSOHN</small> (Zool.-Bot. Ges. Wien 1909 p. 496. 507): „Die Urform Secale montanum und Secale cereale, deren Vorkommen im Orient unbekannt war, habe ich in Syrien gefunden.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 14,
+   "text": "<i>Im Gebiet</i>: S. montanum Gussone (H<small>EHN</small> 562) wild im Antilibanon (A<small>ARONSOHN</small>, Ber. der Deutschen Bot. Ges. 1908, 321. Extrait du Bull. de la Soc. bot. de France, März-April 1909 p. 321)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 14,
+   "text": "Bei Damaskus (A<small>ARONSOHN</small>, Wildwachsende Getreidearten in Pal. und Syrien 496)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 14,
+   "text": "Schon S<small>CHUBERT</small> sah häufig wildwachsenden Roggen, besonders am Tabor (R<small>ITTER</small> 16, 482)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 15,
+   "text": "Im Haurān gebaut und wild (ZDPV. 21, 16)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 15,
+   "text": "In Syrien und Egypten nicht angebaut (14, 5. M<small>IELCK</small>, Müller 43)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 766,
+   "para": 15,
+   "text": "Nach Benjamin von Tudela (89 A<small>SHER</small>) wurde er nach Egypten aus Indien eingeführt (?)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 16,
+   "text": "[p. 767] Roggen, Hafer und Buchweizen wird im Drusengebirge nicht gebaut, nur sechszeilige Gerste und Mais (R<small>ITTER</small> 17, 681)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 16,
+   "text": "In Judäa trifft man Gerste und Roggen häufig wild, auch Hafer wächst dort häufig wild (16, 283)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 17,
+   "text": "Ns. ܫܠܠ, ܫܠܘܪ <i>šillil</i> = seigle, Roggen M<small>ACLEAN</small> 306. D<small>UVAL</small>, Sal. 14₁₈."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 18,
+   "text": "Mutterkorn, ergot, secale cornutum D<small>UVAL</small>-B<small>ERTHELOT</small> 106. T<small>SCHIRCH</small> 3, 163. 4, 139."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 19,
+   "text": "<i>Fremdsprachliches</i>: ᵃ) שיגלא, ᵇ) סיגאלא, ᶜ) סיגלא, ᵈ) seigle, ᵉ) segale, ᶠ) סנטליו, ᵍ) שינטינו, ʰ) centeio, ⁱ) centeno, ʲ) רוגא Roggen, ᵏ) קארן."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 20,
+   "text": "ᵃ) ᶜ) R. Gēršōm, Raši, Sechel ṭōb p. XI. Pf. b. Raši 77. — ᵇ) K. 8, 13ᵇ. — ᶜ) REJ. 18, 112. — ᶠ) B<small>ACHER</small>, S. b. S. deutsch 30 ᵍ) Kaleb: wilder Weizen, gr. sekale. — ʲ) P<small>ERLES</small>, Beitr. 11: Kleiner Aruch. — ᵏ) Mhril 11ᵇ: Korn: Ḥaje ādām 131, 12. Mattn. Keh. B. r. 28, 8. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 20,
+   "text": "L<small>INDAU</small> 1, 7: Korn für Roggen; Frucht irrig דגן BJ. sv. v. L<small>IPPMANN</small> 1, 279."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 767,
+   "para": 21,
+   "text": "Triticum sativum Lam."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Emmer. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "A<small>ARONSOHN</small>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "<i>kussemet</i>, <i>kunnātā</i>, <i>ʿalas</i>, <i>gulbā</i>, Spelt, Weizen, Varietäten, tiphē, zea. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Hesbon, Bartweizen. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Weizenbau in der Gegenwart. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "<i>ḥiṭṭā</i>, Etymologie. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Syrisch, arabisch, assyrisch. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Bibel, Mišna. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Jüdisch-aramäisch. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Getreidearten der Mišna. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Weizen in Palästina. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Weizenarten. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Handel. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Familiennamen. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Medizin. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Halacha, <i>maṣṣā</i>; Opfer, <i>sōlet.</i> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Agada. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Folklore. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 22,
+   "text": "Sprichwort."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 767,
+   "para": 23,
+   "text": "Triticum T. sat. var. dicoccum Alef. (T. Schrk.)."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 767,
+   "para": 24,
+   "text": "<i>Emmer.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 25,
+   "text": "Syn. II 1, 679 H<small>EHN</small> 559. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 25,
+   "text": "B<small>USCHAN</small>, Vorg. Bot. 25. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 25,
+   "text": "S<small>CHWEINFURTH</small> in: H. S<small>CHÄFER</small>, Priestergräber … vom Ende des alten Reiches bis zur gr. Zeit. Lpz. 1908 p. 153 und: Der Taumellolch in altägypt. Gräbern … Annales du service des antiquités Egyptiennes. Le Caire. Tom V p. 16, früher: Vossische Zeitung 21. VII. 1904. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 25,
+   "text": "Hasade 6, 363 wirft die Frage auf, ob T. dicoccum nicht ein Bastard ist."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 25,
+   "text": "Über die Auffindung des wilden Emmers in Nordpalästina. Vorläufige Mitteilung. Altneuland, Berlin 1906 Heft 7/8 p. 213 ff. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 25,
+   "text": "Dazu S<small>CHWEINFURTH</small> und W<small>ARBURG</small>: a. O. 216. 221. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 25,
+   "text": "S<small>CHINDLER</small>, Handb. des Getreidebaus ² 166. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 25,
+   "text": "1908: S<small>CHWEINFURTH</small>, Über die von A. A<small>ARONSOHN</small> ausgeführten Nachforschungen nach dem wilden Emmer. Ber. der Deutschen Bot. Ges. Heft 4 p. 309 ff. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 25,
+   "text": "1909: A. A<small>ARONSOHN</small>, Über die in Palästina und Syrien wildwachsend aufgefundenen Getreidearten. Verhandl. der Zool.-Bot. Ges. Wien 485 ff. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 767,
+   "para": 25,
+   "text": "1909: Contribution à l’histoire des céréales. [p. 768]^{1}) Le Blé, l’Orge et le Seigle à l’état sauvage. Bull. de la Soc. bot. de France. Mars-Avril. Extr. p. 1—23. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 25,
+   "text": "1913: R. C<small>HODAT</small>, A grain of wheat. Popular Science Monthly. January. Vol. LXXXII 3 p. 33 ff. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 25,
+   "text": "1913: A<small>ARONSOHN</small>, The discovery of wild wheat (Vortrag). The City Club Bulletin, Chicago. June 9 Vol. VI n. 9 p. 167 ff. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 25,
+   "text": "Erschöpfend behandelt die Frage von Spelz und Emmer im Altertume Dr. R<small>OBERT</small> G<small>RADMANN</small>, Der Dinkel der Alamannen. Württemberg. Jahrbücher für Statistik und Landeskunde. 1901 p. 115 ff."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 25,
+   "text": "Dazu: G<small>RADMANN</small>, Römischer Getreidefund von Betzingen. SA. aus Korresp.-Blatt der Deutschen Ges. für Anthropologie, Ethnologie und Urgeschichte. 39. Jahrg. Nr. 4/5 April-Mai 1908."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "K<small>ÖRNICKE</small>, 13. III. 1905: „<i>kussemet</i> der Bibel ist nicht mehr für T. Spelta L. (Spelt, Spelz), sondern für T. dicoccum Schrk. (Emmer) zu deuten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "Bei beiden lösen sich bekanntlich beim Drusch — wie auch beim Einkorn — die Körner nicht, sondern die Ähren zerfallen in einzelne Glieder mit einem Ährchen daran, im Deutschen ‚Veesen‘ genannt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "In neuerer Zeit wurden nun in Egypten bei einer Mumie in Säckchen als Totenspeise Emmerveesen gefunden und einige Jahre später in einem Sarge als Ausfüllungsmasse und Unterlage die entkörnten Veesen (Spreu)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "Auffallend ist, daß man damals schon so gut das Entkörnen verstanden hat, denn die Spelzen sind durchaus nicht mehr verletzt, als bei uns, wo sie auf besonderen Mahlgängen entkörnt werden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "Herodot sagt, was man in Griechenland <i>zeia</i> nenne, heiße in Egypten <i>olyra.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "Aber er war kein Naturwissenschaftler."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "Den Namen <i>olyra</i> hat man auf ptolemäischen Inschriften unter den Tempelabgaben für die Priester gefunden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "Bekanntlich finden sich bei Homer beide Namen in gleicher Bedeutung als Pferdefutter, in der Ilias als <i>olyra,</i> in der Odyssee als <i>zeia.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "Ich zweifle nicht, daß <i>kussemet</i> in Egypten T. dicoccum Schrk., nicht T. Spelta L. ist. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "Far der Römer umfaßt wahrscheinlich beide Gruppen von T. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "T. dicoccum ist übrigens 1855 in wirklich wildem Zustande von K<small>OTSCHY</small> bei Baalbek am Antilibanon gefunden, aber nicht erkannt worden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "Im Jahre 1873 fand ich es im Wiener Herbarium unbestimmt in der Mappe von Hordeum, machte mir meine Notizen, vergaß es aber."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "Damals dachte ich nicht entfernt daran, über Getreide schreiben zu wollen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "Leider ist mir mein Notizblatt nicht in die Hände geraten, als ich mein Buch über die Getreide — der Not gehorchend, nicht dem eigenen Triebe — sehr schnell schreiben mußte."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "Erst später fand ich es."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "Später kam mir das betreffende Notizblatt wieder unter die Hände."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 768,
+   "para": 26,
+   "text": "Seitdem habe ich mich bemüht, Botaniker, [p. 769] welche in der Lage waren, die Pflanzen wieder aufsuchen zu lassen, dafür zu interessieren."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 769,
+   "para": 26,
+   "text": "Vergeblich!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 769,
+   "para": 26,
+   "text": "Endlich traf S<small>CHWEINFURTH</small> 1902 in Berlin den Botaniker und Geologen A. A<small>ARONSOHN</small>, der an der von J<small>AMES</small> R<small>OTHSCHILD</small> gegründeten jüdischen Ackerbaukolonie in Zichron-Jakob in Palästina angestellt war und legte ihm die Angelegenheit ans Herz."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 769,
+   "para": 26,
+   "text": "Dieser unterzog sich der Aufgabe mit großem Eifer und mit geradezu erstaunlichem Glück."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 769,
+   "para": 26,
+   "text": "Er fand 1906 die Pflanze nicht nur am Standorte K<small>OTSCHYS</small>, sondern auch noch an zwei anderen Standorten des langgezogenen Hermon, ja er fand sie auch im eigentlichen Palästina in der Gegend von Tiberias."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 769,
+   "para": 26,
+   "text": "Palästina ist so oft von tüchtigen, pflanzenkundigen Sammlern besucht worden und niemand hat sie gefunden!“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 769,
+   "para": 26,
+   "text": "Abbildung von T. dicoccum in situ mit Hordeum bulbosum L. Scolymus maculatus L. und Avena sterilis L. bei E<small>IG</small> ʿal haṣōmēaḥ Tafel 17 und 18."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 769,
+   "para": 27,
+   "text": "O. W<small>ARBURG</small> sagt: „Man hat Grund anzunehmen, daß die Kultur des Emmers *), der Urform der Kultursorten des Weizens, dieser ältesten und wichtigsten aller Getreidearten, in Palästina, beziehungsweise im südlichen Libanongebiet ihren Ursprung genommen hat, wenn auch natürlich lange vor Einwanderung der Juden“ (Altneuland 1906, 221)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 769,
+   "para": 28,
+   "text": "Das Indigenat von T. dicoccum var. dicoccoides Aschs. u. Gr. steht für das Hermon-Gebiet und den nördlichen Teil von Transjordanien außer Zweifel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 769,
+   "para": 28,
+   "text": "Es handelt sich nicht um eine verwilderte Pflanze, denn in Syrien und Palästina gibt es kein angebautes T. dicoccum und die var. dicoccoides tritt nirgends oder beinahe nirgends in den Kulturen auf."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 769,
+   "para": 28,
+   "text": "Sie entwickelt sich erst dort, wo jede Kultur aufhört, ja, sie fühlt sich am wohlsten an Stellen, wo sie ganz und gar unmöglich ist (A<small>ARONSOHN</small>, Verhandl. der Zool.-Bot. Ges. 494)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 769,
+   "para": 28,
+   "text": "R<small>ITTER</small> erwähnt verwilderte Zerealien auf den Hochebenen Galiläas (16, 482)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 769,
+   "para": 29,
+   "text": "Die Eulogie, die dem Brote zukommt: Gelobt sei Gott, der Brot aus dem Lande — <i>ʾereṣ</i> — wachsen läßt, bezieht Azulaj auf Palästina."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 769,
+   "para": 29,
+   "text": "Es heißt nicht Brot aus dem Erdboden: <i>hāădāmā</i>, sondern <i>hāāreṣ</i>, aus dem Lande, d. h.: dem heiligen Lande (Šijjūrē bĕrāchā OCh. 203, 1)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 769,
+   "para": 29,
+   "text": "Darauf zielt auch Ber. 44ᵃ „das Land und dessen Früchte“ im Gegensatz zu „das Land und die Früchte“."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 770,
+   "para": 30,
+   "text": "[p. 770] Der Emmer scheint noch am stärksten in Spanien vertreten zu sein, außerdem in Frankreich, Italien, Serbien, Egypten, Abessinien, Arabien; nördlich der Alpen nur in der Schweiz und in Süddeutschland, Elsaß, Baden, Württemberg, Bayern, überall nur in geringem Umfang (G<small>RADMANN</small> 105)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 770,
+   "para": 31,
+   "text": "Zur Würdigung der Verdienste des frühverstorbenen A. A<small>ARONSOHN</small> sei hier ein Teil des Artikels von P<small>AUL</small> L<small>OHMANN</small> über die Entdeckung des wilden Urweizens und seine Bedeutung für die moderne Weizenkultur mitgeteilt (N. Fr. Presse 20. IX. 1913):"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 770,
+   "para": 32,
+   "text": "Der Urweizen schien verloren — durch die Wiederentdeckung wurde Palästina als die ursprüngliche Heimat des wilden Urweizens erwiesen und damit eine der wichtigsten kulturgeschichtlichen Fragen, die nach dem Ursprung unserer Getreidearten, gelöst."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 770,
+   "para": 33,
+   "text": "Der wilde Emmer, der neuaufgefundene Urahne unseres Weizens, ist ein durchschnittlich 35—40 cm hohes Gras; ausnahmsweise erreicht er auch eine Höhe bis zu 80 cm."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 770,
+   "para": 33,
+   "text": "Sein Vorkommen ist von A<small>ARONSOHN</small> in den verschiedensten Teilen Palästinas, am Hermon, in Galiläa und besonders häufig im Ostjordanland festgestellt worden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 770,
+   "para": 33,
+   "text": "Nie aber fand er sich in Gesellschaft modern kultivierten Getreides, noch überhaupt in der Nähe neuer Kulturen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 770,
+   "para": 33,
+   "text": "Schon daraus geht hervor, was von den Botanikern auch an speziellen Merkmalen unzweifelhaft nachgewiesen wurde, daß es sich nicht etwa um eine verwilderte Form des Kulturweizens, einen Kulturflüchtling handeln könne, zumal unsere Getreidearten überhaupt nicht die Neigung und Fähigkeit haben, sich in verwilderter und dauerhafter Form zu verbreiten und fortzupflanzen, sondern um eine vom Hause aus wildwachsende Pflanze."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 770,
+   "para": 33,
+   "text": "Das beweisen ferner die Mitteilungen A<small>ARONSOHNS</small> über die vom wilden Weizen bevorzugten Standorte und Böden: er hält sich fern von allem bebauten Land, meidet Ebenen und Steppen, als eine Pflanze des Felsbodens gedeiht er vorzugsweise an abgelegenen, relativ unfruchtbaren, dürren, oft völlig verbrannten Stellen ohne allen Schutz, an Felsspalten, wo die Erdkrume über dem Gestein nur dünn ist."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 770,
+   "para": 33,
+   "text": "In mächtigerem, fruchtbarem Boden hält er sich nur im Schutze üppigwuchernder Stauden und Sträucher, die die Hauptnährstoffe des Bodens für sich absorbieren."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 770,
+   "para": 33,
+   "text": "Was die Höhenlagen betrifft, in denen Triticum dicoccoides (und T. aegilopoides, eine zweite Wildweizenart) vorkommt, so verteilen sie sich über eine Vertikale von mehr als 2000 m. Man fand sie im Jordantale 250 m unter dem Meeresspiegel [p. 771] (bekanntlich stellt das Jordantal mit dem anschließenden Toten Meere die tiefste Depression der Erde dar), an anderen Orten wiederum in den verschiedensten Lagen bis zu einer Meereshöhe von 1900 m am Hermongebirge."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 771,
+   "para": 33,
+   "text": "Auch in bezug auf den geologischen Untergrund ist der Urweizen nicht wählerisch: auf vulkanischem wie auf sedimentärem Boden, in Gebieten des Jura und der Kreide wie in Eocän- und Diluvialformationen ist er zu Hause; einzig das Senon und die oberste Kreide scheint er wegen der weichen Kalke und der harten Feuersteine zu meiden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 771,
+   "para": 33,
+   "text": "Alles in allem eine höchst anspruchslose Pflanze, die in dem ärmlichsten, trockensten Boden fortkommt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 771,
+   "para": 34,
+   "text": "Nun hat sich A<small>ARONSOHN</small> nicht nur als Botaniker, sondern auch als Landwirt für den wilden Urweizen interessiert."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 771,
+   "para": 34,
+   "text": "Da der von uns angebaute Weizen infolge der fortgesetzten Verhätschelung und fortschreitenden Verweichlichung bekanntlich die höchsten Anforderungen an den Ackerboden stellt, die ihn nur mehr auf dem schweren Weizenboden gedeihen lassen, so beschränkt sich die Weizenproduktion auf die Gebiete, die seinen Ansprüchen gerecht werden können."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 771,
+   "para": 34,
+   "text": "A<small>ARONSOHN</small> ging deshalb darauf aus, durch Zuchtwahl und Kreuzungen aus dem Urweizen möglichst viel von dessen Anspruchslosigkeit auf unseren Kulturweizen zu übertragen, seine Widerstandsfähigkeit so sehr als möglich zu erhöhen, ohne dafür an Beschaffenheit, Größe, Gewicht und Menge des Korns einbüßen zu müssen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 771,
+   "para": 34,
+   "text": "Er ist der festen Überzeugung, daß es gelingen wird, mittels Kreuzungen und Zuchtwahl widerstandsfähige Kulturrassen entstehen zu lassen, die wegen ihrer Ansprüche an Bodenkraft und Bewässerung es ermöglichen werden, das Areal der Weizenkultur erheblich zu erweitern und dies vornehmlich in unfruchtbaren, ariden, regenarmen und steinigen Gegenden Asiens, Afrikas und Amerikas, wo man bisher an Getreidebau gar nicht denken konnte, ohne daß künstliche Bewässerung vonnöten wäre."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 771,
+   "para": 34,
+   "text": "Die eminent praktische, ja ökonomische Bedeutung dieser Pläne liegt auf der Hand."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 771,
+   "para": 35,
+   "text": "Von den ersten in Palästina angestellten Zuchtversuchen wurden Samenproben nach Deutschland und Nordamerika versandt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 771,
+   "para": 35,
+   "text": "Die damit im Versuchsgarten der landwirtschaftlichen Akademie zu Poppelsdorf und durch das Department of Agriculture in Washington ausgeführten Anbauversuche waren vollauf befriedigend."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 771,
+   "para": 35,
+   "text": "Speziell die in Deutschland mit den jetzt vierjährigen Versuchen (seit 1908) gewonnenen neuen Weizensorten erwiesen sich auch gegen Kälte [p. 772] und Rostkrankheit in hervorragendem Maße widerstandsfähig, so daß die neuen Kulturen auch für die nördlicher gelegenen und an Niederschlägen reicheren Länder Europas in Betracht kommen und vielleicht schon binnen kurzem auf die Weizenproduktion Europas in günstigem Sinne einwirken werden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 772,
+   "para": 36,
+   "text": "Die bisher nur in bescheidenem Umfange durchgeführten Anbauversuche werden jetzt in größerem Maßstabe fortgesetzt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 772,
+   "para": 36,
+   "text": "Wie groß das Vertrauen auf die zu erzielenden praktischen Erfolge in Nordamerika ist, ersieht man daraus, daß von dort aus A<small>ARONSOHN</small> alle zur Gründung einer großen landwirtschaftlichen Versuchsstation notwendigen Geldmittel zur Verfügung gestellt werden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 772,
+   "para": 36,
+   "text": "In der Erwägung, daß dafür die Heimat des Urweizens zunächst der geeignetste Ort sein müsse, ist die kürzlich unter dem Namen The Jewish Agricultural Experiment Station in Palästina eingerichtet worden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 772,
+   "para": 36,
+   "text": "Hier müssen nun für die neugezüchteten Kulturrassen durch mehrjährige Aussaaten die geeignetste Saatzeit, Bodenart, Beackerungsmethode ermittelt und die höchste Ergiebigkeit des Korns nach Quantität und Qualität angestrebt werden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 772,
+   "para": 37,
+   "text": "Nach dem bisher Erreichten zu schließen, darf man die bestimmte Erwartung hegen, daß man auf dem angedeuteten Wege das Mittel finden wird, um nicht nur in kultivierten Ländern die dem Weizenanbau gesteckten engen Grenzen beträchtlich zu erweitern, sondern auch die Weizenkultur in ferne Gegenden zu tragen, die seither dem Ackerbau noch verschlossen waren."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 772,
+   "para": 38,
+   "text": "כסמת <i>kussemet</i> *) bh. ¹ Ex. 9, 32. — ² Jes. 28, 25. — ³ Ez. 4, 9. Mišnisch sg. ebenso, pl. כוסמין. — ⁴ TBer. IV 10₁. — ⁵ Pea 8, 5. — ⁶ Kil. 1, 1. — ⁷ 9. — ⁸ Ḥalla 1, 1. — ⁹ j I 57ᵃ₅₄. — ¹⁰ 57ᵇ₁₅–₃₇ IV 59ᵈ₃₁. — ¹¹ Pes. 2, 5. — ¹² jGitt. IX 50ᶜ₅. — ¹³ jNaz. IV 53ᵇ₂₂. — ¹⁴ Bm. 3, 7. — ¹⁵ Švu. 3, 2. — ¹⁶ 4, 5. — ¹⁷ 5, 3. — ¹⁸ Men. 10, 7. — ¹⁹ Teb. j. 1, 5."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 772,
+   "para": 39,
+   "text": "Die Stellen ¹·²·⁷·¹²·¹⁸ sg., die übrigen pl. Brot daraus ⁴⁻¹⁵."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 772,
+   "para": 39,
+   "text": "Feststellung des Schwundes ¹⁴."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 772,
+   "para": 39,
+   "text": "Er beträgt bei Weizen und Reis 2·5⁰/₀, bei Gerste und Hirse 5⁰/₀, bei Emmer und Leinsaat 10⁰/₀."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 772,
+   "para": 39,
+   "text": "Jesaja zählt <i>kussemet</i> unter Getreidearten auf, im Exodus steht es neben Weizen, bei Ezechiel neben Weizen, Gerste, Hülsenfrüchten und Hirse."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 772,
+   "para": 39,
+   "text": "In der Mišna zählt es zu den fünf gangbaren Getreidearten; es gilt als nächstverwandt mit dem Weizen und Emmerbrot [p. 773] steht im Werte über der Gerste."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 39,
+   "text": "Wenn im j gesagt wird ¹⁰ Hafer, <i>šīfōn</i>, sei eine Art <i>kussmīn</i>, so geht das darauf, daß die Körner auch beim Hafer fest in den Spelzen stecken, wie bei Emmer und Spelt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 40,
+   "text": "Etymologie von <i>kussemet</i>: כסם <i>kāsam</i> heißt das Haar „stutzen“, im Gegensatz zu גלח „glatt scheren, rasieren“."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 40,
+   "text": "Der Emmer ist begrannt, aber die Grannen sind kurz und er heißt darum im Gegensatz zur haarigen Gerste (<i>sĕʿōrā</i>) der <i>gestutzte</i>, aram.: <i>gulbā</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 40,
+   "text": "Die Hüllspelzen des Emmers sind schief abgeschnitten (S<small>CHLECHTENDAL</small> ⁵ 8, 167)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 40,
+   "text": "Die Emmerformen sind gegenwärtig meist begrannt (G<small>RADMANN</small> 118)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 40,
+   "text": "Die in Egypten gefundenen Veesen sind durchweg gleichmäßig begrannt (S<small>CHWEINFURTH</small>) und gehören zu T. dicoccum Schrk. var. tricoccum Schübl."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 41,
+   "text": "Man könnte auch an eine andere Etymologie denken, nach welcher der Emmer im Gegensatze zum Weizen benannt wäre."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 41,
+   "text": "Arab. <i>kasm</i> heißt nach dem Lisān: 1. etwas, was von einem trockenen Gegenstand in deiner Hand bleibt; 2. wenn du etwas mit der Hand klein machst, aber nur von trockenen Dingen (G<small>OLDZIHER</small> 19. III. 1920)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 41,
+   "text": "<i>Kasama</i> contrivit manibus rem, vgl. <i>kazama</i> fregit anteriore oris parte (vgl. כסם)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 41,
+   "text": "Das Korn ist bei Emmer und Spelt in den Spelzen, Veesen fest eingeschlossen (Syn. II 1, 679. 700) und muß von diesen erst besonders befreit — gegerbt — werden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 41,
+   "text": "Hievon könnte der Emmer benannt sein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 41,
+   "text": "Der Weizen ist vom Hervorbrechen — <i>ḥānaṭ</i> — des Korns aus den Spelzen benannt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 41,
+   "text": "Menaḥem b. Saruk aus Tortosa, der berühmte Sprachforscher des 10. Jahrh. (um 960), sagt in seinem WB. zu שפיפון (p. 178): Vielleicht stammt das Wort von <i>šūf</i>, das ja von der Tätigkeit der Schlange gebraucht wird (Gn. 3, 15)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 41,
+   "text": "Er schließt daran die gereimte Bemerkung: „Diese Erklärung scheint treffend und richtig, doch ist nicht jeder Erklärer so tüchtig, daß er erkunde der Sprachschöpfer Tiefen, ob sie <i>šēfīfōn</i> der Wirkung nach riefen, ob es nur Name gleich Otter und Schlange, wo zur Erklärung das Wesen nicht lange."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 41,
+   "text": "Manchmal im Wortlaut das Tun ist geborgen, doch nicht zu finden, es bleibet verborgen.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 42,
+   "text": "Aramäisch <i>kunnātā</i> (pl.) schon S<small>ACHAU</small>-Papyri ZDMG. 65, 836: כנתן."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 773,
+   "para": 42,
+   "text": "Targum und Syrer für <i>kussemet</i>: ᵃ) כונתא, ᵇ) ܟܘ̈ܢܬܐ *) Syrer auch für ᶜ) <i>olyra</i> BA. 328. BB. 63. 960 n. 1. 671. 676. 687. 879. 1475. Arabisch BA. BB. ᵈ) كُنَيْت (Fl. zu Ly. 2, 450. H<small>ROZNY</small> 30. 60. [p. 774] 93), nach Abulwalīd dem syr.-arab. Dialekte gehörig, im Irāk: ᵉ) جلبان Maim. zu Ḥalla p. 14 n. 2 B<small>AMBERGER</small>; B<small>ACHER</small>, Tanchum 17 n.: eine Art Weizen, <i>ʿalas</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 43,
+   "text": "ᵃ) Erub. 104ᵇ (so lies! nicht כּתנא)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 43,
+   "text": "Zum Entkörnen eingeweicht Mk. 13ᵇ. ᵇ) auch für <i>zeia</i> Honein und Gal.-Üb. 257. Auch christl.-pal.-syr. S<small>CHULTHESS</small> 95. Honein setzt für <i>olyra</i>: <i>dochn</i>, die Gal.-Üb. <i>tr.</i> es 291. BHebr. List 86 hat ᵇ) = <i>zeia</i>, das er aber für eine <i>duḥna</i>-Art erklärt. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 43,
+   "text": "Den syrischen Glossographen gelten <i>zea</i> (ܙܐܐ, ܙܗܐ usw.) BB. 671. 676. 687) und <i>olyra</i> (entstellt ܐܘܠܕܐ C<small>ARD</small>. 38; BA. 5159. BB. 960 n.: eßbare Hülsenfrucht!) für identisch, sie haben aber für ersteres auch besondere Identifikationen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 43,
+   "text": "Für beide stehen neben dem richtigen ᵇ) = ᵈ) noch <i>dochn</i> (irrig <i>dochān</i>, Rauch ܬܢܢܐ BA., Audo; bei C<small>ARD</small>. berichtigt) und <i>ḏura</i> und das richtige <i>ǵulb</i> (BA. Cod. Gotha).*)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 43,
+   "text": "Assyr. <i>kunāšu</i> Z<small>IMMERN</small>, AF. 107. A<small>UGAPFEL</small> 107. H<small>ROZNY</small> 22. 61 kombiniert egypt. <i>kešt</i>, κυλλήστης, Emmerbrot, aus dem 3. Jahrh. n. Chr., nach Herodot 2, 77 aus <i>olyra</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 44,
+   "text": "Athen. III 114ᶜ, dazu Casaubonus p. 298 X 418ᶜ. Vgl. קלוסקין."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 45,
+   "text": "Sonst aus dem Assyrischen noch = 1. <i>buṭutum</i>, enthülster Emmer, A<small>UGAPFEL</small> 104; egypt. <i>bat</i>, kopt. <i>bote</i> Z<small>IMMERN</small>, AF. 55. H<small>ROZNY</small> 18. 22. 25. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 45,
+   "text": "2. <i>šuʾu</i>? altaram. <i>šʾh</i>? שאה. Aram. Inschrift Bar Rekūb, H<small>ROZNY</small> 25. 28 f. 89 f. AF. a. O. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 45,
+   "text": "3. <i>kusum middilum</i> von H<small>ROZNY</small> mit <i>ḳussemet</i> kombiniert. AF. a. O. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 45,
+   "text": "4. <i>ziz</i> H<small>ROZNY</small> 55."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 46,
+   "text": "Über <i>ʿalas</i> schrieb mir K<small>ÖRNICKE</small>: So heißt noch heute der Emmer."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 46,
+   "text": "Ich habe einige Veesen erhalten, die G<small>LASER</small> mitgebracht hatte."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 46,
+   "text": "Ibn Baiṭar: <i>ʿalas</i> ist, was wir in Andalusien espelta nennen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 46,
+   "text": "Die gewohnte Verwechslung!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 46,
+   "text": "Spelt und Emmer werden heute noch in Spanien gebaut (W<small>ETZSTEIN</small>, Z. f. Ethn. V 281. ZDPV. 9, 7)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 46,
+   "text": "Lisān und Taǵ al-arūs erklären, es sei ein eßbares Korn, nach manchen eine Weizenart."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 46,
+   "text": "Nach Dīnawarī eine schwer aus den Spelzen zu lösende Getreideart."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 46,
+   "text": "Ährchen zweikörnig (dicoccum), in Jemen das Getreide der Einwohner von Ṣanʿā."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 46,
+   "text": "(Siehe bei H<small>ROZNY</small> 39, der die Lisānstelle mitteilt und <i>ʿalas</i> auf <i>ʿalesa</i> „essen, trinken“ zurückführt. Vgl. לעס, ܠܥܣ.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 47,
+   "text": "Babyl.-jüd.-aram. setzt der Talmud (Men. 70ᵃ) <i>kussemet</i> = <i>gulbā</i>, was der Angabe BB.’s: جلب zu ᵇ) entspricht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 47,
+   "text": "Ungenau ist wohl جلبان bei Gabriel Ibn Bochtješū und Abulwalīd für Emmer."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 47,
+   "text": "Auch die nabatäische Landwirtschaft kennt <i>kulbā</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 774,
+   "para": 47,
+   "text": "Ibn Awwām bei [p. 775] M<small>EYER</small> 3, 84 und D<small>OZY</small>, der aber ungenau espèce d’orge gibt. H<small>ROZNY</small> 30. 41. 93. Der Samaritaner setzt Ex. 9, 32 für <i>kussemet</i>: <i>koṭnihātā</i>, Hülsenfrüchte, doch ist dies nur des Targum mißverstandenes <i>kunnātā.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 47,
+   "text": "Dies seltene Wort wurde auch von Syrern für قطنية, Hülsenfrucht, gehalten. C<small>ARD</small>. 584. Durch die Ähnlichkeit des Wortes verleitet, gibt Saadja <i>kussemet</i> durch <i>kirsanna</i>, Wicke, wieder."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 47,
+   "text": "Ihm folgt Abulwalīd."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 47,
+   "text": "Ibn Bal’am bemerkt aber, <i>kirsanna</i> bedeute hier nicht Wicke, denn <i>kussemet</i> gehöre zu den in der Mitte gespaltenen Getreidekörnern (REJ. 22, 58)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 47,
+   "text": "Dieselbe Verwechslung hat schon in der Vulgata Ez. 4, 9 zu der falschen Übersetzung vicia geführt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 47,
+   "text": "Hieronymus sagt hierüber: Quam nos viciam interpretati sumus, pro quo in Hebraeo dicitur chasamim: Septuaginta Theodotioque posuerunt ὄλυραν, quam alii avenam, alii sigalam putant."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 47,
+   "text": "Aquilae autem prima editio et Symmachus ζέας sive ζείας interpretati sunt, quas nos vel far vel gentili Italiae Pannoniaeque sermone spicam speltamque dicimus."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 48,
+   "text": "S<small>CHWARZ</small> (Das heil. Land, hebr. Jerusalem 1900 S. 385) behauptet, Spelt wachse in Palästina überhaupt nicht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 48,
+   "text": "Auch E<small>DELSTEIN</small> berichtet in einer Skizze der Flora Palästinas und Syriens über Spelt nur aus der Umgebung von Damaskus (Jahrbuch Haassif IV, wiederabgedruckt von L<small>UNCZ</small>, Sefer Hameʿammer, Jerusalem 1905 p. 95), während er über die Weizenkultur in Gaza, Jericho, Beirut und über Gerste zwischen Chān Jūnis und Gaza sowie bei Damaskus und Zebedāni zu berichten weiß (p. 58 f. 75. 90. 95)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 48,
+   "text": "Demgegenüber beweist die Mišna, daß man noch in den ersten nachchristlichen Jahrhunderten die in der biblischen Zeit bekannte <i>kussemet</i> in Palästina — wenn auch nicht so viel, wie Weizen — anbaute."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 48,
+   "text": "Die egyptischen Gräberfunde, auf welche K<small>ÖRNICKE</small> hinweist, ergeben nun für Egypten T. dicoccum Schrk., Emmer."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 48,
+   "text": "Auf K<small>ÖRNICKES</small> und S<small>CHWEINFURTHS</small> bezügliche Forschungen verweist auch Joret (Les Plantes dans l’antiquité et au moyen âge 1897 I 30), der auch hervorhebt, daß nach d<small>E</small> C<small>ANDOLLE</small> und S<small>CHWEINFURTH</small> Spelt in den egyptischen Monumenten nicht gefunden wurde."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 48,
+   "text": "Spelt und Gerste gedeihen um Jerusalem überall (R<small>ITTER</small> 16, 483)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 48,
+   "text": "Reichste Ackerfluren bei Damaskus: Weizen, besonders auch Spelt, Mais, Gerste (17, 1358)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 48,
+   "text": "Weizen, Gerste und Spelt wildwachsend in Mesopotamien (11, 713); in den Tauruslandschaften angebaut (10, 920)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 49,
+   "text": "כוסמין und Weizen in Südarabien (S<small>APHIR</small> I 51ᵃ. 58ᵃ f. 87ᵇ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 775,
+   "para": 49,
+   "text": "Es ist eine Art Weizen, aber besser als dieser, wächst viel im südlichen Arabien und heißt arabisch ebenso (53ᵇ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 50,
+   "text": "[p. 776]^{1}) Der Spelt fehlt auch nach F<small>ONCK</small> 127 in Palästina nicht ganz."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 50,
+   "text": "Er wächst angeblich in Persien wild (Syn. II 1, 677)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 50,
+   "text": "Prof. F<small>RÜHWIRTH</small> glaubt nicht, daß T. Spelta im Orient angebaut wurde oder wird (H<small>ROZNY</small> 31. I. 1912)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 50,
+   "text": "Jedenfalls ist <i>kussemet</i> in Bibel und Mišna nicht Spelt, sondern Emmer."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 50,
+   "text": "In Deutschland ist die Spelz- oder Dinkelkultur auf einen Teil Bayerns, Württembergs, Badens und die Rheinprovinz beschränkt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 50,
+   "text": "Die jetzt auch medizinisch viel verwendete Grünkernsuppe wird daraus bereitet (Syn. II 1, 678. A<small>SCHERSON</small>, eine verschollene Getreideart: Brandenburgia IV — 1895 — 40)."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 776,
+   "para": 51,
+   "text": "Triticum sat. var. tenax Hack. (T. vulgare A. et G.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 52,
+   "text": "<i>Weizen</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 53,
+   "text": "Syn. II 1, 672 S<small>CHINDLER</small>, Handbuch des Getreidebaus 141 ff."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 54,
+   "text": "Tritico maxime alit natura hominem, sagt Plinius (18, 21)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 54,
+   "text": "Dem Weizen gegenüber ist alles Nebensache: er erhält die Welt, sagt der Midraš (Pes. r. 35ᵃ ᵇ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 54,
+   "text": "Er ist nach A<small>SCHERSON</small> das vornehmste Sinnbild der menschlichen Kultur, ein wahrhaft kosmopolitisches Getreide, in allen Weltteilen gebaut, wo es das Klima gestattet (G<small>RADMANN</small>, Der Dinkel und die Alamannen 104) und ist in Europa schon aus neolithischer Zeit belegt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 54,
+   "text": "Der Weizen ist in Egypten im vierten, in China im dritten Jahrtausend v. Chr. gebaut worden und wurde in Troja sowohl als in Pompeji ausgegraben."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 54,
+   "text": "Auch seine Abbildung hat sich in Pompeji gefunden (T<small>SCHIRCH</small> 1, 575. H<small>EHN</small> ⁸ 560. H<small>ROZNY</small> 10—15)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 55,
+   "text": "Für T. sativum Lam. nimmt Graf zu S<small>OLMS</small>-L<small>AUBACH</small> in Übereinstimmung mit K<small>ÖRNICKE</small> einen polyphyletischen Ursprung an."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 55,
+   "text": "Seine Stammformen, in Zentralasien in Kultur genommen, seien ausgestorben und nur die Kulturpflanzen nach dem Westen gelangt (H<small>EHN</small> ⁸ 560)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 56,
+   "text": "Die zahlreichen Varietäten von T. sativum Lam. gruppieren sich zu drei Formenkreisen: ᵃ) T. sativum var. dicoccum Alef., der Emmer, ᵇ) var. spelta (L.) Hack., der Spelt, und var. tenax Hack., der Weizen im engeren Sinne (P<small>AX</small> bei H<small>EHN</small> ⁸ 559)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 56,
+   "text": "Die Syn. 676 ff. teilt so ein: T. tenax A. u. G., Weizen im engeren Sinne, und zwar:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 57,
+   "text": "A/I T. vulgare A. u. G., die am häufigsten gebaute Rasse, II T. compactum A. u. G."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 776,
+   "para": 58,
+   "text": "B/I T. turgidum A. u. G., englischer Weizen, II T. durum A. u. G., Hartweizen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 59,
+   "text": "[p. 777] N. L. V<small>AVILOV</small> hat durch Kreuzungsversuche seines T. persicum Vav. die Verwandtschaftsverhältnisse der Weizenarten zu bestimmen gesucht (Hasade 7, 98)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 59,
+   "text": "Über englische Versuche mit neuen Weizensorten bei Akko berichtet Hasade 6, 360."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 60,
+   "text": "A<small>ARONSOHN</small> (10. II. 1908) behauptet: „Die Menschheit hat von semitischen Völkern gelernt, Weizen und Gerste zu sammeln: Palästina ist das Mutterland dieser köstlichen Gaben.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 61,
+   "text": "In bezug auf Triticum ist P<small>OST</small> sehr wortkarg und auch B<small>ORNMÜLLER</small>, der über die Gramineen viel Neues beibringt, hat darüber nichts zu sagen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 61,
+   "text": "Aus den jüdischen Quellen geht hervor, daß nur Weizen und Gerste die wichtigeren Getreidearten waren."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 61,
+   "text": "Bei dem Opferkultus wurden nur diese zwei verwendet, als hervorragendes Produkt Palästinas nennt die Bibel Dt. 8, 8 nur diese zwei."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 61,
+   "text": "Auch heute werden Weizen und Gerste in Palästina und Syrien von allen Reisenden erwähnt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 62,
+   "text": "Für T. turgidum A. et G., englischen Weizen, hält F<small>RIMMEL</small> in Gezer gefundene Körner (H<small>ROZNY</small> 194)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 62,
+   "text": "Dieses und T. durum A. et G., Hartweizen, fand sich in egyptischen Gräbern (19)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 62,
+   "text": "Über Weizenfunde im alten Palästina H<small>ROZNY</small> 27."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 63,
+   "text": "P<small>OST</small> verzeichnet T. monococcum L. aus Nordsyrien und T. vulgare L., das in verschiedenen Formen kultiviert wird."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 63,
+   "text": "D<small>INSMORE</small> kennt in Palästina T. dicoccum Schrad. var. dicoccoides Kcke. und T. vulgare L., <i>ḳamḥ</i>, <i>ḥinṭa.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 64,
+   "text": "K<small>ÖRNICKE</small> (13. V. 1905): S<small>CHLIEMANN</small> fand das Einkorn, T. monococcum in verkohltem Zustande in Hissarlik in größeren Massen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 64,
+   "text": "Galen (De attenuante victus ratione liber Cap. VI ed. Chartesius, Paris 1679 p. 413): Eodem artem modo et tipha uti licet et avena."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 64,
+   "text": "Porro horum seminum pleraque in Asia ac Mysia proveniunt, adeo ut panes ex eis conficiunt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 64,
+   "text": "Diese auch nach K<small>ÜHN</small> echte Schrift Galens besitzen wir nur in einer alten lateinischen Übersetzung."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 64,
+   "text": "Galen hielt T. monococcum, <i>tiphē</i>, für etwas Geringeres."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 64,
+   "text": "Er fährt an der angeführten Stelle fort: Ipsumque existimo zeam appellare, quod nos tiphas nominamus, aut aliquid his deterius."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 64,
+   "text": "Ceterum semen id, ut hordeum et olyra et avena est mundendum ac cortice spoliandum."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 64,
+   "text": "Quod cum factum fuerit, tritico, hordeo et olyra longe est tenius atque exilius; flavum praeterea est ut triticum, non album ut hordeum."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 64,
+   "text": "Galen suchte nämlich auf seinen Reisen vergeblich nach einem Getreide, welches <i>zeia</i> oder <i>zea</i> genannt würde."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 777,
+   "para": 64,
+   "text": "Er bezeugt VI 522 f., daß Einkorn in Asien viel gebaut wurde."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 65,
+   "text": "[p. 778] Bekannt wurde durch neuere Reisende der Ḥešbōnweizen, eine kornreiche Art, die bei Kerek und Hebron gebaut wird und den sieben Ähren aus einem Halme des pharaonischen Traumes entspricht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 65,
+   "text": "Die Ähren hatten einen Halm von 5′ 1″ — der englische Weizenhalm hat 4′ 2″ — und in einer Ähre 84 Körner — gegen 41 der englischen — das Gewicht der Ähre betrug mehr als das Vierfache der englischen (R<small>ITTER</small> 15, 672)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 65,
+   "text": "Dieser Bartweizen mit außerordentlich großen Ähren wächst auch auf dem Wege von Medeba nach Ḥešbōn (15, 1183)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 65,
+   "text": "Die Weizenkörner von Kitte (Belka) sollen dem Haurānweizen an Güte gleichkommen (15, 1097)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 65,
+   "text": "Die zwei <i>zeret</i> langen Ähren des zum <i>sōlet</i>-Opfer verwendeten Weizens erinnern an diesen Bartweizen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 66,
+   "text": "„Josefs-Weizen“ = vielähriger, egyptischer Doppelweizen (S<small>ANDERS</small>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 66,
+   "text": "In Egypten jetzt ein siebenähriger Weizen „Mummywheat“, T. compositum, kultiviert. Brit. Mus. Guide — 1911 — Spec. Guide nr. 5 p. 36."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 67,
+   "text": "Die biblische Naturgeschichte von K<small>INZLER</small> gibt auf S. 191 ein Bild mit einer Bezeichnung „palästinische Weizenähre“ und erweckt die Vorstellung, als ob dies der dortige allgemeine Typus wäre."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 67,
+   "text": "Ich — sagt L. B<small>AUER</small> (Mitt. u. Nachr. d. DPV. 1911, 88) — habe einen Weizen, der dem abgebildeten nahekommt, nur im Ostjordanlande auftreiben können."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 67,
+   "text": "Diesen mag man „siebenährig“ nennen, denn zu beiden Seiten der Hauptähre drängen sich drei, auch vier und fünf kleinere hervor."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 67,
+   "text": "Er heißt im Ostjordanlande wegen der breiten Ähre <i>kaff er-raḥmān</i>, Hand des Allerbarmers, wird aber nur selten, im Westjordanlande wohl gar nicht angebaut, weil das Mehl zu wenig Kleber enthält, also von geringerem Nährgehalt und zur Bereitung der dünnen Fladen weniger geeignet ist."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 67,
+   "text": "Bei gut gedüngtem und bewässertem Boden kann er 400fältiges Korn tragen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 68,
+   "text": "Über den heutigen Weizenbau in Palästina berichtet Hasade 3, 494. 5, 546 (T. durum)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 68,
+   "text": "Arten: ǵolǵolī 4, 232 und רִיֶטִי I 2, 29. Die genaue Bestimmung der jetzt in Palästina gebauten Weizensorten gibt M. J<small>AKOBZINER</small> in Hasade 7, 427 ff. 8, 5 ff."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 68,
+   "text": "Allgemein über den Weizenbau in Palästina: R<small>UPPIN</small>, Landwirtschaftliche Kolonisation in Palästina 1925, 104. Über die wachsende Bedeutung der Getreidewirtschaft Syriens und Palästinas seit Beginn des Weltkrieges belehrt F<small>RITZ</small> G<small>ROBBA</small>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 778,
+   "para": 69,
+   "text": "Die letzten statistischen Daten (in Tonnen) bietet „Palästina“ X — 1927 — Heft 1/2 p. 64:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 779,
+   "para": 70,
+   "text": "[p. 779] <table><tr><th><i>Jahr</i></th><th><i>Import</i>: Weizen</th><th><i>Import</i>: Weizenmehl</th><th><i>Export</i>: Weizen</th><th><i>Export</i>: Weizenmehl</th></tr><tr><td>1923</td><td>4.056</td><td>9.977</td><td>3.123</td><td>244</td></tr><tr><td>1924</td><td>5.974</td><td>12.836</td><td>988</td><td>300</td></tr><tr><td>1925</td><td>11.209</td><td>16.934</td><td>632</td><td>388</td></tr></table>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 779,
+   "para": 71,
+   "text": "1926"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 779,
+   "para": 72,
+   "text": "<table><tr><th>–</th><th>Weizen</th><th>Gerste</th><th>Weizenmehl</th></tr><tr><td>Ertrag in Tonnen</td><td>99.023</td><td>69.358</td><td>–</td></tr><tr><td>Export</td><td>23.855</td><td>13.541</td><td>5.328</td></tr><tr><td>Import</td><td>82.800</td><td>53.490</td><td>356.656</td></tr></table>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 779,
+   "para": 73,
+   "text": "Hasade 7, 594."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 779,
+   "para": 74,
+   "text": "Die Daten vom Jahre 1926 und die Schätzung der Ernte von 1927 findet man in der Publikation des ungarischen Ministers für Landwirtschaft Nr. 4. 1928."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 779,
+   "para": 75,
+   "text": "Die große Haurānebene — <i>en-nuḳra</i> — ist noch heute eine Kornkammer für Nordarabien."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 779,
+   "para": 75,
+   "text": "Die eigentliche Kornkammer Palästinas ist die Haurānebene vom Fuße des Haurāngebirges im Osten westwärts bis zum oberen Jarmuktal und dem Ǵolān oberhalb des Sees Genesaret, das alte Bašan."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 779,
+   "para": 75,
+   "text": "Der Boden besteht aus rotbrauner Lava, vermischt mit vulkanischer Asche und Sand."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 779,
+   "para": 75,
+   "text": "Ein 30, ja ein 35facher Ertrag des Weizens ist nicht selten und 40—50facher ist sicher nachgewiesen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 779,
+   "para": 75,
+   "text": "Die schönen, fast durchsichtigen Körner des Haurānweizens werden neben dem Getreide vom östlichen Fuße des Taborberges am höchsten bezahlt (G<small>UTHE</small>, Palästina 67)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 779,
+   "para": 75,
+   "text": "Wo der überall schwarze, tiefe, dunkelbraune oder ockerfarbige, ungemein fruchtbare Boden der Haurānebene bebaut wird, breiten sich unübersehbare Kornfelder, zumal goldene Weizenfluren aus, deren vom Wind bewegte Wellen an ein unbegrenztes Meer erinnern (R<small>ITTER</small> 15, 988)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 779,
+   "para": 75,
+   "text": "Man pflügt das Feld im ersten Jahre, im zweiten baut man Weizen, im dritten Gerste, im vierten Hülsenfrüchte (850)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 779,
+   "para": 76,
+   "text": "Die Etymologie des Wortes <i>ḥiṭṭa</i> siehe oben Seite 230. Beim gewöhnlichen Weizen T. tenax (Syn. II 682), dem Weizen in engerem Sinne, wird die Frucht bei der Reife zwischen der Deck- und Vorspelze sichtbar: hierauf geht die Benennung <i>ḥānat.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 77,
+   "text": "[p. 780] Bh. und mišnisch <i>ḥiṭṭā</i>, aramäisch חנטתא; jüd.-aram.: Esra 6, 9. 7, 22, Elephantinepapyrus, Aḥiḳar, Talmud j. und b. Midraš und Targume."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 78,
+   "text": "Sonst aramäisch in der Panammu-Inschrift, im Palmyrenischen, Mandäischen, Syrischen, christl.-pal.-Syr. und Neusyrischen, endlich vielleicht als Lehnwort im Egyptischen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 79,
+   "text": "חנטתא, pl. חטן (OLZ. 1911, 537. S<small>ACHAU</small>, Papyr. 47, 1—4. 44, 2. ZDMG. 65, 835. Aḥiḳar: H<small>ROZNY</small> 20)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 79,
+   "text": "Die Belege unten S. 783, Übertragen חיטי ביזיא jḤag. II 77ᵈ₅₈. jSnh. VI 23ᶜ₄₄. מרי חיטיא Ber. 58ᵇ. Taan. 24ᵃ. Bm. 63ᵇ. Hor. 14ᵃ. — Ḥull. 18ᵇ: Cartilago Sartorii (P<small>REUSS</small> 113)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 79,
+   "text": "D. H. M<small>ÜLLER</small>, Zenǵirli-Inschrift 6, Panammu-Inschr. Z. 6 und 9 חטה. Hadad-Inschr. 6 חטי pl. für חטין (M<small>ÜLLER</small> 57). חנטן aram. Beischrift zu einer assyr. Rechnung bei A<small>UGAPFEL</small> 26."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 80,
+   "text": "Christl.-pal.-syr. ܚܛܬܐ S<small>CHULTHESS</small> 62."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 81,
+   "text": "H<small>ROZNY</small> 19. 22 hält egypt. <i>ḫud</i>, <i>ḫuṭ</i> für ein LW. (ZDMG. 46, 116)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 81,
+   "text": "J<small>ACOB</small>, Beduinenleben 28 hat im semitischen Wort zu Unrecht ein egyptisches LW. gesucht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 82,
+   "text": "<i>Syrer</i>: H<small>ROZNY</small> 30 ܚܛܬܐ für πυρός. Bibelübers., Geop.-, Gal.-Üb. 294 List. Diosk.-Üb. BB. 1340 σῖτος; doch auch ܥܒܘܪܐ = σῖτος Pf. 157. BB. 1341; σιτικόν ܕܥܒܘܪܐ PSm. 2611. Diosk.-Üb. π. ἄγριος ܚܛܐ ܕܒܪ̈ܝܬܐ Diosk. I 332 Spr. I 251 W. Ebenso: φύεται ἐν κριθαῖς καὶ πυροῖς Diosk. I 477 Spr. II 140 W. ܝܥܐ ܒܚܩ̈ܠܬܐ ܕܚܛܐ ܘܣܥܪܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 82,
+   "text": "Auch Diosk. I 610 Spr. II 272 W. zu πυροῖς. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 82,
+   "text": "BB. zu ܐܛܪܝܢ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 83,
+   "text": "Ns. <i>ḥeṭṭta</i>, pl. <i>ḥiṭṭota</i>, coll. <i>ḥiṭṭō</i> Malula-Gl. 41 M<small>ACLEAN</small> 97. D<small>UVAL</small>, Salam. 14. S<small>OCIN</small>, Neuaram. 74. 76. B<small>ERGSTRÄSSER</small>, Malula 14. 15. 68. 83. 85 f. 90. 93. ܟܪܚ. S<small>TODDARD</small> bei PSm.?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 84,
+   "text": "<i>Arabisch</i>: Meist nach AS. 781 ff. S. 46. Triticum aegyptiacum Kcke: <i>ḳamḥ nuʿēǵa nebāwi</i>, <i>ḳ. sebāʿi</i>, <i>ḳ. tawāli aḥmar</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 84,
+   "text": "T. affine Kcke: <i>ḳ. aṣfēri</i>, <i>ḳ. sebāʿi</i>, <i>ḳ. tawali bejjādi</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 84,
+   "text": "T. africanum Kcke: <i>ḳ. jūsfi abjad</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 84,
+   "text": "T. alexandrinum Kcke: <i>ḳ. kaḥlā</i>, <i>ḳ. ʿarabi</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 84,
+   "text": "T. apulicum Kcke: <i>ḳ. asfēri</i>, <i>ḳ. nuʿēǵa</i>, <i>ḳ. mušt ḏakr júsfi</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 84,
+   "text": "T. coerulescens Bayle-Barelle: <i>ḳ. ḏaḳr júsfi azreḳ</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 84,
+   "text": "T. Delfii Kcke: <i>ḳ. fino</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 84,
+   "text": "T. dicoccum Schrank: S. 172 <i>ʿalas</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 84,
+   "text": "T. dorum Df.: S. 172 <i>ḳamḥ</i>, <i>ḥinṭ</i>, <i>ḥonṭ</i>, <i>berr</i>, <i>burr</i> (H<small>ROZNY</small> 37). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 84,
+   "text": "T. dur. var. caesium Kcke: S. 172 <i>berr maiseni</i>, <i>berr maisāni</i>. — var. erythrospermum Kcke: S. 172 <i>berr ḥalba</i>. — var. ferrugineum Kcke: S. 17 <i>berr damāri</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 84,
+   "text": "AS. 176 <i>šūj</i>. — var. leucomelan Alef: <i>tawīlī</i>. — var. melanopus Alef: AS. 177 <i>nuʿēǵi</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 84,
+   "text": "T. erythromelan Kcke: <i>ḳ. aṣfēri</i>, <i>ḳ. sebāʿi</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 84,
+   "text": "<i>Ḳ. mušt ḏakr júsfi</i> (+ <i>aḥmar</i> + <i>sebāʿi</i>). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 84,
+   "text": "T. erythrospermum Kcke: <i>ḳ. nursi</i>, <i>ḳ. herbāwi</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 780,
+   "para": 84,
+   "text": "T. fastuosum [p. 781] Lagasca: <i>ḳ. tawāli</i>, <i>ḳ. beledi</i>, <i>ḳ. sebôi</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 84,
+   "text": "T. ferrugineum Kcke: <i>ḳ. sūi</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 84,
+   "text": "T. graecum Kcke: <i>ḏēl el-ǵemel</i>, <i>sleʿēte aḥmar</i>, <i>ḳ. abjad</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 84,
+   "text": "T. hordeiforme Host: <i>ḳ. sebāʿi</i>, <i>ḳ. nebawi</i>, <i>ḳ. tawāli</i>, <i>ḳ. ḏakr júsfi aḥmar</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 84,
+   "text": "T. italicum Alef: <i>ḳ. nuʿēǵa nebawī</i>, <i>ḳ. nuʿēǵi</i>, <i>ḳ. homērā</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 84,
+   "text": "T. leucomelan Alef: <i>ḳ. ḳahla</i>, <i>nursi kahli</i>, <i>ḳ. ḏakr zerḳa</i>, <i>ḳ. saʿūti</i>, <i>ḳ. ḏakr júsfi abjad</i>, <i>ḳ. tawīli</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 84,
+   "text": "T. leucospermum Kcke: <i>ḳ. fino</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 84,
+   "text": "T. leucurum Alef: <i>ḳ. ḏakr bēdā</i>, <i>ḳ. beledi</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 84,
+   "text": "T. lybicum Kcke: <i>ḳ. šaʿārī</i>, <i>ḳ. suēdī</i>, <i>ḳ. sebl kahēl</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 84,
+   "text": "T. lutescens Alef: <i>ḳ. nebāwi</i>, <i>ḳ. sebāʿi nebāwi</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 84,
+   "text": "T. melanopus Alef: <i>ḳ. kahlā</i>, <i>ḳ. tunesi</i>, <i>ḳ. morkōbi</i>, <i>ḳ. nuʿēǵi</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 84,
+   "text": "T. murciense Kcke: <i>ḳ. kahlā</i>, <i>ḳ. sebāʿi</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 84,
+   "text": "T. provinciale Alef: <i>ḳ. smērā</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 84,
+   "text": "T. Reichenbachii Kcke: <i>ḳ. mušt ḏakr júsfi</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 84,
+   "text": "T. Valenciae Kcke: <i>ḳ. tūnesi</i>, <i>ḳ. ḏakr júsfi abjad</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 84,
+   "text": "T. vulgare Vill.: AS. 176 S. 156 P. D.: <i>ḥinṭa</i>, <i>ḥonṭa</i>, <i>ḳamḥ</i>, <i>ḳomḥ</i>, <i>berr</i>, <i>burr</i>, S. 46: in Syrien <i>ḥinṭ</i>, <i>ḥonṭ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 85,
+   "text": "<i>ḳamḥ</i> R<small>OSENMÜLLER</small> 77 n. (R<small>ITTER</small> 15, 240, dazu <i>göš</i> 910), d. h. Korn, aber auch <i>ḥinṭa</i> (ZDPV. 30, 138) P<small>OST</small> und D<small>INSMORE</small>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 85,
+   "text": "Weizenkörner حنطة, H<small>ROZNY</small> 19. 30. Irakarabisch <i>ḥonṭa</i> ZfS. 5, 137. <i>ʿēš</i> als Lebenserhalter gebraucht (C<small>ANAAN</small>, Aberglaube 85)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 85,
+   "text": "Syrische Zigeuner: geszú (S<small>EETZEN</small> 2, 185)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 86,
+   "text": "Ein harter Weizen حنطة צריבא Haj Gaon, Šaʿare tĕšūbā Nr. 84 zur Erklärung von צורבא מרבנן."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 86,
+   "text": "Ob dialektisch für صليبة?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 86,
+   "text": "Südarabisch: <i>ḥinṭek</i>, <i>ḥeyṭ</i>, <i>ḥiyṭ</i>, <i>ḥēṭ</i>, <i>ḥīṭ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 86,
+   "text": "H<small>ROZNY</small> 30. D. H. M<small>ÜLLER</small>, mehri 3, 103 n. 5. 6. 132 n. 2. 124 n. 2. 101 n. 22. 147 n. 14. 148 n. 15."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 87,
+   "text": "Äthiopisch: <i>sernāi</i> (H<small>ROZNY</small> 38). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 87,
+   "text": "Amharisch: <i>sindī</i> T. vulg. var. turgidum (H<small>ARTMANN</small>, Nilländer 178). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 87,
+   "text": "Altegyptisch <i>swt</i>, kopt. <i>swo</i> (H<small>ROZNY</small> 19. 22). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 87,
+   "text": "Berberisch: <i>ird</i> (G<small>OLDZIHER</small>-Festschrift 519). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 87,
+   "text": "Persisch: <i>gendum</i> (H<small>EHN</small> 563 ܓܢܕܘܡ BB. 503 ܚܛܐ ܦܪ̈ܣܝܐ. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 87,
+   "text": "Altindisch: <i>godhūma</i>, altiranisch <i>gantuma</i> (H<small>ROZNY</small> 15 f. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 87,
+   "text": "Assyrisch: <i>kibtu</i> pl. <i>kibāti</i> (A<small>UGAPFEL</small>, Rechtsurkunden 26 n. 107 im Register. H<small>ROZNY</small>, Vorbericht 6. Wiener Akad. Anz. 1909 Nr. VI p. 2 1910 Nr. V p. 6. H<small>ROZNY</small>, Getreide 62 = aus sumer. <i>gig</i>, <i>gib</i>). —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 87,
+   "text": "Assyr. <i>ḥynṭa</i> führt H<small>ROZNY</small> 52 aus M<small>EISSNER</small>, Beitr. z. Ass. V 106 an, doch scheint M<small>EISSNER</small> diese Lesung aufgegeben zu haben (H<small>OLMA</small>, Kl. Beitr. 63)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 781,
+   "para": 88,
+   "text": "Die Bibel erwähnt die Weizenernte achtmal (Gn. 30, 14. Ex. 34, 22. Ri. 15, 1. 1 S. 6, 13. 12, 17. 2 S. 4, 6. Jer. 12, 13. Rut 2, 23), den Weizen allein (Ex. 29, 2. Dt. 32, 14. Ri. 6, 11. 1 K. 5, 25. Ez. 27, 17. Ps. 81, 17. 147, 14. HL. 7, 3. Ezra 6, 9. 7, 22. 1 C. 21, 20. 23) und neben der Gerste (Ex. 9, 31. 32. Dt. 8, 8. 2 S. 17, 28. [p. 782] Jes. 28, 25. Jer. 41, 8. Ez. 4, 9. 45, 13. Joel 1, 11. Hiob 31, 40. Rut 2, 23. 2 C. 2, 9. 14. 27, 5) je 13 mal."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 782,
+   "para": 89,
+   "text": "In Verbindung mit dem Weizen erscheinen die Verba: זרע säen, קצר ernten, לקט auflesen, חבט mit dem Stocke ausschlagen und 2 S. 4, 6 לקח, wofür man nach der irrigen Übersetzung der LXX und der Vulgata „reinigte“ בוררת in den Text setzen wollte."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 782,
+   "para": 90,
+   "text": "Die moderne Art des Anbaus, bei der das Korn nicht gesät, sondern einzeln gepflanzt wird, um außergewöhnliche Ernten zu erzielen, erinnert an die irrige Erklärung von Jes. 28, 25: er setzte Weizen reihenweise שורה."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 782,
+   "para": 90,
+   "text": "Dazu bemerkt R<small>OSENMÜLLER</small> 79, N<small>IEBUHR</small> habe im südlichen Asien Äcker gesehen, in denen die Pflanzen türkischen Weizens nach der Linie gesteckt waren."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 782,
+   "para": 90,
+   "text": "Das ist ja beim Mais wirklich der Fall, aber dieser türkische Weizen ist eben kein Weizen!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 782,
+   "para": 91,
+   "text": "Im NT. σῖτος (Mt. 3, 12. 13, 25 f. 29 f. Mc. 4, 28. Lc. 3, 17. 16, 7. 22, 31. Joh. 12, 24) das S<small>ALKINSOHNS</small> hebr. Übersetzung auch Mt. 3, 12. Lc. 3, 17 durch חטים wiedergibt, während D<small>ELITZSCH</small> דגן dafür setzt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 782,
+   "para": 91,
+   "text": "Umgekehrt hat D<small>ELITZSCH</small> Joh. 12, 24 <i>ḥiṭṭā</i>, S<small>ALKINSOHN</small> <i>dāgān</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 782,
+   "para": 92,
+   "text": "Josephus bj V 10, 2 nennt den Weizen die Speise der Wohlhabenden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 782,
+   "para": 93,
+   "text": "<i>Mišnisch</i>: <i>ḥiṭṭā</i>, meist im pl. <i>ḥiṭṭim</i> vorkommend, ist so zu belegen: ¹ TBer. IV 9₃. — ² j VI 10ᵇ₅. — ³ b 33ᵃ. — ⁴ 44ᵃ. — ⁵ 57ᵃ. — ⁶ 61ᵃ. — ⁷ Pea 2, 5. 6. — ⁸ 8, 3. 5. — ⁹ T. III 21₂₃. — ¹⁰ j II 17ᵃ₃₀. — ¹¹ Dem. 3, 4. — ¹² 5, 3. — ¹³ 6, 8. 9. — ¹⁴ T. VI 56₃₃. — ¹⁵ 57₃. — ¹⁶ (VII 58₂₇ falsch für סטים). — ¹⁷ Kil. 1, 1. — ¹⁸ 9. — ¹⁹ 1, 3. 7. — ²⁰ T. I 74₁₉. ₂₃. — ²¹ II 75₅–₁₂. — ²⁵ Ter. 2, 4. 6. — ²⁶ 5, 9. — ²⁷ 10, 3. — ²⁸ 11, 6. — ²⁹ T. II 27₂. ₄. — ³⁰ V 34₉. — ³¹ VI 36₂. — ³² j II 41ᵈ₃. — ³³ Maas. 4, 5. — ³⁴ jMš. IV 54ᵈ₂₄. — ³⁵ Halla 1, 1. — ³⁶ 3, 1. 7. 10. — ³⁷ 4, 2. — ³⁸ T. I 98₂₀. — ³⁹ II 98₂₂. ₃₁. — ⁴⁰ 99₄. — ⁴¹ Orla 2, 6. — ⁴² T. Sabb. I 111₂₂. — ⁴³ j VII 9ᵈ₇₂. — ⁴⁴ Er. 81ᵇ. — ⁴⁵ Pes. 2, 5. 7. — ⁴⁶ jTaan. I 64ᵇ₃₀. — ⁴⁷ Jeb. 63ᵃ. — ⁴⁸ Kt. 5, 8. — ⁴⁹ b 111ᵇ. — ⁵⁰ Ned. 6, 10. — ⁵¹ 8, 7. — ⁵² 10, 10. — ⁵³ T. III 279₉. — ⁵⁴ j VI 40ᵃ₇₀. — ⁵⁵ jNaz. V 54ᵃ₇. — ⁵⁶ Sota 2, 1. — ⁵⁷ Bk. 6, 5. — ⁵⁸ T. I 346₃₀. — ⁵⁹ VI 356₂₆–₂₈. — ⁶⁰ j VI 5ᶜ_{40 f.} — ⁶¹ IX 7ᵃ₆. ₇. — ⁶² Bm. 3, 7. — ⁶³ 5, 7. 8. 9. — ⁶⁴ 6, 5. — ⁶⁵ 9, 7. 8. — ⁶⁶ j IV 9ᵈ₇. — ⁶⁷ V 10ᵇ₂. ₃. — ⁶⁸ T. VII 386₂₆. — ⁶⁹ IX 391₂₃–₂₈. — ⁷⁰ Bb. 6, 6. — ⁷¹ j I 12ᵈ₇₅. — ⁷² b 84ᵃ. — ⁷³ TSnh. I 415₁₁. — ⁷⁴ j I 18ᵇ₁₆. — ⁷⁵ b 37ᵃ. — ⁷⁶ 90ᵇ. — ⁷⁷ Mak. 3, 2. — ⁷⁸ Švu. 3, 2. — ⁷⁹ 4, 5. — ⁸⁰ 5, 3. 4. — ⁸¹ 6, 3. [p. 783] — ⁸² 7, 5. — ⁸³ T. V 452₁₀. — ⁸⁴ j III 34ᶜ₁₃. — ⁸⁴ᵃ V 36ᵇ₄₈. — ⁸⁵ TAz. IV 466₅. — ⁸⁶ Men. 6, 5. — ⁸⁷ 7, 5. — ⁸⁸ 10, 7. — ⁸⁹ 12, 3. — ⁹⁰ T. VIII 524₈. — ⁹¹ IX 525₃₄. — ⁹² b 70ᵇ. — ⁹³ 84ᵇ. — ⁹⁴ TTem. IV 555₃₇. — ⁹⁵ Neg. 13, 9 (Ber. 41ᵃ. Er. 4ᵃ. Suk. 5ᵇ). — ⁹⁶ TToh. III 663₄. — ⁹⁷ IX 670₃₆. — ⁹⁸ Machš. 3, 3. — ⁹⁹ T. II 674₉. — ¹⁰⁰ Teb. j. 1, 5. — ¹⁰¹ Sifra Vaj. 12ᵈ₂–₈. — ¹⁰² Emor 100ᶜ₁₇. — ¹⁰³ Sifre I 142, 53ᵃᵇ. — ¹⁰⁴ 146, 54ᵇ. — ¹⁰⁵ Sifre Zutta 77₂₄ (H<small>OROVITZ</small> 1910). — ¹⁰⁶ Abot Natan 2 f. 5ᵃ S<small>CHECHTER</small>. — ¹⁰⁷ B. r. 45. — ¹⁰⁷ᵃ 83, 5 p. 1001 T<small>HEODOR</small>. — ¹⁰⁸ Pesikta 98ᵇ. — ¹⁰⁹ Pes. r. 35ᵃ ff. — ¹¹⁰ Tnḥ. B. ki tissa 2. — ¹¹¹ M. Tillim 2, 13 ff. — ¹¹² Šir r. 7, 3. — ¹¹³ Bem. r. 4, 1 f. 11ᵃ₆. — ¹¹⁴ Elija Z. p. 171 F<small>RIEDMANN</small>. — ¹¹⁵ Ag. Ber. 23 p. 48 B<small>UBER</small>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 783,
+   "para": 94,
+   "text": "<i>Jüdisch-aramäisch</i>: חטתא, חנטתא ¹¹⁶ jSnh. IV 22ᶜ; חנטיא. — ¹¹⁷ Targ. Ps. 147, 14. — ¹¹⁸ Hiob 31, 40 חיטיא. — ¹¹⁹ Ber. 36ᵃ. — ¹²⁰ 64ᵃ. — ¹²⁰ᵃ jPes. II 29ᶜ₆₃. Bb. 145ᵇ. — ¹²¹ Hor. 14ᵃ. — ¹²² jEx. 9, 32. — ¹²³ 1 C. 21, 20. — ¹²⁴ חנטין Esra 6, 9. — ¹²⁵ 7, 22. — ¹²⁶ jEx. 29, 2. — ¹²⁷ 34, 22. — ¹²⁸ jDt. 8, 8. — ¹²⁹ Targ. Ps. 81, 17. — ¹³⁰ jGen. 30, 14 חיטי. — ¹³² Pes. 42ᵇ. — ¹³³ Git. 56ᵃ. — ¹³⁴ Men. 69ᵇ. — ¹³⁵ R. Js. Ǵhajjat 2, 84₁₁. — ¹³⁶ B. r. 15, 7 p. 139 T<small>HEODOR</small>. — ¹³⁷ Pesikta 142ᵃ. — ¹³⁸ Pes. r. 175ᵃ חיטיהון. — ¹³⁹ jDt. 32, 24."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 783,
+   "para": 95,
+   "text": "Die mišnische Zeit nennt ständig fünf Getreidearten, die dann R. Samuel b. Naḥman in Jes. 28, 25 angedeutet findet (jḤalla I 57ᵇ₁₂)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 783,
+   "para": 95,
+   "text": "Als eigentliche Getreidearten stehen Weizen und Gerste im Vordergrund."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 783,
+   "para": 95,
+   "text": "Neben ihnen wird manchmal der Emmer genannt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 783,
+   "para": 95,
+   "text": "Dieser hat der Konkurrenz des Weizens auch in Egypten nicht standgehalten; sein Anbau ging in der Ptolemäerzeit zurück."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 783,
+   "para": 95,
+   "text": "In der römischen Kaiserzeit baute man nur Weizen und Gerste (H<small>ROZNY</small> 21)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 783,
+   "para": 95,
+   "text": "Juda erhielt im heil. Lande Gersten-, Benjamin Weizenboden (Tanḥ. B. Vajḥi 17, V<small>OGELSTEIN</small> 8. 46)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 783,
+   "para": 95,
+   "text": "Die mišnische Tradition kennt auch die Ortschaften, welche den Opferweizen lieferten: 1. Michmas, daneben 2. Efrajim, wie 1 S. 13, 16 f., Men. 9, 1. T. IX 525₃₃. Nach S. K<small>LEIN</small> lag dies in der Jordanniederung, soll mit <i>eṭ-ṭaijibe</i> gleichzusetzen sein. Mitt. DPV. 1912, 20: Ἀφαίρεμα, 1 Mak. 11, 34. Jeschurun 14, 369 setzt S. K<small>LEIN</small> עפריים = Jos. 19, 9 <i>ḥafarajim</i> = <i>ḥirbet el-farrije</i>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 783,
+   "para": 95,
+   "text": "3. כרזים Chorazin, auch im NT. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 783,
+   "para": 95,
+   "text": "4. כפר אחום (<i>Tel ḥum</i>, TMen. IX 525₃₄ b 85ᵃ) in Galiläa."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 783,
+   "para": 95,
+   "text": "S. K<small>LEIN</small>, ZDPV. 1912, 40. V<small>OGELSTEIN</small> 46."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 783,
+   "para": 96,
+   "text": "Guter Weizenboden ist in Palästina rötlich, guter Gerstenboden dunkler gefärbt (M<small>USIL</small> 3, 294)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 783,
+   "para": 96,
+   "text": "Mit Bezug auf Hiob 31, 40 wird gesagt, ein Boden, der Dornsträucher trägt, eignet sich für Weizen, [p. 784] einer der bĕūšīm trägt, für Gerstenbau (Pesikta 98ᵇ. Tnḥ. B. Rĕē 13. B<small>ACHER</small>, P. 1, 101)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 96,
+   "text": "Am Karmel werden beide kultiviert (ZDPV. 30, 138), ebenso in Phönizien (R<small>ITTER</small> 16, 812)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 96,
+   "text": "Syrischer Weizen galt in Rom für besonders gut (V<small>OGELSTEIN</small> 46): er wächst bei Aleppo (R<small>ITTER</small> 17, 1438, 1723), wird aber, wie die Gerste, auch sonst überall in Syrien gebaut (16, 549. 17, 932. 1027. 1101. 1208. 1627)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 96,
+   "text": "In Palästina auf der Ebene Jesreel (694), bei Tiberias (15, 311), Nablus (636), Jerusalem (397. 482 f.), Hebron (201)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 96,
+   "text": "Auch in Esdūd (94), im Haurān (17, 1328 f.), in der Ghūta (1329), spärlich auf der Sinai-Halbinsel, im Wadi Feiran (14, 712. 719), bei Petra (1069), auf dem Wege von Akaba nach Hebron (916)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 96,
+   "text": "Weizen aus Indien erwähnt Benjamin aus Tudela 89ᵃ, hebr. A<small>SHER</small>, 78 Üb. G<small>RÜNHUT</small>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 97,
+   "text": "Ein Midraš spricht von 500 Weizenarten (Echa r. 3, 12. M. ḥăsērōt wītērōt, Pĕlēṭat sōfĕrīm 42)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 97,
+   "text": "In Egypten unterschied man weißen und roten Weizen (H<small>ROZNY</small> 19)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 97,
+   "text": "Die mišnische Zeit nennt ebenfalls zwei Arten ᵃ) שחמתית ⁷·²⁹ und ᵇ) לבנה ⁷⁰·⁷² oder ש׳ und ᶜ) אגורי ¹⁰·³²·³⁵·⁵⁵."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 98,
+   "text": "Zu ᵃ) LA. שמתית ¹⁰ ms. Rom ³²·³⁵ ed. Ven. Corcos bei R<small>ATNER</small> p. 20 שחמתיות, irrig שמותית ¹⁰ Ven. und Krotoschin."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 98,
+   "text": "Es wird von R. Papa ⁷² mit <i>ḥammā</i>, Sonne kombiniert, was R. Gēršōm und Raši aufnehmen: sonngebräunter Weizen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 98,
+   "text": "Gemeint ist der rötlichbraune Weizen, granum rutilum, nach Columella (2, 9 p. 72 Bip.) besser als der weißliche, albidum."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 99,
+   "text": "שחם, שחימא schwärzlich, שחום ph. braun."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 99,
+   "text": "Nach BHebr. bei PSm. sv. sind die Ḥamiten schwarz, die Jafetiten weiß, die Semiten ܫܚ̈ܡܐ bräunlich أَسْمَرُ noiraud."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 99,
+   "text": "Der beste syrische Weizen ist dunkelgoldgelb, doch gibt es auch braunen und schwarzen, mit schwarzen Grannen, μελαναθήρ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 99,
+   "text": "Oribasius unterscheidet weißen und gelben (V<small>OGELSTEIN</small> 45)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 99,
+   "text": "Der beste ist nach Diosk. I 233 Spr. I 169 W. quittengelb."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 784,
+   "para": 100,
+   "text": "ᵇ) wird im j ᶜ) אגורי ¹¹³. Bk. 96ᵃ. Ḥull. 55ᵃ. Tanḥ. Bem. 22 n. 181 (אגורית Serillo) genannt (LAA. אגרו, איגרו, אגדו) eine weiße Weizensorte aus Avaris*) in Egypten (K<small>RAUSS</small>, LW. 2, 7. S. hašānā 1, 443. V<small>OGELSTEIN</small> 45 n. 12). [p. 785]^{1}) M. Sam. 1, 3 p. 43 B<small>UBER</small> steht ein Gleichnis, das B<small>ACHER</small> P. 2, 442 nicht klar wurde."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 785,
+   "para": 100,
+   "text": "Ein König hatte zwei Speicher Weizen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 785,
+   "para": 100,
+   "text": "Die Aussaat des einen ergab guten Weizen, die des andern Wermut (Flora 1, 388. K<small>RAUSS</small>, LW. 2, 391) גידי (Z<small>IEGLER</small>, Königsgleichnisse p. XCII und 261)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 785,
+   "para": 100,
+   "text": "Der Ez. 27, 17 genannte Weizen aus <i>minnīt</i>, einer Ortschaft der Ammoniter (Ri. 11, 33), ist seit H<small>OUBIGANT</small> Zielpunkt von Konjekturen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 785,
+   "para": 100,
+   "text": "Man hat das unverdächtige Wort in לט (H<small>OUBIGANT</small>), נכאת (G<small>RÄTZ</small>, C<small>ORNILL</small>), נפת (R<small>OTT</small>) ändern wollen, dafür hat man für חטים מכות 2 C. 2, 9 unter anderem auch <i>minnīt</i> vorgeschlagen (M<small>ANDELKERN</small> sv.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 785,
+   "para": 101,
+   "text": "Eine talmudische Weizenart: חיטי קורדנייתא Pes. 7ᵃ, חטים קורטבניות jPes. I 27ᶜ₇₄ (R<small>ATNER</small> LAA.: קרדנייתא, קרטבניות), קורדקיא jŠvi. VIII 38ᵃ₃₅ (so lies Maase hageonim 21) nach G<small>RAETZ</small> (MS. 3, 196) <i>Kordyēnē</i> (K<small>RAUSS</small>, LW. 1, 254. S. K<small>LEIN</small>, Eber hajarden 50 n. 7 und Ṭĕbarja p. 3 n. 10)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 785,
+   "para": 102,
+   "text": "Nach M<small>USIL</small> 3, 294 heißen die <i>ḳamḥ</i>-Sorten in Palästina jetzt: <i>dibbi</i>, <i>ǵarbāwī</i>, <i>ḳaṭrāwī</i>, <i>nūrsi</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 785,
+   "para": 103,
+   "text": "<i>Handel</i>: Im jüdischen Agrarstaate war es noch zur Römerzeit die gewöhnliche Voraussetzung, daß man sich seinen Weizen selbst baute."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 785,
+   "para": 103,
+   "text": "Daher die Anschauung, es sei traurig, wenn man seinen Weizen — ob en gros oder en détail — kaufen muß (jŠek. VIII 51ᵃ₄₀)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 785,
+   "para": 103,
+   "text": "Dasselbe allgemein ausgedrückt: Wer darauf angewiesen ist, seinen Getreidebedarf (Men. 103ᵇ) auf dem Markte zu decken, gilt für arm (Tanḥ. Mikkēṣ 10 und B<small>UBER</small> z. St.) חלוקח תבוֹאה מן השיק ריוד הוא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 785,
+   "para": 103,
+   "text": "Daraus als Glosse B. r. 91, 6 p. 1122 T<small>HEODOR</small>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 785,
+   "para": 103,
+   "text": "Der Tanna Aḥaj b. Jōšia lehrt: Wer sein Getreide auf dem Markte kaufen muß, gleicht einem Kinde, dessen Mutter starb: man bettelt damit bei fremden Säugenden, ohne daß es sich sättigte."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 785,
+   "para": 103,
+   "text": "Wer vom Eigenbau lebt, ist wie das an der Mutterbrust gedeihende Kind (Abot Natan I 30 p. 90 S<small>CHECHTER</small>. B<small>ACHER</small>, T. 2, 394)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 785,
+   "para": 104,
+   "text": "Der Getreidehandel der Juden beginnt in Alexandrien, doch ist es nicht wahr, daß sie dort das Weizenmonopol hatten (F<small>UCHS</small>, Juden Aegyptens 49. 56)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 785,
+   "para": 105,
+   "text": "Der jüdische Getreidehandel müßte monographisch behandelt werden*)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 785,
+   "para": 105,
+   "text": "In Deutschland dürften die Juden keine tröstlichen Erfahrungen in bezug auf ihn gemacht haben, sonst hätten sie nicht die Sprichwörter geprägt: An Twüe (Frucht)-Handel is keine [p. 786] bĕrōchō und: es is noch kaan Twüe-Händler reich gestorben (T<small>ENDLAU</small>, Sprichwörter, 1860, n. 779)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 105,
+   "text": "<i>Ostjüdisch</i>: Twüe-Handel is a Kōrtenspiel (B<small>ERNSTEIN</small> n. 3955)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 105,
+   "text": "Getreidehändler: תבואה סִוחר (S<small>TRACK</small>, Jüd. WB. sv.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 105,
+   "text": "Natürlich unterlag auch der Getreidehandel der Juden allerhand Beschränkungen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 105,
+   "text": "So z. B. im 14. Jahrh. in Steyr (H. J. Z<small>IMMEL</small>, Beitr. z. G. d. Juden in Deutschland. Wien 1926 p. 108)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 105,
+   "text": "Die GA. des R. Meir b. Baruch bezeugen den Getreidehandel im 13. Jahrh. (a. O. p. 51)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 105,
+   "text": "Die Juden in Zülz klagen im 17. Jahrh.: Würde ihre Handelsfreiheit nicht gewahrt: so müßten sye notwendig zu Grunde gehen, da Ihr eintziger Pflug und Acker die Handlung ist (R<small>ABIN</small>, Rechtskampf der Juden in Schlesien. Breslau 1927 p. 53)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 105,
+   "text": "Den Prager Juden wird 1648 der Getreidehandel freigegeben (Die Juden in Prag, 1927 p. 133)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 106,
+   "text": "<i>Ortsnamen</i>: כפר חיטיא jMeg. I 70ᵃ₄₁. jSnh. II 19ᵈ_{3 vu.} jHor. III 47ᵃ₄₂. Ḥag. 5ᵇ. B. r. 65, 16. Pesikta 61ᵃ. Pes. r. 16 f. 83ᵇ F<small>RIEDM</small>. V. r. 7, 4. <i>Ḥaṭṭim</i> bei Tiberias, S. K<small>LEIN</small> 82. Eusebius: καπαραταία."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 106,
+   "text": "B<small>ACHER</small>, P. 3, 660 Bar Ḥiṭṭajā?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 106,
+   "text": "Abīl el-ḳamḥ, durch seinen Weizen berühmt: R<small>ITTER</small> 15, 240."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 107,
+   "text": "<i>Buchtitel</i>: ערימת חטים Reimlexikon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 107,
+   "text": "V<small>OGELSTEIN</small> und R<small>IEGER</small> 1, 445. Benjacob p. 451."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 108,
+   "text": "<i>Familiennamen</i>: Weizenberg (Rumänien), Weizenfeld, Weizenkorn, Weizmann."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 108,
+   "text": "Ein Rabbiner in Weitz hieß Abba Joel Weitz."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 108,
+   "text": "In dem deutschvölkischen Pamphlet: Deutsche Judennamen von Ph. S<small>TAUFF</small> (1912) wird p. 45 ein Weitzfelder aufgeführt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 108,
+   "text": "S<small>TAUFF</small> hat „aus Verzeichnissen jüdischer Religionsbehörden“ seine Judennamen gesammelt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 786,
+   "para": 108,
+   "text": "An Pflanzennamen verzeichnet er: Andorn, Apfel (Appel), Apfelbaum, Bambus, Birk, Birkenfeld, Birnbaum, -holz, -zweig, Bohne, Buxbaum, Citron, Eichmann, -wald, -elbaum, Erlenbach, Espen, Gerstel (schon 1554. Fft. Jahrb. 18, 23), Gerstle, Gerstmann, Gerstenberg, Graupe, Gräuper, Grieße, Gundermann, Haber, -er, -land, -kern, -mann, Hanf, Hoddes (= Myrte), Holzapfel, Jasmin, Karfiol, Kirschbaum, -stein, Klee, Knobloch, Korn, -berg, -blum, -gold, Kümmel, Mangold, Nelkenstock, Pfifferling, Pilz, Rosen*), -au, -baum, -berg, -blatt, -blum, -busch, -bund, -dahl, -dorff, -feld, -gart, -heim, -hain, -kranz, -meyer, -ow, -strauch, -stein, -stiel, -stock, -thal, -wald, -zweig, Tannenbaum (Dannenbaum), [p. 787] Weidenbaum, Wein, -baum, -berger, -heim, -holt, -laub, -schenk, -stein, -thal, -reich, Zimmt, Zucker, -korn, -mann, -mandel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 109,
+   "text": "<i>Medizin</i>: Aldabi — 1360 — faßt zusammen, was die arabische Medizin über Nährwert und medizinische Wirkung des Weizens lehrt. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 109,
+   "text": "Weizen ist heiß und feucht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 109,
+   "text": "Weizenbrot ist das nahrhafteste aller Brotarten aus Gramineen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 109,
+   "text": "Das beste Weizenbrot ist dasjenige, das etwas Kleie enthält und dessen Oberhaut nicht ganz entfernt wurde."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 109,
+   "text": "Es muß mit etwas Sauerteig und viel Wasser angesetzt, mit Kleidern bis zum Säuern zugedeckt werden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 109,
+   "text": "Nach dem Gären muß es im Backofen gut durchgebacken werden, damit es leicht und locker werde mit Löchern, wie ein Meeresschwamm."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 109,
+   "text": "Dies Brot ist zuträglich, kräftigt, und heilt Nierenaffektionen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 109,
+   "text": "Es kann groß, klein und mittelgroß sein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 109,
+   "text": "Die Rinde des großen wirkt verstopfend, die Krume hat gegenteilige Wirkung, ist aber sehr nahrhaft."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 109,
+   "text": "Das kleine Brot hat wenig Krume, ist weniger nahrhaft und verdaut sich schwerer."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 109,
+   "text": "Man soll es frischgebacken, aber ausgekühlt essen, denn es ist ein albernes Vorurteil, daß alles Warme sich leichter verdaue."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 109,
+   "text": "Die nötige Wärme leistet die Leber, welche sie allen Gliedern mitteilt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 109,
+   "text": "Mehr als eintägiges Brot verliert an Nährwert."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 109,
+   "text": "Brosamen, gekocht oder in warmem Wasser geweicht sind sehr leicht verdaulich, aber wenig nahrhaft."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 110,
+   "text": "Ungesäuertes Brot ist schwerverdaulich, aber Schwerarbeitenden sehr zuträglich, denn es steigert die Arbeitskraft, darf aber nicht frisch gegessen werden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 111,
+   "text": "Neuer Weizen macht rasch fett, in Speisen mitgekochtes Mehl ist gegen Verschleimungen wirksam, sonst aber schädlich."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 111,
+   "text": "Ebenso alles mit Mehl ausgeknetete, mit Ausnahme des Wassers."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 112,
+   "text": "Ein Rezept aus syrisch-arabischer Medizin: Zum Schutze der Augen gegen Schnee und Kälte: reine Weizenstreu gekocht, das Wasser geklärt und in’s Auge getropft (G<small>OTTHEIL</small>, Folk.-Med. n. 15 in Journ. of the Amer. Or. Soc. XX — 1899 — p. 199)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 113,
+   "text": "<i>Halachisches</i>: An den Weizen knüpfen sich ziemlich viel halachische Fragen, die meist mit dem Verbote des Gesäuerten am Peßaḥfeste zusammenhängen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 113,
+   "text": "Doch tauchen auch Fragen auf, in denen Weizen nur zufällig erwähnt wird."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 113,
+   "text": "So in der um 1873 an R. J<small>EHUDA</small> A<small>SZÓD</small> gerichteten Frage, ob man am Sabbat ein im Rachen der Gans steckengebliebenes Weizenkorn entfernen dürfe, um die Gans zu retten (GA. OCh. 60 f.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 114,
+   "text": "Kindern soll man am Sederabend Sangen (<i>ḳĕlājōt</i>) und Nüsse geben."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 787,
+   "para": 114,
+   "text": "Raši: Sangen vom Vorjahre, denn sagt sein Enkel R. Samuel [p. 788]^{1}) b. Meir z. St., neuer Weizen dürfe ja am Sederabend noch nicht gegessen werden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 788,
+   "para": 114,
+   "text": "Im Namen R. Samuels des Frommen erzählt er bei dieser Gelegenheit, in Spanien röste man Weizenkörner, um sie mit Nüssen als Nachtisch zu verzehren (Pes. 109ᵃ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 788,
+   "para": 114,
+   "text": "Die spätere Zeit hätte gegen diese Verwendung der „Sangen“ Besorgnisse gehegt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 788,
+   "para": 115,
+   "text": "Näher mit dem Verbote hängt die Frage der Verwendung von Weizenstärke zum Stärken der Wäsche zusammen (K<small>ROCHMAL</small>, Or lĕfōărō f. 28ᵃ ᵇ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 788,
+   "para": 116,
+   "text": "Zu den <i>maṣṣōt</i> verwendete man in Deutschland ausschließlich Weizenmehl, da Mhril diesen Gebrauch sanktioniert hatte."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 788,
+   "para": 117,
+   "text": "Der spezielle zu den <i>maṣṣōt</i> des Sederabends bestimmte Weizen soll nach rigoroser Auffassung vom Schnitte bis zum fertigen Mehl bewacht werden (מצה שמורה)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 788,
+   "para": 117,
+   "text": "In erster Reihe soll damit verhütet werden, daß der Weizen auf dem Felde naß wird (SchA. OCh. 453, 4)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 788,
+   "para": 118,
+   "text": "M<small>AURIZIO</small> (Die Getreide-Nahrung im Wandel der Zeiten, Zürich 1916, 98) hat die Information, die er in Galizien erhielt, mißverstanden, wenn er in der Vorschrift, der zu den Mazzen gebrauchte Sommerweizen müsse am Morgen geschnitten und vor Abend ins Haus gebracht werden und dürfe geschnitten nicht über Nacht auf dem Acker bleiben, uralte Erinnerungen sucht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 788,
+   "para": 118,
+   "text": "Es liegt darin einfach die Besorgnis, der Weizen könnte im Regen naß werden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 788,
+   "para": 118,
+   "text": "Er hat sich übrigens in den Mazzenmühlen in Galizien umgesehen und referiert ganz richtig: Das Mahlen geschieht unter Aufsicht des Rabbiners oder eines Vertrauensmannes."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 788,
+   "para": 118,
+   "text": "Es wird auf Reinigung sehr geachtet, denn man fürchtet als Säurebildner die Unkrautsamen, Mutterkorn, Brand und Auswuchs."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 788,
+   "para": 118,
+   "text": "Die Mazzen sind das einzige Gebäck der uralten Fladenstufe, das bewußt nach ursprünglicher Art bereitet wird."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 788,
+   "para": 118,
+   "text": "Nach Mehlausbeute und Geschmack ähneln die Mazzen dem nicht gesalzenen Grahambrote."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 788,
+   "para": 118,
+   "text": "Es gibt übrigens gröbere Vollkornmazzen [so die <i>sĕmīrā</i>-Mazzen] und ganz feine, weiße, oblattenähnliche."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 788,
+   "para": 119,
+   "text": "Das „behütete“ Mazzenmehl hat wieder Anlaß zu kasuistischen Fragen gegeben (R. A. J. G<small>LÜCK</small>, Tolcsva, Jad Jiṣḥoḳ 2 n. 14)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 788,
+   "para": 119,
+   "text": "Feuchtgewordener Weizen wird schon talmudisch beanstandet und die Frage taucht in verschiedenen Formen immer wieder auf (R. M<small>ENAḤEM</small> P<small>ANET</small> = R. M<small>ENDEL</small> D<small>ÉES</small>, GA. OCH. 86 ff.), auch in bezug auf Feuchtwerden durch beigemischte Zwiebeln oder Knoblauch (Zwiblach oder Knoblach auch R. A. J. G<small>LÜCK</small> in Tolcsva, a. O. 1 n. 77)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 120,
+   "text": "[p. 789]^{1}) R. M<small>ENDEL</small> D<small>ÉES</small> beantwortet 1876 eine hiehergehörige Frage (GA. Nr. 87)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 120,
+   "text": "Es verdient hervorgehoben zu werden, daß er sich dabei auf eigene Naturbeobachtung stützt und darauf eine nachsichtige Entscheidung gründet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 120,
+   "text": "In bezug auf das Säuern, sagt er, sind drei Stufen zu unterscheiden: 1. Kurze Zeit in Wasser gelegener Weizen schwillt an, und zwar an der Stelle, die später platzt. 2. Längere Zeit geweichter oder der Wärme ausgesetzter Weizen platzt, darauf folgt 3. der Beginn der Keimung."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 121,
+   "text": "Weizen, der aus den Wolken fällt — Weizenregen, Men. 69ᵇ — wurde nicht für unmöglich gehalten und an der angeführten Stelle wird ein spezieller Weizenregen bezeugt.*)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 122,
+   "text": "Natürlich wird die Frage aufgeworfen, ob dieser Weizen zu den Mehlopfern verwendet werden darf."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 122,
+   "text": "Später taucht die Frage auf, ob er durch den Regen nicht der Säuerung verdächtig ist (M<small>ĔDĪNĪ</small>, Sĕdē ḥemed, ḥāmēṣ umaṣṣā fol. 8ᵇ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 123,
+   "text": "Der Chronikschreiber A<small>BRAHAM</small> T<small>REBITSCH</small>, ḳōrōt haʿittīm (J. Enc. 12, 238. Benjacob ḳ 327) berichtet zum Jahre 1771 nr. 38: „Es war ein Jahr der Hungersnot, der Verfasser war damals in Nikolsburg als Bachur."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 123,
+   "text": "Der Rabbiner von Kremsier schrieb dahin, daß in dasiger Gegend zehn Meilen herum, unter dem herunterfallenden Regen auch eine Menge Körner fielen, in Größe der Weizenkörner, äußerlich schwarz, innerlich weiß."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 123,
+   "text": "Diese Seltenheit bestätigen auch mehrere Augenzeugen, daß es die Leute zusammenklaubten, mahlten und Brot davon backten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 123,
+   "text": "Es war gut ausgeblich."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 123,
+   "text": "Man wußte es nicht mit einem Namen zu belegen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 123,
+   "text": "Manche nannten es Manna.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 124,
+   "text": "D<small>AVID</small> G<small>ANS</small>, Chronik zum Jahre 1653: „In Kriwitz in Mecklenburg-Schwerin (קריפיץ) trugen die Bäume außer Obst auch noch Weizen, Gerste, Hülsenfrüchte (!), Linsen und andere Mehlarten“ (Zemach David III 413)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 125,
+   "text": "Am häufigsten sind die kasuistischen Fragen über Weizen und sonstige Getreidekörner, in Ungarn Mais, die in zubereiteten Speisen oder im Geflügel am Peßaḥfeste sich finden (Sĕdē ḥemed a. O. p. 36. 48 f. 55 f. 62. SchA. und Lebuš OCh. 467)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 125,
+   "text": "Hier auch von dem in Regenjahren in den Garben gekeimten Weizen 467, 4. Auch Birke Jōßēf zu OCh. 467, 9. 15. 16. Unten 800."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 789,
+   "para": 126,
+   "text": "Vom Peßaḥfeste unabhängige Fragen sind z. B. die Eulogie, die dem Mehl, dem rohen oder gekochten Weizen oder den Sangen [p. 790] zukommt (OCh. 208), zivilrechtliche Fragen über Verwendung eines für Gerste gepachteten Feldes zum Weizenbau (Bm. 9, 8) oder die Beimischung einer gegen Wurmfraß schützenden Erdart (חומטון Sabb. 31ᵃ. B. r. 90, 5. B<small>ACHER</small>, T. 2, 250. B. J. 1619. K<small>RAUSS</small>, Arch. 2, 568 n. 226)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 790,
+   "para": 127,
+   "text": "Mit Ausnahme des Eifersuchtsopfers dient zu allen Mehlopfern Weizengries סולת חטים (Maim. H. Maase ḥaḳorb. 12, 2)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 790,
+   "para": 127,
+   "text": "B<small>ÄHR</small> (Symb. des Mos. Cultus 2, 300) hätte nicht bezweifeln sollen, daß <i>sōlet</i> immer Weizengries bedeutet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 790,
+   "para": 127,
+   "text": "B<small>ENZINGER</small> (Hebr. Arch. p. 450) will für die ältere Zeit Mehl, <i>ḳemaḥ</i>, für die spätere <i>sōlet</i> verwendet wissen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 790,
+   "para": 127,
+   "text": "Übrigens ist <i>sōlet</i> nicht, wie noch S<small>EGAL</small> (Mishnaic Hebrew §§ 283. 384) übersetzt: fine-flour, sondern Gries, und zwar Weizengries (Ex. 29, 2. A<small>LBECK</small>, Untersuchungen 18. Elija zuṭṭa p. 171 F<small>RIEDMANN</small>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 790,
+   "para": 127,
+   "text": "D<small>ALMAN</small> hat auf Grund der mišnisch-talmudischen Quellen festgestellt, daß <i>sōlet</i> nicht ein Feinmehl bezeichne, sondern einen gröberen oder feineren Gries, d. h. Teile des Kernes im Weizenkorn, sein bester Gehalt (Alttestamentliche Studien R<small>UDOLF</small> K<small>ITTEL</small> … dargebracht 1913: Die Mehlarten im Alten Testament p. 61 ff.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 790,
+   "para": 127,
+   "text": "Er betont mit Recht, Ab. 5, 15 heiße: Der gute Schüler gleiche dem Mehlsieb, welches das Mehl durchgehen läßt, aber das <i>sōlet</i> zurückhält."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 790,
+   "para": 127,
+   "text": "D<small>ALMAN</small> betont, T<small>AYLOR</small> habe die Stelle mißverstanden, aber noch H<small>ERFORD</small> (Pirke Abot. New York 1925 p. 137) wiederholt den Irrtum."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 790,
+   "para": 127,
+   "text": "Er sagt vom Ausspruch: die ersten drei Bilder seien richtig, but in regard to the fourth his ingenuity breaks down, far no sieve was ever devised which would let the coarse meal pass through and keep only the fine flour."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 790,
+   "para": 128,
+   "text": "<i>Agada</i>: Die Agada kommt wiederholt auf den Weizen zu sprechen: sie geht meist von Bibelversen aus, deutet aber auch Selbstbeobachtetes."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 790,
+   "para": 128,
+   "text": "Letzteres tut z. B. Joßē b. Ḥanina, wenn er sagt: So wie der Weizen das Wasser aufsaugt, so Israel seinen Besitz unter den Völkern (¹¹² B<small>ACHER</small>, P. 1, 431)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 790,
+   "para": 129,
+   "text": "Ebenso Idi: Sowie das Weizenkorn durch den Spalt gekennzeichnet ist — <i>sĕdūḳā</i> *) —, so Israel durch besondere Kennzeichen ¹¹⁰ ᶠᶠ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 790,
+   "para": 129,
+   "text": "Israel trägt seine Kennzeichen, wie der Weizen den Spalt ¹⁰⁹."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 790,
+   "para": 129,
+   "text": "Zum Andenken an die Spaltung des Roten Meeres aß man am Sabbat, an dem das Danklied Mosis gelesen wurde, [p. 791]^{1}) gekochten Weizen, der ja auch gespalten ist."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 129,
+   "text": "Manche streuten von diesem Weizen etwas für die Vögel vor das Fenster."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 129,
+   "text": "Weizen im „Schōlet“ sollte an das Manna erinnern (G<small>RUNWALD</small>, Mitteilungen 1, 102)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 129,
+   "text": "Ein Weizenkorn ist vom andern, eine Feige von der andern verschieden: so ein Mensch vom andern (jSnh. IV 22ᶜ₁)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 130,
+   "text": "Sonst geht die Agada meist vom Schriftverse aus, besonders von HL. 7, 3: „Dein Leib ein Weizenhaufen.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 130,
+   "text": "Nicht ein Haufen von Pfefferkörnern oder Pinienkernen, sondern Weizen, denn ohne jene kann die Welt bestehen, ohne diesen aber nicht: ebenso nicht ohne Israel! (¹¹¹ B<small>ACHER</small>, P. 3, 707.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 131,
+   "text": "So wie beim Weizenhaufen auch die Abfälle mitgemessen werden, so zählen auch bei Israel alle mit: Älteste, Fromme und Gelehrte, aber auch Holzhauer und Wasserschöpfer (¹¹⁰·¹¹² B<small>ACHER</small> P. 1, 402)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 132,
+   "text": "Anders wendet Lewi den Gedanken: Verrechnet muß der zum Leben notwendige Weizen werden, nicht die Spreu: so fordert Gott Rechenschaft über Israel, denn es ist das Getreidekorn der Welt (¹⁰⁰ B<small>ACHER</small>, P. 2, 323. Vgl. Mt. 3, 12)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 133,
+   "text": "Derselbe Schriftvers wird auf die leichteren Gebote der Tora, sodann auf die Gemeinde Israels gedeutet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 133,
+   "text": "Umsteckt mit Lilien: den siebzig Ältesten ¹⁰⁶."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 133,
+   "text": "Auch speziell auf das Synedrion wird der Weizenhaufen gedeutet, das für die Gesamtheit ebenso ersprießlich sei, wie der Weizenhaufen ⁷⁵."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 133,
+   "text": "Aus neuerer Zeit seien zwei Auslegungen erwähnt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 133,
+   "text": "F<small>ONCK</small> 56 deutet HL. 7, 3 auf die gesegnete Fruchtbarkeit der Braut, die mit einem Weizenhaufen verglichen wird, den Lilien umsäumen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 133,
+   "text": "F<small>RANZ</small> D<small>ELITZSCH</small> erläuterte 1875: „Der Vergleich gilt dem reizenden Anblick, der durch das Gewand hervorstehenden, schön bemessenen Rundung, zugleich aber der Fleischfärbung, denn die Phantasie sieht mehr als das Auge und schließt vom Sichtbaren auf das Verhüllte."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 133,
+   "text": "Weizenfarbig war nach der moslemischen Sunna der Teint des erstgeschaffenen Menschen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 133,
+   "text": "Weizengelb und Lilienweiß gibt ein herabgestimmtes Weiß und deutet zugleich auf Reinheit und Lebenskraft.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 134,
+   "text": "Streu, Stroh und Stoppel streiten, wem zuliebe das Feld bestellt werde."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 134,
+   "text": "Der Weizen spricht: Wartet auf die Ernte, da wird’s sich zeigen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 134,
+   "text": "Die Spreu verfliegt im Winde, die Stoppeln werden zur Erde geworfen, der Häcksel wird verbrannt, der Weizen aber geküßt (Ps. 2, 12 ¹⁰⁷ ᵃ und Parallelstellen bei Theodor)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 134,
+   "text": "Schlagender formuliert: Die Weizenähre reckt sich gerade in die Höhe, ihr Halm ist lang, ihre Blätter breit und lang."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 791,
+   "para": 134,
+   "text": "Halm und Blatt streiten, [p. 792] wem zuliebe das Feld bestellt wurde."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 134,
+   "text": "Die Ähre sagt: Morgen wird’s sich auf der Tenne zeigen!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 134,
+   "text": "Nach der Ernte werden die Stoppeln verbrannt, die Spreu in den Wind gestreut, der Weizen aber aufbewahrt ¹¹¹."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 134,
+   "text": "Jakobellus von Mies, einer der Hauptschöpfer der hussitischen Bewegung, vergleicht 1414 in seinem Traktat de usura die Juden mit dem Stroh, das nach dem Ausdreschen des Korns in den Ofen geworfen wird (Die Juden in Prag 1927 p. 64)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 134,
+   "text": "J. L. G<small>ORDON</small> hat die midrašische Fabel poetisch bearbeitet (Mišlē Jehuda 70)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 135,
+   "text": "„Kund tut sich der Arm des Ewigen an seinen Knechten und Zorn übt er gegen seine Feinde“ (Jes. 66, 14)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 135,
+   "text": "Dazu wird agadisch ausgeführt: Ein Gleichnis von Lolch und Weizen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 135,
+   "text": "Jener spricht: Ich bin edler als du, denn Regen und Sonnenstrahl treffen uns beide gleicherweise."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 135,
+   "text": "Darauf dieser: Nicht was du sagst, nicht was wir beide sagen, entscheidet, sondern die Worfel, die uns scheidet: mich für den Speicher, dich zum Geflügelfutter ⁴⁵."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 135,
+   "text": "Da der Weizen die unentbehrlichste Nahrung des Menschen liefert, ist sein Schicksal mit dem des Menschen eng verknüpft."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 135,
+   "text": "Zur Zeit der Schöpfung trug jeder Baum die Frucht nach seiner Art, der Weizen also Weizen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 135,
+   "text": "Nach dem Sündenfalle aber sät der Mensch und es gehen Dorn und Distel auf, oder: er säet viel Weizen, erntet aber wenig (Tanḥ. ḳĕdōš. 7)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 136,
+   "text": "Die Erde lügt nicht, sie trägt, was du gesät hast: so sollst auch du nicht lügen, sonst wird dir, wie Hiob sagt, Distel statt Weizen aufgehen (Leḳaḥ ṭōb waetḥanan)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 136,
+   "text": "Es war aber allgemeine Annahme der Alten, daß Weizen in Lolch entarte."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 136,
+   "text": "Daher das Sprichwort: Ist auch der Weizen deines Wohnortes Lolch, so säe doch <i>ihn</i> aus (B. r. 59, 8 p. 636 T<small>HEOD</small>., Jalk. 107. Unten 798)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 137,
+   "text": "Der Weizen wird beim Anbau, bei der Ernte und bei der Verwendung immer wieder gemessen: so Israel beim egyptischen Ein- und Auszug und in der Wüste (R. Simon b. Lāḳīš und R. Isak ¹⁰⁹⁻¹¹¹ B<small>ACHER</small>, P. 2, 272)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 138,
+   "text": "Weizen ist der Lebensunterhalt der Welt, חיותו שלעולם, daher wird nicht Streu und Stroh, sondern das Korn gemessen: ebenso Israel, denn es ist das Getreide der Welt, דגנו שלעולם ¹⁰⁹⁻¹¹¹ (B<small>ACHER</small>, P. 1, 431)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 792,
+   "para": 139,
+   "text": "Auf dem Anklang von <i>ḥiṭṭīm</i> und <i>ḥăṭāʾīm</i> baut sich der Ausspruch auf: Weizenhaufen — Sündenhaufen ¹⁰⁹ (R. Joḥanan) oder das dritte Buch der Tora, als das mittlere der fünf Bücher, wie der Leib die Mitte des Körpers ist und in dem von Sündenopfern [p. 793] חטאות usw. viel die Rede ist ¹¹⁰·¹¹¹ (B<small>ACHER</small>, P. 3, 265. 1, 316. Leket jōšer I 120 f.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 140,
+   "text": "Gott gab Israel die Tora, daß es sie in allen Einzelheiten auslege und anwende, einem Könige gleich, der zweien seiner Diener Weizen und Flachs gibt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 140,
+   "text": "Der kluge verarbeitet ersteren zu feinem Weißbrot, letzteren zu einem Leinentischtuch, während der Törichte alles liegen läßt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 140,
+   "text": "Da der König wieder kommt, deckt ersterer den Tisch und setzt das Weißbrot vor, während letzterer beschämt zur Seite steht ¹¹⁴."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 141,
+   "text": "Wenn es Dt. 32, 14 heißt: Nierenfett des Weizens und Traubenblut trinkst du für feurigen Wein, so meint ersteres die Halachot, das Wesentliche der Tora, letzteres die Agada, die das Herz wie Wein erquickt (Sifre II 317 f. 135ᵇ. MT. 193 H<small>OFFMANN</small>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 141,
+   "text": "Auch auf den Opferdienst wird die Stelle bezogen: Nierenfett des Weizens meint die <i>sōlet</i>-Opfer, Traubenblut die Weinspenden (a. O.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 141,
+   "text": "Der ganze Passus wird auch auf die römische Gewaltherrschaft gedeutet und dabei das Nierenfett des Weizens auf „ihre Matronen“ bezogen (a. O.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 142,
+   "text": "Übertragen heißt Herr des Weizens ¹¹⁸ derjenige, der in den halachischen Traditionen bewandert ist."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 142,
+   "text": "Er trägt den Ehrennamen: Sinaj."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 142,
+   "text": "R. Gēršōm erklärt: so wie man ohne Weizen nicht auskommt, so kommt man ohne den Talmudkenner nicht aus, denn man kann keine Entscheidung treffen, wenn man nicht auf den Talmud gründlich eingehen kann (zu Bb. 145ᵇ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 143,
+   "text": "Den bösen Trieb vergleicht Abba Arīchā (Rab) mit einer Fliege, Samuel mit einem Weizenkorn, denn es heiße: An der Türe lagert die Sünde חטאת (Ber. 60ᵃ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 143,
+   "text": "Nach Jehuda b. Barzillaj (p. 106) wollen beide nur die Unbedeutendheit des beginnenden bösen Triebes bezeichnen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 143,
+   "text": "Spätere Erklärer wollen tiefer schürfen und Rabbi Samuel E<small>DELS</small> läßt sich die Gelegenheit nicht entgehen, dies Weizenkorn mit dem paradiesischen Baume der Erkenntnis zu kombinieren, durch den der böse Trieb in die Welt kam."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 143,
+   "text": "Jakob R<small>EISCHER</small> meint (Ijjun Jaakob z. St.): mit dem Weizen werde der böse Trieb der Frommen verglichen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 143,
+   "text": "Bei diesem wirkt er nur so weit, als die Erhaltung des Menschengeschlechtes erfordert, wie der Weizen, aus dem man die Kleie entfernt, um das Feinmehl zu genießen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 143,
+   "text": "Gerade der Weizen wird herangezogen, weil über ihn außer Gott kein Engelsfürst und kein Schicksal Macht hat."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 793,
+   "para": 143,
+   "text": "Letztere Lehre stammt aus dem Sohar 3, 244ᵃ: Über dem Brote aus den fünf (mišnischen) Getreidearten waltet kein praepositus, sondern nur der Heilige, gelobt sei Er, allein."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 144,
+   "text": "[p. 794] Die Absicht des Säemanns ist, nur das Weizenkorn wachsen zu lassen, aber die Kraft der Pflanze bringt neben dem Korn auch Stroh — קש — hervor: ebenso geht die Absicht des Schöpfers bloß auf die Frommen, die Kraft der Schöpfung aber bringt auch die Sünder hervor (S. hajašar Anf. unpag. Lemberg)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 144,
+   "text": "MS. 63, 306 führt für <i>ḳaš</i> aus ed. Amsterdam (1708) 2ᵃ באשה an."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 145,
+   "text": "In sinniger und feiner Wendung sagt R. Josua b. Levi, Gott habe verheimlicht, welcher Baum es war, dessen Frucht Eva dem Adam bot, damit man nicht sage: dieser Baum hat den Tod in die Welt gebracht ¹³⁶ (Pesikta 142ᵇ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 145,
+   "text": "Trotzdem beschäftigte die Frage schon die Tannaim."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 145,
+   "text": "So R. Meir (siehe unten)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 145,
+   "text": "Daher die mohammedanische Legende: Der Weizen allein war unter allen Pflanzen und Kräutern dem Adam verboten (G<small>OLDZIHER</small>, Richtungen 193)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 145,
+   "text": "Die Nachweise über den Weizen als Baum der Erkenntnis findet man bei D<small>ÄHNHARDT</small> 1, 212 ff."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 146,
+   "text": "R. Meir kommt auch in dem folgenden Ausspruche auf den Weizen zurück: Das Weizenkorn wird nackt in die Erde gelegt und tritt bekleidet wieder ans Licht: wie sollten die Frommen, die bekleidet ins Grab gelegt werden, unbekleidet auferstehen?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 146,
+   "text": "Ein späterer Lehrer, R. Ḥijja b. Josef äußert sich ebenso ⁴⁹. ⁷⁶ (B<small>ACHER</small>, T. 2, 69. Vgl. Joh. 12, 24)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 146,
+   "text": "Poetisch umschrieben K<small>ÄMPF</small>, Nichtandalus. 283. Beil. 236:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 147,
+   "text": "Den Toten gleich der Erde anvertraut,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 148,
+   "text": "Begraben es die Menschen nackt und bloß:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 149,
+   "text": "Doch lebt’s im Grabe auf, gebiert dort Kinder,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 150,
+   "text": "Die steigen im Gewand aus Grabes Schoß."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 151,
+   "text": "G<small>EIGER</small> (Was hat Mohammed 80): Die Guten werden als Gute, die Bösen als Böse auferstehen, so wie aus Weizensamen immer nur Weizen, nie Roggen sprießen kann (Jos. H<small>OROVITZ</small>, Das äthiopische Maccabäerbuch, ZA. 19, 217)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 152,
+   "text": "יהי פסת בר בארץ Ps. 72, 16: Der Psalm und speziell auch dieser Schriftvers ist messianisch zu deuten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 152,
+   "text": "Sein Schlußwort: sie blühen hervor aus der Stadt wie Kraut des Feldes, wird auf die Auferstehung bezogen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 794,
+   "para": 152,
+   "text": "Darum bezieht R. Ḥijja b. Josef auch den Anfang auf die messianische Zeit: Das Land — Palästina! — wird runde Kuchen (κόλλιξ, bei Galen kleine, runde Kuchen!) hervorbringen. פסת nach Raši, so viel wie פסת יד Handfläche, was bei Weizen nur auf das daraus hergestellte Gebäck gehen kann (Sifre II 315 f. 135ᵃ l. Z.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 153,
+   "text": "[p. 795]^{1}) Tannaitisch wird die Messiaszeit ausgemalt: „Es wird <i>pissat bar</i> auf der Erde liegen“: der Weizen wird in die Höhe schießen, wie die Palme."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 153,
+   "text": "Damit die Ernte keine Mühe verursache, wird sich die Fortsetzung des Schriftverses erfüllen: seine Frucht rauscht wie der Libanon: Gott sendet aus seinem Schatzhause einen Luftstrom, der bläst auf den Weizen, so daß sein <i>sōlet</i>, Gries, herabfällt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 153,
+   "text": "Man braucht nur aufs Feld zu gehen um zur Verpflegung des ganzen Hauses eine Handvoll <i>pissat jādō</i> zu nehmen ⁴⁹."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 154,
+   "text": "Zur messianischen Zeit wird im Sinne des Schriftverses: עם חלב כליות חטה das Weizenkorn so groß sein, wie die beiden Nieren eines großen Stieres ⁴⁹ (Sifre II 317 f. 135ᵇ vorl. MT. 193 H<small>OFFMANN</small>. jDt. 32, 14)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 155,
+   "text": "R. Meirs Annahme vom Weizen im Paradiese hat in jüdisch-kabbalistischen Kreisen, aber auch in mohammedanischen, Anklang gefunden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 155,
+   "text": "Sie findet sich bei jüdisch-persischen Dichtern (B<small>ACHER</small>, Schahin 107. 163. ZDMG. 53, 408), aber auch bei Persern."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 155,
+   "text": "Der Baum der Erkenntnis sei Weizen gewesen, darum bedeute گندم حوردن „Weizen essen“, übertragen: cupiditate vinci (V<small>ULLERS</small> 2, 1036 bei B<small>ACHER</small>, ZDMG. a. O.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 155,
+   "text": "Dem Sohar leuchtet die Sache ebenfalls ein, denn auf die Sünde חטא weise חטה der Weizen hin (3, 189ᵃ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 156,
+   "text": "Daß Weizen auf Weisheit deute, führt auch der Kabbalist Perez Hakohen an."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 156,
+   "text": "Sein Kommentator Jehuda Ḥajjot begründet dies damit, daß der Zahlenwert von <i>ḥiṭṭā</i> den Buchstaben des Alphabets entsprechend 22 betrage, aus denen alle Weisheit und Tora sich aufbaut (Maarechet Haelahut, Mantua f. 114ᵇ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 157,
+   "text": "Aus mohammedanischen Kreisen sei über die stufenweise Verkleinerung des Weizens angeführt (E. W<small>IEDEMANN</small> LI 161 Nuwairi): Al-kisāʾī (Anfang 5. Jahrh. H.): „Als das Korn aus dem Paradiese kam, hatte es die Größe eines Straußeneis, war weicher als frische Butter und süßer als Honig."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 157,
+   "text": "Es hörte zu den Tagen Adams und Sets nicht auf zuzunehmen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 157,
+   "text": "Als der Mensch gottlos wurde, wurde das Korn allmählich kleiner, dann behielt es seine Größe bis zu den Tagen des Pharao, wurde allmählich kleiner bis zu den Tagen des Elias."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 157,
+   "text": "Dann nahm es bis zu der Größe eines Hühnereis zu bis in die Tage von Jesus; kam zu seiner Zeit bis zur Größe eines Taubeneis, bis dann Jaḥjā, der Sohn Zakarijja, getötet wurde."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 157,
+   "text": "Da wurde es wie eine Haselnuß."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 157,
+   "text": "So blieb es bis zu den Tagen des ʿUzair (= Esra)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 157,
+   "text": "Als die Juden sagten, ʿUzair sei der Sohn Gottes, nahm es die Größe an, die man jetzt sieht."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 795,
+   "para": 157,
+   "text": "Man sagt aber [p. 796] auch, es habe erst die Größe einer Erbse, dann endlich die jetzige Größe angenommen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 157,
+   "text": "Wahb Ibn Mănabbih (st. 728): Das Korn hatte zur Zeit Adams die Länge der Palme (Dattel). Ḳazwīnī I 280."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 158,
+   "text": "Als Adam aus dem Paradiese gejagt wurde, brachte ihm der Erzengel Michael etwas Weizen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 158,
+   "text": "Adam frug: Was ist das?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 158,
+   "text": "Er antwortete: Dies ist deine und deiner Kinder Nahrung (vgl. D<small>ÄHNHARDT</small> 1, 212 f.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 158,
+   "text": "Stehe auf und pflüge die Erde und streue den Samen aus."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 158,
+   "text": "Er erzählt weiter: Von der Zeit Adams bis zu Anfang der Zeit von Idrīs wuchsen die Körner bis zur Größe eines Straußeneis."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 158,
+   "text": "Als dann der Mensch ungläubig wurde, nahmen sie bis zu der eines Hühner-, dann zu der eines Taubeneis, dann zu der einer Haselnuß ab."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 158,
+   "text": "Zur Zeit des ʿUzair hatten sie die Größe einer Erbse."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 159,
+   "text": "Die Juden sagen Sūre 9, 30, er sei ein Sohn Gottes."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 159,
+   "text": "Beiḍāwī z. St.: Nach der Katastrophe von Nebukadnezar war keiner unter den Juden, der die Tora in seinem Gedächtnis bewahrt hätte."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 159,
+   "text": "Als ihn Gott nach hundert Jahren zum Leben erweckte, diktierte er aus dem Gedächtnis die Tora."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 159,
+   "text": "Darüber verwunderten sie sich und sagten: „Das ist nur möglich, wenn er Gottes Sohn ist.“"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 160,
+   "text": "Theophrastus Paracelsus von Hohenheim (st. 1541) spricht mit einem der jüdischen Agada entlehnten Gedanken davon, daß es die Anziehungskraft eines besonderen, jeder besonderen Pflanze eigenen Sterns ist, die den Keim aus der Erde lockt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 160,
+   "text": "Unsichtbar liegen die Samen aller Gewächse überall im Erdboden, aber die Verschiedenheit des Bodens und des Himmels läßt nicht überall jedes gedeihen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 160,
+   "text": "Es ist auch zwischen dem eigenen, von der Erde hergegebenen und dem von Menschen gesäten Samen zu unterscheiden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 160,
+   "text": "Korn, Weizen, Lilien z. B. wachsen nicht von selbst aus der Erde, denn sie waren ursprünglich nur im Paradiese heimisch, von woher wir ihre Samen erhielten (M<small>EYER</small> 4, 430)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 161,
+   "text": "Im Lobgesang der Schöpfung sagt die Weizenähre: „Aus der Tiefe rufe ich Dich, o Herr!“ (Ps. 130, 1)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 161,
+   "text": "Die Wahl dieses Psalmwortes versuchen die Erklärer tiefsinnig zu begründen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 161,
+   "text": "Ein italienischer Erklärer: Ḥananja Monselice (Mantua 1661) meint, der Weizen singe aus der Tiefe."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 161,
+   "text": "Er war bei der Schöpfung hoch wie die Zeder, nach dem Sündenfalle wurde er stufenweise verkleinert, wird aber wieder erhöht werden."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 161,
+   "text": "Daher singt er aus den Tiefen den Stufengesang (f. 164ᵇ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 796,
+   "para": 161,
+   "text": "Er spielt übrigens auch mit der verwegenen Zusammenstellung von <i>ḥiṭṭā</i> und <i>mĕḥittā</i> und läßt sich [p. 797] auch die Psalmstelle 65, 14 nicht entgehen, in der ein anderer Ausdruck für Weizen — בר — neben den Tiefen, beziehungsweise Tälern ʿ<i>amākīm</i> steht (165ᵃ)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 161,
+   "text": "Durch weit hergeholte, aber nicht ohne Geist angewandte agadische Aussprüche über den Weizen sucht ein deutscher Erklärer, E<small>LIA</small> D<small>EUTZ</small> aus Hamburg (Pīʾelijāhū Altona 1735), den Psalmvers des Weizens zu rechtfertigen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 162,
+   "text": "Aus dem 19. Jahrh. sei auf die jüdisch-deutschen Verse von S. J. A<small>BRAMOVITZ</small> hingewiesen (פ׳ שירה Zytomir 1876 p. 49), welche die Anspielungen auf agadische Deutungen des Weizens in holprige Reime bringen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 162,
+   "text": "Aus der Tiefe singt ihm der Weizen, weil er nur im Tale, nicht aber auf Bergeshöhen gedeiht:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 163,
+   "text": "dos weiz, der bester min zwischen twües do,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 164,
+   "text": "wozu seine majles sein gleichen nito …"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 165,
+   "text": "er halt sich nidrig un kükt arop,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 166,
+   "text": "schokelt sich un sogt sein schir hamajles op."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 167,
+   "text": "schir hamajles, sagt er behachnoo sein schir,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 168,
+   "text": "von der tiefkeit o Gott ruf ich zu dir."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 169,
+   "text": "S<small>ALOMO</small> R<small>UNKEL</small>, Rabbiner in Mainz und später in Worms (vor 1426. Zunz ZG. 105), rechnet heraus, Jakob sei das 22. Geschlecht nach Adam, was dem Zahlenwerte von <i>ḥiṭṭā</i> entspricht und darum symbolische Bedeutung hat (Ḥatan dāmīm 1605, bei Heilprin Erchē Hakinn. sv.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 170,
+   "text": "Aus angeblich gaonäischer Zeit wird überliefert: Nimm in der Neumondnacht des Monats Nisan Weizenmehl, knete es stehend, backe es zu Kuchen und schreibe auf diesen: Erinnerung machte er für seine Wundertaten (Ps. 111, 4)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 170,
+   "text": "Das ist ein probates Mittel gegen Vergeßlichkeit (B<small>ERLINER</small>-Festschrift nach H<small>OROWITZ</small>, Bet nechot halachot 1, 58)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 171,
+   "text": "Wenn die Wachnacht, d. h. die Nacht vor der Beschneidung, im Elsaß Weizennacht hieß, so bedeutet dies Spuknacht und hat mit dem Weizen nichts zu tun (G<small>ÜDEMANN</small> 1888, 104 n.)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 172,
+   "text": "Weizen im Traume bedeutet Frieden, sagt R. Ḥijja b. Abba, denn es heißt: der deiner Grenze Frieden bescheidet und dich am Fette des Weizens sättigt (Ber. 57ᵃ. B. r. p. 1093 T<small>HEODOR</small>. G. B<small>RECHER</small>, Das Transcendentale im Talmud 1850 p. 119)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 172,
+   "text": "Das Traumbuch Almolis p. 63 ergänzt dies: Haj Gaon sagt, wer einen grünen Weizenhalm im Traume sieht, wird Gewinn haben."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 797,
+   "para": 172,
+   "text": "Sonst deutet nach Almoli Weizen auf Gewinn, Silber und Gold, Weizenernte auf Gewinn, Weißbrotessen auf erhörtes Gebet."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 173,
+   "text": "[p. 798] <i>Folklore</i>: Zu guter Vorbedeutung wurden die Brautleute mit Weizen beworfen, eine Sitte, die sich in konservativen Kreisen Deutschlands erhalten hat."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 173,
+   "text": "Sie wird auch von F<small>RANZ</small> D<small>ELITZSCH</small> erwähnt (HL. 7, 3)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 173,
+   "text": "Rabia 126. K. 1, 185. Toss. Ber. 50ᵇ Rokeaḥ 352 f. MV. 589. Tur und SchA. OCh. 171, 5. Maharil. Bodenschatz 4 p. 124. Ozar Jisrael 7, 114. Sangen und Nüsse in ähnlicher Verwendung: Ber. 50ᵇ. Semach. VIII. Kt. 2, 1. B<small>ÜCHLER</small>, MS. 49, 34. Von der Hochzeit des Prinzen M<small>IGUEL</small> von Braganza mit einer Engländerin berichteten die Zeitungen 18. IX. 1909: Als die Neuvermählten Tulloch Castle verließen, überschüttete man sie nach altem Brauch mit Reis."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 174,
+   "text": "Nach heutigem Brauch in Palästina muß die Braut Weizen und Gerste in der Tasche haben (C<small>ANAAN</small>, Abergl. 39)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 174,
+   "text": "Weizenkörner schützen vor Krankheit (a. O. 53)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 174,
+   "text": "Gute Frauen streuen in Palästina aus Furcht vor dem bösen Blick Salz und Gerste (ZfS. 5, 131)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 175,
+   "text": "<i>Sprichwort</i>: Hat jemand keinen reifen Verstand, so sagt man von ihm, er habe nie im Leben Weizenbrot gegessen ¹³⁶ (wo T<small>HEODOR</small> die Parallelen anführt. B<small>ACHER</small>, T. 2, 18. F<small>ELDMANN</small>, Parables 73)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 176,
+   "text": "R. Meir lehrt: Der Baum der Erkenntnis sei der Weizen gewesen, denn wenn jemand der Erkenntnis bar ist, sagt man, er habe nie Weizenbrot gegessen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 176,
+   "text": "Auf den Einwand, es sei ja von einem Baume die Rede, wird entgegnet, der Weizen sei so hoch emporgeschossen, wie die Zedern des Libanon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 176,
+   "text": "In anderer Wendung heißt es: Das Kind könne nicht „Vater“ und „Mutter“ sagen, so lange es kein Getreide gekostet hat (C<small>OHEN</small>-Festschrift 708)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 177,
+   "text": "Ein anderes palästin.-aramäisches Sprichwort: Ist auch der Weizen deiner Gegend Lolch, nimm dennoch ihn zur Aussaat."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 177,
+   "text": "E<small>RNST</small> D<small>ARMESTETER</small>, Die Alchemie des Geber, Berlin 1922 p. 27 und 139 wird der Übergang von Getreide in Lolch erwähnt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 177,
+   "text": "Das Werk wird ins 12. Jahrh. gesetzt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 177,
+   "text": "Der Übersetzer scheint den weitverbreiteten Aberglauben aus anderen Quellen nicht zu kennen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 177,
+   "text": "Oben 792."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 178,
+   "text": "Zum Schluß ein Sechszeiler von Juda Halevi (I 216. G<small>EIGER</small>, NS. 3, 136):"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 179,
+   "text": "Recht und grade will ich richten"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 180,
+   "text": "Nach Unrecht trag ich kein Verlangen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 181,
+   "text": "Des Isak Lied ist reich an Halmen,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 182,
+   "text": "Erwähl daraus dir frische Sangen,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 183,
+   "text": "Des Jakob Lied wie Weizensaaten,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 798,
+   "para": 184,
+   "text": "Die noch um Halme wartend bangen."
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 518): <b>768</b>: Den Emmer im alten Ägypten bestätigt die Untersuchung des Bodensatzes antiker ägyptischer Bierkrüge. Die deutsche Essigindustrie 32 p. 428 teilt einen Artikel von Prof. Dr. J. G<small>RÜSS</small> mit: Saccharomyces Winlocki, die Hefe aus Pharaonengräbern. Darin heißt es: Die Maische, aus der dieses Bier hergestellt worden war, muß aus Emmerkorn bereitet worden sein, denn es fand sich in dem Sediment noch ein Stückchen der Spelzenoberhaut von Emmerkorn (Tr. dicoccum Schr.) neben durch Quellung veränderten oder zum Teil abgetragenen Stärkekörnern. — Der Emmer war in vorhistorischer Zeit viel weiter verbreitet als in der Gegenwart. Er wurde im Pharaonenlande gebaut, ist in den steinzeitlichen Niederlassungen der Schweiz, Süddeutschlands und Böhmens aufgefunden, auch in Dänemark von der Periode der jüngeren Muschelhaufen an nachgewiesen worden, während er heute in Nordeuropa nirgends mehr vorkommt (H<small>OOPS</small> 320). — H<small>OOPS</small> hat 1905 das Vorkommen der von K<small>ÖRNICKE</small> nach K<small>OTSCHYS</small> Fund (1855) T. vulg. Villars var. dicoccoides Kcke. genannten Stammform des Emmers noch bezweifelt (H<small>OOPS</small> 314).",
+   "page": 768
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Emmer, Amer, Emer: P<small>RITZEL</small> und J<small>ESSEN</small> 411 T. dicoccum Schrank, T. monoc. St. Peterskorn.",
+   "page": 769
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "B<small>EN</small> J<small>EHUDA</small> setzt, wie B<small>UXTORF</small>, irrig einen sg. <i>kussēm</i> an. S<small>EGEL</small>, Mishnaic Hebrew 289 übersetzt irrig: spelt. Es ist aber möglich, daß spelt wie épeautre sowohl Einkorn, als Dinkel und Emmer bezeichnet. G<small>RADMANN</small> 105.",
+   "page": 772
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Ungenau Honein zu ἄλιξ BB. 633 (Pf. 104 חילקא).",
+   "page": 773
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Zu <i>zea</i> irrtümlich زوان BA. BB. جاورس Hirse, جهجندم BA. (گَنْدُم Weizen L<small>AG</small>., gA. 24 Hesychius) BB. zu tragos, tragion = ᵇ) γανδόμην (H<small>EHN</small> 563).",
+   "page": 774
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 518): <b>776</b>: Weizen, Emmer, Einkorn (H<small>OOPS</small> 313). — Spelz bezeichnet als spelt angelsächsisch nicht T. spelta L., sondern den Emmer (T. dicoccum Schrank) oder das Einkorn (T. monococcum L. H<small>OOPS</small> 460). — Das Vorkommen von Emmer in den neolithischen Pfahlbauten der Alpenländer ist vollkommen sichergestellt (H<small>OOPS</small> 295). Emmer und Einkorn in Nordeuropa zur jüngeren Steinzeit (H<small>OOPS</small> 309).",
+   "page": 776
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Arsinoë? K<small>RAUSS</small>, Syn. Alt. 264 Fayūm, Ölkultur dort (wie mišnisch agōrī) Strabo bei B<small>RAUN</small>, Üb. die im königl. Museum zu Berlin aufbewahrten Pflanzenreste aus egyptischen Gräbern 298. K<small>EIMER</small> 1, 30. Jüdische Sitologenliste aus dem Gau Arsinoë: 1.—2. Jahrh. n. Chr.: L<small>EO</small> F<small>UCHS</small>, Die Juden Egyptens in ptolemäischer und römischer Zeit. Wien 1924 p. 40. Quellen über Arsinoë p. 41.",
+   "page": 784
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 519): <b>785</b>: Zu קרדיתא als schlagendem Beispiel der Sprachbildung im Sohar (MS 75, 355). — Z. 24: השוק. — Z. 25: ירידה היא לו ־ירד S. K<small>RAUSS</small>.",
+   "page": 785
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Einiges hat A. K<small>ECSKEMÉTI</small> in seiner sehr fleißigen Arbeit (A zsidók egyetemes története. Band 1 und 2. Budapest 1927) gesammelt, z. B. 1, 253. 315. 333. 2, 212. 251. 255.",
+   "page": 785
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Rosenband, -baum, -busch und -heim sind als Pränumeranten im fünften Bande der ersten Ausgabe des Heidenheimschen Pentateuchs verzeichnet (1821). Auch Eichenberg und Mandelbaum findet sich in dieser Liste.",
+   "page": 786
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 590): <b>788</b> Z. 9 vu.: oblatenähnliche.",
+   "page": 788
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 519): <b>789</b>: Mit dem aus dem Himmel gefallenen Weizen versucht J<small>OSEPH</small> B<small>ERGL</small> (Studien über die naturwiss. Kenntnisse der Talmudisten, Leipzig 1880 p. 85) sich auseinanderzusetzen.",
+   "page": 789
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Es wird sich um Mannaregen handeln. Man hat die den Weizenkörnern ähnlichen Bruchstücke der Manna für Weizenkörner gehalten (Flora 1, 25).",
+   "page": 789
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Doch auch <i>sĕʿōrā sĕdūḳā</i> LA. Nid. 25ᵃ und Raši z. St.: der Länge nach gespalten wie ein Gerstenkorn. P<small>REUSS</small> 451. — Pes. 40ᵃ ציריא, aber Gerste שיעי. R. Ḥan. sagt, die Gerste habe keinen Spalt.",
+   "page": 790
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Nachtrag (Bd. IV, S. 519): <b>791</b> Z. 7 vu: Wettstreit von Gold und Weizen: D<small>ALMAN</small> AS 1, 553.",
+   "page": 791
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Berichtigung (Bd. IV, S. 590): <b>795</b> Z. 26: Haelohut.",
+   "page": 795
+  }
+ ],
+ "abbrevs": {
+  "BORNMÜLLER": "Jos. Bornmüller, Ein Beitrag zur Kenntnis der Flora von Syrien und Palästina (Zool.-Bot. Ges. Wien 1898)",
+  "EIG": "A. Eig (Arbeiten zur Flora Palästinas)",
+  "Eig": "Eig, ʿAl ha-ṣōmēaḥ. Tel-Aviv 1927",
+  "BORNM": "Jos. Bornmüller, Ein Beitrag zur Kenntnis der Flora von Syrien und Palästina (Zool.-Bot. Ges. Wien 1898)",
+  "a. O.": "am angeführten Ort",
+  "BORNM.": "Jos. Bornmüller, Ein Beitrag zur Kenntnis der Flora von Syrien und Palästina (Zool.-Bot. Ges. Wien 1898)",
+  "BODENHEIMER": "Bodenheimer, Kĕnīmat hamāgēn",
+  "Hasade": "Hebr. landwirtschaftliche Monatschrift. Tel-Aviv 1921 ff",
+  "P.": "George E. Post, Flora of Syria, Palestine, and Sinai (Beirut 1896)",
+  "SEETZEN": "U. J. Seetzen, Reisen durch Syrien, Palästina, Phönicien, die Transjordan-Länder, Arabia Petraea und Unter-Aegypten",
+  "RITTER": "C. Ritter, Die Erdkunde im Verhältnis zur Natur und zur Geschichte des Menschen (Bände zu Sinai, Palästina und Syrien)",
+  "tr.": "transkribiert",
+  "LA.": "Lesart",
+  "RŠ.": "R. Simson aus Sens (Mischnakommentar)",
+  "Gaon.": "Responsen der Gaonen",
+  "SCHULTHESS": "F. Schulthess, Lexicon Syropalaestinum",
+  "TW.": "J. Levy, Chaldäisches Wörterbuch über die Targumim",
+  "PSm.": "Payne Smith, Thesaurus Syriacus",
+  "Pf.": "I. Löw, Aramäische Pflanzennamen (Leipzig 1881)",
+  "Ps.-Haj": "Epstein, Der gaonäische Kommentar zur Mischnaordnung Teharoth, zugeschrieben R. Hai Gaon (Berlin 1921/23)",
+  "z. St.": "zur Stelle",
+  "DOZY": "R. Dozy, Supplément aux dictionnaires arabes",
+  "SCHWEINFURTH": "G. Schweinfurth, Arabische Pflanzennamen aus Aegypten, Algerien und Jemen (auch: Im Herzen von Afrika)",
+  "JACOB": "G. Jacob, Altarabisches Beduinenleben",
+  "ZDMG.": "Zeitschrift der Deutschen Morgenländischen Gesellschaft",
+  "MEYER": "E. H. F. Meyer, Geschichte der Botanik",
+  "sv.": "sub voce (unter dem Stichwort)",
+  "BOCHART": "S. Bochart, Hierozoicon",
+  "Plin.": "Plinius, Naturalis historia",
+  "Ex.": "Exodus",
+  "WINER": "G. B. Winer, Biblisches Realwörterbuch",
+  "arab.": "arabisch",
+  "KEIMER": "L. Keimer, Die Gartenpflanzen im alten Ägypten",
+  "ZDPV.": "Zeitschrift des Deutschen Palästina-Vereins",
+  "KAUTZSCH": "E. Kautzsch, Die Apokryphen und Pseudepigraphen des Alten Testaments",
+  "MS.": "Monatsschrift für Geschichte und Wissenschaft des Judentums",
+  "ZIMMERN": "H. Zimmern, Akkadische Fremdwörter (Leipzig 1915, Register 1917)",
+  "AF.": "H. Zimmern, Akkadische Fremdwörter",
+  "hebr.": "hebräisch",
+  "HEHN": "V. Hehn, Kulturpflanzen und Haustiere in ihrem Übergang aus Asien nach Griechenland und Italien",
+  "LIPPMANN": "E. O. von Lippmann (u. a. Geschichte des Zuckers; Abhandlungen und Vorträge zur Geschichte der Naturwissenschaften)",
+  "MZs.": "Magyar Zsidó Szemle (Ungarisch-jüdische Rundschau)",
+  "Diosk.": "Dioskurides, De materia medica",
+  "HARKAVY": "A. Harkavy, Responsen der Geonim",
+  "Geop.": "Geoponica",
+  "Targ.": "Targum",
+  "Gal.": "Galen",
+  "BB.": "Bar Bahlul (Lexicon Syriacum)",
+  "GOTTHEIL": "R. J. H. Gottheil (A list of plants … from the mĕnārat ḳudšē of Bar ‘Ebraya, Berlin 1886; Contributions to Syriac Folk-Medicine, JAOS XX, 1899)",
+  "NÖLDEKE": "Th. Nöldeke",
+  "BS.": "Bar Serošewai (syrischer Lexikograph)",
+  "MACLEAN": "A. J. Maclean, A Dictionary of the Dialects of Vernacular Syriac",
+  "DUVAL": "R. Duval (Herausgeber des Lexicon Syriacum des Bar Bahlul)",
+  "SCHÜRER": "E. Schürer, Geschichte des jüdischen Volkes im Zeitalter Jesu Christi",
+  "BERNHARD": "Bernhard, Pflanzenbilder auf griechischen und römischen Münzen. Zürich 1924. —",
+  "Geonica": "Louis Ginzberg, ~ I. II. New-York 1909",
+  "REJ.": "Revue des Études Juives",
+  "GESENIUS": "W. Gesenius, Thesaurus und Handwörterbuch",
+  "KRAUSS": "S. Krauss (LW. = Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum; Arch. = Talmudische Archäologie)",
+  "LW.": "S. Krauss, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum",
+  "KERNER": "A. Kerner von Marilaun, Pflanzenleben",
+  "TRISTRAM": "H. B. Tristram, The Natural History of the Bible (auch: The Fauna and Flora of Palestine)",
+  "GRAETZ": "H. Graetz, Geschichte der Juden",
+  "HARK.": "A. Harkavy, Responsen der Geonim",
+  "Ly.": "J. Levy, Neuhebräisches und chaldäisches Wörterbuch",
+  "BA.": "Bar Ali (syrisch-arabisches Lexikon)",
+  "BACHER": "W. Bacher (T. = Die Agada der Tannaiten; P. = Die Agada der palästinensischen Amoräer)",
+  "SCHWARZ": "Jos. Schwarz, Das h. Land. Frankfurt a. M. 1852. hebr. ed. Luncz, Jerusalem 1900",
+  "SACHS": "M. Sachs, Beiträge zur Sprach- und Alterthumsforschung",
+  "AS.": "Ascherson und Schweinfurth, Illustration de la flore d’Égypte (Le Caire 1887, Supplément 1889)",
+  "FORSKÅL": "P. Forskål, Flora Aegyptiaco-Arabica",
+  "EN.": "Elias Nisibenus, in: Lagarde, Praetermissorum libri duo (Göttingen 1879)",
+  "HUNT.": "Cod. Huntington CLXX der Bodleiana (bei Payne Smith verarbeitet)",
+  "BJ.": "Ben Jehuda, Millon (Thesaurus totius Hebraitatis)",
+  "Suk.": "Traktat Sukka",
+  "Audo": "Syr.-arab. WB. Mossoul I. II. 1897",
+  "FRAENKEL": "S. Fraenkel, Die aramäischen Fremdwörter im Arabischen",
+  "JASTROWS": "M. Jastrow, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature",
+  "Apoc.": "Apokalypse",
+  "PERLES": "Kalman Avigdor Perle, Sefer Oṣar lĕšōn ḥakkāmīm. Warschau 1900",
+  "BACHERS": "W. Bacher (T. = Die Agada der Tannaiten; P. = Die Agada der palästinensischen Amoräer)",
+  "FISCHER-BENZON": "R. von Fischer-Benzon, Altdeutsche Gartenflora",
+  "Maim.": "Maimonides",
+  "Mech.": "Mechilta",
+  "K.": "Kohut, Aruch (completum)",
+  "Arch.": "S. Krauss, Talmudische Archäologie",
+  "B. r.": "Bereschit rabba",
+  "THEODOR": "J. Theodor, Bereschit Rabba mit kritischem Apparat und Kommentar",
+  "PREUSS": "Julius Preuss, Biblisch-talmudische Medizin (Berlin 1911)",
+  "LATTES": "M. Lattes, Saggio di giunte al lessico talmudico. Torino 1879",
+  "M. Till.": "Midrasch Tehillim",
+  "BUBER": "S. Buber (Herausgeber von Midrasch-Ausgaben)",
+  "BACHER P.": "W. Bacher (T. = Die Agada der Tannaiten; P. = Die Agada der palästinensischen Amoräer)",
+  "Ber.": "Traktat Berachot",
+  "ROSENMÜLLER": "E. F. K. Rosenmüller, Biblische Naturgeschichte (Handbuch der biblischen Altertumskunde IV)",
+  "STEINSCHNEIDER": "M. Steinschneider, Heilmittelnamen der Araber (WZKM XI–XII)",
+  "ZfS.": "Zeitschrift für Semitistik und verwandte Gebiete",
+  "ASCHERSON": "P. Ascherson (mit G. Schweinfurth: Illustration de la flore d’Égypte)",
+  "DÄHNHARDT": "O. Dähnhardt, Natursagen",
+  "BROCKELMANN": "C. Brockelmann, Lexicon Syriacum",
+  "SCHECHTER": "S. Schechter (Ausgabe der Abot de-Rabbi Natan)",
+  "Gaon Lyck": "Tĕšūbōt ha-gĕōnīm, ed. Mĕḳīṣē nirdāmīm mit Anm. von S. Buber. Lyck 1864",
+  "RDK.": "R. David Kimchi",
+  "LENZ": "H. O. Lenz, Botanik der alten Griechen und Römer",
+  "ns.": "neusyrisch",
+  "BECKMANN": "Johann Beckmann, Beyträge z. Gesch. der Erfindungen 1-4. Leipzig 1782-1799",
+  "Jalk.": "Jalkut Schimoni",
+  "ZA.": "Zeitschrift für Assyriologie",
+  "Bem. r.": "Bemidbar rabba",
+  "BACHER T.": "W. Bacher (T. = Die Agada der Tannaiten; P. = Die Agada der palästinensischen Amoräer)",
+  "MUSIL": "A. Musil, Arabia Petraea III",
+  "JASTROW": "M. Jastrow, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature",
+  "Bm.": "Traktat Baba mezia",
+  "CARDAHI": "G. Cardahi, Al-Lobab, syrisch-arabisches Wörterbuch",
+  "LEVY": "J. Levy, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim",
+  "LAG.": "P. de Lagarde (gA. = Gesammelte Abhandlungen)",
+  "B. r. p.": "B. r. p., ed. Theodor und Albeck. Berlin 1912 ff",
+  "Hg.": "Halachot gedolot",
+  "KOHUT": "A. Kohut, Aruch completum",
+  "SANDERS": "D. Sanders, Wörterbuch der deutschen Sprache",
+  "Abot Natan": "Abot Natan, ed. Schechter, Wien 1887",
+  "NEUBAUER": "A. Neubauer, La géographie du Talmud",
+  "MT.": "Midrasch Tannaim, ed. D. Hoffmann",
+  "KÖHLER": "Carl Sylvio Köhler, Das Tierleben im Sprichwort. Leipzig 1881",
+  "LEUNIS": "J. Leunis, Synopsis der Pflanzenkunde",
+  "BUSCHAN": "G. Buschan, Vorgeschichtliche Botanik der Cultur- und Nutzpflanzen der alten Welt",
+  "HROZNÝ": "F. Hrozný, Das Getreide im alten Babylonien",
+  "KÖRNICKE": "F. Körnicke und H. Werner, Handbuch des Getreidebaues",
+  "DE CANDOLLE": "A. de Candolle, Origine des plantes cultivées",
+  "SPRENGEL": "K. Sprengel (Ausgabe des Dioskurides)",
+  "WELLMANN": "M. Wellmann (Ausgabe des Dioskurides)",
+  "VOGELSTEIN": "H. Vogelstein, Die Landwirtschaft in Palästina zur Zeit der Mišnah",
+  "BERGGREN": "J. Berggren, Guide français-arabe vulgaire (Upsala 1844)",
+  "AUDO": "Th. Audo, syrisches Wörterbuch (Mossul 1897)",
+  "AARONSOHN": "A. Aaronsohn, Agricultural and Botanical Explorations in Palestine",
+  "Sha": "M. Steinschneider, Heilmittelnamen der Araber (WZKM XI–XII)",
+  "Bṭ.": "Ibn al-Baiṭār, Heil- und Nahrungsmittel",
+  "syr.": "syrisch",
+  "BRUN": "J. Brun, Dictionarium Syriaco-Latinum",
+  "assyr.": "assyrisch",
+  "HOLMA": "H. Holma, Kleine Beiträge zum assyrischen Lexikon (Helsinki 1912)",
+  "GA.": "Gutachten (Responsum)",
+  "jüd.-aram.": "jüdisch-aramäisch",
+  "TSCHIRCH": "A. Tschirch, Handbuch der Pharmakognosie",
+  "TSCHIRCHS": "A. Tschirch, Handbuch der Pharmakognosie",
+  "VULLERS": "J. A. Vullers, Lexicon Persico-Latinum etymologicum",
+  "MEYERHOF": "M. Meyerhof, Der Bazar der Drogen und Wohlgerüche in Kairo",
+  "OKEN": "L. Oken, Allgemeine Naturgeschichte für alle Stände",
+  "GUIGUES": "Guigues, Le livre de l’art du traitement de Najm ad-Dyn Mahmoud (Beyrouth 1903)",
+  "KRONER": "H. Kroner (Ausgaben und Übersetzungen der medizinischen Schriften des Maimonides)",
+  "KÜCHLER": "Küchler, Assyrisch-babylonische Medizin 1904",
+  "Kl.": "Klagelieder",
+  "LAA.": "Lesarten",
+  "BUDGE": "E. A. W. Budge, Syrian Anatomy, Pathology and Therapeutics or The Book of Medicines",
+  "VENETIANER": "L. Venetianer, Asaf Judaeus, der aelteste medizinische Schriftsteller in hebraeischer Sprache",
+  "WOENIG": "F. Woenig, Die Pflanzen im alten Aegypten",
+  "POST": "G. E. Post, Flora of Syria, Palestine and Sinai",
+  "DINSMORE": "J. E. Dinsmore, Die Pflanzen Palästinas (Leipzig 1911)",
+  "LUNCZ": "A. M. Luncz (Jerusalem, Jahrbuch; Luach Erez Israel)",
+  "Mow.": "Abu Mansur Muwaffak, Liber fundamentorum pharmacologiae",
+  "LANE": "E. W. Lane, An Arabic-English Lexicon",
+  "STRASBURGER": "E. Strasburger, Lehrbuch der Botanik für Hochschulen",
+  "MOELLER": "Jos. Moeller, Lehrbuch der Pharmakognosie (Wien 1906)",
+  "ENGLER-PRANTL": "A. Engler und K. Prantl, Die natürlichen Pflanzenfamilien",
+  "FRAAS": "C. Fraas, Synopsis plantarum florae classicae (Berlin 1870)",
+  "Kašef": "Kachef er-rumūz, übers. von Leclerc (Paris 1874), bei Steinschneider",
+  "HONIGBERGER": "J. M. Honigberger, Früchte aus dem Morgenlande (Wien 1851)",
+  "SCHLECHTENDAL": "D. F. L. von Schlechtendal und E. Hallier, Flora von Deutschland",
+  "Cardahi": "Al-lobab. Beirut 1887. Syr.-arab. WB",
+  "B. Hebr.": "Barhebraeus",
+  "DUKES": "Dukes, Rabbinische Blumenlese. Leipzig 1844",
+  "PERLE": "Kalman Avigdor Perle, Sefer Oṣar lĕšōn ḥakkāmīm. Warschau 1900",
+  "Syn.": "Ascherson und Graebner, Synopsis der mitteleuropäischen Flora",
+  "MEISSNER": "B. Meissner, Babylonische Pflanzennamen. ZA 6, 289",
+  "PHILBY": "H. St. J. B. Philby, The Heart of Arabia. A record of trapel of exploration by Philby. 1922. II. 309: Appendix II: Glossary of Arabic travel Terms used in this work",
+  "Üb.": "Übersetzung",
+  "FOUREAU": "F. Foureau, Essai de catalogue des noms arabes et berbères de quelques plantes etc. cult. en Algérie (Paris 1896)",
+  "BURTON": "Richard F. Burton, The Land of Midian (revisited), London 1879. I. II. Vol. II. Appendix IV.: Botany and a list of insects p. 273. Section I. Prof. D. Olivers List of dried plants presented by Captain Burton to the Herbarium, Royal Gardens, Kew, September 1879",
+  "Hunt.": "Cod. Huntington CLXX der Bodleiana (bei Payne Smith verarbeitet)",
+  "ASCHERSONS": "P. Ascherson (mit G. Schweinfurth: Illustration de la flore d’Égypte)",
+  "Ps.": "Psalmen",
+  "HROZNY": "F. Hrozný, Das Getreide im alten Babylonien",
+  "BOISSIER": "E. Boissier, Flora Orientalis",
+  "ENDLICHER": "Stephan Endlicher, Die Medizinal-Pflanzen der österreichischen Pharmakopöe (Wien 1842)",
+  "Eškōl": "Eškōl, ed. Auerbach, Halberstadt 1867 und ed. Albeck, Berlin 1910",
+  "Pes. r.": "Pesikta rabbati",
+  "Ned.": "Traktat Nedarim",
+  "mišn.": "mischnisch",
+  "MANDELKERN": "S. Mandelkern, Veteris Testamenti concordantiae",
+  "HARK": "A. Harkavy, Responsen der Geonim",
+  "RATNER": "B. Ratner, Ahawath Zion we-Jeruscholaim (Varianten und Ergänzungen zum Jerusalemer Talmud)",
+  "Az.": "Traktat Aboda sara",
+  "SchA.": "Schulchan Aruch",
+  "OCh.": "Orach Chajim",
+  "Rut r.": "Rut rabba",
+  "GRUNWALD": "M. Grunwald, Jahrbuch für jüdische Volkskunde (Berlin–Wien 1923)",
+  "FONCK": "L. Fonck, Streifzüge durch die biblische Flora",
+  "Ber. r.": "Bereschit rabba",
+  "LAGARDE": "P. de Lagarde (gA. = Gesammelte Abhandlungen)",
+  "LAGARDES": "P. de Lagarde (gA. = Gesammelte Abhandlungen)",
+  "Lgk.": "Langk. = B. Langkavel, Botanik der späteren Griechen. Berlin 1866",
+  "DUVAL-BERTHELOT": "M. Berthelot und R. Duval, La chimie au moyen âge II: L’alchimie syriaque",
+  "Enc. Jud.": "Encyclopaedia Judaica. Berlin",
+  "pal.-aram.": "palästinisch-aramäisch",
+  "HÜBSCHMANN": "H. Hübschmann, Armenische Grammatik",
+  "BHebr.": "Barhebraeus",
+  "BUDGES": "E. A. W. Budge, Syrian Anatomy, Pathology and Therapeutics or The Book of Medicines",
+  "Mal.": "Maleachi",
+  "J. Enc.": "The Jewish Encyclopedia",
+  "FRAENKELS": "S. Fraenkel, Die aramäischen Fremdwörter im Arabischen",
+  "Joßif Omez": "[ed. Brüder Michael] Frankfurt a. M. 1928",
+  "HILDESHEIMER": "J. Hildesheimer (Ausgabe der Halachot gedolot)",
+  "BARUCH LINDAU": "Baruch Lindau, Rēšīt limmūdīm. Berlin 1788",
+  "HOOPS": "Johannes Hoops, Waldbäume und Kulturpflanzen im germanischen Altertum. Straßburg 1905",
+  "Dt.": "Deuteronomium",
+  "Hild.": "Ausgabe Hildesheimer",
+  "AUGAPFEL": "J. Augapfel, Babylonische Rechtsurkunden aus der Regierungszeit Artaxerxes I. und Darius II.",
+  "ASHER": "A. Asher (Ausgabe der Reisen des Benjamin von Tudela)",
+  "PJB.": "Dalman, Palästinajahrbuch",
+  "REINHARDT": "L. Reinhardt, Kulturgeschichte der Nutzpflanzen",
+  "JD.": "Jore Dea",
+  "WIEDEMANN": "E. Wiedemann, Beiträge zur Geschichte der Naturwissenschaften",
+  "BUXTORF": "J. Buxtorf, Lexicon Chaldaicum, Talmudicum et Rabbinicum",
+  "LANGKAVEL": "B. Langkavel, Botanik der späteren Griechen (Berlin 1866)",
+  "L. Löw gS": "Leopold Löw, Gesammelte Schriften I-V. Szeged 1889-1900",
+  "JQR": "Jewish Quarterly Review",
+  "LANGK": "B. Langkavel, Botanik der späteren Griechen (Berlin 1866)",
+  "n. pr. m.": "nomen proprium masculinum (männlicher Eigenname)",
+  "Maase Tobia": "Tobijja ha-Kohen, ~~. Venedig 1707",
+  "AARONSOHNS": "A. Aaronsohn, Agricultural and Botanical Explorations in Palestine",
+  "Ibn Awwām": "Ibn Awwām, ed. Clement-Mullet",
+  "KÖRNICKES": "F. Körnicke und H. Werner, Handbuch des Getreidebaues",
+  "SCHWEINFURTHS": "G. Schweinfurth, Arabische Pflanzennamen aus Aegypten, Algerien und Jemen (auch: Im Herzen von Afrika)",
+  "Mak.": "Traktat Makkot",
+  "TENDLAU": "Abr. Tendlau, Sprichwörter und Redensarten deutsch-jüdischer Vorzeit. Frankfurt a. M. 1860",
+  "Benjacob": "~, Ozar Ha-Sepharim, Wilna 1880",
+  "B. J.": "Bet Josef (Josef Karo, Kommentar zum Tur)",
+  "ALBECK": "Ch. Albeck, Das Buch der Jubiläen und die Halacha",
+  "Pritzel und Jessen": "Pritzel und Pritzel, Die deutschen Volksnamen der Pflanzen. 2. Aufl. Leipzig 1882",
+  "SARRE-HZFLD": "Sarre–Herzfeld, Archäologische Reise IV, Anhang: Herbaraufnahme; E. Herzfeld, Herbaraufnahmen aus Ḳalʿat Šerḳaṭ-Assur (OLZ-Beiheft, Berlin 1908)"
+ },
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "I",
+  "section": 4806,
+  "title": "Graminaceae",
+  "pages": [
+   658,
+   659,
+   660,
+   661,
+   662,
+   663,
+   664,
+   665,
+   666,
+   667,
+   668,
+   669,
+   670,
+   671,
+   672,
+   673,
+   674,
+   675,
+   676,
+   677,
+   678,
+   679,
+   680,
+   681,
+   682,
+   683,
+   684,
+   685,
+   686,
+   687,
+   688,
+   689,
+   690,
+   691,
+   692,
+   693,
+   694,
+   695,
+   696,
+   697,
+   698,
+   699,
+   700,
+   701,
+   702,
+   703,
+   704,
+   705,
+   706,
+   707,
+   708,
+   709,
+   710,
+   711,
+   712,
+   713,
+   714,
+   715,
+   716,
+   717,
+   718,
+   719,
+   720,
+   721,
+   722,
+   723,
+   724,
+   725,
+   726,
+   727,
+   728,
+   729,
+   730,
+   731,
+   732,
+   733,
+   734,
+   735,
+   736,
+   737,
+   738,
+   739,
+   740,
+   741,
+   742,
+   743,
+   744,
+   745,
+   746,
+   747,
+   748,
+   749,
+   750,
+   751,
+   752,
+   753,
+   754,
+   755,
+   756,
+   757,
+   758,
+   759,
+   760,
+   761,
+   762,
+   763,
+   764,
+   765,
+   766,
+   767,
+   768,
+   769,
+   770,
+   771,
+   772,
+   773,
+   774,
+   775,
+   776,
+   777,
+   778,
+   779,
+   780,
+   781,
+   782,
+   783,
+   784,
+   785,
+   786,
+   787,
+   788,
+   789,
+   790,
+   791,
+   792,
+   793,
+   794,
+   795,
+   796,
+   797,
+   798,
+   799,
+   800,
+   801,
+   802,
+   803,
+   804,
+   805,
+   806,
+   807
+  ],
+  "itkin_srefs_count": 1000,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+ }
+}
