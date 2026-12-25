@@ -11,9 +11,82 @@ with the text cited, words without an explanation.
 
 | Section | Pages | Corrections in the German | Open places |
 | --- | --- | --- | --- |
+| Iridaceae (Iris Family): Iris and Saffron | 1–28 | 60 | 23 |
 | Juglandaceae (Walnut Family), with Nutmeg | 29–64 | 74 | 67 |
 | Lauraceae (Laurel Family) | 107–124 | 68 | 32 |
-| Total | | 142 | 99 |
+| Total | | 202 | 122 |
+
+## Iridaceae (Iris Family): Iris and Saffron (pp. 1–28)
+
+- p. 2, ¶9: `ܐܝܪܝܣܐ[?], ܐܝܪܝܣܘ[?]`: The print has ܐܝܪܝܣܐ, ܝܪܝܣ; Bar Bahlul col. 851 has both forms. Corrected in the German: `ܐܝܪܝܣܐ[?], ܐܝܪܝܣܘ[?] -> ܐܝܪܝܣܐ, ܝܪܝܣ`.
+- p. 3, ¶16: `ܐܝܪܘܣܐ (nur`: The print has resh with two dots and no waw. The English has the right form. Corrected in the German: `ܐܝܪܘܣܐ (nur -> ܐܝܪ̈ܣܐ (nur`.
+- p. 4, ¶19: `BB. ܥܩܪܐ ܕܫܘ̈ܫܢܐ ܫܡܝܢܝܐ[?]`: The last word in the print is ܩܘ̈ܢܐܬܐ (blue); the first has the plural dots. Corrected in the German: `BB. ܥܩܪܐ ܕܫܘ̈ܫܢܐ ܫܡܝܢܝܐ[?] -> BB. ܥܩܪ̈ܐ ܕܫܘ̈ܫܢܐ ܩܘ̈ܢܐܬܐ`.
+- p. 4, ¶19: `ܐܝܪܘܣ ܘܐܝܟ[?] ܡܠܠ[?] ܠܐܣܡܘܣܐ[?]`: Other words in the print: purple and inclining a little to blackness. Corrected in the German: `ܐܝܪܘܣ ܘܐܝܟ[?] ܡܠܠ[?] ܠܐܣܡܘܣܐ[?] -> ܐܪܓܘܢܝܢ ܘܨܠܝܢ ܩܠܝܠ ܠܐܘܟܡܘܬܐ`.
+- p. 4, ¶22: `ܩܣܘܪܝܣ, ܐܘܩܣܝܪܝܣ[?]`: The print has kaph in both words. Corrected in the German: `ܩܣܘܪܝܣ, ܐܘܩܣܝܪܝܣ[?] -> ܟܣܘܪܝܣ, ܐܘܟܣܝܪܝܣ`.
+- p. 4, ¶22: `tr. ܩܣܘܪܝܣ — ܩܣܘܪܝܕܐ`: The print has kaph in both words. Corrected in the German: `tr. ܩܣܘܪܝܣ — ܩܣܘܪܝܕܐ -> tr. ܟܣܘܪܝܣ — ܟܣܘܪܝܕܐ`.
+- p. 4, ¶23: `ܣܦܣܝܪܐ[?]`: The print has ܣܝܦܘܢܐ. Corrected in the German: `ܣܦܣܝܪܐ[?] -> ܣܝܦܘܢܐ`.
+- p. 4, ¶23: `סִיפוֹן`: The print has tsere under the samekh. Corrected in the German: `סִיפוֹן -> סֵיפוֹן`.
+- p. 4, ¶23: `tr. ܩܣܝܦܝܘܢ[?]`: The print has kaph. Corrected in the German: `tr. ܩܣܝܦܝܘܢ[?] -> tr. ܟܣܝܦܝܘܢ`.
+- p. 4, ¶23: `605) ܩܣܝܦܝܘܢ[?], ܩܣܝܦܐܝܘܢ[?]`: The print has ܟܣܦܘܢ, ܟܣܐܣܘܢ. Corrected in the German: `605) ܩܣܝܦܝܘܢ[?], ܩܣܝܦܐܝܘܢ[?] -> 605) ܟܣܦܘܢ, ܟܣܐܣܘܢ`.
+- p. 4, ¶23: `ܦܠܣܓܢܘܢ[?]`: The print has ܟܐܫܓܢܘܢ. Corrected in the German: `ܦܠܣܓܢܘܢ[?] -> ܟܐܫܓܢܘܢ`.
+- p. 4, ¶23: `ܚܘܪܐܕܘܠܝܘܢ[?]`: The print has kaph at the beginning. Corrected in the German: `ܚܘܪܐܕܘܠܝܘܢ[?] -> ܟܘܪܐܕܘܠܝܘܢ`.
+- p. 5, ¶30: `ܘܓ, وج`: The print has sadhe, as in volume I, Araceae. Corrected in the German: `ܘܓ, وج -> ܘܨ, وج`.
+- p. 7, ¶70: `<i>sēf el-ghrāb</i>¹)`: So in the print: the mark points once more to note 1 of p. 7.
+- p. 7, ¶77: `<i>Ather. Öle</i>`: So in the print; Äther. Öle is meant.
+- p. 8, ¶77: `Chedidonium maius`: So in the print; Chelidonium is meant. The English has Chelidonium.
+- p. 9, ¶83: `<i>kurkᵉma̱</i>`: The print has a long a; the mark under it is a blot. Corrected in the German: `<i>kurkᵉma̱</i> -> <i>kurkᵉmā</i>`.
+- p. 9, ¶83: `كركِما[?]`: No vowel in the print; the ر is damaged. Corrected in the German: `كركِما[?] -> كركما`.
+- p. 10, ¶83: `ܟܪܟܘܙܐ BA`: The print has resh; so also Payne Smith col. 1829. The English has the right form. Corrected in the German: `ܟܪܟܘܙܐ BA -> ܟܪܟܘܪܐ BA`.
+- p. 10, ¶84: `ܡܟܪܟܡܬܐ[?] ܕܒܝܥܬܐ[?]`: The print has ܡܟܪܟܡܬ ܓܘܢܐ (saffron-yellow in color). In Bar Bahlul the words stand at col. 852, n. 22, in the entry on jaundice; see note 1d. Corrected in the German: `ܡܟܪܟܡܬܐ[?] ܕܒܝܥܬܐ[?] -> ܡܟܪܟܡܬ ܓܘܢܐ`.
+- p. 10, ¶85: `כַרְכְּמִי[?]`: The print has kubutz under the second kaf and dagesh in the mem. Corrected in the German: `כַרְכְּמִי[?] -> כַרכֻמִּי`.
+- p. 10, ¶85: `כרכְּמִית[?]`: As above. Corrected in the German: `כרכְּמִית[?] -> כרכֻמִּית`.
+- p. 10, ¶85: `ܡܚܘܪ[?] ܘܣܥܘ[?] ܘܡܟܪܟܡ[?]`: The print has ܡܚܘܪ ܓܘܢܗ ܘܟܪܟܡ. Payne Smith col. 1830 has ܘܡܟܪܟܡ as the last word. Corrected in the German: `ܡܚܘܪ[?] ܘܣܥܘ[?] ܘܡܟܪܟܡ[?] -> ܡܚܘܪ ܓܘܢܗ ܘܟܪܟܡ`.
+- p. 11, ¶85: `ܟܘܪܟܡܢܘܬܐ[?]`: The print has no nun; the addendum in vol. IV has kurkĕmūtā. Corrected in the German: `ܟܘܪܟܡܢܘܬܐ[?] -> ܟܘܪܟܡܘܬܐ`.
+- p. 11, ¶87: `j. Bb. II 15ᵃ`: So in the print. The passage is in chapter V (5:1); see note 1f.
+- p. 13, ¶93: `קרוג׳ dazu`: No geresh in the print. Corrected in the German: `קרוג׳ dazu -> קרוג dazu`.
+- p. 14, ¶96: `<i>kuḥlā,</i> das tief`: The print has ḳuḥlā here, with a dot under the k; in para 95 it has kuḥlā. Corrected in the German: `<i>kuḥlā,</i> das tief -> <i>ḳuḥlā,</i> das tief`.
+- p. 14, ¶97: `Jos. Trani`: So in the print; Jes. (Isaiah) di Trani is meant. See note 1h.
+- p. 15, ¶99: `ܟ̄ ܕܪܝܫܩܐ[?]`: The print has no yod after the resh. Corrected in the German: `ܟ̄ ܕܪܝܫܩܐ[?] -> ܟ̄ ܕܪ̈ܫܩܐ`.
+- p. 15, ¶103: `ܙܪܥܐ[?] ܕܘܪܕܐ[?]`: The print has ܪܫܩܐ ܕܘܪܕܐ. Corrected in the German: `ܙܪܥܐ[?] ܕܘܪܕܐ[?] -> ܪܫܩܐ ܕܘܪܕܐ`.
+- p. 15, ¶103: `<i>rēšāḳā</i>`: Löw corrects this himself to rĕšāḳā (vol. IV, p. 590 = note 25 of this chapter). The transcription hangs that note at the head of the page; it belongs to this word.
+- p. 7, ¶71: `südlich von Hebron (14, 219)`: So in the print; p. 1 has 14, 1100 for the same region (Kurnub), and 219 stands just before for vol. 16. Ritter was not compared. See note 1b.
+- p. 10, ¶84: `Jalk. Kön. I 176 f. 28ᵃ: <i>mᵉkurkāmīn</i>`: The place is right (Abraham and Isaac, 'their faces'), but the text on disk has מתכרמין there, not mekurkamin.
+- p. 18, ¶112: `B<small>OETTCHER</small>`: So in the print; the author of the Josephus lexicon is G. Boettger. The English has the right name.
+- p. 20, ¶127: `Leket jōšer I 19`: So in the print, but the passage on saffron in the ten days of repentance is on p. 129 of Freimann's edition (page image read); p. 19 has nothing on saffron. The English keeps 19, with translator's note.
+- p. 21, ¶132: `ܡܪܘܘܐ [?] ܘܐ [?]`: The print has dia kroka (two words). Corrected in the German: `ܡܪܘܘܐ [?] ܘܐ [?] -> ܕܝܐ ܩܪܘܩܐ`.
+- p. 21, ¶133: `ܟ̄ ܟܟܡܐ [?]`: The print has the word 'prepared' = Arabic ma'mul. Corrected in the German: `ܟ̄ ܟܟܡܐ [?] -> ܟ̄ ܥܒܝܕܐ`.
+- p. 21, ¶133: `ܟ̄ ܘ̇ دواز [?]`: The print has the Syriac for 'juice of saffron' (liqueur de safran). Corrected in the German: `ܟ̄ ܘ̇ دواز [?] -> ܥܨܪܐ ܕܟ̄`.
+- p. 21, ¶133: `ܩܪܘܩܘܡܓܡܐ [?] = ܟ̄ ܡܥܡܕܐ [?]`: The first word has no waw after resh in the print; the second is 'macerated' (safran macéré). Corrected in the German: `ܩܪܘܩܘܡܓܡܐ [?] = ܟ̄ ܡܥܡܕܐ [?] -> ܩܪܩܘܡܓܡܐ = ܟ̄ ܡܡܕܟܐ`.
+- p. 21, ¶133: `ܕܩܪܘܩܘܡܓܡܐ [?]`: The print has the form with initial kaph; Löw corrects it to qoph. Corrected in the German: `ܕܩܪܘܩܘܡܓܡܐ [?] -> ܟܪܘܩܡܓܡܐ`.
+- p. 21, ¶133: `ܡ̄ܩ [?]`: The print has only qoph with a line above ('read q'). Corrected in the German: `ܡ̄ܩ [?] -> ܩ̄`.
+- p. 22, ¶134: `ܟܣܠܐ [?] ܪܛܝܒܐ [?]`: The print has kohl (eye salve), as the sense demands; the second word is right. Corrected in the German: `ܟܣܠܐ [?] ܪܛܝܒܐ [?] -> ܟܚܠܐ ܪܛܝܒܐ`.
+- p. 22, ¶135: `ܟ̄ ܩܠܝܩܝܐ [?]`: The print has a yod after the first qoph. Corrected in the German: `ܟ̄ ܩܠܝܩܝܐ [?] -> ܟ̄ ܩܝܠܝܩܝܐ`.
+- p. 23, ¶141: `256 + 240 = 1496`: So in the print: slip for 256 + 1240; and כרכם for כרכום (286). Translator's note.
+- p. 24, ¶145: `رقون [?]`: The print has fa, not qaf; Vullers II 47 also has this form beside the other. Corrected in the German: `رقون [?] -> رفون`.
+- p. 25, ¶148: `ʾab̄jaḏ`: The print has no line on b. Corrected in the German: `ʾab̄jaḏ -> ʾabjaḏ`.
+- p. 26, ¶159: `ܘܪܫ [?], ܘܪܣ [?]`: The print has two other spellings. Corrected in the German: `ܘܪܫ [?], ܘܪܣ [?] -> ܘܐܪܫ, ܘܪܘܫ`.
+- p. 26, ¶159: `ܘܪܫܐ [?] ܡܫܓܢܐ [?]`: The second word is 'roasted' in the print (wars chauffé). Corrected in the German: `ܘܪܫܐ [?] ܡܫܓܢܐ [?] -> ܘܪܫܐ ܡܛܘܝܐ`.
+- p. 26, ¶160: `Sanʿā`: The print has a dot under S. Corrected in the German: `Sanʿā -> Ṣanʿā`.
+- p. 27, ¶165: `ܦܘܿܠܓܣܐ[?], ܦܘܼܠܓܣܐ[?]`: The third letter is ayin (shorter than the lamadh before it), not kaph. Payne Smith, col. 2147, has the word from Lex. Adl. ('lignum croceum quo infectores utuntur') between the words in m-l-ayin. Vowels in the print: a in the first form; u, a in the second. Corrected in the German: `ܦܘܿܠܓܣܐ[?], ܦܘܼܠܓܣܐ[?] -> ܡܰܠܥܣܐ, ܡܽܠܰܥܣܐ`.
+- p. 28, ¶166: `(ܣܦܪܐ[?] زرشک`: The print has the Persian word in Syriac letters. The closing bracket is missing in the print; the English closes it after 'gold?'. The bracket '(mit der Platane' is not closed in the print either. Corrected in the German: `(ܣܦܪܐ[?] زرشک -> (ܙܪܫܩ زرشک`.
+- p. 28, ¶167: `782) ܦܓܪܐ`: The print has ayin. Corrected in the German: `782) ܦܓܪܐ -> 782) ܦܥܪܐ`.
+- p. 28, ¶167: `ܦܓܪ̈ܐ[?]`: So in the print and in Payne Smith, col. 3203. Corrected in the German: `ܦܓܪ̈ܐ[?] -> ܦܥܪܬܐ`.
+- p. 2, note 4: `אירזו[?]`: The print has four letters, the second damaged; Tosefta Sheviit 5:4 has והאורז. Corrected in the German: `אירזו[?] -> אורז`.
+- p. 4, note 7: `ܩܣܢܬܝܘܢ[?] = ܩܣܝܦܝܘܢ[?]`: Both words begin with pe in the print; the second is phasganion, as the note says. Corrected in the German: `ܩܣܢܬܝܘܢ[?] = ܩܣܝܦܝܘܢ[?] -> ܦܣܢܬܝܘܢ = ܦܣܓܢܝܘܢ`.
+- p. 9, note 17: `ܩܘܪܩܘܡ[?] ܐܢܬܘܪܘܣ[?]`: The first word is kroko with two dots on resh (Bar Bahlul, col. 1837: kroko = kurkema, zaʿfarān). The second is as given in the print (alaph, nun, yod, resh, pe, waw, semkath), but it was not found in Payne Smith nor in Bar Bahlul (cols. 207-210, 1837), so its [?] stays. Corrected in the German: `ܩܘܪܩܘܡ[?] ܐܢܬܘܪܘܣ[?] -> ܩܪ̈ܘܩܘ ܐܢܝܪܦܘܣ[?]`.
+- p. IV p. 520, note 22: `M. Abr. OḤ. 455, 9`: So in the print; in the text on disk the remark on saffron is at 455:19. Translator's note.
+- p. 22, note 32: `כרכום שחוק`: The print has final pe. Corrected in the German: `כרכום שחוק -> כרכום שחוף`.
+- pp. IV p. 520-521, note 27: `18 Z. 14`: The text of this addendum stands on vol. IV p. 521: not compared.
+- p. IV p. 521, note 29: ``: addendum, vol. IV p. 521: not compared
+- p. IV p. 521, note 31: ``: addendum, vol. IV p. 521: not compared
+- p. IV p. 521, note 33: ``: addendum, vol. IV p. 521: not compared
+- p. IV p. 521, note 35: ``: addendum, vol. IV p. 521: not compared
+- p. IV p. 521, note 36: ``: addendum, vol. IV p. 521: not compared
+- p. IV p. 521, note 38: ``: addendum, vol. IV p. 521: not compared
+- p. 17, ¶112: `Thomson, Loca sancta`: So in the print; the author is P. Thomsen. The English has the right name.
+- p. 17, ¶111: `KAMPFMEYER`: So in the print; the author is Kampffmeyer. The English has the right name.
+- p. 13, note 23: `SCHLOSSBERG 9 s`: So in the print, a clear letter s; its meaning is not clear (perhaps '9 f.' or a line number). Halakhot Pesukot, ed. Schlossberg, is not on disk. The English keeps it.
+- p. 24, ¶145: `aber B.: (Cast. bei Men.)`: So in the print; the abbreviation B. is not resolved. The English keeps it.
 
 ## Juglandaceae (Walnut Family), with Nutmeg (pp. 29–64)
 
