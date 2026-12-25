@@ -1,0 +1,78 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 12,
+   "para": 1,
+   "text": "Phytolaccaceae. [p. 12]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 12,
+   "para": 2,
+   "text": "U<small>PHOF</small> 165. Aus Amerika stammende Pflanzen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 12,
+   "para": 3,
+   "text": "1. P. decandra L., Gemeine Kermesbeere."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 12,
+   "para": 3,
+   "text": "In Palästina wie in Südeuropa verwildert, z. B. Schuttplätze bei Jaffa und sonst, B<small>ORNM</small>. 84."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 12,
+   "para": 4,
+   "text": "Arabisch: AS. 125 S. 36 <i>ṣabbāgha</i>, in Palästina: <i>chuṭūṭ el-abāza</i>, <i>ḥumra</i>, <i>ṣabgha</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 12,
+   "para": 5,
+   "text": "2. P. dioica L., in Palästina kultiviert und verwildert z. B. in Jaffa in Gärten, B<small>ORNM</small>. 84. In Egypten AS. 125: <i>tūt</i>, S. 36: <i>šumra</i>, in Nordostalgerien <i>ʿaḳḳār</i> S. 222."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 12,
+   "para": 6,
+   "text": "3. P. pruinosa Fenzl im Amanus. P."
+  }
+ ],
+ "notes": [],
+ "abbrevs": {
+  "BORNM.": "Jos. Bornmüller, Ein Beitrag zur Kenntnis der Flora von Syrien und Palästina (Zool.-Bot. Ges. Wien 1898)",
+  "AS.": "Ascherson und Schweinfurth, Illustration de la flore d’Égypte (Le Caire 1887, Supplément 1889)"
+ },
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "III",
+  "section": 79,
+  "title": "Phytolaccaceae",
+  "pages": [
+   12
+  ],
+  "itkin_srefs_count": 0,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+ }
+}

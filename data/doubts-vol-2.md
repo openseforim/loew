@@ -45,10 +45,10 @@ with the text cited, words without an explanation.
 | Papaveraceae (Poppy Family) | 363–375 | 53 | 27 |
 | Papilionaceae (Legume Family), 1: Acacia | 376–393 | 58 | 28 |
 | Papilionaceae (Legume Family), 2: The Carob | 393–407 | 24 | 32 |
-| Papilionaceae (Legume Family), 3: Cassia, Tamarind, Camelthorn | 407–419 | 53 | 12 |
+| Papilionaceae (Legume Family), 3: Cassia, Tamarind, Camel Thorn | 407–419 | 53 | 12 |
 | Papilionaceae (Legume Family), 4: Tragacanth, Chickpea, Licorice | 419–437 | 87 | 33 |
 | Papilionaceae (Legume Family), 5: Grass Pea and Lentil | 437–452 | 88 | 25 |
-| Papilionaceae (Legume Family), 6: Lupin, Lucerne, Broom | 452–473 | 61 | 17 |
+| Papilionaceae (Legume Family), 6: Lupine, Lucerne, Broom | 452–473 | 61 | 17 |
 | Papilionaceae (Legume Family), 7: Clover, Fenugreek, Vetch | 473–491 | 77 | 15 |
 | Papilionaceae (Legume Family), 8: The Broad Bean | 492–505 | 48 | 29 |
 | Papilionaceae (Legume Family), 9: Cowpea; Arabic Names | 505–523 | 42 | 20 |
@@ -1785,7 +1785,7 @@ with the text cited, words without an explanation.
 - p. 406, ¶64: `Sodschoten`: Gloss 'heartburn pods' from Sodbrennen; Lipschütz not checked.
 - p. 406, ¶64: `אלהארדבה`: so in the print; Löw corrects it to אלהארובה (vol. IV, p. 590; note 14). The German stays as printed; the English has the corrected word.
 
-## Papilionaceae (Legume Family), 3: Cassia, Tamarind, Camelthorn (pp. 407–419)
+## Papilionaceae (Legume Family), 3: Cassia, Tamarind, Camel Thorn (pp. 407–419)
 
 - p. 408, ¶7: `ܫܢܝܬܐ[?]; ܣܪܩܘܡܐ[?]`: So on the scan; the second word is also in the chapter Punicaceae (Bar Bahlul, p. 771). Corrected in the German: `ܫܢܝܬܐ[?] -> ܫܢܢܝܬܐ; ܣܪܩܘܡܐ[?] -> ܚܪܒܩܩܐ`.
 - p. 408, ¶10: `zu ܐܠܫܡܒܪ[?], ܐܠܫܘܡܒܘܪ[?]; Gleichung: ܐܠܫܡܒܪܝ[?] (ܐܠܫܡܒܪܝ[?], ܠܫܡܒܪܝ[?]) = ܙܘܣܛ[?] (ܐܘܣܛ[?]) = ܡܘܣܢܬܐ[?]; ܣܢܢ̈ܬܐ[?]`: So on the scan; compared with Payne Smith, col. 206. Corrected in the German: `zu ܐܠܫܡܒܪ[?], ܐܠܫܘܡܒܘܪ[?] -> zu ܐܠܝܩܒܪ, ܐܠܝܘܩܒܝܘܢ; Gleichung: ܐܠܫܡܒܪܝ[?] (ܐܠܫܡܒܪܝ[?], ܠܫܡܒܪܝ[?]) = ܙܘܣܛ[?] (ܐܘܣܛ[?]) = ܡܘܣܢܬܐ[?] -> Gleichung: ܐܠܝܩܒܪܘܢ (ܐܠܩܒܪܘܢ, ܠܝܩܒܪܘܢ) = ܕܝܘܛ (ܐܝܘܛ) = ܚܘܚܢܝܬܐ; ܣܢܢ̈ܬܐ[?] -> ܚܚܢܝ̈ܬܐ`.
@@ -2021,7 +2021,7 @@ with the text cited, words without an explanation.
 - p. 448, ¶73: `Azulaj, Birke Joßef`: Not checked: the part of Birkei Yosef on disk (corpora/wikisource) begins at Oraḥ Ḥayyim 670 and does not have 552.
 - p. 447, ¶71: `Semachoth 14`: The words are not in Semachot on disk; Löw himself says that he cites them from the Tur (Yoreh De'ah 378).
 
-## Papilionaceae (Legume Family), 6: Lupin, Lucerne, Broom (pp. 452–473)
+## Papilionaceae (Legume Family), 6: Lupine, Lucerne, Broom (pp. 452–473)
 
 - p. 453, ¶4: `ܟܪ̈ܥܐ[?] ܕܥܘܪܒܐ[?] (oder ܢܘ̈ܠ[?])`: The print reads ܟܪܥ ܩܪܘܢܐ (oder ܪܓܠ); Bar Bahlul, col. 1753, has both forms. Corrected in the German: `wörtlich: ܟܪ̈ܥܐ[?] ܕܥܘܪܒܐ[?] (oder ܢܘ̈ܠ[?]) -> wörtlich: ܟܪܥ ܩܪܘܢܐ (oder ܪܓܠ)`.
 - p. 453, ¶4: `zu ὀλόστεον: ܟܪ̈ܥܐ[?] ܕܥܘܪܒܐ[?]`: The print has the same two words here: ܟܪܥ ܩܪܘܢܐ. Corrected in the German: `ὀλόστεον: ܟܪ̈ܥܐ[?] ܕܥܘܪܒܐ[?] -> ὀλόστεον: ܟܪܥ ܩܪܘܢܐ`.

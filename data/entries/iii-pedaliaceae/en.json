@@ -1,0 +1,1439 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 1,
+   "para": 1,
+   "text": "<b>Pedaliaceae (Sesame Family).</b> [p. 1]^{1})^{2})"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 1,
+   "para": 2,
+   "text": "<i>Sesamum indicum</i> <span class=\"cit\">DC.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 3,
+   "text": "Combined from <i>S. indicum</i> and <i>S. orientale</i> <span class=\"cit\">L.</span>"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 1,
+   "para": 4,
+   "text": "Sesame."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 5,
+   "text": "<span class=\"cit\">Tschirch, vol. 2, p. 573.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 6,
+   "text": "Tschirch is inclined to place the original home of sesame in Mesopotamia and the lands that border on it to the east."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 6,
+   "text": "But it also seems possible, he says, that the cultivation of sesame began at several centers independently of one another."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 6,
+   "text": "According to an earlier view, its home was in India."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 6,
+   "text": "Tschirch is mistaken when he says that sesame seems to be missing from the Bible, for it really is missing."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 6,
+   "text": "When the <i>Pharmacographia</i>, which he cites, refers to Isa 28:17 [read 28:25, 27] for sesame, that is wrong, for the <i>ketzaḥ</i> that occurs there is without question black cumin, and in the Mishnah ¹⁸){tn:a} it is named beside sesame."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 6,
+   "text": "Guthe, in the Kautzsch Bible, has rendered the word arbitrarily as dill, but this is not a misunderstood Sanskrit <i>til</i> = sesame, as Tschirch would like to assume."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 6,
+   "text": "Before the Mishnaic period sesame cannot be traced in Jewish literature."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 6,
+   "text": "The rulings of the Mishnah that are influenced by agriculture reflect the conditions of the first century of the Common Era."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 6,
+   "text": "This follows from the mention of nut-peaches in Martial <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 32)</span> and from the Mishnaic name of many a kind of date, which is found again in Pliny <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 320)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 6,
+   "text": "The cultivation of sesame in Syria is attested by Columella, from his own observation, in the first century <span class=\"cit\">(Meyer, vol. 2, p. 63)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 6,
+   "text": "The oldest Jewish reports, too, do not come from an earlier period."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 7,
+   "text": "A further proof that the agricultural assumptions of the Mishnah rest on the conditions of the first century is offered by the fine kind of pear <i>crustuminum pirum</i> [Crustumine pear]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 1,
+   "para": 7,
+   "text": "Cato, who died in 149 BCE, does not yet know this kind; otherwise [p. 2] he would have named it along with the others in his chapter 7."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 7,
+   "text": "Virgil (died 19 BCE) mentions the <i>crustumina</i> <span class=\"cit\">(<i>Georgics</i> 2, 88)</span>. In Voss’s translation:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 8,
+   "text": ". . . nor do there blossom alike"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 9,
+   "text": "Syria’s and Crustuminum’s pear and the weighty fist-pear."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 10,
+   "text": "In the first century we meet it in Columella and Pliny, and in this century its introduction into Palestine and the formulation of the halakhah of the Mishnah that concerns it must have taken place."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 10,
+   "text": "(See below, Rosaceae, pear.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 11,
+   "text": "Similar proofs are offered by: a) <i>isatis</i> [woad], which appears in Dioscorides and Pliny and was cultivated in Palestine in the Mishnaic period;"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 12,
+   "text": "b) <i>melimela</i>, apples grafted on quinces, occur first in Varro, then in Horace and Martial."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 12,
+   "text": "From the same time comes their occurrence in Palestine in a Tannaitic source (<span class=\"cit\">Hehn, p. 250</span>. See Rosaceae, apple)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 13,
+   "text": "c) <i>Melopepones</i> [melons] appear in Italy first in Pliny <span class=\"cit\">(19, 67)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 13,
+   "text": "He tells the fable that in Campania a cucumber with the appearance of a quince had come into being by chance, and that it had a wonderful fragrance."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 13,
+   "text": "The Greek expression arose in Greek Campania (μῆλον = quince) and was later shortened in popular speech to <i>melo</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 13,
+   "text": "In Galen <i>mēlopepōn</i> is already frequent."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 13,
+   "text": "This Greek expression, too, cannot have reached Palestine before Pliny’s time."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 13,
+   "text": "Hehn <span class=\"cit\">(p. 319)</span> naturally does not believe Pliny’s fable, and has the melon reach the gardens of Naples from its Asian home in the course of the first century of the Common Era."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 13,
+   "text": "To Palestine it came only by way of Rome."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 14,
+   "text": "d) <i>Napus</i> occurs only from Columella, Pliny and Martial onward, and the Mishnaic נפוס, too, is not to be dated earlier."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 15,
+   "text": "e) Toward the middle of the first century BCE enterprising gardeners transplanted the peach and the apricot to Italy and were paid dearly for the first “Persian apples” that they obtained."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 15,
+   "text": "About the same time peaches — פרסקין — came to Palestine by Roman mediation, and they appear under this name in Mishnaic texts <span class=\"cit\">(Hehn, p. 431)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 16,
+   "text": "Sesame was probably first exported from India by sea, the route that the chief articles of world trade, the Indian spices, took as well."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 16,
+   "text": "Pliny calls it an Indian seed <span class=\"cit\">(v. Lippmann, vol. 1, p. 38)</span>, and the <i>Periplus</i> reports on the Indian export of sesame <span class=\"cit\">(pp. 52, 83, ed. Fabricius)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 2,
+   "para": 16,
+   "text": "Even today India exports much sesame, and [p. 3]^{1}) Saphir <span class=\"cit\">(<i>Even Sappir</i>, vol. 2, p. 44)</span> describes the pressing of oil from sesame as a source of livelihood of the Bene Israel in India."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 17,
+   "text": "The oldest known form of the word is Assyrian <i>shamashshammu</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 17,
+   "text": "Zimmern <span class=\"cit\">(<i>Akkadische Fremdwörter</i>, p. 56)</span> has overlooked the Mishnaic form <i>shumshum</i>, and of the descendants of the Assyrian word he mentions only the Aramaic, Arabic, Armenian, Greek-Latin and European forms <span class=\"cit\">(Küchler, <i>Beiträge zur assyrisch-babylonischen Medizin</i>, p. 105)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 18,
+   "text": "Von Oefele has made up for himself an Assyrian <i>sham shamni</i>, that is, oil plant, and has traced back to it Egyptian <i>shamshami</i>, “which in Egyptian mouths has lost the <i>n</i> sound.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 18,
+   "text": "In Coptic, he says, this became <i>semsem</i>,{tn:b} and to this form he wants to trace back the Arabic and the Greek-Latin form <span class=\"cit\">(Tschirch, vol. 1, p. 467; vol. 2, p. 573)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 18,
+   "text": "Brugsch has cited <i>shemshem</i> from an ancient Egyptian text (15th century BCE) <span class=\"cit\">(Muwaffaq, p. XXIV)</span>, but Woenig <span class=\"cit\">(p. 226)</span> maintains that the monuments are silent about sesame."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 18,
+   "text": "Schweinfurth writes to me about this on 25 April 1923: It is surprising that to this day we have to say that the ancient Egyptians did not know sesame. In 1886 Prof. Schiaparelli found a great quantity of empty, threshed-out capsules of <i>S. indicum</i> <span class=\"cit\">L.</span> in one of the rock tombs of Dra Abu el-Naga that he excavated; in later times, perhaps Greco-Roman, which cannot be determined, these tombs were used as storerooms. In the <span class=\"cit\"><i>Bulletin de l’Institut Égyptien</i>, 1886, p. 264</span>, I said about it: “<i>Aussi l’état de résistance dont la texture de ces restes fait preuve, ne parait pas plaider pour une haute antiquité</i>” [Moreover, the state of resistance that the texture of these remains shows does not seem to argue for a great antiquity]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 18,
+   "text": "A. de Candolle, indeed, also maintained that the Egyptians may not have known sesame before Theophrastus."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 18,
+   "text": "The spacious tomb halls of Dra Abu el-Naga near Thebes are thus to be cited as the only example of material finds from antiquity."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 18,
+   "text": "Unger interpreted a picture from the time of Ramesses III, in which the baker sprinkles a loaf with seeds, as showing sesame: an empty conjecture, since it is more likely a matter of coriander."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 18,
+   "text": "Sesame is much grown in Nubia and in the Sudan generally, but in Upper Egypt today no longer, only in Lower Egypt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 18,
+   "text": "For it is a summer crop, which in Upper Egypt is hardly worthwhile because of the laborious irrigation."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 19,
+   "text": "In Punic, Bochart <span class=\"cit\">(<i>Phaleg</i>, p. 841)</span> believed that he had found a <i>sisim</i> or <i>simsim</i>, sesame or poppy."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 3,
+   "para": 19,
+   "text": "For the horned poppy Dioscorides <span class=\"cit\">(vol. 1, p. 558, ed. Sprengel; vol. 2, p. 222, ed. Wellmann)</span> supposedly offers the Punic synonym <i>sisimaka</i>, which Bochart resolves into <i>shumshum ukkam</i>, black sesame, that is, [p. 4]^{1}) poppy."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 19,
+   "text": "Now <i>ukkam</i>, being specifically Aramaic, is very improbable here, and according to Wellmann’s apparatus the synonym does not read so at all, but:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 20,
+   "text": "a) σισσιμα[ν]σεσσα, σισιμασεσα, σισσιμασεσσα. So <i>ukkam</i> is out of the question."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 20,
+   "text": "Now λεοντοπέταλον (not <i>Leontice Leontopetalum</i> <span class=\"cit\">L.</span>, but the papaveraceous plant <i>Roemeria hybrida</i> <span class=\"cit\">DC.</span> = <i>Glaucium violaceum</i>, violet horned poppy) is called in Punic, according to Dioscorides <span class=\"cit\">(vol. 2, p. 109, ed. Wellmann)</span>, b) σισσιμανσεσσαδε (variant -λε, recorded by me from the manuscripts in <span class=\"cit\"><i>Aramäische Pflanzennamen</i>, p. 409</span>; in Pseudo-Apuleius: <i>gudubal, gudubbal</i>), which can hardly mean anything other than <i>shushman sade</i>, field ant, although here the Aramaic name for the ant is striking."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 20,
+   "text": "I consider both glosses identical, and sesame, which has only its oil content in common with the poppy, out of the question."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 21,
+   "text": "Bochart <span class=\"cit\">(p. 424)</span> is also wrong in having the Homeric town of Sesamos in Paphlagonia named by the Phoenicians after their supposed <i>shumshema</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 22,
+   "text": "Hebrew <i>shumshum</i>, plural <i>shumshemin</i>, Aramaic <i>shushma</i> is not connected with <i>shushmana</i>, ant."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 22,
+   "text": "The latter belongs to the root שמש <span class=\"cit\">(Nöldeke, <i>Syrische Grammatik</i>, § 27)</span>. The ant is not called <i>shushmana</i> “because it seeks to stay in the sun.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 22,
+   "text": "Still less was the transfer to sesame “caused by the similarity of poppy and sesame seeds to an anthill” <span class=\"cit\">(Sachs, vol. 2, p. 22)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 23,
+   "text": "Assyrian a) <i>shamashshammu</i> became Hebrew b) <i>shumshum</i>, Aramaic c) <i>shumshema</i>, d) <i>shushma</i> (also Mandaic, <span class=\"cit\">Nöldeke, <i>Mandäische Grammatik</i>, p. 338</span>; Armenian <i>shushmay</i>, <span class=\"cit\">Hübschmann</span>), e) <i>shishma</i> (<i>shishmak</i>, <span class=\"cit\">Vullers, Zend appendix</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 23,
+   "text": "To c) go back the Arabic forms f) <i>sumsum</i>, g) <i>simsim</i>, h) <i>simsum</i>, i) <i>semsem</i>, Mehri <i>simsēm</i> <span class=\"cit\">(Müller, Ḥadram., p. 106, line 13)</span>; to e) goes back Greek-Latin <i>sēsamon</i> with its European descendants. g) is given from Palestine by Dalman <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 30, p. 138)</span>, h) by Post."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 24,
+   "text": "g) h) i) are current in Egypt and elsewhere: <span class=\"cit\">Ascherson-Schweinfurth, p. 106; Schweinfurth, pp. 43, 154, 171</span>. A place name <i>sumsum</i>: <span class=\"cit\"><i>Zeitschrift des Deutschen Palästina-Vereins</i> 7, pp. 294, 296</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 24,
+   "text": "Modern Greek σησάμι, but also σουσάμι, and in Greek medical glossaries the transcribed Arabic σεμσεμ: <span class=\"cit\">Langkavel, p. 61; Fischer-Benzon, p. 96, note</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 4,
+   "para": 25,
+   "text": "Other Arabic names for sesame: جُلجُلان (from Indian <i>gingil</i>,{tn:c} <span class=\"cit\">Tschirch, vol. 2, p. 573</span>; <i>gingelin, gergelim</i>, in German also <i>Gergelimöl</i> [gergelim oil]). גלגלאן: <span class=\"cit\">Solomon ha-Yatom on Moed Katan 12, ed. Chajes, p. 58; Daiches, <i>Oil Magic</i>, p. 25</span>. According to <span class=\"cit\">Maimonides on Mishnah Tevul Yom 1:5</span>, in the Maghreb <i>al-juljulān</i>; [p. 5] <span class=\"cit\">Steinschneider, <i>Heilmittelnamen</i>, no. 456</span>. From this English <i>gingelly, sorgelin</i>, Spanish <i>aljonjoli</i>, אזונזורי <span class=\"cit\">(Kaleb Afendopulo, fol. 17b)</span>, Portuguese <i>gergelim, zirgelim</i>, Italian <i>giuggiolena</i>, French <i>jugoline</i>, Greek transcription τζουτζουλένην <span class=\"cit\">(Langkavel, p. 61)</span>, Latin Avicenna <i>iuiulen</i> <span class=\"cit\">(Steinschneider, <i>Heilmittelnamen</i>, no. 1057)</span>, <i>jiljil</i> <span class=\"cit\">(Müller, Ḥadram., p. 106, line 13)</span>. — جلجلان الحبشيّة [Abyssinian sesame], <span class=\"cit\">Steinschneider, <i>Heilmittelnamen</i>, no. 457</span>: black poppy. — جنجلان = حبّ السمنة, <span class=\"cit\">Dozy</span>; in <span class=\"cit\">Bar Bahlul</span> under a) ܐܕܢܝܬܐ and b) under ܬܢܘܡܐ, and here c) ܩܠܥܝ ܕܐܪܐܢ, variant ܕܕܐܢ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 25,
+   "text": "This is just as puzzling as a). <span class=\"cit\">Bar Bahlul, p. 514</span>, under ܓܪܓܪܝܢܓ, which probably belongs to <i>juljulān</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 25,
+   "text": "On a), <span class=\"cit\">Bar Ali</span>: ܟܫܘܒܐ ܕܫܘܫܡܢܐ [a kind of safflower] = ܡܒܙܝܓܝܢ, for which Duval, in the index <span class=\"cit\">(p. 226)</span>, conjectures موريكين."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 25,
+   "text": "On b) compare Artocarpaceae, <i>Cannabis</i>. — كُنْجُد, New Persian <i>kūnjut</i>, <span class=\"cit\">Leunis, § 665</span>: white sesame; <i>kunjut</i>, sesame oil, <span class=\"cit\">Ritter, vol. 11, p. 527</span>. <i>Kuntschuksamen</i> [<i>kunjut</i> seed], <span class=\"cit\">Tschirch, loc. cit.</span>; Persian and Turkish <i>kunjut</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 26,
+   "text": "Today sesame is cultivated in the warm regions of both hemispheres."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 26,
+   "text": "Its cultivation in Mesopotamia is already attested by Herodotus."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 26,
+   "text": "According to Berossus, too, Babylonia produces sesame <span class=\"cit\">(Hrozný, <i>Das Getreide im alten Babylonien</i>, p. 45)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 26,
+   "text": "The statement is confirmed in the Mishnaic period: Babylonia, it is said, knows only sesame oil ⁶)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 27,
+   "text": "In Palestine and Syria sesame grows today both cultivated and run wild (Post)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 27,
+   "text": "According to Baedeker it is planted in all Syria from Damascus northward, and it also occurs in the Jezreel Valley."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 27,
+   "text": "It grows on the coastal plain by Carmel, where it forms an important article of trade <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 30, p. 138; 31, p. 52)</span>, near Gaza <span class=\"cit\">(Edelstein, <i>Ha-Me’ammer</i>, p. 59)</span>, near Jericho <span class=\"cit\">(<i>Magyar Zsidó Szemle</i> 1916, p. 103; <i>Otzar Yisrael</i>, vol. 9, p. 43b)</span>, in the Hauran <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 9, p. 1; 21, p. 16)</span>, and it is cultivated by the new Jewish colonies of Palestine <span class=\"cit\">(<i>Sefer ha-Shanah</i> 1, pp. 364, 376)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 27,
+   "text": "In general see <span class=\"cit\">Ritter, vol. 11, p. 501; vol. 17, pp. 719, 1729, and Schrader, <i>Reallexikon</i>, s.v.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 28,
+   "text": "Von Südenhorst reported in 1873 <span class=\"cit\">(<i>Syrien und seine Bedeutung für den Welthandel</i>, p. 30)</span>: Sesame is grown in all Syria, especially on the plateau of Homs and Hama, on the high plateaus on the left bank of the Jordan, the Hauran and the Golan, in the plain of Esdraelon, on the coastal plain of Sur [Tyre] and Saida [Sidon], on the coastal strip of Latakia, in Coele-Syria, and in the plain of Tarsus and Adana."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 28,
+   "text": "Southern Syria supplies the best varieties."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 28,
+   "text": "In good years the yield is 12,000–20,000 kg, of which about half is exported."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 5,
+   "para": 29,
+   "text": "In Egypt sesame at present stands first among the oil-yielding plants [p. 6]^{1}) <span class=\"cit\">(Woenig, p. 227)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 29,
+   "text": "In Africa, white-flowering sesame is grown in places, and in the Nile valley pink-flowering sesame is widely grown <span class=\"cit\">(Schweinfurth, <i>Im Herzen von Afrika</i>, index)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 30,
+   "text": "In Europe, about the middle of the 19th century, sesame was as good as forgotten."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 30,
+   "text": "The very detailed <i>Encyclopädie für Kaufleute</i> <span class=\"cit\">(Leipzig, 1843)</span> mentions neither sesame nor sesame oil."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 30,
+   "text": "It was therefore so unknown in European Jewish circles that Baruch Lindau, in his Hebrew natural history (Berlin, 1788), used <i>shumshemin</i> for poppy, and that as late as 1830 the commentator on the Mishnah Israel Lipschütz confused it with linseed, and in 1867 the meritorious lexicographer Levy with the poppy."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 30,
+   "text": "Even in 1900 the collector of Talmudic proverbs, Perla <span class=\"cit\">(<i>Otzar Leshon Ḥakhamim</i>, no. 2788)</span>, explains <i>shumshemin</i> as: Oriental oil seed, <i>poppy</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 30,
+   "text": "Buxtorf already mentions that some wrongly explained <i>shemen shumshemin</i> [sesame oil] as poppy oil."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 31,
+   "text": "The reports on sesame in Pliny, Columella and others, and in the newer works of travel, were first used in Jewish lexicography by Bondi <span class=\"cit\">(<i>Or Esther</i>, 1812)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 32,
+   "text": "In 1841 Rabbi Joseph Schwarz sent from Jerusalem the sesame plant, <i>shumshemin</i>, unknown in Germany, together with a small glass of the oil pressed from it, called <i>sirosoh</i> (read <i>sīrej</i>) — and also soap made from this oil, which is kosher and is therefore generally used for cleaning cooking utensils <span class=\"cit\">(<i>Orient</i> 1841, p. 263)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 32,
+   "text": "The same Joseph Schwarz reports in his geography of Palestine of 1845: Sesame, <i>sumsum</i>, looks like linseed but has larger seeds, which are edible and from which lamp oil and edible oil are made."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 32,
+   "text": "This useful plant grows in great quantities in Judea, especially near Lydda and Ramla, but in Galilee it is rare."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 32,
+   "text": "<span class=\"cit\">(<i>Das heilige Land</i>, p. 316.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 33,
+   "text": "Sesame became popular in Europe through the formula of the Arabian tales: Sesame, open your gate."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 33,
+   "text": "Nöldeke says about it: “Ali Baba and the Forty Thieves” is a true fairy tale."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 33,
+   "text": "The only miraculous feature in it is: “Sesame, open your gate.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 33,
+   "text": "Possibly the magic power of these words is a distant offshoot of the importance that sesame oil had in the ritual and magic of ancient Babylonia <span class=\"cit\">(Jastrow, <i>Religion Babyloniens und Assyriens</i>, vol. 2, p. 759)</span>, just as there, among the Mandaeans, “the oil, son of the white sesame” still played such a part <span class=\"cit\">(<i>Zeitschrift für Assyriologie</i> 28, p. 249)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 6,
+   "para": 34,
+   "text": "A Babylonian Jewish magic recipe begins: Take oil [p. 7]^{1}) that is called סליט גׄלגׄלאן, that is, sesame oil, etc. On this Daiches remarks <span class=\"cit\">(<i>Babylonian Oil Magic in the Talmud and in the Later Jewish Literature</i>, London, 1913, p. 25)</span> that sesame oil, משח שומשמין, is mentioned several times in connection with magical incantations in the <i>Sword of Moses</i>, ed. Gaster."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 35,
+   "text": "Mishnaic: שומשום [sesame], pl. שומשמין (without <i>w</i> in a Mishnah fragment and in <span class=\"cit\"><i>Ha-Kedem</i> 1, p. 48, note 5</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 35,
+   "text": "In the Hebrew of Palestine today: שומשום."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 35,
+   "text": "See <span class=\"cit\"><i>Sefer ha-Shanah</i> 1, pp. 364, 376</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 36,
+   "text": "¹ Mishnah Sheviit 2:7, Yerushalmi Sheviit 2 <span class=\"cit\">(34a, line 11)</span>; ² Tosefta Terumot 10 <span class=\"cit\">(p. 42, line 15; Schwarz, p. 308)</span>; ³ <span class=\"cit\">p. 43, line 26</span>; ⁴ Mishnah Challah 1:4; ⁵ Mishnah Shabbat 2:2; ⁶ Tosefta Shabbat 2 <span class=\"cit\">(p. 111, line 30)</span>; ⁷ 12 <span class=\"cit\">(p. 127, line 26, note)</span>; ⁸ Yerushalmi Shabbat 1 <span class=\"cit\">(3c, line 32)</span>; ⁹ 2 <span class=\"cit\">(4d, line 42)</span>; ¹⁰ Shabbat 23a; ¹¹ 24b; ¹² 26a; ¹³ Yerushalmi Yoma 2 <span class=\"cit\">(39c, line 21)</span>; ¹⁴ Mishnah Nedarim 6:4 [6:9], Tosefta Nedarim 3 <span class=\"cit\">(p. 278, line 19)</span>, Nedarim 53a; ¹⁵ Tosefta Menachot 12 <span class=\"cit\">(p. 532, line 4)</span>; ¹⁶ Menachot 16b, 103b (Rosh Hashanah 13a); ¹⁷ Mishnah Makhshirin 1:6; ¹⁸ Mishnah Tevul Yom 1:5*); ¹⁹ Tosefta Oktzin 2 <span class=\"cit\">(p. 687, line 30)</span>; ²⁰ Mekhilta <span class=\"cit\">(8b, line 12; 9a, line 27)</span>; ²¹ Sifra, Emor <span class=\"cit\">(103b)</span>; ²² Sifrei Bamidbar 110 <span class=\"cit\">(p. 31; <i>Corpus Tannaiticum</i>, pp. 113, 193)</span>, 146 <span class=\"cit\">(p. 45b)</span>, Sifrei Devarim 105 <span class=\"cit\">(p. 95b)</span>, Midrash Tannaim <span class=\"cit\">(p. 91)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 37,
+   "text": "Aramaic: ²³ שושמי (also שומשמי, Gittin 69b), Berakhot 38a; ²⁴ Shabbat 23a, 24b; ²⁵ Moed Katan 12b; ²⁶ Sotah 3b; ²⁷ <i>Halakhot Gedolot</i> <span class=\"cit\">(p. 56, line 20)</span>, <i>Shibbolei ha-Leket</i> <span class=\"cit\">(p. 126)</span>; ²⁸ <i>Toratan shel Rishonim</i> <span class=\"cit\">(vol. 2, p. 56 f.)</span>: שומשי, read שושמי; <i>Ravyah</i> <span class=\"cit\">(p. 95, line 4)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 38,
+   "text": "In the Mishnaic texts it is named in the group rice, millet, sesame, also beside איפולין, beans and lentils³ <span class=\"cit\">(Schwarz, <i>Tosefta</i>, vol. 1, pp. 258, 205)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 39,
+   "text": "A Palestinian word for sesame twigs is כשום."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 39,
+   "text": "In <i>Aramäische Pflanzennamen</i> <span class=\"cit\">(p. 259)</span> I mentioned, from Yerushalmi Shabbat 7 <span class=\"cit\">(10a, line 36)</span>, כשומין (plural; variant of the <i>Arukh</i> for בשומין in the edition of the Yerushalmi; רשומין in one manuscript of the <i>Arukh</i>; כשותין in later editions of the <i>Arukh</i>; שומין is a conjecture of Jastrow’s)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 39,
+   "text": "Whoever cuts coriander, leek, celery, rocket, chicory, כשומין or mint on the Sabbath is liable for reaping and for sowing, since these herbs grow again."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 40,
+   "text": "The reading of the <i>Arukh</i> is proved right by a Syriac word that at the same time offers the explanation of this word, which is attested only once: ܟܰܫܽܘܡܳܐ ܟܰܫܽܘ̈ܡܶܐ ܕܫܘ̈ܫܡܐ اغصان السمسم [branches of sesame], <span class=\"cit\">Bar Ali and <i>Lexicon Adlerianum</i>, in Payne Smith</span>, and from there <span class=\"cit\">Brockelmann</span>: <i>ramulus sesami</i> [twig of sesame], which <span class=\"cit\">Castellus</span> already had <span class=\"cit\">(Brun wrongly ܟܳ)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 40,
+   "text": "Audo, like Payne Smith, mistakenly puts ܟܫܘܒܐ with it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 7,
+   "para": 40,
+   "text": "Cardahi has it rightly: ܟܰܫܽܘܡܐ الغُصن من السمسم [the branch of sesame]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 41,
+   "text": "[p. 8]^{1}) כַּשּׁוּמִין are therefore <i>sesame twigs</i>, a meaning that fits very well into the series of herbs named above."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 42,
+   "text": "<i>Sesame oil</i>: In the Mishnaic period it was the oil in common use in Babylonia ⁵·⁶·⁹·¹²·¹⁴ (Tanchuma Beha'alotcha, beginning)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 42,
+   "text": "In Donnolo <span class=\"cit\">(Hebrew text, p. 3, § 11)</span> it stands beside almond oil and olive oil."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 42,
+   "text": "From the seed 48 percent of oil can be obtained, with due care 49 percent <span class=\"cit\">(<i>Chemiker-Zeitung</i> 1922, no. 2)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 42,
+   "text": "Among utensils for the bath, a bride’s trousseau <span class=\"cit\">(see Karabaček, <i>Führer durch die Ausstellung</i> of the Rainer Papyri, p. 256, no. 1064)</span> lists pearls, sesame oil and saffron <span class=\"cit\">(E. Wiedemann, <i>Beiträge</i>, no. 49, p. 49)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 42,
+   "text": "Sesame oil: <span class=\"cit\">Duval, <i>L’alchimie syriaque</i>, pp. 77, 224</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 43,
+   "text": "On Passover no sesame oil is used in Palestine, although in most recent times Joseph Nissim Burla, the late member of the Sephardic <i>bet din</i> in Jerusalem, permitted it <span class=\"cit\">(<i>Zeitschrift für hebräische Bibliographie</i> 1908, p. 162)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 43,
+   "text": "The prohibition is attested already by Mordechai b. Judah ha-Levi, head of the <i>bet din</i> in Cairo (17th century; he died in Jerusalem): oil that is prepared from טאחינה (= sesame) may not be used on Passover."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 43,
+   "text": "He bases the prohibition on the grains of cereal that may have got into the mass <span class=\"cit\">(<i>Darkhei Noam</i>, no. 6, Venice, 1698)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 44,
+   "text": "In Germany the Maharil has the <i>shumshemin</i> used as bird feed, which are called גראזום, kept apart <span class=\"cit\">(ed. Sabbioneta, fol. 23b)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 44,
+   "text": "He will <i>not</i> mean sesame, which of course he did not know."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 45,
+   "text": "Among the southern Arabs sesame oil is called <i>salīṭ</i>, which among the northern Arabs means olive oil <span class=\"cit\">(Gandz, <i>Muʿallaqa</i>, p. 99)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 46,
+   "text": "Syriac writers: <i>mishḥa de-shushme</i> [sesame oil] is wrongly put by Bar Bahlul to βαλάνινον [ben-nut oil]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 46,
+   "text": "The <i>Lexicon Adlerianum</i> renders it by سيراج طحينة."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 46,
+   "text": "Audo explains that <i>shushme</i> is a plant from whose seed an oil that can be perfumed is obtained: ܡܫܚܐ ܡܩܒܠܐ ܒܣܝܡܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 47,
+   "text": "Sesame oil is odorless."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 47,
+   "text": "There are two ways of perfuming it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 47,
+   "text": "Either a) the sesame is layered together with roses, violets — בנפסג, Rashba in the name of Hai — and aromatic woods until it takes up their fragrance, and is then pressed: משחא כבישא, or b) in the pressing the fragrant ingredients are added to the sesame: מ׳ טחינא."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 47,
+   "text": "<i>Eshkol</i> <span class=\"cit\">(vol. 1, p. 68)</span>: עם טחינתם נותן עצי בשמים ומוציאין השמן ואינו קולט הריח אלא קמעא [while they are ground one puts in aromatic woods, and the oil is extracted, and it takes up only a little of the scent]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 8,
+   "para": 47,
+   "text": "By the latter method a weaker scent was obtained than by the former (Tosafot on Berakhot 43a; <span class=\"cit\"><i>Or Zarua</i>, vol. 1, no. 179</span>; <span class=\"cit\"><i>Arukh</i>, vol. 4, p. 353</span>; <span class=\"cit\"><i>Ravyah</i>, vol. 1</span> [p. 9] <span class=\"cit\">(ed. Aptowitzer, p. 104)</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 47,
+   "text": "The information comes from <i>Halakhot Gedolot</i> <span class=\"cit\">(8c, ed. Venice; p. 71, ed. Hildesheimer)</span>: a) משחא דכובשין [oil that is steeped]; b) היכא דמבשמין שושמי בריחני וטוחנין להון ביה ריחני [where they perfume sesame with scents and grind scents with it for them]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 48,
+   "text": "سيرج [apricot oil, <span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 11, p. 517</span>], شيرج, from Persian شيره, <span class=\"cit\">Bar Bahlul, p. 124</span>, from there Audo: ܫܝܪܓ, ܡܫܚܐ ܕܫܘ̈ܫܡܐ, دهن السيرج."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 48,
+   "text": "The last <span class=\"cit\">Steinschneider, <i>Heilmittelnamen</i>, no. 1057</span>, and Bar Seroshewai, beside دهن الحلّ (sesame oil), for ἰτρίνεος = sweet oil ܡܫܚܐ ܚܠܝܐ = ܦܘܕܪ̇ܘܢ, variant ܦܪܘܪ̇ܘܢ (?) دهن الحلو."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 48,
+   "text": "Cf. ܐܝܕܝܪܐܣ[?], <span class=\"cit\">Payne Smith, from Antonius Rhetor, in Bar Ali</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 48,
+   "text": "According to Athenaeus <span class=\"cit\">(14, 646d)</span>, ἴτριον is a pastry of sesame and honey. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 48,
+   "text": "Neo-Syriac <i>shirizh</i>: <span class=\"cit\">Bergsträsser, Maʿlūla, p. 23</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 49,
+   "text": "The spirit is a fine substance that is interwoven with the body and pervades it, as wateriness pervades the rose, oiliness the sesame — الدهنيّة فى السمسم [the oiliness in the sesame] — and fattiness the milk."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 49,
+   "text": "<span class=\"cit\">(Horovitz, <i>Einfluß der griechischen Philosophie auf den Kalam</i>, p. 11)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 50,
+   "text": "Typical is: as large as a grain of sesame¹⁵ (variant: משהוא [anything at all])."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 50,
+   "text": "It is also mentioned as a measure¹³·¹⁶."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 50,
+   "text": "It is about 4 : 2 : 1 mm in size."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 50,
+   "text": "Beside the mustard seed, שומשום is named as the smallest thing by Abraham Menaḥem Rabe of Porto <span class=\"cit\">(<i>Minḥah Belulah</i>, fol. 110b)</span>. According to Tobias Cohen <span class=\"cit\">(<i>Ma’aseh Tuviyyah</i>, fol. 69d)</span> a finger’s breadth amounts to 40 grains of sesame, a grain of sesame to 10,000 grains of sand."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 51,
+   "text": "A talmudic proverb must still be cited: זנותא בביתא כקריא לשומשמא תוקפא בביתא כק׳ לש׳²⁶: <i>scortatio in domo est sicut eruca sesamae; iracunda et rixosa mulier in domo est sicut eruca sesamae</i> [fornication in a house is like the worm to sesame; an angry and quarrelsome woman in a house is like the worm to sesame]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 51,
+   "text": "Buxtorf and Dukes, wrongly: like a worm in the gourd."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 51,
+   "text": "Variants: בדקריא, כריא <span class=\"cit\">(Kohut, vol. 4, p. 195; Lewysohn, <i>Zoologie des Talmuds</i>, p. 312)</span>. It is not Persian كره <span class=\"cit\">(Kohut, s.v.)</span>, nor <i>caries</i> [rot] <span class=\"cit\">(Mussafia, Bondi, Krauss)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 51,
+   "text": "According to Rashi: worm; likewise according to the Tosafot of Sens: פרמייל, <i>vermeil</i> [worm]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 52,
+   "text": "Plant pests of sesame are certain bacteria (<i>Bacillus sesami</i> and <i>Pseudomonas sesami</i>): spots appear on the leaves, and the stems turn black and dry up."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 52,
+   "text": "In Turkestan and India the dying off of sesame plants is probably caused by <i>Neocosmospora vasinfecta</i> E. Smith, a fungus that also causes a disease of cotton."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 52,
+   "text": "From animal enemies sesame has little to suffer <span class=\"cit\">(Tschirch, p. 574)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 9,
+   "para": 52,
+   "text": "Yet from Assyrian <i>kalmat shamashshamme</i>, sesame worm, is cited <span class=\"cit\">(Delitzsch, s.v.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 53,
+   "text": "[p. 10]^{1}) The blessing that belongs to sesame varies: eaten as it is, it counts as a fruit of the earth; ground, it gets the most general formula, שהכל, “at whose bidding all things came into being,” while the oil and the pomace are again to be regarded as fruit of the earth <span class=\"cit\">(<i>Eshkol</i>, vol. 1, p. 67)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 53,
+   "text": "For the <i>Halakhot Gedolot</i> sesame counts as an annual plant; according to Hai Gaon it renews itself from the root²⁷·²⁸."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 53,
+   "text": "In reality it is annual or perennial."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 53,
+   "text": "Sesame makes a person chew the cud <span class=\"cit\">(<i>Sefer Ḥasidim</i>, ed. Wistinetzki, § 608)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 53,
+   "text": "On the eve of the Day of Atonement one should eat no sesame (Magen Avraham 608:5)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 53,
+   "text": "In ritual, the Yemenite custom knows it: there it is used for the <i>ḥaroset</i> <span class=\"cit\">(<i>Ost und West</i> 1911, p. 470)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 54,
+   "text": "The nutritive value of sesame is very great."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 54,
+   "text": "In the form of meal or as oil cake it is the daily food of the majority of the Indian population <span class=\"cit\">(Reinhardt, vol. 1, p. 401)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 54,
+   "text": "In the Near East it is more a bread plant than an oil plant."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 54,
+   "text": "The press cakes serve as food and as fodder."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 54,
+   "text": "As fodder for a mule it is mentioned in the <i>Evangelium infantiae arabicum</i> [Arabic Infancy Gospel] <span class=\"cit\">(Tischendorf, <i>Evangelia apocrypha</i>, p. 190)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 55,
+   "text": "שומשמי חזי לנזייא [sesame is fit for its kernels], Moed Katan 12b; לנאזי דאית בהו [for the kernels that are in it], <i>Halakhot Gedolot</i> <span class=\"cit\">(p. 202, line 13)</span> = Rashi on Leviticus 19:19. Variants: נזייתא, נזיי, ניזיי."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 55,
+   "text": "The word seems to mean the kernels of the sesame."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 55,
+   "text": "<span class=\"cit\">Kohut, s.v.</span>, wants to emend it, after Ibn Ghiyyat <span class=\"cit\">(vol. 2, p. 19a)</span>, to נוי, Arabic نوى [kernels]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 55,
+   "text": "<span class=\"cit\">(See <i>Flora</i>, vol. 2, p. 340)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 56,
+   "text": "Sesame is most commonly used for making <i>ḥalwa</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 56,
+   "text": "The ἴτριον of the Greeks was already something similar. <i>Ḥalwa</i> is a cake of sesame meal mixed with candied citron peel and honey <span class=\"cit\">(Reinhardt, vol. 1, p. 402)</span>. <i>Ḥalāwa</i> in Damascus is made from sesame, wheat flour and water, or from sesame and water <span class=\"cit\">(Hrozný, <i>Das Getreide im alten Babylonien</i>, p. 139)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 56,
+   "text": "In <span class=\"cit\">Fischer-Benzon, p. 96</span>: χαλβᾶς."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 56,
+   "text": "In the Mishnaic period it was made from sesame, walnuts and honey⁷."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 56,
+   "text": "Something similar is رهشى, <i>farina sesami quam cum melle, sucro dulci et syropo edunt</i> [sesame meal that they eat with honey, sweet sugar and syrup], in <span class=\"cit\">Vullers</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 57,
+   "text": "<i>Syriac</i>. ܫܘ̈ܫܡܐ (also ܫܝ̈ܫܡܐ): <i>shushme</i>, not ܫܘ̇ܫ̇ܡ̈ܐ, as Cardahi will have it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 57,
+   "text": "It stands for σήσαμον in the <span class=\"cit\"><i>Geoponica</i>, the Syriac translations of Dioscorides and Galen (p. 295), and Barhebraeus, <i>List</i>, no. 120</span>. Jacob of Edessa reports that rice, sugar cane, dates and various kinds of sesame grow in India."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 10,
+   "para": 58,
+   "text": "Neo-Syriac: <i>shushma</i> <span class=\"cit\">(Maclean)</span>, <i>shishma</i> <span class=\"cit\">(Duval, <i>Salamas</i>, 14, 19)</span>. But in Maʿlūla, according to <span class=\"cit\">Bergsträsser, p. 29</span>, <i>t̥ḥī́nije</i> (طحينة); Modern Greek ταχίνι, σήσαμι, σουσαμι <span class=\"cit\">(Fischer-Benzon, p. 96)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 59,
+   "text": "[p. 11]^{1}) Pressed-out sesame and olive pomace: Persian كسبه, Arabicized كُسْبَة, <i>marc ce qui reste des fruits pressés, marc d’olive, de sésame, dont on a tiré l’huile</i> [pomace, what is left of the pressed fruits, pomace of olives, of sesame, from which the oil has been drawn] <span class=\"cit\">(Dozy)</span>. <i>kuspah</i>, press cake of sesame <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 50, p. 647)</span>. Syriac ܟܘܣܦܐ, also Neo-Syriac: <i>semen lini trituratum</i> [crushed linseed]; ground flax seeds, from which oil has been extracted."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 59,
+   "text": "In Stephanus Magnetes (end of the 11th century? <span class=\"cit\">Tschirch, vol. 1, p. 594</span>) κουτζούβιον <span class=\"cit\">(Meyer, vol. 3, p. 373)</span>. Jewish Aramaic כוספא and כוספא דשומשמי [pomace of sesame], <i>Halakhot Gedolot</i> <span class=\"cit\">(7c, ed. Venice; p. 58, ed. Hildesheimer)</span>, <span class=\"cit\"><i>Eshkol</i>, vol. 1, p. 67</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 59,
+   "text": "R. Ḥananel on Avodah Zarah 38b; <i>Arukh</i>: remains of pressed-out sesame, among which jasmine flowers are put and ground up, to be used as soap."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 60,
+   "text": "Different from it is a) ܟܘܣܒܐ (variant b) ܟܘܣܦܐ), probably for ܚܘܨܦܐ [حزف ܚܨܦܐ], ὄστρακον, potsherd, which Bar Bahlul puts to c) ܪܡܟܐ رامك and d) ܣܘܟ سكّ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 60,
+   "text": "<span class=\"cit\">Bar Ali, in Payne Smith</span>, has c) d) with ܚܘܨܦܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 60,
+   "text": "Audo has both with b)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 60,
+   "text": "More exactly, Bar Seroshewai says that ܟܘܣܦܐ ܛܝܢܐ is = c)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 60,
+   "text": "He also knows ܪܡܟܐ = c). d) also ܣܘܟܐ and ܣܘܟ ܛܝܢܐ, <span class=\"cit\">Payne Smith, from <i>Lex. Bibl. Ind.</i> and Bar Bahlul</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 61,
+   "text": "Arabic physicians: <span class=\"cit\">Steinschneider, <i>Heilmittelnamen</i>, c) no. 860, d) no. 1028; Kroner, Maimonides, passim</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 61,
+   "text": "Guigues <span class=\"cit\">(p. XLI)</span>: <i>La confection ramik se préparait avec des dattes vertes des écorces de grenades, de noix de galles etc., toutes substances adstringentes; on y ajoutait des raisins secs, du miel et après cuisson des aromates.</i> [The preparation <i>ramik</i> was made with green dates, rinds of pomegranates, gallnuts, etc., all of them astringent substances; raisins and honey were added to it and, after boiling, aromatics.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 61,
+   "text": "<i>La confection sukk se préparait en ajoutant du musc au ramik, d’ou le nom de Gallia muscata qu’elle portait aussi.</i> [The preparation <i>sukk</i> was made by adding musk to the <i>ramik</i>, whence the name Gallia muscata, which it also bore.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 62,
+   "text": "Dioscorides gives the medicinal effects of sesame."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 62,
+   "text": "The statements of Asaf in <span class=\"cit\">Venetianer, p. 84</span>, differ from this."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 62,
+   "text": "What the Arabic physicians expected of sesame Aldabi sums up briefly <span class=\"cit\">(<i>Shevilei Emunah</i>, fol. 79b)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 62,
+   "text": "Maimonides often uses sesame oil medicinally."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 62,
+   "text": "For example, <span class=\"cit\">Kroner, Maimonides, passim</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 11,
+   "para": 62,
+   "text": "As a remedy against צירחא דליבא, weakness of the heart (variant חולשא), sesame occurs beside ammi and cumin (Gittin 69b; <span class=\"cit\">Preuss, p. 205</span>)."
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 591)</span>: <b>1</b>, line 5 from the bottom: for “later” read “earlier.”",
+   "page": 1
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{2})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 548)</span>: <b>1</b>: A. de Candolle and Schweinfurth incline to the view that the old Asiatic cultivation of sesame became established in Egypt only at a relatively late time, perhaps only in the Ptolemaic period <span class=\"cit\">(Keimer, vol. 1, p. 19)</span>.",
+   "page": 1
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 548)</span>: — <b>3</b>: <span class=\"cit\">See vol. 3, p. 514</span>.",
+   "page": 3
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 548)</span>: — <b>4</b>: והשמשם, Mishnah Tevul Yom 1:6. <span class=\"cit\"><i>Frankfurter Jahrbuch</i> 18, p. 277</span>, שושמין? <span class=\"cit\">p. 283</span>. Arabic <i>simsim</i>, <span class=\"cit\"><i>Zeitschrift für Semitistik</i> 5, p. 139</span>. — Line 3 from the bottom: <span class=\"cit\">See vol. 3, p. 514</span>.",
+   "page": 4
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 548)</span>: — <b>6</b>: Oil on Passover: <span class=\"cit\">Medini, <i>Sedei Ḥemed</i>, Ḥametz u-Matzah, p. 48</span> (<span class=\"cit\">p. 49</span> שמן שאנזניק, שאניזניק, שאנישנקום?). — A Prof. A. M. Low is said to have the door of his garage open by itself at the call “Open Sesame”! <span class=\"cit\">(<i>Frankfurter Zeitung</i>, 25 October 1927)</span>. Sesame, Simeliberg: <span class=\"cit\"><i>Handwörterbuch des deutschen Aberglaubens</i>, s.v. Ephraim</span>.",
+   "page": 6
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 591)</span>: <b>7. 10. 18. 27. 73. 75. 89. 106. 118. 152. 164. 189. 250. 281</b>: <span class=\"cit\">See vol. 3, p. 519</span>.",
+   "page": 7
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Tosefta Tevul Yom 1 <span class=\"cit\">(p. 684, line 20)</span>: שום [garlic], emended by Elijah of Vilna to שומשמין. <span class=\"cit\">See <i>Flora</i>, vol. 2, p. 142</span>. The latter wrongly for “Zwiblech or Knoblech” [onion or garlic], <span class=\"cit\">responsa of Abraham Isaac Glück in Tolcsva, <i>Yad Yitzḥak</i>, vol. 1 (1902), no. 77</span>.",
+   "page": 7
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 548)</span>: — <b>8</b>: אברושך is made from sesame oil, semolina and honey <span class=\"cit\">(Festschrift of the Budapest Seminary, p. 89)</span>. — <span class=\"cit\">The Zionist Organization, Institute of Agriculture and Natural History. Agricultural Experiment Station. Bulletin No. 2, Tel Aviv, August 1924: F. Menchikowsky, <i>The Chemical Composition of Palestine Olives and Their Oil; The Chemical Composition of the Sesame Oil Cake</i> . . . (English and Hebrew)</span>. Cultivation of sesame in South Arabia: <span class=\"cit\">Grohmann, <i>Südarabien als Wirtschaftsgebiet</i>, p. 221</span>. — <span class=\"cit\">See vol. 3, p. 514</span>. — Line 12 from the bottom: סירג, <span class=\"cit\">Horovitz</span>. — Line 4 from the bottom: The product of the grinding is a thick paste, <i>ṭeḥine</i>, from which the oil is only then obtained <span class=\"cit\">(Dalman)</span>.",
+   "page": 8
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 548)</span>: — <b>10</b>: Yemenite Jews: <i>ḥaroset</i>: <span class=\"cit\">Dalman, <i>Arbeit und Sitte</i>, vol. 1, p. 454</span>. — <span class=\"cit\">See vol. 3, p. 519</span>.",
+   "page": 10
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 548)</span>: — <b>11</b>: כוסבה שלשומשמין [press cake of sesame], <span class=\"cit\"><i>Ha-Sadeh</i> 5, p. 425</span>.",
+   "page": 11
+  }
+ ],
+ "warnings": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "The raised number points to the numbered list of passages on p. 7: ¹⁸ is Mishnah Tevul Yom 1:5. In the same way ⁶ below is Tosefta Shabbat 2:3."
+  },
+  {
+   "id": "b",
+   "text": "In the addenda to this volume (p. 514) Löw gives the Coptic word for sesame as <i>oke</i> or <i>ake</i>, from Spiegelberg’s dictionary."
+  },
+  {
+   "id": "c",
+   "text": "In the addenda to this volume (p. 514) Löw adds, from the dictionary <i>Hobson-Jobson</i>, that Hindustani and Marathi <i>jinjali</i> is probably a trade name brought in by the Portuguese, and that the proper Hindustani name is <i>til</i>."
+  }
+ ],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "III",
+  "section": 78,
+  "title": "Pedaliaceae",
+  "pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "itkin_srefs_count": 54,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}

@@ -7,10 +7,10 @@
   "title": "Immanuel Löw, *Die Flora der Juden*",
   "short_title": "*Flora der Juden*",
   "author": "Immanuel Löw (1854–1944)",
-  "status_label": "In progress · about 73%: Vol. I; Vol. II, pp. 1–523; Vol. IV, chapters 1–40",
+  "status_label": "In progress · about 74%: Vols. I and II; Vol. III, pp. 1–12 and 4 later chapters; Vol. IV, chapters 1–40",
   "start": "i-kryptogamae.html",
   "start_label": "Vol. I: Cryptogams",
-  "summary": "German text and English translation of Löw's study of the plants of Jewish sources: all plant families of Volume I (from the cryptogams to the grasses: vine, pistachio, balsam, cabbage, cucumber, oak, barley, wheat and others), the first chapters of Volume II, and chapters 1–40 of Volume IV (the sense of nature, the plants of the Bible, parts of plants and verbs; the plants of the New Testament, Apocrypha, Josephus, Koran, Mishnah, Targums and Talmud; the Geonim, the medical writers, the medieval authors and the Karaites; modern Hebrew and Yiddish names; gardens, halakhah, ritual, kitchen, trade, folklore and more), aligned sentence by sentence, with sample pages and the contents lists.",
+  "summary": "German text and English translation of Löw's study of the plants of Jewish sources: all plant families of Volumes I and II (from the cryptogams to the legumes: vine, pistachio, balsam, cabbage, cucumber, oak, barley, wheat, onion and garlic, myrtle, olive, date palm, acacia, lentil and others), the first chapters of Volume III, and chapters 1–40 of Volume IV (the sense of nature, the plants of the Bible, parts of plants and verbs; the plants of the New Testament, Apocrypha, Josephus, Koran, Mishnah, Targums and Talmud; the Geonim, the medical writers, the medieval authors and the Karaites; modern Hebrew and Yiddish names; gardens, halakhah, ritual, kitchen, trade, folklore and more), aligned sentence by sentence, with sample pages and the contents lists.",
   "base_edition": {
     "label": "Vienna and Leipzig 1924–34 (scans: Frankfurt University Library, Freimann collection)",
     "scan_url": "https://sammlungen.ub.uni-frankfurt.de/freimann/",

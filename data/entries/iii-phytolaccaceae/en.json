@@ -1,0 +1,78 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 12,
+   "para": 1,
+   "text": "Phytolaccaceae (Pokeweed Family). [p. 12]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 12,
+   "para": 2,
+   "text": "<span class=\"cit\">Uphof, p. 165</span>. Plants that come from America."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 12,
+   "para": 3,
+   "text": "1. <i>P. decandra</i> <span class=\"cit\">L.</span>, common pokeweed."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 12,
+   "para": 3,
+   "text": "Run wild in Palestine as in southern Europe, for example on rubbish heaps near Jaffa and elsewhere <span class=\"cit\">(Bornmüller, p. 84)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 12,
+   "para": 4,
+   "text": "Arabic: <span class=\"cit\">Ascherson-Schweinfurth, p. 125; Schweinfurth, p. 36</span>: <i>ṣabbāgha</i> [dyer]; in Palestine: <i>khuṭūṭ el-abāza</i>, <i>ḥumra</i> [redness], <i>ṣabgha</i> [dye]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 12,
+   "para": 5,
+   "text": "2. <i>P. dioica</i> <span class=\"cit\">L.</span>, cultivated in Palestine and run wild, for example in gardens in Jaffa <span class=\"cit\">(Bornmüller, p. 84)</span>. In Egypt <span class=\"cit\">(Ascherson-Schweinfurth, p. 125)</span>: <i>tūt</i> [mulberry]; <span class=\"cit\">Schweinfurth, p. 36</span>: <i>shumra</i>; in northeastern Algeria <i>ʿaqqār</i> <span class=\"cit\">(Schweinfurth, p. 222)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 12,
+   "para": 6,
+   "text": "3. <i>P. pruinosa</i> <span class=\"cit\">Fenzl</span> in the Amanus: <span class=\"cit\">Post</span>."
+  }
+ ],
+ "notes": [],
+ "warnings": [],
+ "trans_notes": [],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "III",
+  "section": 79,
+  "title": "Phytolaccaceae",
+  "pages": [
+   12
+  ],
+  "itkin_srefs_count": 0,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}
