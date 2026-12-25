@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 55%: Vol. I; Vol. II, pp. 1–64 and 1 later chapter; Vol. IV, chapters 1–40
+- **Status:** In progress · about 56%: Vol. I; Vol. II, pp. 1–84 and 1 later chapter; Vol. IV, chapters 1–40
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -102,6 +102,7 @@ are cut into chapters of the site (`PARTS` in `scripts/segments.py`).
 | --- | --- | --- | --- |
 | Iridaceae (Iris Family): Iris and Saffron | 1–28 | 462 | [folder](data/entries/ii-iridaceae/) |
 | Juglandaceae (Walnut Family), with Nutmeg | 29–64 | 582 | [folder](data/entries/ii-juglandaceae/) |
+| Labiatae (Mint Family), 1: The Names | 65–84 | 446 | [folder](data/entries/ii-labiatae-1/) |
 | Lauraceae (Laurel Family) | 107–124 | 322 | [folder](data/entries/ii-lauraceae/) |
 
 Made in the same way as volume I; [data/doubts-vol-2.md](data/doubts-vol-2.md) lists the open places.
