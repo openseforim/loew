@@ -1,0 +1,934 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 398,
+   "para": 1,
+   "text": "<b>Tamaricaceae (Tamarisk Family).</b> [p. 398]^{1})"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 398,
+   "para": 2,
+   "text": "Arabic Tamaricaceae."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 3,
+   "text": "<i>Reaumuria</i>: Post: <i>mellaḥ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 4,
+   "text": "<i>R. hirtella</i> <span class=\"cit\">Jaub. & Spach</span>: Ascherson-Schweinfurth, p. 50; Schweinfurth, p. 39: <i>ʿaḍbeh</i>*), <i>mullēḥ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 5,
+   "text": "<i>R. mucronata</i> <span class=\"cit\">Jaub. & Spach</span>: Schweinfurth, p. 39: <i>umm-neda</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 6,
+   "text": "<i>R. stenophylla</i>?: Foureau: <i>fijel</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 7,
+   "text": "<i>R. vermiculata</i> <span class=\"cit\">L.</span>: Schweinfurth, p. 204: <i>khorēsh, karashūn</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 7,
+   "text": "Foureau: <i>fijane, kheshal, mellaḥ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 8,
+   "text": "<i>Tamarix</i>: Berber, Ascherson-Schweinfurth, p. 187: <i>tiatein</i> = <i>tūyātīn</i> for <i>tīkātīn</i>, plural of <i>tākūt</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 8,
+   "text": "Post: <i>ṭarfa, athl</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 8,
+   "text": "Dinsmore also <i>nethel</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 9,
+   "text": "<i>T. articulata</i> <span class=\"cit\">Vahl</span>: Ascherson-Schweinfurth, p. 50; Schweinfurth, pp. 45, 51, 53, 156, 174, 205; Post: <i>athl</i>; Schweinfurth, p. 205: <i>éthel</i>; Foureau: <i>’etel, ’ithel</i>**)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 10,
+   "text": "<i>T. brachystilis</i> <span class=\"cit\">Gay</span>: Schweinfurth, p. 205: <i>ṭarfa</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 11,
+   "text": "<i>T. jongarica</i>? <i>Anabasis Tamarix</i>?: <span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 28, p. 705</span>: <i>saksa’ul</i>?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 12,
+   "text": "<i>T. mascatensis</i> <span class=\"cit\">Bunge</span>: <span class=\"cit\"><i>Socotra</i>, p. 55</span>: <i>khot̮émi</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 13,
+   "text": "<i>T. nilotica</i> <span class=\"cit\">(Ehrenb.) Bunge</span>: Ascherson-Schweinfurth, p. 50: <i>abl, ṭarfā, ḥatab aḥmar</i>; Schweinfurth, p. 45: <i>ṭárfa</i>, p. 172: <i>’atl</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 13,
+   "text": "Found in Egyptian tombs: <span class=\"cit\">Schweinfurth, <i>Priestergräber</i>, p. 159</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 14,
+   "text": "<i>T.</i> species: <span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 65, p. 344</span>: <i>ṭarfa</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 15,
+   "text": "<i>T. syriaca</i> <span class=\"cit\">Boiss.</span>: <span class=\"cit\">vol. 1, p. 767</span>: <i>ghaṭāf</i>: <span class=\"cit\">Tristram, <i>Fauna and Flora</i>, p. 250</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 16,
+   "text": "Foureau has: <i>Tamarix</i> species <i>ṭarfa, tazemat, fersig</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 17,
+   "text": "طَرْفاء (allegedly Assyrian <i>tarpīn</i>, <span class=\"cit\">Zimmern, <i>Akkadische Fremdwörter</i>, p. 53</span>) are, according to <span class=\"cit\"><i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 65, p. 344</span>, various species of <i>Tamarix</i>, very common desert shrubs whose leaves exude common salt."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 17,
+   "text": "The branches are fed to the camels."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 17,
+   "text": "According to Ascherson-Schweinfurth, p. 50, all species of <i>Tamarix</i> except <i>T. articulata</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 17,
+   "text": "According to Schweinfurth: <i>T. nilotica</i> <span class=\"cit\">(Ehrb.) Bunge</span> and <i>T. brachystilis</i> <span class=\"cit\">Gay</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 398,
+   "para": 17,
+   "text": "Inaccurately for <i>T. gallica</i> <span class=\"cit\">L.</span> in <span class=\"cit\">Seetzen, vol. 4, p. 476</span>, and the <span class=\"cit\">Berggren manuscript</span>. [p. 399]^{1}) It is said to be named from طرف, to nod, to blink: moved by the wind, it beckons the wanderer kindly <span class=\"cit\">(Fonck, p. 11)</span>."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 399,
+   "para": 18,
+   "text": "<i>Tamaricaceae in the Region.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 19,
+   "text": "Post, Dinsmore and Bornmüller, pp. 23 f."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 20,
+   "text": "<i>Reaumuria Billardieri</i> <span class=\"cit\">Jaub. & Spach</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 20,
+   "text": "<i>R. hirtella</i> <span class=\"cit\">Jaub. & Spach</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 20,
+   "text": "<i>R. Palaestina</i> <span class=\"cit\">Boiss.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 20,
+   "text": "<i>Tamarix articulata</i> <span class=\"cit\">Vahl</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 20,
+   "text": "<i>T. Jordanis</i> <span class=\"cit\">Boiss.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 20,
+   "text": "<i>T. macrocarpa</i> <span class=\"cit\">Bunge</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 20,
+   "text": "<i>T. mannifera</i> <span class=\"cit\">Ehrb.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 20,
+   "text": "<i>T. Meyeri</i> <span class=\"cit\">Boiss.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 20,
+   "text": "<i>T. nilotica</i> <span class=\"cit\">Ehrb.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 20,
+   "text": "<i>T. Pallasii</i> <span class=\"cit\">Desv.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 20,
+   "text": "<i>T. syriaca</i> <span class=\"cit\">Boiss.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 20,
+   "text": "<i>T. tetragyna</i> <span class=\"cit\">Ehrb.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 20,
+   "text": "<i>T. tetrandra</i> <span class=\"cit\">Pall.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 21,
+   "text": "Evergreen groups of tamarisks, <i>en-nethēle</i>, at the Jordan ford <i>ḥajla</i>: <i>T. articulata</i> <span class=\"cit\">Vahl</span>, whereas along the Jordan the deciduous <i>T. Pallasii</i> <span class=\"cit\">Desv.</span> predominates <span class=\"cit\">(Dalman, <i>Orte und Wege</i>, p. 232)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 21,
+   "text": "On the Jordan there are tamarisks (<i>ṭurfa</i>, so several times in Ritter, but also, correctly, <i>ṭarfā</i>) beside willows (<i>sifsaf</i>), <i>Asclepias gigantea</i> (<i>ʿöshr</i>), <i>Rhamnus Nabeka</i> (<i>nubq</i>) and <i>Elaeagnus angustifolia</i> (<i>zakkūm</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 21,
+   "text": "<span class=\"cit\">Ritter, vol. 14, p. 821; vol. 15, p. 562.</span> Beside willows: <span class=\"cit\">vol. 14, p. 1065; vol. 15, pp. 573, 711, 717</span>. <i>ṭarfā</i> on the Sinai Peninsula: <span class=\"cit\">vol. 14, p. 769</span>; small <i>ṭarfā</i> woods mark a valley rich in water <span class=\"cit\">(p. 714)</span>. Tamarisks form the main mass of the thickets on the shore of the Dead Sea <span class=\"cit\">(Killermann, vol. 2, p. 20)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 22,
+   "text": "<span class=\"cit\">Fonck</span> brings together on <span class=\"cit\">p. 11</span> everything of importance about the tamarisk."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 22,
+   "text": "Already according to Dioscorides and Pliny the tamarisk is a tree of Syria."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 22,
+   "text": "Woods of tamarisk give the banks of the Euphrates, too, a characteristic physiognomy <span class=\"cit\">(Ritter, vol. 10, p. 1031; vol. 11, pp. 684, 702, 775, 988)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 22,
+   "text": "In Baghdad and elsewhere the wood is used for fuel <span class=\"cit\">(pp. 813, 929)</span> and for making charcoal; but in Cairo in 1800, for example, <i>seyāl</i> [acacia] charcoal fetched a higher price <span class=\"cit\">(vol. 14, p. 952)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 23,
+   "text": "<span class=\"cit\">Ainsworth</span> recognized a <i>Tamarix orientalis</i>, the common tamarisk of Babylonia, in the age-old remnant of a tree, twenty feet high in 1808, the famous solitary <i>athele</i> of the Arabs, a sacred tree which, according to the legend, was preserved from the ancient gardens in the desolation of Babylon in order to give Ali protection and asylum after the battle of Hilla."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 23,
+   "text": "According to another legend it was Ali’s staff, stuck into the ground on his flight and grown into a tree, like the club of Heracles on the Gulf of Corinth."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 23,
+   "text": "A third legend makes it the last remnant of the hanging gardens of Semiramis, preserved so that Ali could tie the reins of his steed to it <span class=\"cit\">(vol. 11, p. 919)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 399,
+   "para": 24,
+   "text": "Hebrew a) אשל <i>eshel</i>, South Arabian אתל, = Assyrian, according to <span class=\"cit\">Zimmern, <i>Akkadische Fremdwörter</i>, p. 53</span>, [p. 400]^{1}) b) <i>ashlu</i>, c) אתלא, d) أَثل*), <span class=\"cit\">Ben Yehuda, p. 419; Genesis 21:33</span> (where אשרה [<i>asherah</i>, sacred tree or post] has wrongly been proposed for it, <span class=\"cit\">Siegfried-Stade, s.v.</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 400,
+   "para": 24,
+   "text": "The Midrash takes Abraham’s <i>eshel</i> to be a hospital{tn:a} <span class=\"cit\">(Preuss, p. 519; <i>Monatsschrift</i> 1913, p. 201; <i>Berliner-Festschrift</i>, p. 201)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 400,
+   "para": 24,
+   "text": "Following it, Jerome <span class=\"cit\">(<i>Epistle</i> 30, to Oceanus, epitaph of Fabiola, <i>Opera</i>, 1616, vol. 1, pp. 72, 73)</span>: νοσοκομεῖον [hospital]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 400,
+   "para": 25,
+   "text": "In a figurative sense: great man, according to Ben Yehuda like أَثيل [of noble stock]; Talmudic אשלי רברבי [great tamarisks] <span class=\"cit\">(Beitzah 27a; Avodah Zarah 7b)</span>. Rabbinic האשל הגדול [the great tamarisk] in Rashi; also Ritva, <span class=\"cit\"><i>HaTzofeh le-Ḥokhmat Yisra'el</i> 7, p. 299</span>, and elsewhere; <span class=\"cit\">Yerushalmi Bava Metzia 1, 8a, line 47; Rapoport, <i>Erekh Millin</i>, p. 221a</span>. Aramaic אשלא in the <span class=\"cit\">Targum to 1 Samuel 22:6</span> is only the word of the Hebrew text retained."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 400,
+   "para": 25,
+   "text": "The word, familiar from the Bible and from later literature, is met with several times as a book title: there are two called ס׳ האשל [Book of the Tamarisk], several called אשל אברהם [Abraham’s Tamarisk], and אשל מגדנות [Tamarisk of Choice Fruits] and אשלי רברבי [Great Tamarisks] are represented too <span class=\"cit\">(Benjacob, א, nos. 1038 ff.; Steinschneider, <i>Catalogus Librorum Hebraeorum in Bibliotheca Bodleiana</i>, index)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 400,
+   "para": 26,
+   "text": "Aramaic אתלא has been preserved only by <span class=\"cit\">Asaf, p. 167, ed. Venetianer</span>, from the Syriac translation of Dioscorides, since our excerpts in Bar Bahlul have <i>ʿarra</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 400,
+   "para": 26,
+   "text": "In <span class=\"cit\">Dioscorides, vol. 1, p. 113, ed. Sprengel; vol. 1, p. 82, line 15, ed. Wellmann</span>, he reads φύλλων [of the leaves], not ῥίζων [of the roots], and following Dioscorides prescribes the decoction of the leaves in wine for hardening of the spleen."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 400,
+   "para": 27,
+   "text": "Syriac e) ܥܪܐ <span class=\"cit\">(<i>Aramäische Pflanzennamen</i>, p. 65)</span>. It stands for: 1. μυρίκη [tamarisk]**) <span class=\"cit\">(<i>Geoponica</i>; Ḥunayn’s translation of Dioscorides, Bar Bahlul, p. 1040; Syriac translation of Galen, p. 282; Barhebraeus, <i>List</i>, no. 139)</span>. 2. e) = f) طرفاء <span class=\"cit\">(Bar Ali; Bar Bahlul; Hunt. in Payne Smith; Elias of Nisibis; Barhebraeus, <i>List</i>, nos. 79, 139)</span>. 3. = d) <span class=\"cit\">(Bar Ali)</span>. 4. e) = نبات يسمّها العراثا [a plant that is called <i>al-ʿarāthā</i>] <span class=\"cit\">(Bar Ali; Bar Bahlul)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 400,
+   "para": 27,
+   "text": "In <span class=\"cit\">Budge, <i>Syriac Medicine</i>, vol. 1, p. 607, line 19</span>: ܥܪܐ***) نبات يسما ܐܠܥܐܬܐ [a plant that is called …]; <span class=\"cit\">vol. 2, p. 722</span>: العراثا. 5) Sergius calls it ܥܪܒܬܐ [willow], according to <span class=\"cit\">Bar Bahlul, p. 1458</span>; codex S.: ܥܪܐ. 6. In the Syriac translation of Dioscorides e) stands mistakenly for ἐρείκη [heath]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 400,
+   "para": 27,
+   "text": "Likewise in the <span class=\"cit\">Syriac translation of Galen, p. 257</span> [ܗܪܝܩܝ <span class=\"cit\">Barhebraeus, <i>List</i>, no. 79</span>]; <span class=\"cit\"><i>Aramäische Pflanzennamen</i>, p. 66</span>. The confusion of <i>myrikē</i> and <i>ereikē</i> is still known to [p. 401]^{1}) Brasavola (died 1555), in his <i>Examen omnium simplicium</i>, which appeared ten times <span class=\"cit\">(Lyon, 1537, p. 75)</span>: Some call the <i>tamariscus</i> <i>heyde</i> [heath] in German, but that is a great error."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 27,
+   "text": "<i>Erica</i> looks like a small tamarisk — as Dioscorides, in whom it follows <i>myrikē</i>, already stresses — and so Ḥunayn says on ἐρείκη: ܥܪܐ ܙܥܘܪܐ [small tamarisk] - ܒܨܝܨܐ ܒܓܝܪܐ - طرفاء القمّى. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 27,
+   "text": "<span class=\"cit\">Cardahi</span> has for e) العَرَن وهو شجر يدبغ به [<i>al-ʿaran</i>, which is a tree used for tanning], and puts the same gloss to ܥܪܥܪܝܢܐ. 8. On <i>ʿarra</i> rests the interpretation <i>myrice</i> [tamarisk] for Aroer in the <span class=\"cit\"><i>Onomastica</i>, ed. Lagarde, pp. 16, 23, 53</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 27,
+   "text": "For this reason the ancient translators take ערער in <span class=\"cit\">Jeremiah 17:6</span> to be the tamarisk."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 27,
+   "text": "The modern Hebrew Menorah dictionary, too, lists the word in this meaning."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 27,
+   "text": "The Peshitta at the same place has, for ἀγριομυρίκη [wild tamarisk], ܥܪܐ ܕܢܗܪܐ [river tamarisk]. 9. אר, a timber in <span class=\"cit\">Sachau, <i>Papyri</i>, 8, 10</span>, could be this <i>ʿarra</i> rather than <i>ʿara</i>, laurel tree. 10. A place with <i>athl</i> is called <i>ʿarīn</i>: <span class=\"cit\">Jacob, <i>Beduinenleben</i>, p. 14</span>. <i>ʿarr</i>, Dinsmore: <i>Rhus oxyacanthoides</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 27,
+   "text": "<span class=\"cit\"><i>Zeitschrift des Deutschen Palästina-Vereins</i> 28, p. 174</span>: a shrub."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 27,
+   "text": "<span class=\"cit\">Dozy</span> records from <span class=\"cit\">Burckhardt</span> an عِرْديب?, عَرْدين?, for <i>tamarin</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 28,
+   "text": "A clue to the etymological explanation of <i>ʿarra</i>, tamarisk, is given by عُرّ <i>scabies camelorum</i> [mange of camels], اعرّ <i>scabiosum iumentum</i> [a mangy beast]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 28,
+   "text": "The skin disease <i>lepra</i> is named from λεπίς, <i>squama</i> [scale], like ܩܠܦܝܬܐ [scale]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 28,
+   "text": "ספחת [scab], too, is probably named from the scales; חספניתא דנונא, fish scales."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 28,
+   "text": "Aramaic *ערר has been preserved in our plant name and refers to the scale-like little leaves, like <i>ʿarʿar</i>, the name of <i>Juniperus Oxycedrus</i> <span class=\"cit\">L.</span> and <i>Junip. phoenicea</i> <span class=\"cit\">L.</span> That is why <span class=\"cit\">Barhebraeus on Isaiah 14:8</span> says that the juniper, ابهل, is similar to the <i>ʿarra</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 28,
+   "text": "So too Bar Seroshewai in <span class=\"cit\">Bar Bahlul, p. 461</span>. Further formations are ܥܪܥܪܝܢܐ (?), <span class=\"cit\">see Hypericaceae</span>, which in the system also stands beside the Tamaricaceae, and ܥܪܥܘܪܐ, the manna that forms on the tamarisk."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 28,
+   "text": "Does <i>ʿarrʿar</i>, <span class=\"cit\">Schweinfurth, pp. 160, 174</span>, <i>Aloe pendens</i> <span class=\"cit\">Forsk.</span>, also belong here, named from the leaves with their bloom?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 28,
+   "text": "[Prof. von Degen, May 14, 1915: A good illustration of this aloe: <span class=\"cit\"><i>Curtis’s Botanical Magazine</i>, series 3, vol. 58 (1902), plate 7837</span>. According to the plant that came from southern Arabia and was grown by Th. Hanbury in La Mortola, the leaves have a slight bloom."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 28,
+   "text": "According to a more recent description there: often spotted with white.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 401,
+   "para": 29,
+   "text": "The fruit of the <i>athl</i> is called g) عذبة*) in Ibn al-Bayṭār and Bar Bahlul, ܙܪܥܐ ܕܥܪܐ [seed of the tamarisk]. [p. 402]^{1}) Ḥunayn’s translation of Dioscorides has h) ܦܐܪܐ ܕܕܡܐ ܠܥܪܐ [fruit that resembles the tamarisk] for the transcribed ἀκακαλίς of Dioscorides. <span class=\"cit\">Bar Bahlul, p. 1458</span>, puts g) = حبّ الطرفاء [berries of the tamarisk] = j) كزمازج <span class=\"cit\">(Sprengel on Dioscorides, vol. 2, p. 396)</span>. To h) <span class=\"cit\">Bar Bahlul, pp. 271, 480, 703, 1479</span>, puts: fruit of <i>myrikē</i> and of <i>ereikē</i>, ثمرة الطرفاء, ثمرة الاثل [fruit of the <i>ṭarfā</i>, fruit of the <i>athl</i>], Persian j), the galls of the tamarisk, which were taken for fruits."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 29,
+   "text": "This j) is in <span class=\"cit\">Guigues</span>: <i>jizmāzak</i> جزمازك, جزمازج, <i>graine de tamaris</i> [tamarisk seed]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 29,
+   "text": "<span class=\"cit\">Steinschneider, <i>Heilmittelnamen</i></span>, from the <span class=\"cit\"><i>Kashf ar-rumūz</i></span>: <i>fruits de tamaris</i> [tamarisk fruits]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 29,
+   "text": "Transcribed in Syriac ܓܙܡܝܙܓ, ܓܙܡܙܓ, <span class=\"cit\">Bar Bahlul</span>, who for <i>ʿarra ḥevvara</i> [white tamarisk] puts كزمازج ابيض [white <i>kazmāzaj</i>]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 30,
+   "text": "<span class=\"cit\">Vullers</span>: ڭَز, ڭَزم <i>tamarix</i> = <i>ṭarfā</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 30,
+   "text": "To this will belong the corrupt glosses of Bar Bahlul, ܨܫܡ, ܨܪܫܡ, ܨܪܫܘܟ, ܟܫܡܝܙܓ <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 47, p. 517)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 30,
+   "text": "Source: <span class=\"cit\">Budge, <i>Syriac Medicine</i>, vol. 1, p. 608</span>: ܨܫܡ, ܨܫܘܡ, ܨܪܫܘܡ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 30,
+   "text": "<i>carmesel</i>, too, in <span class=\"cit\">Ursinus, <i>Arboretum biblicum</i>, vol. 1, p. 367</span>, from Rhāzī, for <i>galla tamaricis</i> [tamarisk gall], means this word."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 31,
+   "text": "One more word that belongs here must be treated."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 31,
+   "text": "<span class=\"cit\">Bar Ali, no. 2360, and Bar Bahlul, pp. 149, 384, 1340</span>, attest that in Tirhan the tamarisk, <i>athl</i>, is called k) ܒܝܢܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 31,
+   "text": "Bar Ali specifically: wood of the tamarisk."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 31,
+   "text": "In this meaning the word probably stands in <span class=\"cit\">Gittin 68b</span>*), in a recipe, following <i>shurbina</i>, where in Europe it is traditionally taken for willow. אשל = <i>athl</i> for בינא at that place is cited by <span class=\"cit\">Ibn Janaḥ, p. 48, ed. Bacher</span>, from Sherira, so that the Geonic tradition, too, agrees with the Syriac glossographers."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 31,
+   "text": "That is why <span class=\"cit\">Parḥon, s.v. בינא</span>, has it too."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 31,
+   "text": "For the rest, Ibn Janaḥ says, at the same place, that <i>eshel</i> is perhaps the tree that is called <i>athl</i> in Arabic and is similar to the one named <i>ṭarfā</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 31,
+   "text": "The Hebrew translator puts for <i>ṭarfā</i> טמריז, Spanish <i>tamariz</i>, as <span class=\"cit\">David Kimhi, s.v.</span>, also has. <span class=\"cit\">(Above, p. 329.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 32,
+   "text": "When Syriac glossographers put <i>bina</i> and <i>athl</i> to ܣܝܚܐ, ܣܚܝܐ [wormwood], that is an error <span class=\"cit\">(see Compositae, <i>Artemisia</i>)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 33,
+   "text": "<i>Tamarix nilotica</i> var. <i>mannifera</i> <span class=\"cit\">Ehrbg.</span> grows from the Dead Sea as far as Egypt and to Sinai."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 33,
+   "text": "The honey-like juice drips from the young shoots in June when they are pricked by <i>Coccus manniparus</i> <span class=\"cit\">Ehrbg.</span>, the manna scale insect <span class=\"cit\">(Fonck, p. 13)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 33,
+   "text": "The tree forms the little <i>ṭarfa</i> wood, <i>ṭarfa kitrīn</i>, which is the richest in manna on the Sinai Peninsula."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 402,
+   "para": 33,
+   "text": "The manna, Arabic [p. 403]^{1}) <i>man</i>, forms in June and July <span class=\"cit\">(Ritter, vol. 14, pp. 334, 488, 491, 647, 665–695)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 34,
+   "text": "The manna of the tamarisk was first rediscovered by Seetzen <span class=\"cit\">(1807; Seetzen, vol. 4, p. 416)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 34,
+   "text": "Eduard Strasburger summarized the reports on it briefly <span class=\"cit\">(<i>Deutsche Rundschau</i> 17, 1891, p. 200)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 34,
+   "text": "A hundred years ago (1823) Ehrenberg maintained that the formation of manna is due to the pricks of <i>Coccus manniparus</i> <span class=\"cit\">(Ritter, vol. 14, p. 671)</span>, and this is considered probable today as well <span class=\"cit\">(Tschirch, vol. 2, p. 135)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 34,
+   "text": "Among the Arabs, too, there is of course no lack of reports on the manna of the <i>ṭarfā</i> tree."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 34,
+   "text": "So, for example, Nuwairī in <span class=\"cit\">E. Wiedemann, <i>Beiträge</i> 49, p. 25</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 35,
+   "text": "In Syriac the manna is called: l) ܥܪܥܘܪܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 35,
+   "text": "So the glossographers (also texts in <span class=\"cit\">Payne Smith</span>) = m) ܡܢܢܐ, n) منّ and o) ترنجبين. m) is probably only a loanword; for l) an etymology has been attempted above."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 35,
+   "text": "According to Bar Ali it is said to denote the manna that falls on the <i>mēs</i> (hackberry) and the oak, according to <span class=\"cit\">Cardahi</span> every manna that falls on trees or stones."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 35,
+   "text": "For exegetical reasons Bar Seroshewai says in <span class=\"cit\">Bar Bahlul, p. 1109</span>, that there are two kinds of manna: the one like hailstones, ܦܬܐ ܕܓܠܝܕܐ [crumbs of ice], that is, קרחו כפתים [his ice like crumbs] <span class=\"cit\">(Psalm 147:17)</span>, the other like coriander, that is, כזרע גד [like coriander seed]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 36,
+   "text": "Etymologically מן, manna, is explained without strain from Arabic مِنّ, a waxy bloom on the palm leaves, <i>pruina</i> [hoarfrost], used also for aphids <span class=\"cit\">(Schweinfurth, p. 230)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 36,
+   "text": "<span class=\"cit\">Dozy</span>, too, knows a small creature منّ that is harmful to plants <span class=\"cit\">(Nöldeke, April 15, 1915)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 36,
+   "text": "With this small creature is probably to be counted the uncertain ܡܢܝܢܐ <span class=\"cit\">(Isaiah 41:13)</span>,{tn:b} whose meanings — the glossographers in <span class=\"cit\">Payne Smith</span> — are merely guessed from the passage in Isaiah."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 36,
+   "text": "From texts <span class=\"cit\">Brockelmann</span> cites ܡܢܝܢܐ, <i>pediculus</i>, <i>cynips</i>, <i>musca</i> [louse, gall wasp, fly] (?), and ܡܢܝܢܐ, <i>curculio</i> [weevil]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 36,
+   "text": "The glossographers require the latter meaning for the passage in Isaiah."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 37,
+   "text": "The Persian <i>terenjabīn</i> is transcribed in Syriac ܛܠܐܢܓܒܝܢ, <span class=\"cit\">Bar Bahlul</span>; <span class=\"cit\">Budge, <i>Syriac Medicine</i>, vol. 1, pp. 296, 353, 409</span>: ܛܪܢܐܓܒܝܢ = ترنجبين = ܡܢܢܐ = ܕܒܫܐ ܕܛܠܐ, “dew honey,” <i>mel roris</i>, as in Serapion <span class=\"cit\">(Steinschneider, <i>Heilmittelnamen</i>, no. 385)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 37,
+   "text": "<span class=\"cit\">Berggren manuscript</span>: <i>thereniabin, manne liquide</i> [liquid manna], منّ شرقى [eastern manna]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 403,
+   "para": 38,
+   "text": "Other names of manna: خُشكنجبين, <span class=\"cit\">Guigues</span>: <i>manne du T. mannifera</i> [manna of <i>T. mannifera</i>]; <span class=\"cit\">Steinschneider, <i>Heilmittelnamen</i>, no. 751</span>: <i>ghäzänjubīn</i>, tamarisk manna <span class=\"cit\">(Hübschmann,</span> [p. 404] <span class=\"cit\"><i>Literarisches Centralblatt</i> 1897, p. 1488;</span> <i>gezingebin</i>, <span class=\"cit\">Ritter, vol. <b>11</b>, p. 822; vol. 14, pp. 687, 689 f.)</span>, <i>gaz</i> + <i>enjebin</i> = tamarisk honey."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 404,
+   "para": 39,
+   "text": "The same name is borne by the manna that is gathered in Persia from <i>Astragalus florulentus</i> <span class=\"cit\">Boiss. & Haussk.</span> and <i>A. adscendens</i> <span class=\"cit\">Boiss. & Haussk.</span> and is much used <span class=\"cit\">(Tschirch, vol. 2, pp. 135 f.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 404,
+   "para": 40,
+   "text": "From Jewish literature may be mentioned the question, which has come up in more recent times, whether manna may be used on Passover <span class=\"cit\">(Medini, <i>Sedei Ḥemed</i>, <i>Ḥametz u-Matzah</i>, p. 15)</span>."
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 569)</span>: <b>398</b>: <i>Tamarix articulata</i>: rarely evergreen in the Jordan depression. <span class=\"cit\">Dalman, <i>Arbeit und Sitte</i>, vol. 1, pp. 58, 260</span>: <i>ʾathl, nethel</i>. <i>Tamarix Jordanis</i> <span class=\"cit\">Boiss.</span> and <i>T. Pallasii</i> <span class=\"cit\">Desv.</span>, <span class=\"cit\">Dalman, vol. 1, p. 101</span>: <i>ṭarfā</i>. <i>Tamarix macrocarpa</i> <span class=\"cit\">Bunge</span>: <i>ʾithil</i>, fruit: <i>kirma</i>. <i>ṭarfa</i>, a species of <i>ʾithil</i>: Philby. <i>Tamarix art.</i> <span class=\"cit\">Vahl</span>, in Iraqi Arabic also <i>ʾithal</i>: <span class=\"cit\"><i>Zeitschrift für Semitistik</i> 5, p. 135</span>.",
+   "page": 398
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "The <span class=\"cit\">Berggren manuscript</span> has عذبة beside اثل for the <i>akakalis</i> of Dioscorides, <i>Empetrum Lusitanicum fructu albo</i> [Portuguese crowberry with white fruit] <span class=\"cit\">Tournef.</span>",
+   "page": 398
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "<span class=\"cit\">Lagarde, <i>Mitteilungen</i>, vol. 1, p. 225</span>, inferred an Arabic form <i>ithl</i> from the Armenian.",
+   "page": 398
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 569)</span>: <b>399</b>: <i>eshel</i>: <span class=\"cit\"><i>Ha-Sadeh</i> 2, pp. 327, 391; 4, p. 313: Bodenheimer, <i>Kenimot ha-Magen</i>, pp. 34 ff.</span>",
+   "page": 399
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 569)</span>: <b>400</b>: J. N. Epstein: <i>ashlu</i>, in Assyrian a measure of area, is identical with Babylonian Aramaic <i>ashla</i>, “rope,” “field measure” <span class=\"cit\">(Sachau, <i>Papyri</i>, plate 62, no. 2, lines 5 ff.)</span>, and so is different from <i>eshel, athal</i>. <i>ashlei ravrevei</i> belongs to the former: “it hangs on great ropes,” is firmly anchored. — <span class=\"cit\">Yerushalmi Bava Metzia 8a, line 47</span>: <i>ashlei ha-dayyanin</i> is a corruption of אשרי, “confirmation of the judges” (as in line 46 there, אישר): these are for the Diaspora what the <i>gezar din</i> [verdict] is for Palestine. <i>gizrei dinin</i> [verdicts]: <span class=\"cit\">Yerushalmi Moed Katan 3, 82a, line 53; Yerushalmi Sanhedrin 3, 21d, lines 23, 26; Yerushalmi Gittin 9, 50c, line 41</span>.",
+   "page": 400
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "d) has strayed into Hungarian as <i>atánfa</i> <span class=\"cit\">(<i>Etymologiai Szótár</i>, s.v.)</span>. — a) = d): <span class=\"cit\">Urbino, <i>Ohel Mo'ed</i>, fol. 72a; <i>Otzar Yisrael</i>, s.v.</span> a) in Joseph Ibn Abitur: <span class=\"cit\"><i>Revue des Études Juives</i> 70, p. 102</span>.",
+   "page": 400
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "A Semitic origin of μυρίκη and <i>tamarix</i> has been considered — <span class=\"cit\">Winer, <i>Realwörterbuch</i>, s.v.</span> —. That is not impossible. But what <span class=\"cit\">Lewy, <i>Die semitischen Fremdwörter im Griechischen</i>, p. 44</span>, says about it is impossible: that it goes back to the root √מר, to be bitter. Lewy continues: the crocus with its narcotic scent is called <i>morika</i> in the Talmud (Hesychius teaches us μυρίκη· δυσώδης [<i>myrikē</i>: evil-smelling]), from <i>yerak</i>, “to be yellow.” That is wrong; <i>morika</i> is not saffron but <i>Carthamus</i>, safflower <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 13)</span>, and has nothing to do with a narcotic scent or with Hesychius’ δυσώδης.",
+   "page": 400
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "***)",
+   "text": "Read: <i>ʿarra</i>, also in <span class=\"cit\">vol. 1, pp. 603 and 606</span>. Also Bar Ali and Bar Bahlul حراثا. Probably from the passage in Bar Bahlul: <span class=\"cit\">Castellus, Persian, in Meninski</span>, “aerasa” <i>tamariscus</i>.",
+   "page": 400
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 570)</span>: <b>401</b>, line 14: <span class=\"cit\"><i>Flora</i>, vol. 1, p. 201</span>.",
+   "page": 401
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "<span class=\"cit\">Bar Bahlul, p. 113</span>, variant, on غربة, عدنة <i>Idaea rhiza</i> [Idaean root], <span class=\"cit\">Dioscorides, vol. 1, p. 539, ed. Sprengel</span>.",
+   "page": 401
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 570)</span>: <b>402</b>: Tamarisk galls: see Keimer’s study of the fruit of the sycomore, cited on <span class=\"cit\"><i>Flora</i>, vol. 1, p. 280</span>. <span class=\"cit\">Above, p. 497.</span> — <span class=\"cit\">See vol. 3, p. 518</span> [addendum: <i>gezmāzej</i>, galls of <i>Tamarix mannifera</i> <span class=\"cit\">Ehrbg.</span> <span class=\"cit\">(Tschirch, vol. 3, p. 90)</span>].",
+   "page": 402
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "The Munich manuscript has not בינא אסא דרא but בינא דאסא חדא! Incidentally, <span class=\"cit\">Jastrow</span> is wrong when he suspects in <i>bina</i> a dittography of <i>shurbina</i>.",
+   "page": 402
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 570)</span>: <b>403</b>: G. A. Kohut: In Singar called <i>et-terenjebīn</i>. See text and references from Ibn Jeshaya, apud <span class=\"cit\">Kohut, “Light of Shade,” New York, 1894, p. 113</span>.",
+   "page": 403
+  }
+ ],
+ "warnings": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "Genesis Rabbah 54:6 explains the word as an orchard or as an inn; it does not mention a hospital."
+  },
+  {
+   "id": "b",
+   "text": "So in the print; the word stands in the Peshitta of Isaiah 41:14 <span class=\"cit\">(Payne Smith, col. 2165)</span>."
+  }
+ ],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "III",
+  "section": 101,
+  "title": "Tamaricaceae",
+  "pages": [
+   398,
+   399,
+   400,
+   401,
+   402,
+   403,
+   404
+  ],
+  "itkin_srefs_count": 27,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}

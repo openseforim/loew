@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 88%: Vols. I and II; Vol. III, pp. 1–397; Vol. IV, chapters 1–40
+- **Status:** In progress · about 89%: Vols. I and II; Vol. III, pp. 1–419; Vol. IV, chapters 1–40
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -190,6 +190,10 @@ Made in the same way as volume I; [data/doubts-vol-2.md](data/doubts-vol-2.md) l
 | Solanaceae (Nightshade Family), 3: Eggplant, Black Nightshade, Potato | 375–384 | 153 | [folder](data/entries/iii-solanaceae-3/) |
 | Sterculiaceae (Cacao Family) | 385–387 | 41 | [folder](data/entries/iii-sterculiaceae/) |
 | Styracaceae (Storax Family) | 388–397 | 170 | [folder](data/entries/iii-styracaceae/) |
+| Tamaricaceae (Tamarisk Family) | 398–404 | 114 | [folder](data/entries/iii-tamaricaceae/) |
+| Ternströmiaceae (Tea Family) | 405–407 | 29 | [folder](data/entries/iii-ternstroemiaceae/) |
+| Thymelaeaceae (Daphne Family) | 408–415 | 126 | [folder](data/entries/iii-thymelaeaceae/) |
+| Ulmaceae (Elm Family) | 416–419 | 67 | [folder](data/entries/iii-ulmaceae/) |
 
 Made in the same way as volume I; [data/doubts-vol-3.md](data/doubts-vol-3.md) lists the open places.
 
