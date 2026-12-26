@@ -362,6 +362,12 @@ VOL2_DOCS = [
     {"slug": "ii-papilionaceae-9", "kind": "entry", "entry": "ii-papilionaceae-9", "vol": "II",
      "pages": list(range(505, 524)), "source": "itkin", "title": "Papilionaceae (Legume Family), 9: Cowpea; Arabic Names",
      "short": "Vol. II: Legume Family, 9", "sub": "Volume II, pp. 505–523"},
+    {"slug": "ii-nachtraege", "kind": "entry", "entry": "ii-nachtraege", "vol": "II",
+     "pages": list(range(524, 531)), "source": "itkin", "title": "Addenda to Volume II",
+     "title_de": "Nachträge", "short": "Vol. II: Addenda", "sub": "Volume II, pp. 524–530"},
+    {"slug": "ii-berichtigungen", "kind": "entry", "entry": "ii-berichtigungen", "vol": "II",
+     "pages": list(range(531, 532)), "source": "itkin", "title": "Corrections to Volume II",
+     "title_de": "Berichtigungen", "short": "Vol. II: Corrections", "sub": "Volume II, p. 531"},
 ]
 VOL3_DOCS = [
     {"slug": "iii-pedaliaceae", "kind": "entry", "entry": "iii-pedaliaceae", "vol": "III",
@@ -532,6 +538,12 @@ VOL3_DOCS = [
     {"slug": "iii-zygophyllaceae", "kind": "entry", "entry": "iii-zygophyllaceae", "vol": "III",
      "pages": list(range(506, 514)), "source": "itkin", "title": "Zygophyllaceae (Caltrop Family)",
      "short": "Vol. III: Caltrop Family", "sub": "Volume III, pp. 506–513"},
+    {"slug": "iii-nachtraege", "kind": "entry", "entry": "iii-nachtraege", "vol": "III",
+     "pages": list(range(514, 519)), "source": "itkin", "title": "Addenda to Volume III",
+     "title_de": "Nachträge", "short": "Vol. III: Addenda", "sub": "Volume III, pp. 514–518"},
+    {"slug": "iii-berichtigungen", "kind": "entry", "entry": "iii-berichtigungen", "vol": "III",
+     "pages": list(range(519, 520)), "source": "itkin", "title": "Corrections to Volume III",
+     "title_de": "Berichtigungen", "short": "Vol. III: Corrections", "sub": "Volume III, p. 519"},
 ]
 VOL4_DOCS = [
     {"slug": "iv-vorwort", "kind": "entry", "entry": "iv-vorwort", "vol": "IV", "pages": [],
@@ -1308,9 +1320,10 @@ def doc_html(doc: dict) -> str:
 
 
 # Words of the German text (Itkin's edition, tags taken off), to say how much of the work is done. The whole work is
-# all four volumes without the indexes and the two lists of abbreviations. The number of a chapter is its section there.
-WORK_WORDS = 966846
-SECTION_WORDS = {1: 420, 2: 18040, 3: 833, 4: 228, 501: 12118, 502: 13139, 503: 9950, 504: 8914, 505: 13315,
+# all four volumes without the indexes and the lists of abbreviations. The addenda of volume IV (its sections 156 and 157)
+# stand as notes in the chapters and are counted there. The number of a chapter is its section there.
+WORK_WORDS = 896746
+SECTION_WORDS = {74: 2117, 75: 574, 112: 1759, 113: 117, 1: 420, 2: 18040, 3: 833, 4: 228, 501: 12118, 502: 13139, 503: 9950, 504: 8914, 505: 13315,
                  6: 6364, 7: 2898, 8: 2690, 9: 1207, 10: 701, 1101: 13155, 1102: 10780, 12: 2346, 13: 1232, 14: 97, 15: 3314, 16: 55, 17: 6817, 18: 1701, 19: 412, 20: 74,
                  21: 4386, 22: 522, 23: 1256, 24: 101, 25: 14, 26: 22, 27: 8626, 28: 1984, 2901: 15044, 2902: 7966, 2903: 10068, 30: 5822, 31: 516, 32: 631, 3301: 14368, 3302: 9052, 34: 10835, 35: 11964,
                  36: 164, 37: 656, 38: 604, 39: 174, 40: 1008, 41: 7176, 42: 8825, 43: 6171, 44: 287, 45: 369, 46: 424, 47: 1037, 4801: 11521, 4802: 8569, 4803: 9108, 4804: 7127, 4805: 7496, 4806: 13941, 4807: 4150,

@@ -59,7 +59,12 @@ with the text cited, words without an explanation.
 | Ulmaceae (Elm Family) | 416–419 | 21 | 7 |
 | Umbelliferae (Carrot Family), 1: Ammi, Celery, Parsley | 420–435 | 67 | 7 |
 | Umbelliferae (Carrot Family), 2: Caraway, Cumin, Hemlock, Coriander | 435–447 | 74 | 7 |
-| Total | | 1318 | 707 |
+| Umbelliferae (Carrot Family), 3: Carrot, Asafoetida, Galbanum | 447–460 | 63 | 18 |
+| Umbelliferae (Carrot Family), 4: Fennel, Anise, Dill; the Arabic Names | 460–477 | 95 | 25 |
+| Urticaceae (Nettle Family) | 478–481 | 20 | 3 |
+| Valerianaceae (Valerian Family) | 482–488 | 32 | 12 |
+| Verbenaceae (Verbena Family) | 489–494 | 36 | 5 |
+| Total | | 1564 | 770 |
 
 ## Pedaliaceae (Sesame Family) (pp. 1–11)
 
@@ -1928,3 +1933,240 @@ with the text cited, words without an explanation.
 - p. 439, ¶35: `قرنفار`: Read on the enlarged scan: the last letter is a nun. Corrected in the German: `قرنفار -> قرنفان`.
 - p. 444, ¶67: `Dialekten גד`: The enlarged scan has a narrow zayin, not the dalet of גיד in the same line. Lagarde’s book was not at hand to compare. Corrected in the German: `Dialekten גד -> Dialekten גז`.
 - p. 442, ¶57: `Tur J. D. 123 aus Agur`: So in the print; the words stand in the Beit Yosef on the Tur, Yoreh Deʿah 123, from the Agur in the name of Joseph Colon, not in the Tur itself.
+
+## Umbelliferae (Carrot Family), 3: Carrot, Asafoetida, Galbanum (pp. 447–460)
+
+- p. 448, ¶3: `ܓܙܪ [?] BA. 3778: ܓܙܪ [?] lies mit BB. ܓܙܪ [?] — nicht ܓܙܪܪܐ [?]`: Read on the scan. Corrected in the German: `ܓܙܪ [?] BA. 3778: ܓܙܪ [?] lies mit BB. ܓܙܪ [?] — nicht ܓܙܪܪܐ [?] -> ܓܙܲܪ BA. 3778: ܓܲܙܪ lies mit BB. ܓܙܲܪ — nicht ܓܶܙܳܪܳܐ`.
+- p. 448, ¶3: `[?] الجزر البرّى BB. 220, H<small>ONEIN</small>: ܓܙܪ [?] = e) + h) الجزر البستانى BB. 346. 528. 547 = j) ܣܘܦܘܣܣܐ [?] = k) ܓܙܪܐ ܕܒܪܐ [?]; g) ܓܙܪܐ ܕܓܢܐ [?] ܪܘܦܐ [?]`: Read on the scan. The vowelless words are clear. Corrected in the German: `[?] الجزر البرّى BB. 220, H<small>ONEIN</small>: ܓܙܪ [?] = e) + h) الجزر البستانى BB. 346. 528. 547 = j) ܣܘܦܘܣܣܐ [?] = k) ܓܙܪܐ ܕܒܪܐ [?]; g) ܓܙܪܐ ܕܓܢܐ [?] ܪܘܦܐ [?] -> الجزر البرّى BB. 220, H<small>ONEIN</small>: ܓܙܪ = e) + h) الجزر البستانى BB. 346. 528. 547 = j) ܚܘܪܦܣܐ = k) ܓܙܪ ܕܒܪܐ; g) ܙܪܥ ܓܙܪ ܕܒܪܐ`.
+- p. 448, ¶3: `ܕܣܘܣܘܣܓ [?].`: Read on the scan. Corrected in the German: `ܕܣܘܣܘܣܓ [?]. -> ܕܘܩܘܣ.`.
+- p. 448, ¶5: `זכוית`: Read on the scan. Ḥayyei Adam 139:6 has שירבו זכיותינו. Corrected in the German: `זכוית -> זכות`.
+- p. 448, ¶6: `ܐܣܛܦܠܝܢ [?]*) = σταφυλῖνος, Gal.-Übers. 255 (List 65, nur اسطفلين zu δαῦκος), Geop., H<small>ONEIN</small> in der Diosk.-Übers. = ܓܙܪ [?],`: Read on the scan. Corrected in the German: `ܐܣܛܦܠܝܢ [?]*) = σταφυλῖνος, Gal.-Übers. 255 (List 65, nur اسطفلين zu δαῦκος), Geop., H<small>ONEIN</small> in der Diosk.-Übers. = ܓܙܪ [?], -> ܐܣܛܦܠܝܢ*) = σταφυλῖνος, Gal.-Übers. 255 (List 65, nur اسطفلين zu δαῦκος), Geop., H<small>ONEIN</small> in der Diosk.-Übers. = ܓܙܪ,`.
+- p. 448, ¶6: `ܓܙܪܐ [?].`: Read on the scan. Corrected in the German: `ܓܙܪܐ [?]. -> ܓܙܪܐ.`.
+- p. 449, ¶11: `ܣܘܪܣܘܣܐ [?] m) BA. 3778: n) والبستانى; o) الجزر البرّى, ܓܙܪ [?] (Gal.-Übers. 255 τοῦ δαύκου σπέρματος, falsch: ܣܘܪܣܘܣܐ [?]); BB. ܓܙܪܐ ܕܒܪܐ [?], C<small>ARDAHI</small>, A<small>UDO</small>, B<small>RUN</small>: ܣܘܪܣܘܣܐ [?] - الجزر البرّى, A<small>UDO</small>: ܓܙܪܐ ܓܢܐ [?] und zu ܣܘܪܦܐ [?]**) p), das er aus cod. F. des BB. hat ܓܙܪܐ ܕܓܢܐ [?], H<small>ONEIN</small>, Diosk.-Übers. zu καυκαλίς: δαῦκος ἄγριος ܣܘܪܣܘܣܐ ܕܒܪܐ [?], daraus BB. 547 بزر الجزر البرّى ܣܘܪܣܘܣܐ ܕܓܢܐ ܘܣܛܦܠܝܢ ܕܒܪܐ ܘܐܣܛܦܠܝܢ ܪܘܦܐ [?].`: Read on the scan. The gloss of Bar Bahlul 547 also seen in his text. Corrected in the German: `ܣܘܪܣܘܣܐ [?] m) BA. 3778: n) والبستانى; o) الجزر البرّى, ܓܙܪ [?] (Gal.-Übers. 255 τοῦ δαύκου σπέρματος, falsch: ܣܘܪܣܘܣܐ [?]); BB. ܓܙܪܐ ܕܒܪܐ [?], C<small>ARDAHI</small>, A<small>UDO</small>, B<small>RUN</small>: ܣܘܪܣܘܣܐ [?] - الجزر البرّى, A<small>UDO</small>: ܓܙܪܐ ܓܢܐ [?] und zu ܣܘܪܦܐ [?]**) p), das er aus cod. F. des BB. hat ܓܙܪܐ ܕܓܢܐ [?], H<small>ONEIN</small>, Diosk.-Übers. zu καυκαλίς: δαῦκος ἄγριος ܣܘܪܣܘܣܐ ܕܒܪܐ [?], daraus BB. 547 بزر الجزر البرّى ܣܘܪܣܘܣܐ ܕܓܢܐ ܘܣܛܦܠܝܢ ܕܒܪܐ ܘܐܣܛܦܠܝܢ ܪܘܦܐ [?]. -> ܚܘܪܦܣܳܐ m) BA. 3778: n) والبستانى; o) الجزر البرّى, ܓܲܙܪ (Gal.-Übers. 255 τοῦ δαύκου σπέρματος, falsch: ܚܘܪ̈ܣܦܐ); BB. ܓܙܪ ܕܒܪܐ, C<small>ARDAHI</small>, A<small>UDO</small>, B<small>RUN</small>: ܚܰܘܪܦܣܳܐ - الجزر البرّى, A<small>UDO</small>: ܓܙܪ ܒܪܐ und zu ܚܘܪܦܐ**) p), das er aus cod. F. des BB. hat ܓܙܪ̈ܐ ܕܒܪܐ, H<small>ONEIN</small>, Diosk.-Übers. zu καυκαλίς: δαῦκος ἄγριος ܚܘܪ̈ܒܣܐ ܕܕܒܪܐ, daraus BB. 547 بزر الجزر البرّى ܙܪܥܐ ܕܐܣܛܦܠܝܢ ܕܒܪܐ ܘܡܬܩܪܐ ܚܘܪ̈ܒܣܐ.`.
+- p. 449, ¶11: `ܣܘܪܣܘܣܐ - ܪܘܦܐ ܓܙܪ ܕܒܪܐ [?]`: Read on the scan. Corrected in the German: `ܣܘܪܣܘܣܐ - ܪܘܦܐ ܓܙܪ ܕܒܪܐ [?] -> ܚܘܪܦܣܐ - ܙܪܥ ܓܙܪ ܕܒܪܐ`.
+- p. 449, ¶12: `ܕܚܫܠ [?] = ܚܘܣܡܠ [?]`: Read on the scan. Also Bar Bahlul 1045 (seen). Corrected in the German: `ܕܚܫܠ [?] = ܚܘܣܡܠ [?] -> ܕܫܝܢܐ = ܡܘܫܥܐ`.
+- p. 449, ¶12: `(ܚܘܣܡܠ [?], ܚܘܣܡܠ [?]),`: Read on the scan. Corrected in the German: `(ܚܘܣܡܠ [?], ܚܘܣܡܠ [?]), -> (ܡܘܫܥܐ, ܡܰܘܫܳܥܳܐ),`.
+- p. 450, ¶17: `הר׳)`: Read on the scan. Corrected in the German: `הר׳) -> הד׳)`.
+- p. 450, ¶18: `ܫܩܩܘܠ [?]; b) ܚܫܩܩܘܠ [?] ?`: Read on the scan. Corrected in the German: `ܫܩܩܘܠ [?]; b) ܚܫܩܩܘܠ [?] ? -> ܚܫܩܝܩܠ; b) ܫܩܝܩܠ?`.
+- p. 450, ¶21: `ܥܩܠ ܕܐܪܥܐ [?],`: Read on the scan. Corrected in the German: `ܥܩܠ ܕܐܪܥܐ [?], -> ܫܢܬ ܕܐܒܐ,`.
+- p. 451, ¶22: `ܥܩܒ ܕܐܪܥܐ [?], Cod. Flor. des BB.; auch ܥܩܘܒܐ ܕܐܪܥܐ [?].`: Read on the scan. Corrected in the German: `ܥܩܒ ܕܐܪܥܐ [?], Cod. Flor. des BB.; auch ܥܩܘܒܐ ܕܐܪܥܐ [?]. -> ܫܢܝ ܕܐܒܐ, Cod. Flor. des BB.; auch ܫܘܫܢܬ ܕܐܒܐ.`.
+- p. 451, ¶22: `ܟܘܪܨܢܐ [?],`: Read on the scan. Corrected in the German: `ܟܘܪܨܢܐ [?], -> ܩܘܪܨܝܢܐ,`.
+- p. 451, ¶22: `ܚܪܚܢܐ [?],`: Read on the scan. Corrected in the German: `ܚܪܚܢܐ [?], -> ܩܪܨܥܢܐ,`.
+- p. 451, ¶22: `ܚܪܚܢܐ [?] für`: Read on the scan. Corrected in the German: `ܚܪܚܢܐ [?] für -> ܩܲܪܨܵܥܢܐ für`.
+- p. 451, ¶22: `ܟܘܒܐ ܕܥܡܠܐ [?].`: Read on the scan. Corrected in the German: `ܟܘܒܐ ܕܥܡܠܐ [?]. -> ܥܡܪܐ ܕܫܠܚܐ.`.
+- p. 451, ¶22: `ܕܝܢ ܕܡܬܐܡܪ ܡܢ ܥܡܡܐ ܕܐܪܥܐ ܕܐܪܥܐ [?] [ܕܐܪܥܐ [?]`: Read on the scan. Bar Bahlul 1443 (seen) has the same words. Corrected in the German: `ܕܝܢ ܕܡܬܐܡܪ ܡܢ ܥܡܡܐ ܕܐܪܥܐ ܕܐܪܥܐ [?] [ܕܐܪܥܐ [?] -> ܡܐ ܕܡܬܓܙܪ ܡܢ ܫܠܚ̈ܐ ܕܐܪ̈ܐܒܝܐ [ܕܐܪ̈ܒܢܐ`.
+- p. 452, ¶25: `ר׳`: Read on the scan. Mekhilta de-R. Shimon b. Yoḥai has חרחבונה. Corrected in the German: `ר׳ -> ו׳`.
+- p. 453, ¶35: `ܘܚܠܬܐ[?] ܩܘܪܝܢܝܬܐ ܘܡܢ[?] ܩܘܪܝܢ[?].`: Read on the scan. Also Bar Bahlul 545 (seen). Corrected in the German: `ܘܚܠܬܐ[?] ܩܘܪܝܢܝܬܐ ܘܡܢ[?] ܩܘܪܝܢ[?]. -> ܕܘܥܬܐ ܩܘܪܝܢܝܬܐ ܕܡܢ ܩܘܪܝܢܝ.`.
+- p. 453, ¶35: `ܣܝܠܦܝܬܐ[?]. 749 ܓܓܠܐ[?] ܘܐ[?] ܣ̄ = ܚܠܬܐ ܩܘܪܝܢܝܐ = صمغ [?] = الانجذان = ܣܝܠܦܝܬܐ[?] = (667 ὀπὸς Κυρηναϊκός = silphion) nicht ܣܝܠܦܝܬܐ[?] (Brun), B<small>UDGE</small> Syr. Med. 1, 318, Pf. 36. Gal.-Übers. 296 σίλφιον ܘܣ̄[?] ܚܪܬܐ[?].`: Read on the scan. Also Bar Bahlul 749 (seen: ܚܠܒܐ ܩܘܪܝܢܝܐ). Corrected in the German: `ܣܝܠܦܝܬܐ[?]. 749 ܓܓܠܐ[?] ܘܐ[?] ܣ̄ = ܚܠܬܐ ܩܘܪܝܢܝܐ = صمغ [?] = الانجذان = ܣܝܠܦܝܬܐ[?] = (667 ὀπὸς Κυρηναϊκός = silphion) nicht ܣܝܠܦܝܬܐ[?] (Brun), B<small>UDGE</small> Syr. Med. 1, 318, Pf. 36. Gal.-Übers. 296 σίλφιον ܘܣ̄[?] ܚܪܬܐ[?]. -> ܚܠܬܝܬܐ. 749 ܚ̄ ܕܐܓܕܢܐ = ܚܠܒܐ ܩܘܪܝܢܝܐ = صمغ الانجذان = ܚܶܠܬܻܝܬܐ = (667 ὀπὸς Κυρηναϊκός = silphion) nicht ܚܠܛܝܬܐ (Brun), B<small>UDGE</small> Syr. Med. 1, 318, Pf. 36. Gal.-Übers. 296 σίλφιον ܥܩܪܐ ܕܚ̄.`.
+- p. 454, ¶39: `سلح[?] stinken (Ges.¹⁶ sv. חנ[?] II) also *ܚܠܬܬ[?],`: Read on the scan. Corrected in the German: `سلح[?] stinken (Ges.¹⁶ sv. חנ[?] II) also *ܚܠܬܬ[?], -> ܚܢܢ stinken (Ges.¹⁶ sv. חנ II) also *ܚܢܬܝܬ,`.
+- p. 454, ¶41: `ܓܘܠܐ[?] Gummiharz des silphium ܘܚܠܬܐ[?] ܕܣܝܠܦܝܘܢ[?]:`: Read on the scan. Also Bar Bahlul 545 (seen). Corrected in the German: `ܓܘܠܐ[?] Gummiharz des silphium ܘܚܠܬܐ[?] ܕܣܝܠܦܝܘܢ[?]: -> ܐܓܕܢܐ Gummiharz des silphium ܕܘܥܬܐ ܕܣܝܠܦܝܘܢ:`.
+- p. 455, ¶41: `ܣܝܠܦܝܘܢ[?] = لبن الحلتيت und [p. 455]^{1}) ܣܝܠܦܝܘܢ[?] BS. h) الاشترغاز), aber auch die Pflanze selbst List 152, H<small>ONEIN</small> BB. 430 ܚܠܒܗ[?] ܡܕܝܬܐ[?],`: Read on the scan. ܣܠܝܩܘܢ has a small yudh between lamadh and qoph. ܟܠܗ̇ ܝܥܝܬܐ was not found on Bar Bahlul 430. Corrected in the German: `ܣܝܠܦܝܘܢ[?] = لبن الحلتيت und [p. 455]note mark 1 ܣܝܠܦܝܘܢ[?] BS. h) الاشترغاز), aber auch die Pflanze selbst List 152, H<small>ONEIN</small> BB. 430 ܚܠܒܗ[?] ܡܕܝܬܐ[?], -> ܣܠܝܩܘܢ = لبن الحلتيث und [p. 455]note mark 1 ܣܠܠܦܝܢ BS. h) الاشترغاز), aber auch die Pflanze selbst List 152, H<small>ONEIN</small> BB. 430 ܟܠܗ̇ ܝܥܝܬܐ,`.
+- p. 455, ¶42: `ܓܘܠܐ[?] ܘ[?] ܚܠܬܐ[?], ܩܘܪܕܐ[?].`: Read on the scan. Note 20 has צרובא for the last word. Corrected in the German: `ܓܘܠܐ[?] ܘ[?] ܚܠܬܐ[?], ܩܘܪܕܐ[?]. -> ܚܠܒܐ ܕܐܓܕܢܐ, ܨܘܪܒܐ.`.
+- p. 455, ¶43: `ܐܫܬܪܓܐܙ[?]-اشترغان.`: Read on the scan. Corrected in the German: `ܐܫܬܪܓܐܙ[?]-اشترغان. -> ܐܫܬܪܓ-اشترغان.`.
+- p. 456, ¶52: `גלדון`: Read on the scan. Corrected in the German: `גלדון -> גלוון`.
+- p. 456, ¶53: `ܚܠܒܢܝܬܐ[?], ܚܠܒܢܝܬܐ[?] BA. 3886, BB. 750, ܚܠܒܢܝܬܐ[?]`: Read on the scan. The three forms differ only in the vowel points. Corrected in the German: `ܚܠܒܢܝܬܐ[?], ܚܠܒܢܝܬܐ[?] BA. 3886, BB. 750, ܚܠܒܢܝܬܐ[?] -> ܚܠܒܵܢܵܝܬܐ, ܚܠܒܢܵܝܬܐ BA. 3886, BB. 750, ܚܠܒܵܢܝܬܐ`.
+- p. 456, ¶53: `ܚܡܒܛܐ[?] ܣ̄; c) ميعة (s. Styraceae) und d) ܩܘܪܢܝܬܐ[?] ܣ̄; e) قنّة; f) بارزد H<small>ONEIN</small>, Paulos, BB. 858; g) χαλβάνη; irrig zu ܡܠܒܘܣܐ[?]`: Read on the scan. Corrected in the German: `ܚܡܒܛܐ[?] ܣ̄; c) ميعة (s. Styraceae) und d) ܩܘܪܢܝܬܐ[?] ܣ̄; e) قنّة; f) بارزد H<small>ONEIN</small>, Paulos, BB. 858; g) χαλβάνη; irrig zu ܡܠܒܘܣܐ[?] -> ܚ̄ ܒܣܝܡܐ; c) ميعة (s. Styraceae) und d) ܚ̄ ܣܪܝܬܐ; e) قنّة; f) بارزد H<small>ONEIN</small>, Paulos, BB. 858; g) χαλβάνη; irrig zu ܩܠܦܘܢܝܐ`.
+- p. 456, ¶56: `ܚܠܠܡܐ[?], ܚܠܡܐ[?], BS.: ܩܢܝܐ[?] ܕܚܠܠܡܐ[?] عود القنا [?],`: Read on the scan. Corrected in the German: `ܚܠܠܡܐ[?], ܚܠܡܐ[?], BS.: ܩܢܝܐ[?] ܕܚܠܠܡܐ[?] عود القنا [?], -> ܒܠܠܝܩܐ, ܒܲܠܝܩܐ, BS.: ܩܝܣܐ ܕܒܠܠܝܩܐ عود القنا,`.
+- p. 456, ¶57: `ܒܪܙܓ[?] BB., g) بيرَزَد[?]**)`: Read on the scan. Bar Bahlul 432 has ܒܪܝܓ. Corrected in the German: `ܒܪܙܓ[?] BB., g) بيرَزَد[?]**) -> ܒܝܪܓ BB., g) بيرَزَد**)`.
+- p. 456, ¶58: `ܩܘܪܝܢܝܬܐ[?]`: Read on the scan. Corrected in the German: `ܩܘܪܝܢܝܬܐ[?] -> ܣܘܪܝܝܬܐ`.
+- p. 456, ¶59: `ܚܡܪܐ[?] ܕܐܪܥܐ[?]`: Read on the scan. Corrected in the German: `ܚܡܪܐ[?] ܕܐܪܥܐ[?] -> ܡܪܪܬ ܟܐܦܐ`.
+- p. 457, ¶65: `ܚܡܛܐ[?] ܐܡܘܡܘܢܝܩܘܢ[?]).`: Read on the scan. Corrected in the German: `ܚܡܛܐ[?] ܐܡܘܡܘܢܝܩܘܢ[?]). -> ܒܣܡܐ ܐܡܡܘܢܝܐܩܘܢ).`.
+- p. 457, ¶66: `ܘܫܩܐ`: Read on the scan. Corrected in the German: `ܘܫܩܐ -> ܕܘܒܩܐ`.
+- p. 457, ¶66: `وشج،`: Read on the scan. Corrected in the German: `وشج، -> وشخ،`.
+- p. 458, ¶71: `ܟܠܟܠܐ[?]`: Read on the scan. Corrected in the German: `ܟܠܟܠܐ[?] -> ܩܠܚܠܚܐ`.
+- p. 459, ¶77: `ܓܘܫܝܪܐ[?]; b) ܓܘܫܝܪ[?], p. گاور[?]، جاور, davon جاورشير; c) جاوشير. — ܡܠܟ[?] ܒ̄[?] List 98, BB. 667. 479. 851. 1474, Pf. 190. 423, ZDMG. 68, 196 ܐܘܦܘܦܢܩܣ[?], ܥܩܪܐ[?] ܕ̄[?] - اصل من الادوية; Panakes Asklepion حشيشة الجاوشير; H<small>ONEIN</small>, Diosk.-Übers. ܥܩܪܐ[?] ܕ̄[?] ܕܣܡ[?] ܣܡܐ[?], πανακίτης; H<small>ONEIN</small>, [p. 459] Diosk. شراب يتخذ باصل نبات جواشير. ܓܘܫܝܪܐ[?]`: Read on the scan. The word from ZDMG. 68, 196 was compared letter by letter with the zayin and the he of p. 449; the article itself was not seen. Corrected in the German: `ܓܘܫܝܪܐ[?]; b) ܓܘܫܝܪ[?], p. گاور[?]، جاور, davon جاورشير; c) جاوشير. — ܡܠܟ[?] ܒ̄[?] List 98, BB. 667. 479. 851. 1474, Pf. 190. 423, ZDMG. 68, 196 ܐܘܦܘܦܢܩܣ[?], ܥܩܪܐ[?] ܕ̄[?] - اصل من الادوية; Panakes Asklepion حشيشة الجاوشير; H<small>ONEIN</small>, Diosk.-Übers. ܥܩܪܐ[?] ܕ̄[?] ܕܣܡ[?] ܣܡܐ[?], πανακίτης; H<small>ONEIN</small>, [p. 459] Diosk. شراب يتخذ باصل نبات جواشير. ܓܘܫܝܪܐ[?] -> ܝܪܘܪܐ; b) ܝܪܘܪܐ, p. گاور، جاور, davon جاورشير; c) جاوشير. — ܚܠܒ ܝ̄ List 98, BB. 667. 479. 851. 1474, Pf. 190. 423, ZDMG. 68, 196 ܙܘܗܠܫܝܪ, ܥܩܪܐ ܕܝ̄ - اصل من الادوية; Panakes Asklepion حشيشة الجاوشير; H<small>ONEIN</small>, Diosk.-Übers. ܚܡܪܐ ܕܒܝܕ ܥܩܪܐ ܕܝ̄, πανακίτης; H<small>ONEIN</small>, [p. 459] Diosk. شراب يتخذ باصل نبات جواشير. ܒܐܪܘܪܐ`.
+- p. 459, ¶77: `ܦܢܘܫܝܪܐ[?] جاوشير, C<small>ARDAHI</small> نفسة جاواشير ܦܢܘܫܝܪܐ[?], PSm. ܐܘܦܢܐ[?] ܦܢܩܐ[?] ܕ̄[?],`: Read on the scan. Bar Bahlul 851 (seen) has the wrong form too. Corrected in the German: `ܦܢܘܫܝܪܐ[?] جاوشير, C<small>ARDAHI</small> نفسة جاواشير ܦܢܘܫܝܪܐ[?], PSm. ܐܘܦܢܐ[?] ܦܢܩܐ[?] ܕ̄[?], -> ܝܩܪܘܪܐ جاوشير, C<small>ARDAHI</small> نفسة جاواشير ܝܩܪܘܪܐ, PSm. ܐܕܫܐ ܚܪܢܐ ܝ̄,`.
+- p. 459, ¶78: `גירשור — אפרפנקוס. — ܦܢܩܣ[?]`: Read on the scan. Corrected in the German: `גירשור — אפרפנקוס. — ܦܢܩܣ[?] -> גיושור — אפופנקוס. — ܩܡܐܫܝܪ`.
+- p. 460, ¶85: `סכאבינג`: Read on the scan. Corrected in the German: `סכאבינג -> טכאבינג`.
+- p. 460, ¶86: `ܣܩܦܝܢܘܢ[?].`: Read on the scan. Corrected in the German: `ܣܩܦܝܢܘܢ[?]. -> ܣܟܦܝܢܘܢ.`.
+- p. 460, ¶87: `ܚܠܬܐ ܚܝܬܐ[?]; H<small>ONEIN</small> σαγάπ. = a) ܣܓܦܢܐ[?]**); Pf. 191, G<small>ABR</small>. zu Diosk.; BB. zu ܐܣܦܝܢܘܢ[?].`: Read on the scan. The print has ܡܠܒܐ; Bar Bahlul 749 (seen) has ܚܠܒܐ ܡܕܝܐ. Corrected in the German: `ܚܠܬܐ ܚܝܬܐ[?]; H<small>ONEIN</small> σαγάπ. = a) ܣܓܦܢܐ[?]**); Pf. 191, G<small>ABR</small>. zu Diosk.; BB. zu ܐܣܦܝܢܘܢ[?]. -> ܡܠܒܐ ܡܕܝܐ; H<small>ONEIN</small> σαγάπ. = a) ܒܪܚܐܪܐ**); Pf. 191, G<small>ABR</small>. zu Diosk.; BB. zu ܐܦܛܪܘܢ.`.
+- p. 448, note 3: `ܡܨܪܐ [?] ist kein Synonym dieses Wortes. Die Bedeutung wurde eigens erfunden, um die Heuschrecken, die Johannes der Täufer aß, weginterpretieren zu können (ZA. 22, 92). Auch der Artikel ܡܩܪܐ ܕܒܪܐ [?]`: Read on the scan. Corrected in the German: `ܡܨܪܐ [?] ist kein Synonym dieses Wortes. Die Bedeutung wurde eigens erfunden, um die Heuschrecken, die Johannes der Täufer aß, weginterpretieren zu können (ZA. 22, 92). Auch der Artikel ܡܩܪܐ ܕܒܪܐ [?] -> ܩܡܨܐ ist kein Synonym dieses Wortes. Die Bedeutung wurde eigens erfunden, um die Heuschrecken, die Johannes der Täufer aß, weginterpretieren zu können (ZA. 22, 92). Auch der Artikel ܩܡ̈ܨܐ ܕܒܪ̈ܐ`.
+- p. 460, note 30: `ܣܦܪܣܣ[?] PSm. 2710: سفرسر[?] gelesen: ܢܚܫ[?]`: Read on the scan. The last word is small in the print. Corrected in the German: `ܣܦܪܣܣ[?] PSm. 2710: سفرسر[?] gelesen: ܢܚܫ[?] -> ܣܦܪܣܪ PSm. 2710: سفرسر gelesen: ܢܒܝܪ`.
+- p. 460, note 31: `ܐܠܘܦܬܪܘܣ[?]`: Read on the scan. Corrected in the German: `ܐܠܘܦܬܪܘܣ[?] -> ܐܝܠܘܦܝܛܘܣ`.
+- p. 447, ¶2: `Nachtrag IV 571 zu 447`: The addendum to p. 447 (ǵizar in Iraqi Arabic, ZfS 5, 136; גזר, Hasade 4, 4. 107) belongs to the carrot, but it is not among the notes of this part.
+- p. 449, ¶8: `j. Challa IV 609₆. ₇`: So in the text; the leaf is 60b (Yerushalmi Challah 4:3, verified), so the English has 60b, lines 6, 7.
+- p. 449, ¶8: `6. איצטפלילין 47 f.: … 7. BACHER`: Löw’s correction (note 4) and addendum (note 5): 7 for 47 f., and pp. 47 f. for Bacher; the English follows them.
+- p. 449, ¶9: `j. Kil. I`: The word itself was not found in Yerushalmi Kilayim 1 on disk; the seeds of זרגון and לפת are there.
+- p. 448, ¶5: `OCh. 583`: The remark of Magen Avraham was not found in the text on disk.
+- p. 452, ¶26: `R. Jehuda b. Betērā`: In Mekhilta de-R. Shimon on disk the saying stands under R. Yehuda.
+- p. 452, ¶26: `T. Pes. II 57 l. Z.`: The page of Zuckermandel’s edition is 157 (last line); the English says so in brackets.
+- p. 454, ¶37: `¹ … ¹⁶, and ⁸) ¹⁰) on pp. 453-455`: Numbers of Löw’s own list, not footnotes. In paragraph 39 “₆)” is printed low and means ⁶.
+- p. 454, ¶40: `j. Dt. 29, 17`: Pseudo-Jonathan on disk has כאגרנייא there; the Fragment Targum has כלענתא.
+- p. 455, ¶45: `eltith d. h. ḥintīṯ`: So in the print, and meant so: Löw takes ḥintīṯ and ḥiltīṯ from one root (see the chapter on the feeling for nature in vol. 4).
+- p. 456, ¶53: `Gal.-Übers. 802`: So in the print; the number is higher than the others from this work and could not be checked.
+- p. 456, ¶54: `regina`: So in the print; surely for resina. Translator’s note.
+- p. 456, ¶52: `גלמא Gitt. 69a`: The gloss was not verified.
+- p. 457, ¶63: `F. marmarica Anhs. und Taub`: So in the print, a misprint for Aschers. et Taub.; the English has the right form.
+- p. 458, ¶69: `Syn. III 7`: Ascherson and Graebner, Synopsis, vol. 3, which holds the lilies; other chapters cite it the same way.
+- p. 458, ¶77: `BB. 479`: Slip for 749: Bar Bahlul 749 (seen) has ܚܠܒ ܝܪ̈ܘܪܐ; p. 479 (seen) has nothing. In brackets in the English.
+- p. 459, ¶83: `Umba-Opopanax`: Taken as opopanax from the Umbelliferae.
+- p. 460, ¶87: `BB. 789`: Slip for 749 (both pages seen); the English has [read 749].
+- p. 453, ¶35: `حلتيت BA.`: Read on the scan. Corrected in the German: `حلتيت BA. -> حلتيث BA.`.
+- p. 454, ¶38: `قطعة الحلتيت`: Read on the scan. Corrected in the German: `قطعة الحلتيت -> قطعة الحلتيث`.
+- p. 455, ¶44: `محروت BB.`: Read on the scan. Corrected in the German: `محروت BB. -> محروث BB.`.
+- p. 457, ¶66: `ed-ḏahab`: Read on the scan. Corrected in the German: `ed-ḏahab -> eḏ-ḏahab`.
+
+## Umbelliferae (Carrot Family), 4: Fennel, Anise, Dill; the Arabic Names (pp. 460–477)
+
+- p. 461, ¶7: `ל׳ענה[?]`: Read on the scan. Corrected in the German: `ל׳ענה[?] -> לענה`.
+- p. 464, ¶21: `פינוויל [?]`: Read on the scan. Corrected in the German: `פינוויל [?] -> פינוייל`.
+- p. 464, ¶21: `פנוויל [?]`: Read on the scan. Corrected in the German: `פנוויל [?] -> פנוייל`.
+- p. 464, ¶21: `פינויל Kolbo`: Read on the scan; the text of Kol Bo on disk has the same form. Corrected in the German: `פינויל Kolbo -> פיניול Kolbo`.
+- p. 464, ¶21: `פנולייר [?]`: Read on the scan; the text of Orḥot Ḥayyim on disk has the same form. Corrected in the German: `פנולייר [?] -> פנוליי`.
+- p. 464, ¶21: `פינוכר [?]`: Read on the scan. Corrected in the German: `פינוכר [?] -> פינוני`.
+- p. 464, ¶21: `פינוגר`: Read on the scan. Corrected in the German: `פינוגר -> פינוגו`.
+- p. 464, ¶22: `ܡܪܬܘܢܐ [?]`: Read on the scan. Corrected in the German: `ܡܪܬܘܢܐ [?] -> ܫܘܡܪܐ`.
+- p. 464, ¶24: `ܫ̄ ܕܚܘܝܐ [?]`: Read on the scan. The gloss [fresh, moist] follows ܪܓܝܐ, moist, in the chapter Styracaceae; not found in this sense on Payne Smith, cols. 3803-4. Corrected in the German: `ܫ̄ ܕܚܘܝܐ [?] -> ܫ̄ ܪܓܝܐ`.
+- p. 464, ¶24: `ܚܡܪܐ [?] ܕܫܡܪܐ [?]`: The letters are clear on the scan; the phrase was not found in a lexicon (lit. milk of fennel; Löw's Arabic is drink of fennel). Corrected in the German: `ܚܡܪܐ [?] ܕܫܡܪܐ [?] -> ܚܠܒܐ ܕܫܲܡܪܐ`.
+- p. 464, ¶25: `ܫܡܣܡܪܐ [?]`: Read on the scan. Corrected in the German: `ܫܡܣܡܪܐ [?] -> ܫܘܡܝܪܐ`.
+- p. 464, ¶25: `سَمُر [?]`: Read on the scan. Corrected in the German: `سَمُر [?] -> سَمْر`.
+- p. 464, ¶26: `ܕܣܘܣܘܬܐ [?]`: Read on the scan; Bar Bahlul, col. 1989, has the same. Corrected in the German: `ܕܣܘܣܘܬܐ [?] -> ܕܣܘܣܝܐ`.
+- p. 464, ¶27: `ܒܪ ܚܠܠܐ [?]`: Read on the scan. Corrected in the German: `ܒܪ ܚܠܠܐ [?] -> ܒܪ ܚܠܬܐ`.
+- p. 464, ¶27: `ܒܪܗܘܠܐ [?]`: Read on the scan. Corrected in the German: `ܒܪܗܘܠܐ [?] -> ܒܪܗܠܝܐ`.
+- p. 465, ¶30: `ܙܢܬܠ ܕܥܘܪܐ ܣܘܡܐ [?]`: Read on the scan; Bar Bahlul, col. 209, and Payne Smith, col. 270, have the same. Corrected in the German: `ܙܢܬܠ ܕܥܘܪܐ ܣܘܡܐ [?] -> ܙܪܥ ܨܘܢܕܐ ܚܘܪܐ`.
+- p. 465, ¶30: `ܐܢܝܬܘܢ [?], ܐܢܛܘܢ [?], ܐܢܛܘܢ [?]`: Read on the scan; the forms and variants of Bar Bahlul, col. 209, and Payne Smith, col. 270, agree. Corrected in the German: `ܐܢܝܬܘܢ [?], ܐܢܛܘܢ [?], ܐܢܛܘܢ [?] -> ܐܢܝܐܢܘܣ, ܐܢܝܠܘܣ, ܐܢܝܠܝܘܣ`.
+- p. 465, ¶33: `ܡܘܿ [?]`: Read on the scan. Corrected in the German: `ܡܘܿ [?] -> ܡܰܘ`.
+- p. 465, ¶34: `مويخوشه`: The print has two dots above, plainly a tāʾ. Vullers, p. 1232, has موى خوشه, so the tāʾ can be a printer's slip. Corrected in the German: `مويخوشه -> مويتخوشه`.
+- p. 465, ¶37: `ܫ̄ ܩܠܐ [?]`: Read on the scan; the sense (many-feet, polypody) agrees with بسبائج. Corrected in the German: `ܫ̄ ܩܠܐ [?] -> ܣܓܝ ܪ̈ܓܠܐ`.
+- p. 467, ¶48: `duftete`: Read on the scan (subjunctive of indirect speech). Corrected in the German: `duftete -> dufte`.
+- p. 467, ¶49: `אנוטר [?]`: Read on the scan. Corrected in the German: `אנוטר [?] -> אנוטו`.
+- p. 467, ¶49: `אור״ך [?]`: Read on the scan; Rashi on Avodah Zarah 7b has the same. Corrected in the German: `אור״ך [?] -> אוי״ר`.
+- p. 467, ¶49: `אניטר`: Read on the scan. Corrected in the German: `אניטר -> אניטו`.
+- p. 467, ¶49: `ט־ט`: Read on the scan. Corrected in the German: `ט־ט -> טיט`.
+- p. 467, ¶51: `ܫܒ݂ܬܐ [?]`: Read on the scan. Corrected in the German: `ܫܒ݂ܬܐ [?] -> ܫܒܸܬܐ`.
+- p. 467, ¶51: `ܫܰܒ̈ܬܐ [?]`: Read on the scan; the mark over the ܬ is a sign of doubling, written here with the Arabic shadda. Corrected in the German: `ܫܰܒ̈ܬܐ [?] -> ܫܒܶܬّܐ`.
+- p. 467, ¶51: `ܩܶܫܬܐ [?]`: Read on the scan. Corrected in the German: `ܩܶܫܬܐ [?] -> ܓܦܶܬܐ`.
+- p. 468, ¶52: `ܦܓܡܐ [?]`: Read on the scan. Corrected in the German: `ܦܓܡܐ [?] -> ܦܝܓܢܐ`.
+- p. 468, ¶57: `es ܫܘܫܡ̈ܐ ܪܗܘܡܝܐ [?] römischer`: Read on the scan. Corrected in the German: `es ܫܘܫܡ̈ܐ ܪܗܘܡܝܐ [?] römischer -> es ܫܘܡܪܐ ܪܘܡܝܐ römischer`.
+- p. 468, ¶57: `رازي [?]`: Read on the scan. Corrected in the German: `رازي [?] -> ܙܪܥ`.
+- p. 468, ¶57: `BB.: ܫܘܫܡ̈ܐ ܪܗܘܡܝܐ [?] انيسون. [?]`: Read on the scan. Corrected in the German: `BB.: ܫܘܫܡ̈ܐ ܪܗܘܡܝܐ [?] انيسون. [?] -> BB.: ܫܲܡܪܐ ܪܘܡܝܐ انيسون.`.
+- p. 469, ¶60: `ייאניסון [?]`: Read on the scan; Birkei Yosef, Oraḥ Ḥayyim 467:4, has the same. Corrected in the German: `ייאניסון [?] -> ייאנסון`.
+- p. 469, ¶63: `אניסר [?]`: Read on the scan. Corrected in the German: `אניסר [?] -> אניסו`.
+- p. 469, ¶63: `רזיינג [?]`: Read on the scan. Corrected in the German: `רזיינג [?] -> רזינג`.
+- p. 469, ¶66: `ܡܪܡܪܘܬܐ ܕܒܪܐ [?]`: Read on the scan; the chapter Fumariaceae has the same. Corrected in the German: `ܡܪܡܪܘܬܐ ܕܒܪܐ [?] -> ܡܪܡܘܪܝܢܐ ܕܕܒܪܐ`.
+- p. 460, ¶4: `T<small>SCHIRSCH</small> 1195`: So in the print, for Tschirch. The print also has „für die die Benennung“, „Bench. u. Hook.“ (para 38, for Benth.) and „vor A. graveolens“ (para 40, for von); the English has the right words.
+- p. 461, ¶11: `dem E. N. Maimon Galipapa`: E. N. is most likely the Catalan title En; from general knowledge, Davidson's book was not looked up. The English keeps E. N. and adds [En].
+- p. 462, ¶14: `Kaftor-waf. 107ᵇ`: The place on שיטין was not found in the text of the reader on disk (searched again: פינוקלי, השיטין, השיטים, ירבוזין).
+- p. 463, ¶17: `Ittur 2 f. 37ᵇ`: The place on the sukkah of fennel was not found with the words tried.
+- p. 464, ¶21: `Lebuš OCh. 629, 11`: Levush, Hur, 629:11, seen in the reprint on disk: the word is there, and looks like פינוגי there, with gimel. Tanya Rabbati, Adam ve-Ḥavvah, Güdemann and Lipschütz on Ter. 10, 5: not looked for.
+- p. 466, ¶41: `Die alten Inder nannten ihn šēbet`: So in the print; it does not look like a Sanskrit form. Tschirch was not checked.
+- p. 466, ¶46: `j. Ter. X 47ᵇ ₁₀; Bk. 81ᵃ`: The word זירין was found in Yerushalmi Orlah 3:4, but not in Yerushalmi Terumot 10 or in Bava Kamma 81a (which names fenugreek) in the texts on disk.
+- p. 466, ¶46: `Nid. 31ᵇ`: The words on dill for kamakh stand in Niddah 51b; the English has 31b [51b].
+- p. 467, ¶47: `nach Raši vereinzelt, Nid. 51ᵇ`: Rashi's words (in two or three places) stand on Niddah 51a.
+- p. 467, ¶49: `Ar. 8, 4`: In Kohut's Arukh the entry שבת with the note on Ikkarei ha-Talmud is in vol. 8, p. 24 (seen); p. 4 has the entry שאל. The print has 4.
+- p. 467, ¶49: `Bert. ᵃ ᶠ)`: So in the print, also in para 50. ᶠ is a Tosefta, on which there is no Bertinoro; he has אניט״ו on Maasrot 4:5, which is ᵉ. So ᶠ is probably a slip for ᵉ.
+- p. 467, ¶51: `N<small>ÖLD</small>. Gr. 54`: Page or paragraph not checked; the English has 54 without a sign.
+- p. 467, ¶48: `R. Samuel Edels`: Maharsha on Shabbat 119a was not found in the list of the Sefaria texts; not checked.
+- p. 467, ¶47: `Hg. 638 ₃₂`: Not found by a search of Halakhot Gedolot on disk (another edition). For para 45, fol. 8b: שביתא stands in Halakhot Gedolot 1:95 (Sefaria).
+- p. 468, ¶50: `Lebusch OCh. 204`: Confirmed in the Levush on disk, 204:1: שבתא is explained as איניס.
+- p. 469, ¶71: `ܢܨܒܐ ܗܘ ܕܒܪܐ ܕܠܐ ܡܬܬܟܠܢܘܬܐ ܘܡܪܝܪܘܬܐ [?]`: Read on the scan; the same words stand in Bar Bahlul, col. 1379. Corrected in the German: `ܢܨܒܐ ܗܘ ܕܒܪܐ ܕܠܐ ܡܬܬܟܠܢܘܬܐ ܘܡܪܝܪܘܬܐ [?] -> ܝܪܩܐ ܗܘ ܕܒܪܝܐ ܕܨܠܐ ܠܚܪܝܦܘܬܐ ܘܠܡܪܝܪܘܬܐ`.
+- p. 469, ¶71: `ܓܢܒܐ ܚܣܡܐ ܐܝܟ [?]`: Read on the scan; the same words in Bar Bahlul, col. 1042. Corrected in the German: `ܓܢܒܐ ܚܣܡܐ ܐܝܟ [?] -> ܛܪ̈ܦܐ ܘܩܘܚܐ ܐܝܬ`.
+- p. 470, ¶71: `ܠܓܘܢܐ ܕܫܘܟܪܢ ܠܐܪܗܘܢ [?]`: Read on the scan; the same words in Bar Bahlul, col. 1042 (ܨܗܪܘܐ = κωνεῖον, Löw, Pflanzennamen, p. 381). Corrected in the German: `ܠܓܘܢܐ ܕܫܘܟܪܢ ܠܐܪܗܘܢ [?] -> ܠܗܢܐ ܕܕܡܝܢ ܠܕܨܗܪܘܐ`.
+- p. 469, ¶71: `BB. 104`: The print has 104; the passage is in Bar Bahlul, col. 1042 (last entry of the column), so a figure fell out. The English has 104 [1042].
+- p. 470, ¶72: `צירפוליר [?]`: Read on the scan (cerfoglio). Corrected in the German: `צירפוליר [?] -> צירפוליו`.
+- p. 470, ¶73: `קרשבל bei`: Read on the scan; so also in the addendum (note 16) and in para. 73, Bertinoro. Corrected in the German: `קרשבל bei -> קרשפל bei`.
+- p. 470, ¶73: `Sabb. 103ᵇ`: In Sefaria’s Rashi the gloss is on 103a. The English has 103b [103a].
+- p. 470, ¶76: `ܫܠܝܚܘܬܐ [?]`: Read on the scan, with the two vowels of the print; Payne Smith, col. 4177. Corrected in the German: `ܫܠܝܚܘܬܐ [?] -> ܫܠܰܚܠܽܘܚܐ`.
+- p. 470, ¶76: `ܫܠܚ ܠܚܘܬܐ [?]`: Read on the scan; Payne Smith, col. 4177: “Scribit BA. ܫܠܚ ܠܘܚܐ”. Corrected in the German: `ܫܠܚ ܠܚܘܬܐ [?] -> ܫܠܚ ܠܘܚܐ`.
+- p. 470, ¶76: `ܡܫܠܫܠܐ [?]`: Read on the scan. Corrected in the German: `ܡܫܠܫܠܐ [?] -> ܩܠܚܠܚܐ`.
+- p. 470, ¶76: `<i>šelšeli</i>, <i>šelḥeli</i>`: The print has a star (inferred form) before both words. Corrected in the German: `<i>šelšeli</i>, <i>šelḥeli</i> -> *<i>šelšeli</i>, *<i>šelḥeli</i>`.
+- p. 470, ¶76: `defleted`: So in the print. Post's text of Seseli Libanotis reads: bracts of involucre and involucel numerous ... at length deflexed. The English adds [deflexed].
+- p. 471, ¶77: `ܣܣܣܐܠܝܘܣ [?]`: Read on the scan; so in Bar Bahlul, col. 1365. Corrected in the German: `ܣܣܣܐܠܝܘܣ [?] -> ܣܣܠܐܘܣ`.
+- p. 471, ¶77: `زهر انجدان`: The dot of the dhal is clear on the enlarged scan. Corrected in the German: `زهر انجدان -> زهر انجذان`.
+- p. 471, ¶78: `ܣܐܣܝܢ [?]`: Read on the scan. Corrected in the German: `ܣܐܣܝܢ [?] -> ܣܐܝܪܝ`.
+- p. 471, ¶78: `ܐܣܣܝܡܘܢ [?]`: Read on the scan. Corrected in the German: `ܐܣܣܝܡܘܢ [?] -> ܐܣܪܘܢ`.
+- p. 471, ¶78: `ܣܐܣܐܠܝܢ [?]`: Read on the scan. Corrected in the German: `ܣܐܣܐܠܝܢ [?] -> ܣܐܣܐܪܝ`.
+- p. 471, ¶78: `ܛܘܪܕܘܠܘܢ [?]`: Read on the scan. Corrected in the German: `ܛܘܪܕܘܠܘܢ [?] -> ܓܘܕܕܝܠܘܢ`.
+- p. 471, ¶78: `ܣܣܘܡܘܣܢ [?]`: Read on the enlarged scan, letter by letter (the he is the hook with one loop, as in ܗܘ on p. 469). Corrected in the German: `ܣܣܘܡܘܣܢ [?] -> ܣܗܡܘܡܝ`.
+- p. 471, ¶80: `Echinospora tenuifolia`: So in the print; Echinophora tenuifolia is probably meant. The English adds [Echinophora].
+- p. 471, ¶81: `ܨܘܢܒܐ [?]`: Read on the scan (the wrong form that Löw cites). Corrected in the German: `ܨܘܢܒܐ [?] -> ܨܘܢܡܐ`.
+- p. 472, ¶83: `ܠܝܬ̈ܐ[?]`: Read on the scan; compare תפלא פתיא in note 19. Corrected in the German: `ܠܝܬ̈ܐ[?] -> ܬܒ̈ܠܐ`.
+- p. 472, ¶83: `ܦܛܐ[?]`: Read on the scan; compare תפלא פתיא in note 19. Corrected in the German: `ܦܛܐ[?] -> ܦܬ̈ܝܐ`.
+- p. 472, ¶84: `ܟܫܡܐ[?]`: Read on the scan (with points in the print); Löw, Pflanzennamen, p. 226, no. 168, for the same Bar Ali 4881. Corrected in the German: `ܟܫܡܐ[?] -> ܟܪܫܐ`.
+- p. 472, ¶85: `ܟܫܘܘܢ[?]`: Read on the enlarged scan: the last letter is a final mim; it agrees with the sense (kāšim in Syriac letters). Corrected in the German: `ܟܫܘܘܢ[?] -> ܟܫܘܡ`.
+- p. 472, ¶86: `كاشم برى`: The print has the shadda; so also Löw, Pflanzennamen, p. 226. Corrected in the German: `كاشم برى -> كاشم برّى`.
+- p. 472, ¶86: `ܟܫܡܐ ܕܒܪܐ[?]`: Read on the scan; Löw, Pflanzennamen, p. 226. Corrected in the German: `ܟܫܡܐ ܕܒܪܐ[?] -> ܟܪܫܐ ܕܒܪܐ`.
+- p. 473, ¶90: `ܫܢܝܢܝܬܐ[?]`: Read on the scan. Corrected in the German: `ܫܢܝܢܝܬܐ[?] -> ܫܢܢܝܬܐ`.
+- p. 473, ¶94: `חבלין`: Clear on the scan. Corrected in the German: `חבלין -> תבלין`.
+- p. 474, ¶97: `يتُون`: The print has a kasra under the ya. Corrected in the German: `يتُون -> يِتُون`.
+- p. 474, ¶115: `تقْرِدَة[?]`: Read on the scan (final ه without points). Corrected in the German: `تقْرِدَة[?] -> تقْرِدَه`.
+- p. 476, ¶134: `E. triquetum`: So in the print, for triquetrum. The English adds [triquetrum].
+- p. 460, note 1: `Kaimer`: So in the print; the author is Keimer. The English adds [Keimer].
+- p. 460, note 2: `oben 480`: “Above” is p. 480 of vol. IV, where bugnum is no. 28 in the list of Punic plant names, with the same remark of Epstein. The English adds [of vol. 4].
+- p. 463, note 5: `Az. 30ᵃ`: The word ירקונא was not found on Avodah Zarah 30a in Sefaria's Bavli; Halakhot Gedolot 55:1 has it: מר ירקונא.
+- p. 465, note 10: `עבוליא`: Read on the scan (“food”). Corrected in the German: `עבוליא -> עכוליא`.
+- p. 465, note 11: `ܫܘܡܠܐ [?]`: Read on the scan. Corrected in the German: `ܫܘܡܠܐ [?] -> ܚܘܠܝܐ`.
+- p. 465, note 12: `Abot Natan IV p. 20ᵇ, VII p. 23ᵃ, XXVI p. 53ᵇ`: זירא with this meaning was not found by a search of the text on disk (Schechter’s edition is not on disk by leaf).
+- p. 466, note 13: `אור״ך [?]`: Read on the scan; so in Rashi on Avodah Zarah 7b (Sefaria). Corrected in the German: `אור״ך [?] -> אוי״ר`.
+- p. 466, note 14: `ܟܡܘܢ [?]`: Read on the scan; Bar Bahlul, cols. 215, line 1 (the entry begins in col. 214) and 1074 (“one of the names of dill”). Corrected in the German: `ܟܡܘܢ [?] -> ܡܝܢܝܟ`.
+- p. 466, note 14: `ܟܡܘܢܐ ܕܫܒܬܐ [?]`: Read on the scan (dill oil = ἀνήθινον). Corrected in the German: `ܟܡܘܢܐ ܕܫܒܬܐ [?] -> ܡܫܚܐ ܕܫܒܬܐ`.
+- p. 467, note 15: `ܐܢܝܣܣܘܢ [?]`: Read on the scan. Corrected in the German: `ܐܢܝܣܣܘܢ [?] -> ܐܢܣܣܘܢ`.
+- p. 471, note 17: `ܨܘܪܛܐ [?]`: Read on the scan. Corrected in the German: `ܨܘܪܛܐ [?] -> ܨܪܘܒܐ`.
+- p. 474, note 25: `ܬܐܘܡ[?]`: Read on the enlarged scan. Payne Smith, col. 4362, has the word under ܬܐܒܝܩܘܢ; the form with waw was not found there. Corrected in the German: `ܬܐܘܡ[?] -> ܬܐܘܩܘܢ`.
+- p. 473, ¶94: `Mielek, Terminol.`: So in the print; the author is Mielck, as in the English of vol. II (Oleaceae, Papilionaceae). The book was not found in the list of the reference works on disk.
+- p. 469, ¶70: `אבר היון`: The print has a point over the vav. Corrected in the German: `אבר היון -> אבר היוֹן`.
+- p. 465, note 10: `צונדרא`: Read on the scan of vol. IV, p. 572; so also ܨܘܢܕܐ on p. 465. Corrected in the German: `צונדרא -> צונדא`.
+- p. 465, note 10: `צינדרא`: Read on the scan of vol. IV, p. 572. Corrected in the German: `צינדרא -> צינדא`.
+
+## Urticaceae (Nettle Family) (pp. 478–481)
+
+- p. 478, ¶12: `2., 3. (vier Arten), 4. (vier Arten)`: So in the print. By Löw's own count four species would be expected for Parietaria (4) and Urtica (5), not for Girardinia (3): the numbers seem to stand one too low. Translator's note.
+- p. 479, ¶21: `ܙܐܛܪ[?]`: The print has ܙܐܛܝ (final yod), not ܙܐܛܪ; Payne Smith gives the word as a name of scabies. Löw has it as זאטאיי for knidē in vol. IV, ch. 15. Corrected in the German: `ܙܐܛܪ[?] -> ܙܐܛܝ`.
+- p. 479, ¶21: `ܩܢ̈ܝܕܬܐ[?], EN. 24`: The print has ܩܢܺܕܺܝܬܳܐ with vowel signs, without seyame. Corrected in the German: `ܩܢ̈ܝܕܬܐ[?] -> ܩܢܺܕܺܝܬܳܐ`.
+- p. 479, ¶21: `ܦܪܕܬܐ[?] ܩܢܝܕܬܐ[?]`: The print has ܩܢܝܕܝܬܐ (two yods) in both places, and ܕܦܪܕܬܐ, not ܘܦܪܕܬܐ, in the second: “oil of the Cnidian berry”. Corrected in the German: `BB. ܦܪܕܬܐ[?] ܩܢܝܕܬܐ[?] -> BB. ܦܪܕܬܐ ܩܢܝܕܝܬܐ; ܡܫܚܐ ܘܦܪܕܬܐ[?] ܩܢܝܕܬܐ[?] -> ܡܫܚܐ ܕܦܪܕܬܐ ܩܢܝܕܝܬܐ`.
+- p. 479, ¶21: `ܒܪ̈ ܢܘܪܐ[?]`: The print has ܒܪ ܢܘܪܐ without seyame. Corrected in the German: `ܒܪ̈ ܢܘܪܐ[?] -> ܒܪ ܢܘܪܐ`.
+- p. 479, ¶21: `ܩܪܨܒܬܐ (three places)`: The print has a yod before the taw: ܩܪ̈ܨܒܝܬܐ, ܩܪܨܒܝܬܐ, ܩܪ̈ܨܒܝܬܐ, as in Bar Bahlul, col. 271. The English has the right forms. Corrected in the German: `und zu ܩܪܨܒܬܐ -> und zu ܩܪ̈ܨܒܝܬܐ; bei BB. zu ܩܪܨܒܬܐ -> bei BB. zu ܩܪܨܒܝܬܐ; die Nessel ܩܪܨܒܬܐ -> die Nessel ܩܪ̈ܨܒܝܬܐ`.
+- p. 479, ¶21: `ܡܥܝܪ ܦܓܘܬܐ[?] ܘܡܥܡܫ[?]: ܪ̈ܓܬܐ[?] ܕܚܘܡܣܐ[?]`: The print has ܡܢܦܨ ܦܠܓܣܐ ܘܡܥܝܪ ܪܓܬܐ ܫܪܝܚܬܐ. The second word stands with a semkath in the print; ܦܠܓܡܐ, phlegm, must be meant (by the sense), and the gloss says so. The edition of the List itself was not seen. Corrected in the German: `ܡܥܝܪ ܦܓܘܬܐ[?] ܘܡܥܡܫ[?]: ܪ̈ܓܬܐ[?] ܕܚܘܡܣܐ[?] -> ܡܢܦܨ ܦܠܓܣܐ ܘܡܥܝܪ ܪܓܬܐ ܫܪܝܚܬܐ`.
+- p. 480, ¶21: `ܩܪܦܬܐ[?]`: The print has ܩܪܨܝܦܬܐ. Corrected in the German: `ܩܪܦܬܐ[?] -> ܩܪܨܝܦܬܐ`.
+- p. 480, ¶22: `ܩܪܨܒܬܐ; ܩܘܪܣܠܐ[?]`: The print has ܩܪ̈ܨܒܝܬܐ and ܩܘܪܨܝܢܐ; Maclean, p. 275, has the second word (a blue thistle). Corrected in the German: `aus ܩܪܨܒܬܐ -> aus ܩܪ̈ܨܒܝܬܐ; ܩܘܪܣܠܐ[?] -> ܩܘܪܨܝܢܐ`.
+- p. 480, ¶23: `ܥܠ ܟܠ ܫܘܪܐ[?]; ܥܠ ܡܐ̈ܢܐ[?] ܕܙܓܘܓܝܬܐ[?]`: The print has ܝܥܐ ܥܠ ܐܓܪ̈ܐ (grows on roofs) and ܡܪܩܝܢ ܒܗ ܙܓܘܓܝܬܐ (they scour glassware with it). Corrected in the German: `ܥܠ ܟܠ ܫܘܪܐ[?] -> ܝܥܐ ܥܠ ܐܓܪ̈ܐ; ܥܠ ܡܐ̈ܢܐ[?] ܕܙܓܘܓܝܬܐ[?] -> ܡܪܩܝܢ ܒܗ ܙܓܘܓܝܬܐ`.
+- p. 480, ¶24: `ܟܘܦܬܐ[?]`: The print has ܟܫܘܬܐ, dodder. Corrected in the German: `ܟܘܦܬܐ[?] -> ܟܫܘܬܐ`.
+- p. 480, ¶27: `ܚܘܪܠܐ[?]`: The print has seyame: ܚܘܪ̈ܠܐ. Corrected in the German: `ܚܘܪܠܐ[?] -> ܚܘܪ̈ܠܐ`.
+- p. 480, ¶27: `REJ. 85`: So in the print, without a page. The volume was not looked up.
+- p. 481, ¶30: `MS. 68, 172`: Vol. IV, ch. 3, cites MS. 68, 337 for the same matter. Both as printed.
+- p. 479, ¶21: `זאטאריי`: The print has זאטאיי (no resh), as in vol. IV, chs. 15 and 18. Corrected in the German: `זאטאריי -> זאטאיי`.
+
+## Valerianaceae (Valerian Family) (pp. 482–488)
+
+- p. 484, ¶17: `Act. 13, 34`: So in the print. Acts 13:34 does not speak of nard. Translator's note.
+- p. 484, ¶17: `נרדא Sabb. 87ᵃ`: Looked for and not found: the text on disk has no such word on this leaf; the verse with נרדי is quoted on 88b. Translator's note.
+- p. 484, ¶19: `Maim. H. Kēlē hamikd. 2, 3`: The Arabic names stand in 2:4 in the text on disk (וסנבלי אלנטורין); Löw's addendum (note 2) has 2:4 too. Also in para 32. Translator's note.
+- p. 485, ¶27: `j. II 22ᵇ ₁₃`: So in the print; the same place is cited as j. I 22ᵇ further on. It is Yerushalmi Demai, chapter 1 (1:3): the English has 1.
+- p. 486, ¶27: `Snh. 158ᵃ`: So in the print; 108a is meant (checked: פלייטון). The English has 108a. Translator's note.
+- p. 486, ¶27: `פִּלְיָטוֹן; פיליטין j. Sabb. III`: The print has פִּלְיָיטוֹן (two yods) and פיליטיון. Corrected in the German: `פִּלְיָטוֹן -> פִּלְיָיטוֹן; פיליטין j. -> פיליטיון j.`.
+- p. 486, ¶27: `j. Sabb. III 8ᵇ ₃₂; IV 8ᵇ ₃₂`: So in the print. The flask is in Yerushalmi Shabbat 6:3, and leaf 8b belongs to chapter 6 (VI). The English has 6. Translator's note.
+- p. 486, ¶27: `Ber. r. 30 ₉, 33 ₆, 39 ₂; Schir r. 1 ₃`: Compared with the common text on disk: it has אפרסמון, פלסמון, אפופילסימון in the three places of Genesis Rabbah and פוליטון in Song of Songs Rabbah 1:3. Löw cites Theodor's edition and its manuscripts, which were not compared.
+- p. 486, ¶29: `ורדנין[?], וירינון[?], ווירדינון[?]`: The print has ודנין and ויירינון (so also in the chapter on Rosaceae, which treats the same passage); ווירדינון is right. Corrected in the German: `ורדנין[?] -> ודנין; וירינון[?] -> ויירינון; ווירדינון[?] -> ווירדינון`.
+- p. 486, ¶29: `für ורד`: So in the print, but Song of Songs Rabbah 4:14 (text on disk) says נרד נרדינון: נרד is meant, and so it is in the English.
+- p. 486, note 5: `Ol`: So in the print, for Öl.
+- p. 487, ¶30: `ܫܒܠܬܐ ܢܪ̈ܕܝܢ[?]`: The print has ܫܒܠܬ ܢܪܕܝܢ. Corrected in the German: `ܫܒܠܬܐ ܢܪ̈ܕܝܢ[?] -> ܫܒܠܬ ܢܪܕܝܢ`.
+- p. 487, ¶32: `אשפיק, נרדי אשפיק`: The order of the words of the print, read from the right, is אשפיק נרדי. Corrected in the German: `אשפיק, נרדי אשפיק -> אשפיק, אשפיק נרדי`.
+- p. 487, ¶32: `Schibbole p. 184`: Looked for the spikenard in the text on disk of Shibbolei ha-Leket (words אשפיק, שפיק) and not found.
+- p. 487, ¶34: `ܢܪ̈ܕܝܢ[?], ܣܘܪܝܬܐ[?], ܩܠܛܝܩܝܬܐ[?] (twice), ܛܘܪܝܬܐ[?], ܣܘ مرّ[?]`: The print has ܢܪܕܝܢ, ܣܘܪܝܝܬܐ, ܩܗܠܛܝܬܐ and ܩܠܛܝܬܐ, ܪܘܡܝܬܐ, ܡܘ مرّ; ܗܢܕܘܝܬܐ and ܗܢܕܘܝܐ are right. Corrected in the German: `ܗܢܕܘܝܬܐ[?] -> ܗܢܕܘܝܬܐ; ܢܪ̈ܕܝܢ[?] ܗܢܕܘܝܐ[?] -> ܢܪܕܝܢ ܗܢܕܘܝܐ; ܣܘܪܝܬܐ[?] -> ܣܘܪܝܝܬܐ; c) ܩܠܛܝܩܝܬܐ[?] -> c) ܩܗܠܛܝܬܐ; ܫܒܠܬܐ ܩܠܛܝܩܝܬܐ[?] -> ܫܒܠܬܐ ܩܠܛܝܬܐ; ܛܘܪܝܬܐ[?] -> ܪܘܡܝܬܐ; ܣܘ مرّ[?] -> ܡܘ مرّ`.
+- p. 488, ¶37: `ܛܘܪܢܝܬܐ[?] ܢܪܕܘܣ ܛܘܪܢܐ[?], ܛܘܠܐ[?]`: The print has ܛܘܪܝܬܐ, ܢܐܪܕܘܣ ܛܘܪܝܐ and ܬܩܠܬ. The last word is the entry “nomen aristae montanae” in Payne Smith, col. 4483. Corrected in the German: `ܛܘܪܢܝܬܐ[?] ܢܪܕܘܣ ܛܘܪܢܐ[?] -> ܛܘܪܝܬܐ ܢܐܪܕܘܣ ܛܘܪܝܐ; ܕܛܘܪܐ[?] -> ܕܛܘܪܐ; ܛܘܠܐ[?] -> ܬܩܠܬ`.
+- p. 488, ¶38: `ܢܪܕܝܢ[?], ܫܒ̈ܠܬܐ[?], ܫ̄ ܕܢܪܕܝܢ[?], ܕܒܪܐ[?]`: The print has vowel points in the second word, not seyame: ܫܸܒܸܠܬܐ. The other words are right. Corrected in the German: `1936, ܢܪܕܝܢ[?] -> 1936, ܢܪܕܝܢ; ܫܒ̈ܠܬܐ[?] -> ܫܸܒܸܠܬܐ; ܫ̄ ܕܢܪܕܝܢ[?] -> ܫ̄ ܕܢܪܕܝܢ; ܕܒܪܐ[?] -> ܕܒܪܐ`.
+- p. 484, note 3: `לעברו`: The print (vol. IV, p. 572) has לעבדו, as the rhyme needs. Corrected in the German: `לעברו -> לעבדו`.
+- p. 487, note 7: `דגל בכוניה`: So in the print; Löw does not explain the words, and they were left without a gloss.
+- p. 485, ¶26: `Plin. 12, 2, 15`: So in the print; para 29 cites the same place as 13, 2, 15. The number is kept in the English, with a note (2d).
+
+## Verbenaceae (Verbena Family) (pp. 489–494)
+
+- p. 489, ¶7: `σαγαλινοκαιδοκῶν κερατεανῶν`: So in the print. κερατεανῶν has no certain sense: the gloss in the English leaves it out (. . .).
+- p. 490, ¶10: `ܣܐܓ[?], ܫ̈ܓܐ[?]`: The first word is right; the second has a vowel sign, not seyame: ܫܵܓܐ. Corrected in the German: `ܣܐܓ[?] -> ܣܐܓ; ܫ̈ܓܐ[?] -> ܫܵܓܐ`.
+- p. 490, ¶10: `Sabb. 119ᵃ`: The common text of 119a has תכתקא דשינא (ivory); תכתקא דשאגא stands on 129a. Note 3a says so.
+- p. 491, ¶13: `ܦܪܚܐ ܕܝܘܢܐ[?], ܚܡܪܐ ܕܝܘܢܐ[?], ܐ̇ܥܫܝܢܐ[?], ܐܥܫܐ[?], ܐܥܫܝܢܐ[?]`: The print has ܪܥܝܐ ܕܝܘܢܐ (so also in Löw's Aramäische Pflanzennamen, p. 365), ܥܩܪܐ ܕܝܘܢܐ, ܐܲܫܝܼܢܵܐ, ܐܫܢܐ, ܐܫܥܝܐ; *ܥܫܝܢܐ is right. Corrected in the German: `ܦܪܚܐ ܕܝܘܢܐ[?] -> ܪܥܝܐ ܕܝܘܢܐ; ܚܡܪܐ ܕܝܘܢܐ[?] -> ܥܩܪܐ ܕܝܘܢܐ; ܐ̇ܥܫܝܢܐ[?] -> ܐܲܫܝܼܢܵܐ; ܐܥܫܐ[?], ܐܥܫܝܢܐ[?] -> ܐܫܢܐ, ܐܫܥܝܐ; *ܥܫܝܢܐ[?] -> *ܥܫܝܢܐ`.
+- p. 491, ¶16: `ܕܡܘܬ ܟܘܪܣܢܐ[?]`: The print has ܥܣܒܐ ܟܗܢܝܐ, priestly herb. Corrected in the German: `ܕܡܘܬ ܟܘܪܣܢܐ[?] -> ܥܣܒܐ ܟܗܢܝܐ`.
+- p. 491, ¶19: `ועץ[?]`: The print has עץ; the first letter is damaged, but no waw stands before it. Corrected in the German: `ועץ[?] -> עץ`.
+- p. 492, ¶21: `ܐܚܠܐ[?] ܡܒܣܠܐ[?]`: The print has ܐܝܠܢܐ ܩܕܝܫܐ, holy tree (so also Pflanzennamen, p. 376). Corrected in the German: `ܐܚܠܐ[?] ܡܒܣܠܐ[?] -> ܐܝܠܢܐ ܩܕܝܫܐ`.
+- p. 493, ¶23: `ܥܪܐ[?] ܚܘܪܐ[?]`: The print is clear and has this word: the [?] can go. Corrected in the German: `ܥܪܐ[?] ܚܘܪܐ[?] -> ܥܪܐ ܚܘܪܐ`.
+- p. 493, ¶25: `ܟܪܣܢܐ[?] ܕܢܗܪܐ`: The print has ܥܪܡܝܐ ܕܢܗܪܐ. Corrected in the German: `ܟܪܣܢܐ[?] -> ܥܪܡܝܐ`.
+- p. 493, ¶27: `ܚܡܫܐ[?] ܨ̈ܒܥܬܗ[?] = ܕܚܡܫ[?] ܨܒܥܬܗ[?]`: The print has ܛܪ̈ܦܘ̄ (abbreviated, leaves) in the first name and ܨܒܥ̈ܬܗ with seyame in the second. Corrected in the German: `ܚܡܫܐ[?] ܨ̈ܒܥܬܗ[?] -> ܚܡܫܐ ܛܪ̈ܦܘ̄; ܕܚܡܫ[?] ܨܒܥܬܗ[?] -> ܕܚܡܫ ܨܒܥ̈ܬܗ`.
+- p. 493, ¶28: `ܐܒܪܐܡܝܣ[?], ܡܒܛܠ[?] ܪܓܬܐ[?] ܕܬܫܡܫܬܐ[?]`: The print has ܫܪܝܚܬܐ as the last word, as in the gloss on the nettle, p. 479; the others are right. Corrected in the German: `ܐܒܪܐܡܝܣ[?] -> ܐܒܪܐܡܝܣ; ܡܒܛܠ[?] ܪܓܬܐ[?] ܕܬܫܡܫܬܐ[?] -> ܡܒܛܠ ܪܓܬܐ ܫܪܝܚܬܐ`.
+- p. 493, ¶29: `ܫܒܛܘܣ[?] ܕܥܡ[?] ܠܐܓܝܘܣ[?]`: The print has ܫܒܘܩܝܗ ܕܡܝܢ ܠܕܐܓܝܘܣ: its rods resemble those of agios. Corrected in the German: `ܫܒܛܘܣ[?] -> ܫܒܘܩܝܗ; ܕܥܡ[?] ܠܐܓܝܘܣ[?] -> ܕܡܝܢ ܠܕܐܓܝܘܣ`.
+- p. 494, ¶30: `Jüd. Litztg.`: So in the print. The live chapter iii-pinaceae-3 (p. 45, to which Löw refers here) has "Jüd.-Litbl. 1882, Nr. 7" = Jüdisches Literaturblatt, for the same matter; the English has that title.
+- p. 494, ¶31: `ܕܐܠܗܘܬܢ[?] ܐܪܢܒܬܐ[?], Konjektur ܐܪܢܒܬܐ[?]`: The print has ܕܐܝܬܘܗܝ ܐܪܢܝܬܐ (the same word on p. 331 and in Pflanzennamen, p. 376) and, for the conjecture, ܐܕܢܝܬܐ. Corrected in the German: `ܕܐܠܗܘܬܢ[?] ܐܪܢܒܬܐ[?] -> ܕܐܝܬܘܗܝ ܐܪܢܝܬܐ; ܚܘܪܐ[?] -> ܚܘܪܐ; ܐܪܢܐ[?] -> ܐܪܢܐ; Konjektur ܐܪܢܒܬܐ[?] -> Konjektur ܐܕܢܝܬܐ`.
+- p. 491, note 5: `ܚܡܪܐ[?] ܟܘܪܣܢܐ[?]; ܟܘܪܣܢܐ[?]`: The print has ܥܩܪܐ ܟܗܢܝܐ, priestly root, and ܟܗܢܝܐ. Corrected in the German: `ܚܡܪܐ[?] ܟܘܪܣܢܐ[?] -> ܥܩܪܐ ܟܗܢܝܐ; = ܟܘܪܣܢܐ[?] -> = ܟܗܢܝܐ`.
+- p. 492, note 8: `ܣܘܦܠܐ[?]; Ubrigens`: The print has ܚܘܠܦܐ, willow, and Übrigens. Corrected in the German: `ܣܘܦܠܐ[?] -> ܚܘܠܦܐ; Ubrigens -> Übrigens`.
+- p. 492, note 8: `Hiob 40, 23 (17)`: So in the print. The willows of the brook stand in Job 40:22 (17 in the Septuagint's count); the English keeps the number of the print. Note 3b says so.
+- p. 492, note 9: `ܠܩܪܢܝܬܐ[?] ܘܐܦܪܐܘ[?] and the words that follow`: The print has ܠܟܪ̈ܝܬܐ ܘܦܐܪܗ, variant ܠܟܪ̈ܝܣܝܬܐ, then ܠܩܪ̈ܢܬܐ (horns), ܠܟܘܠܝ̈ܬܐ (kidneys), ܩܪ̈ܢܬܐ, ܟܘܠܝ̈ܬܐ; ܟܪܫܐ is right. Corrected in the German: `ܠܩܪܢܝܬܐ[?] ܘܐܦܪܐܘ[?] -> ܠܟܪ̈ܝܬܐ ܘܦܐܪܗ; ܠܩܪܣܥܢܝܬܐ[?] -> ܠܟܪ̈ܝܣܝܬܐ; l. ܠܩܪܢܝܬܐ[?] -> l. ܠܩܪ̈ܢܬܐ; ܠܟܘܠܝܬܐ[?] -> ܠܟܘܠܝ̈ܬܐ; 915: ܩܪܢܝܬܐ[?] oder ܟܘܠܝܬܐ[?] -> 915: ܩܪ̈ܢܬܐ oder ܟܘܠܝ̈ܬܐ; ܟܪܫܐ[?] -> ܟܪܫܐ`.
+- p. 492, note 9: `Nöld. 22. V 915`: Read as 22 May 1915 (the print leaves the 1 of the year out).
