@@ -2021,6 +2021,16 @@
  {"note": 15, "from": "مرور[?]", "to": "مرور", "why": "read on the scan"},
  {"note": 17, "from": "מגזט[?]", "to": "מגזט", "why": "read on the scan"}
 ],
+"74": [
+ {"para": 1, "from": "Nachträge^{1)}.", "to": "Nachträge^{1}).", "why": "read on the scan"},
+ {"para": 29, "from": "<i>halǰūn</i>", "to": "<i>haljūn</i>", "why": "read on the scan"},
+ {"para": 43, "from": "ܕܩܠܐ [?]", "to": "ܥܕܩܐ", "why": "read on the scan"},
+ {"para": 54, "from": "<i>fātn</i> [?]", "to": "<i>fātn</i>", "why": "read on the scan"}
+],
+"75": [
+ {"para": 2, "from": "القرْح [?]?", "to": "القزْح?", "why": "read on the scan"},
+ {"para": 2, "from": "الزبيز [?]", "to": "الزيز", "why": "read on the scan"}
+],
 "78": [
  {"para": 25, "from": "אזונזולי Kaleb", "to": "אזונזורי Kaleb", "why": "read on the scan"},
  {"para": 25, "from": "ܐܘܣܡܐ[?]", "to": "ܐܕܢܝܬܐ", "why": "read on the scan"},
@@ -2778,6 +2788,17 @@
  {"para": 55, "from": "ܕܪܕܪܐ", "to": "ܕܪܕܪ̈ܐ", "why": "read on the scan"},
  {"para": 55, "from": "ܩܘܪܛܒܐ", "to": "ܩܘܪ̈ܛܒܐ", "why": "read on the scan"},
  {"para": 56, "from": "ܩܘܪܛܒܐ", "to": "ܩܘܪ̈ܛܒܐ", "why": "read on the scan"}
+],
+"112": [
+ {"para": 4, "from": "(ג[?])", "to": "(ג)", "why": "read on the scan"},
+ {"para": 28, "from": "עפצ[?]", "to": "עפצ", "why": "read on the scan"},
+ {"para": 28, "from": "קרוסטומלין. [?]", "to": "קרוסטומלין.", "why": "read on the scan"},
+ {"para": 40, "from": "91·[?] <i>zađābije</i>[?]", "to": "91: <i>zadābije</i>", "why": "read on the scan"},
+ {"para": 41, "from": "כְּוָח[?]", "to": "כְּוָח", "why": "read on the scan"},
+ {"para": 42, "from": "لبخ[?]", "to": "لبخ", "why": "read on the scan"}
+],
+"113": [
+ {"para": 2, "from": "سمينز[?] اعت. [?]", "to": "سميز اعت.", "why": "read on the scan"}
 ],
 "116": [
  {"para": 30, "from": "108^{*}[?] einheimische", "to": "108 einheimische", "why": "read on the scan"}

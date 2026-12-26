@@ -52,7 +52,9 @@ with the text cited, words without an explanation.
 | Papilionaceae (Legume Family), 7: Clover, Fenugreek, Vetch | 473–491 | 77 | 15 |
 | Papilionaceae (Legume Family), 8: The Broad Bean | 492–505 | 48 | 29 |
 | Papilionaceae (Legume Family), 9: Cowpea; Arabic Names | 505–523 | 42 | 20 |
-| Total | | 1838 | 722 |
+| Addenda to Volume II | 524–530 | 4 | 7 |
+| Corrections to Volume II | 531 | 2 | 2 |
+| Total | | 1844 | 731 |
 
 ## Iridaceae (Iris Family): Iris and Saffron (pp. 1–28)
 
@@ -2289,3 +2291,23 @@ with the text cited, words without an explanation.
 - p. 520, ¶204: `שׁבלולית`: The print has no shin dot. Corrected in the German: `שׁבלולית -> שבלולית`.
 - p. 520, ¶212: `שׁבלולית`: The print has no shin dot. Corrected in the German: `שׁבלולית -> שבלולית`.
 - p. 521, ¶255: `bū t̲ertaḳ`: The print has a line under both t. Corrected in the German: `bū t̲ertaḳ -> bū t̲ert̲aḳ`.
+
+## Addenda to Volume II (pp. 524–530)
+
+- p. 524, ¶1: `Nachträge^{1)}.`: The footnote mark is written with the bracket on the wrong side; put into the usual form. Corrected in the German: `Nachträge^{1)}. -> Nachträgenote mark 1.`.
+- p. 526, ¶18: `Schöseln`: The print has “Schöseln von gekochten Zwiebeln”; no such word is known to me. Translated as Schüsseln (dishes).
+- p. 526, ¶21: `Zéckiel, Cyriaque, 1262, Toldos Jechut`: Victor Hugo's own errors (the disputation of Barcelona was in 1263, between Nahmanides and Pablo Christiani); kept as printed. Löw himself marks only Jechut with [sic].
+- p. 526, ¶21: `Dr. George H. Kohut`: So in the print; the note on p. 524 has George A. Kohut, which is right, and the English has it.
+- p. 526, ¶21: `Banezzini`: Probably the name Ramazzini (Bernardino Ramazzini, on the diseases of workers) is meant; printed Banezzini, kept.
+- p. 527, ¶29: `halǰūn`: The print has haljūn, as in the chapter on asparagus. Corrected in the German: `<i>halǰūn</i> -> <i>haljūn</i>`.
+- p. 527, ¶30: `S. 199 Z. 11 v. u.`: The place meant is on p. 198 (Löw's addendum in vol. 4 also gives p. 198); page kept as printed.
+- p. 527, ¶32: `H. vesicarius Anch.`: The author is Aucher (Auch.); the English has Auch.
+- p. 528, ¶40: `Bedanye Sprache`: Misprint for Bedauye (Reinisch, Wörterbuch der Beḍauye-Sprache); the English gives the title in its right form.
+- p. 528, ¶43: `ܕܩܠܐ [?]`: Clear on the scan: ܥܕܩܐ, lock of hair and cluster of grapes; so also translator's note in ii-palmae-3. Corrected in the German: `ܕܩܠܐ [?] -> ܥܕܩܐ`.
+
+## Corrections to Volume II (p. 531)
+
+- p. 530, ¶2: `القرْح [?]?`: Read on the scan as القزْح, with Horovitz's question mark; p. 131 prints الفِزْح. Corrected in the German: `القرْح [?]? -> القزْح?`.
+- p. 530, ¶2: `الزبيز [?]`: Read on the scan as الزيز, as on p. 186, line 27. Corrected in the German: `الزبيز [?] -> الزيز`.
+- p. 530, ¶2: `Abbasī`: The name is al-ʿAbbāsī; the correction is kept as printed.
+- p. 530, ¶2: `ضيمران`: So clear on the scan; p. 81, line 5, seems to have the same word, so it is not clear what is corrected there.

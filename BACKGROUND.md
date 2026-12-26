@@ -7,7 +7,7 @@ came about, how its four volumes are planned, and what has become of it since.
 
 *Written 26-Dec-2026 with Claude (Anthropic). The history of the book comes mainly from Löw's own prefaces; the facts of
 his life from the reference works in section 7. The counts were made by a script on the full German text in Igor Mendel
-Itkin's digital edition, so they cover the whole book, not only the chapters translated here. Corrections are welcome on
+Itkin's digital edition, so they cover the whole book. Corrections are welcome on
 [GitHub](https://github.com/openseforim/loew/issues).*
 
 ---
@@ -94,23 +94,23 @@ not pass over the Arabic names.
 
 ## 4. How a chapter is built
 
-Each chapter of volumes I to III is one plant family. Some cover a single plant, such as the plane tree. Others, such as the grasses, are a chain of entries (barley, oats, rice, sugar), each with its own small order. The chapters differ greatly in length: in English, the shortest has 11 words and the vine more than 60,000.
+Each chapter of volumes I to III is one plant family. Some cover a single plant, such as the plane tree. Others, such as the grasses, are a chain of entries (barley, oats, rice, sugar), each with its own small order. The chapters differ greatly in length: in English, the shortest has 11 words and the grasses more than 67,000.
 
 Löw did not fill in a fixed form, but most of the longer entries draw on the same stock of parts, in roughly the same order:
 
-| Usual order | What it contains | All 84 families | The 44 longer ones |
+| Usual order | What it contains | All 104 families | The 58 longer ones |
 |---|---|---|---|
 | 1. The plant and the region | Botanical handbooks; where the plant grows in Palestine and Syria; reports of travellers | 94% | 100% |
-| 2. The Bible | Verses, ancient translations, disputes about which plant is meant | 55% | 91% |
-| 3. Rabbinic literature | Passages in the Mishnah, Tosefta and Talmud, and the Hebrew names used there | 67% | 100% |
-| 4. Use | Food | 56% | 93% |
-| 5. Law | Tithes, forbidden mixtures, blessings, Passover | 39% | 70% |
-| 6. Medicine | Greek, Syriac, Arabic and Jewish physicians | 68% | 100% |
-| 7. Aggadah | Legend, parable, symbol | 42% | 73% |
-| 8. Proverbs, poems | From the Talmud to the Hebrew poets of Spain | 32% each | 61% each |
-| 9. European glosses | French, Italian and other names in Rashi and later writers | 60% | 91% |
+| 2. The Bible | Verses, ancient translations, disputes about which plant is meant | 58% | 90% |
+| 3. Rabbinic literature | Passages in the Mishnah, Tosefta and Talmud, and the Hebrew names used there | 70% | 100% |
+| 4. Use | Food | 54% | 83% |
+| 5. Law | Tithes, forbidden mixtures, blessings, Passover | 42% | 67% |
+| 6. Medicine | Greek, Syriac, Arabic and Jewish physicians | 68% | 97% |
+| 7. Aggadah | Legend, parable, symbol | 41% | 67% |
+| 8. Proverbs, poems | From the Talmud to the Hebrew poets of Spain | 33% and 31% | 57% and 55% |
+| 9. European glosses | French, Italian and other names in Rashi and later writers | 62% | 88% |
 
-*Counted by key words in the English, over the families of volumes I–III finished so far (the rose family with the almond only). A family counts if the part occurs at least once. "Longer" means 1,500 words or more.*
+*Counted by key words in the English, over the 104 plant families of volumes I–III (without the cryptogams). A family counts if the part occurs at least once. "Longer" means 1,500 words or more.*
 
 Two parts have no fixed place. The Aramaic, Syriac and Arabic names sometimes follow the Hebrew name directly, as with the caper, and sometimes stand near the end, as with the olive and the almond. Lists of the Arabic names of all the species in a family may open a chapter or close it.
 
@@ -139,7 +139,7 @@ He is blunt about other scholars, whose views he calls "wrong" or "mistaken". He
 5. **Check the notes.** This edition sets Löw's additions and corrections from volume IV as notes on the page they belong to, beside his own footnotes.
 6. **Square brackets** in the English mostly hold translations and explanations added for this edition; [p. 65] marks a page of the printed book.
 
-This description rests on a paragraph-by-paragraph coding of 39 plant entries, the longer ones mostly from the opening lines of each paragraph, and on a count over all 84 families finished so far.
+This description rests on a paragraph-by-paragraph coding of 39 plant entries, the longer ones mostly from the opening lines of each paragraph, and on a count over all 104 families.
 
 ## 5. The book in numbers
 
@@ -160,7 +160,7 @@ used in ritual.
 | 7 | [Palms](ii-palmae-1.html) | II | 21,800 | 3.5% |
 | 8 | [Mustard family](i-cruciferae-1.html): cabbage, turnip, mustard | I | 21,600 | 3.4% |
 | 9 | [Fig family](i-artocarpaceae-1.html), with hemp, hops and mulberry | I | 21,100 | 3.4% |
-| 10 | Carrot family (Umbelliferae): cumin, coriander and others | III | 18,600 | 3.0% |
+| 10 | [Carrot family](iii-umbelliferae-1.html): celery, cumin, coriander and others | III | 18,600 | 3.0% |
 
 At the other end, 40 of the 105 chapters have fewer than 1,000 words, and together they make only 2.5% of the text. The
 shortest, on [the spindle tree family](i-celastraceae.html), has ten words. Löw's order gives such a family its place even

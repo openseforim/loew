@@ -1,13 +1,12 @@
-# Immanuel Löw, *Die Flora der Juden*: German text and English translation (sample)
+# Immanuel Löw, *Die Flora der Juden*: German text and English translation
 
-Test pipeline for OCR of Immanuel Löw, *Die Flora der Juden* (Vienna/Leipzig 1924–34).
-Proof of concept on 9 pages: fetch page images, OCR them with several engines, score them
-against hand-corrected pages, and translate them into English.
+The whole work (Vienna and Leipzig, 1924–34) in German and English: the plant families of volumes I to III and the forty chapters of
+volume IV, with the addenda and corrections. The first part of the project, a test of OCR engines on 9 pages, is described in the later sections of this file.
 
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 99%: Vols. I and II; Vol. III, pp. 1–513; Vol. IV, chapters 1–40
+- **Status:** Complete · 4 volumes, 204 chapters
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -141,6 +140,8 @@ are cut into chapters of the site (`PARTS` in `scripts/segments.py`).
 | Papilionaceae (Legume Family), 7: Clover, Fenugreek, Vetch | 473–491 | 307 | [folder](data/entries/ii-papilionaceae-7/) |
 | Papilionaceae (Legume Family), 8: The Broad Bean | 492–505 | 234 | [folder](data/entries/ii-papilionaceae-8/) |
 | Papilionaceae (Legume Family), 9: Cowpea; Arabic Names | 505–523 | 383 | [folder](data/entries/ii-papilionaceae-9/) |
+| Addenda to Volume II | 524–530 | 103 | [folder](data/entries/ii-nachtraege/) |
+| Corrections to Volume II | 531 | 59 | [folder](data/entries/ii-berichtigungen/) |
 
 Made in the same way as volume I; [data/doubts-vol-2.md](data/doubts-vol-2.md) lists the open places.
 
@@ -204,6 +205,8 @@ Made in the same way as volume I; [data/doubts-vol-2.md](data/doubts-vol-2.md) l
 | Violaceae (Violet Family) | 495–496 | 33 | [folder](data/entries/iii-violaceae/) |
 | Zingiberaceae (Ginger Family) | 497–505 | 149 | [folder](data/entries/iii-zingiberaceae/) |
 | Zygophyllaceae (Caltrop Family) | 506–513 | 138 | [folder](data/entries/iii-zygophyllaceae/) |
+| Addenda to Volume III | 514–518 | 84 | [folder](data/entries/iii-nachtraege/) |
+| Corrections to Volume III | 519 | 15 | [folder](data/entries/iii-berichtigungen/) |
 
 Made in the same way as volume I; [data/doubts-vol-3.md](data/doubts-vol-3.md) lists the open places.
 

@@ -1,0 +1,131 @@
+{
+  "main": [
+    {
+      "type": "heading",
+      "marker": "",
+      "page": 519,
+      "para": 1,
+      "text": "Berichtigungen."
+    },
+    {
+      "type": "body",
+      "marker": "",
+      "page": 519,
+      "para": 2,
+      "text": "S. 7 Z. 1: סליט wie S. 8 Z. 25. Hor. —"
+    },
+    {
+      "type": "body",
+      "marker": "",
+      "page": 519,
+      "para": 2,
+      "text": "S. 10 Z. 23. 24: <i>ḥalwa</i>. Hor. —"
+    },
+    {
+      "type": "body",
+      "marker": "",
+      "page": 519,
+      "para": 2,
+      "text": "S. 18 Z. 4: den Belāḏorī anführt. Hor. —"
+    },
+    {
+      "type": "body",
+      "marker": "",
+      "page": 519,
+      "para": 2,
+      "text": "S. 27 Z. 19: Ḥāfiẓ. —"
+    },
+    {
+      "type": "body",
+      "marker": "",
+      "page": 519,
+      "para": 2,
+      "text": "S. 73 Z. 25: رجلة = S. 71 Z. 1. —"
+    },
+    {
+      "type": "body",
+      "marker": "",
+      "page": 519,
+      "para": 2,
+      "text": "S. 75 Z. 8: سميز اعت. Hor. —"
+    },
+    {
+      "type": "body",
+      "marker": "",
+      "page": 519,
+      "para": 2,
+      "text": "S. 89 Z. 17: <i>al-Áǵǵāg</i>. Hor. —"
+    },
+    {
+      "type": "body",
+      "marker": "",
+      "page": 519,
+      "para": 2,
+      "text": "S. 106 Z. 7 v. u.: Rimmonim zu streichen. —"
+    },
+    {
+      "type": "body",
+      "marker": "",
+      "page": 519,
+      "para": 2,
+      "text": "S. 118 Anm.: Nu‘mān. Hor. —"
+    },
+    {
+      "type": "body",
+      "marker": "",
+      "page": 519,
+      "para": 2,
+      "text": "S. 152 Anm. Z. 1: الكبرى. —"
+    },
+    {
+      "type": "body",
+      "marker": "",
+      "page": 519,
+      "para": 2,
+      "text": "S. 164 Z. 11: آلوى. Hor. —"
+    },
+    {
+      "type": "body",
+      "marker": "",
+      "page": 519,
+      "para": 2,
+      "text": "S. 189 Z. 19: توت. Hor. —"
+    },
+    {
+      "type": "body",
+      "marker": "",
+      "page": 519,
+      "para": 2,
+      "text": "S. 250 Z. 4: <i>šaǵar</i>. —"
+    },
+    {
+      "type": "body",
+      "marker": "",
+      "page": 519,
+      "para": 2,
+      "text": "S. 281 Z. 13 v. u.: <i>ḥelu</i>."
+    }
+  ],
+  "notes": [],
+  "abbrevs": {},
+  "meta": {
+    "source": "itkin",
+    "itkin_editor": "Igor Mendel Itkin",
+    "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+    "itkin_version": "1.0.0",
+    "itkin_year": 2026,
+    "itkin_doi": "10.5281/zenodo.24701838",
+    "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+    "itkin_commit": "4a7f713",
+    "itkin_licence": "CC BY 4.0",
+    "vol": "III",
+    "section": 113,
+    "title": "Berichtigungen (Bd. III)",
+    "pages": [
+      519
+    ],
+    "itkin_srefs_count": 0,
+    "scan_checked": false,
+    "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs"
+  }
+}

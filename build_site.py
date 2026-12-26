@@ -1376,18 +1376,17 @@ def percent_done() -> int:
 def check_status() -> None:
     """The status in work.json (the home page shows it) must give the same percentage as the index page."""
     label = json.loads((ROOT / "docs" / "work.json").read_text(encoding="utf-8"))["status_label"]
-    if f"about {percent_done()}%" not in label:
+    if percent_done() == 100:
+        if not label.startswith("Complete"):
+            raise SystemExit(f"docs/work.json: status_label must start with 'Complete' (it says: {label})")
+    elif f"about {percent_done()}%" not in label:
         raise SystemExit(f"docs/work.json: status_label must say 'about {percent_done()}%' (it says: {label})")
 
 
 def index_html() -> str:
-    """Home page: the contents in the shared Open Seforim layout (oskit.toc, the build kit): Vol. IV sections
-    and the sample plant entries; the volumes' tables of contents and the abbreviations apart; the notes folded below."""
+    """Home page: the contents in the shared Open Seforim layout (oskit.toc, the build kit): the chapters
+    of the four volumes (the first sample pages, DOCS, keep their addresses but are not listed); the volumes' tables of contents and the abbreviations apart; the notes folded below."""
     from oskit import toc  # the shared build kit (openseforim/kit, module oskit.toc)
-    def item(d):
-        plain = d["sub"].split(" · ")[0]
-        return {"href": f'{d["slug"]}.html', "n": "",
-                "title": f'<i>{html.escape(d["title"])}</i> ({html.escape(plain[:1].lower() + plain[1:])})'}
     def v4_item(d):
         pg = d["sub"].split(" · ")[0]
         return {"href": f'{d["slug"]}.html', "n": "",
@@ -1410,17 +1409,14 @@ def index_html() -> str:
     if v3_built:
         groups.append({"title": None, "sections": [{"label": "Volume III — Plant Families",
                                                     "items": [v1_item(d) for d in v3_built]}]})
-    groups.append({"title": None, "sections": [{"label": "Sample plant entries (Volumes I–III)",
-                                                "items": [item(d) for d in DOCS]}]})
     if v4_built:
         groups.append({"title": None, "sections": [{"label": "Volume IV — Summary",
                                                     "items": [v4_item(d) for d in v4_built]}]})
     extras = ("Löw's tables of contents of the four volumes, and the abbreviations",
               [(f'{d["slug"]}.html', html.escape(d["title"])) for d in CONTENTS]
               + [("abbreviations.html", "Abbreviations and short references")])
-    contents = toc.render(groups, extras=extras,
-                          note="The other chapters: not yet translated. "
-                               f"About {percent_done()}% of the work is done, counted in words.")
+    pct = percent_done()
+    contents = toc.render(groups, extras=extras, note=None if pct == 100 else f"About {pct}% of the work is done, counted in words.")
     body = f"""{header("index.html")}
 <main class="index">
 <h1>Immanuel Löw, <i>Die Flora der Juden</i></h1>
@@ -1433,8 +1429,8 @@ def index_html() -> str:
 Jewish literature, in German, with Hebrew, Aramaic, Syriac, Arabic and Greek on every page.</p>
 <h2>What this is, and what it is not</h2>
 <ul class="plain">
-<li><b>Volumes I and II, plant families:</b> the German text is from the same digital edition as Volume IV below; every page was compared with the scans.
-There are lists of the doubtful readings (<a href="{REPO}/blob/main/data/doubts-vol-1.md">volume I</a>, <a href="{REPO}/blob/main/data/doubts-vol-2.md">volume II</a>).
+<li><b>Volumes I to III, plant families:</b> the German text is from the same digital edition as Volume IV below; every page was compared with the scans.
+There are lists of the doubtful readings (<a href="{REPO}/blob/main/data/doubts-vol-1.md">volume I</a>, <a href="{REPO}/blob/main/data/doubts-vol-2.md">volume II</a>, <a href="{REPO}/blob/main/data/doubts-vol-3.md">volume III</a>).
 Translated with Claude; a second Claude instance compared the English with the German. The Apocynaceae are an exception: English draft by Gemini, revised by OpenAI Codex.
 A warning mark there shows an uncertain reading. Letters lead to the translator's notes.</li>
 <li><b>Volume IV, chapters 1–40:</b> {ITKIN_CREDIT.split("; all")[0]}; chapters 1–17 were compared with the scans throughout, the later ones at the doubtful places:
@@ -1442,8 +1438,7 @@ A warning mark there shows an uncertain reading. Letters lead to the translator'
 <a href="{REPO}/blob/main/data/doubts-vol-4.md">a list of the doubtful readings</a>.
 Translated with Claude, aligned sentence by sentence; a second Claude instance compared the English with the German.
 The German keeps Löw's spelling of Hebrew, Arabic and other words (<i>šīḥlajīm</i>); the English has a modern one (<i>shiḥlayim</i>).</li>
-<li><b>Sample pages (Vols. I–III):</b> transcribed and translated with Claude Opus 5.5. One page (Vol. I p. 194)
-was checked by hand; its Syriac words are not yet verified.</li>
+<li><b>Not translated:</b> the indexes at the end of volume IV. The addenda and corrections of that volume stand as notes at their places in the chapters.</li>
 <li>Abbreviations are expanded from Löw's own list in Vol. IV pp. 731–740 where possible
 (<a href="abbreviations.html">table</a>).</li>
 <li>Code, data, method and costs: <a href="{REPO}">{REPO.split("//")[1]}</a>.</li>
@@ -1469,7 +1464,7 @@ def abbreviations_html() -> str:
     body = f"""{header("abbreviations.html")}
 <main class="index">
 <h1>Abbreviations and short references</h1>
-<p class="lede">Every abbreviation on the pages done so far. <b>Löw</b> = expanded from his own list (Vol. IV
+<p class="lede">Every abbreviation in the chapters. <b>Löw</b> = expanded from his own list (Vol. IV
 pp. 731–740); <b>general</b> = from general knowledge, not in his list; <b>?</b> = not known.</p>
 <input id="filter" type="search" placeholder="Filter, e.g. BB. or Payne" aria-label="Filter">
 <table class="abbr"><thead><tr><th>Abbreviation</th><th>Expansion</th><th>Kind</th><th>Basis</th><th>Pages</th></tr></thead>
@@ -1649,9 +1644,9 @@ def plant_names_html(places: dict, table: dict) -> str:
 <main class="index">
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All sections</a> · Latin plant names</span></nav>
 <h1>Latin plant names</h1>
-<p class="lede">The {sum(" " in n for n in places):,} names of species and {sum(" " not in n for n in places):,} names of genera, as Löw writes them, in the English of the chapters done so far.
+<p class="lede">The {sum(" " in n for n in places):,} names of species and {sum(" " not in n for n in places):,} names of genera, as Löw writes them, in the English of the chapters.
 Algae, fungi and lichens are included. A name with a short genus (<i>A. acaulis</i>) stands here under the full name (<i>Alcea acaulis</i>).
-The list is made by a script and grows with the translation.</p>
+The list is made by a script.</p>
 <p>A name links to its page in <a href="https://species.wikimedia.org/">Wikispecies</a>, or in <a href="https://www.worldfloraonline.org/">World Flora Online</a>
 where Wikispecies has none. A genus stands in the list only where Löw names it alone (<i>Alcea</i>). Many names have changed since Löw's time: such a page leads to the name used today. A chapter link goes to the first place of the name in the chapter.</p>
 <input id="filter" type="search" placeholder="Filter, e.g. Crataegus or Rosaceae" aria-label="Filter">

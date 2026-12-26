@@ -67,7 +67,9 @@ with the text cited, words without an explanation.
 | Violaceae (Violet Family) | 495–496 | 7 | 0 |
 | Zingiberaceae (Ginger Family) | 497–505 | 61 | 9 |
 | Zygophyllaceae (Caltrop Family) | 506–513 | 62 | 5 |
-| Total | | 1694 | 784 |
+| Addenda to Volume III | 514–518 | 6 | 4 |
+| Corrections to Volume III | 519 | 1 | 1 |
+| Total | | 1701 | 789 |
 
 ## Pedaliaceae (Sesame Family) (pp. 1–11)
 
@@ -2297,3 +2299,16 @@ with the text cited, words without an explanation.
 - p. 512, ¶55: `ܕܪܕܪܐ`: The print has ܕܪܕܪ̈ܐ (plural points). Corrected in the German: `ܕܪܕܪܐ -> ܕܪܕܪ̈ܐ`.
 - p. 512, ¶55: `ܩܘܪܛܒܐ`: The print has ܩܘܪ̈ܛܒܐ (plural points). Corrected in the German: `ܩܘܪܛܒܐ -> ܩܘܪ̈ܛܒܐ`.
 - p. 513, ¶56: `ܩܘܪܛܒܐ`: The print has ܩܘܪ̈ܛܒܐ (plural points). Corrected in the German: `ܩܘܪܛܒܐ -> ܩܘܪ̈ܛܒܐ`.
+
+## Addenda to Volume III (pp. 514–518)
+
+- p. 514, ¶7: `the common still used`: So printed in Löw's English quotation; a word after “common” is missing (probably “millet”). Kept.
+- p. 515, ¶20: `karschen recht chazer`: The words are a play on the letters of קרח; their exact sense is not clear (karschen are cherries, chazer a pig, recht perhaps for retich, radish), so they are not translated.
+- p. 517, ¶40: `91·[?] zađābije[?]`: On the scan a colon after 91 of which only one dot is left, and zadābije with a plain d. Corrected in the German: `91·[?] <i>zađābije</i>[?] -> 91: <i>zadābije</i>`.
+- p. 517, ¶42: `Sostrates et Codex Just.`: Taken as Sostratus and the Codex Justinianus.
+- p. 518, ¶47: `ⲥⲁϥϯ`: The last sign is small in the print; ϯ suits Löw's transcription saphti.
+
+## Corrections to Volume III (p. 519)
+
+- p. 519, ¶2: `سمينز[?] اعت. [?]`: Read on the scan as سميز اعت; so also translator's note in iii-portulacaceae. Corrected in the German: `سمينز[?] اعت. [?] -> سميز اعت.`.
+- p. 519, ¶2: `al-Áǵǵāg`: So printed; the poet al-ʿAǵǵāǵ is meant, whom the chapter (p. 89) names in Arabic letters. The English has al-ʿAjjāj.

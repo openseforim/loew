@@ -2289,6 +2289,186 @@
   "C. limonum": "Citrus limonum",
   "C. medica": "Citrus medica"
  },
+ "iii-rutaceae-4": {
+  "C. aurantium": "Citrus aurantium"
+ },
+ "iii-salicaceae": {
+  "P. alba": "Populus alba",
+  "P. euphratica": "Populus euphratica",
+  "P. nigra": "Populus nigra",
+  "P. pyramidalis": "Populus pyramidalis",
+  "S. aegyptiaca": "Salix aegyptiaca",
+  "S. alba": "Salix alba",
+  "S. babylonica": "Salix babylonica",
+  "S. fragilis": "Salix fragilis",
+  "S. latifolia": "Salix latifolia",
+  "S. nigricans": "Salix nigricans",
+  "S. safsaf": "Salix safsaf"
+ },
+ "iii-santalaceae": {
+  "O. abyssinica": "Osyris abyssinica",
+  "T. divaricatum": "Thesium divaricatum",
+  "T. humile": "Thesium humile",
+  "T. libanoticum": "Thesium libanoticum"
+ },
+ "iii-sapotaceae": {
+  "M. schimperi": "Mimusops schimperi"
+ },
+ "iii-scrophulariaceae": {
+  "A. orontium": "Antirrhinum orontium",
+  "A. pubescens": "Anarrhinum pubescens",
+  "A. ramosissimum": "Antirrhinum ramosissimum",
+  "A. siculum": "Antirrhinum siculum",
+  "A. vulgare": "Antirrhinum vulgare",
+  "C. parviflora": "Celsia parviflora",
+  "L. aegyptiaca": "Linaria aegyptiaca",
+  "L. fruticosa": "Linaria fruticosa",
+  "L. graeca": "Linaria graeca",
+  "L. scalarum": "Linaria scalarum",
+  "S. deserti": "Scrophularia deserti",
+  "V. sinaiticum": "Verbascum sinaiticum",
+  "V. thapsus": "Verbascum thapsus"
+ },
+ "iii-solanaceae-1": {
+  "C. annuum": "Capsicum annuum",
+  "C. longum": "Capsicum longum",
+  "D. metel": "Datura metel",
+  "H. albus": "Hyoscyamus albus",
+  "H. kurdicus": "Hyoscyamus kurdicus",
+  "H. muticus": "Hyoscyamus muticus",
+  "H. niger": "Hyoscyamus niger",
+  "H. reticulatus": "Hyoscyamus reticulatus",
+  "L. arabicum": "Lycium arabicum",
+  "L. barbarum": "Lycium barbarum",
+  "L. europaeum": "Lycium europaeum",
+  "P. peruviana": "Physalis peruviana",
+  "S. coagulans": "Solanum coagulans",
+  "S. dubium": "Solanum dubium",
+  "S. dulcamara": "Solanum dulcamara",
+  "S. indicum": "Solanum indicum",
+  "S. melongena": "Solanum melongena",
+  "S. nigrum": "Solanum nigrum",
+  "S. sanctum": "Solanum sanctum",
+  "S. sinaicum": "Solanum sinaicum",
+  "S. tuberosum": "Solanum tuberosum",
+  "S. villosum": "Solanum villosum"
+ },
+ "iii-solanaceae-3": {
+  "S. esculentum": "Solanum esculentum",
+  "S. melongena": "Solanum melongena",
+  "S. sanctum": "Solanum sanctum"
+ },
+ "iii-styracaceae": {
+  "J. grandiflorum": "Jasminum grandiflorum",
+  "J. officinale": "Jasminum officinale",
+  "L. orientalis": "Liquidambar orientalis"
+ },
+ "iii-tamaricaceae": {
+  "R. hirtella": "Reaumuria hirtella",
+  "R. mucronata": "Reaumuria mucronata",
+  "R. palaestina": "Reaumuria palaestina",
+  "R. vermiculata": "Reaumuria vermiculata",
+  "T. articulata": "Tamarix articulata",
+  "T. macrocarpa": "Tamarix macrocarpa",
+  "T. nilotica": "Tamarix nilotica",
+  "T. syriaca": "Tamarix syriaca",
+  "T. tetrandra": "Tamarix tetrandra"
+ },
+ "iii-thymelaeaceae": {
+  "D. alpina": "Daphne alpina",
+  "D. oleoides": "Daphne oleoides",
+  "L. passerina": "Lygia passerina",
+  "L. pubescens": "Lygia pubescens",
+  "P. microphylla": "Passerina microphylla",
+  "P. mucronata": "Penaea mucronata",
+  "T. hirsuta": "Thymelaea hirsuta",
+  "T. microphylla": "Thymelaea microphylla"
+ },
+ "iii-ulmaceae": {
+  "C. australis": "Celtis australis",
+  "U. campestris": "Ulmus campestris"
+ },
+ "iii-umbelliferae-1": {
+  "A. copticum": "Ammi copticum",
+  "A. maius": "Ammi maius",
+  "A. visnaga": "Ammi visnaga",
+  "N. palustre": "Nasturtium palustre"
+ },
+ "iii-umbelliferae-3": {
+  "E. billardieri": "Eryngium billardieri",
+  "E. campestre": "Eryngium campestre",
+  "E. creticum": "Eryngium creticum",
+  "E. glomeratum": "Eryngium glomeratum",
+  "E. heldreichii": "Eryngium heldreichii",
+  "E. maritimum": "Eryngium maritimum",
+  "F. asa": "Ferula asa",
+  "F. bracteata": "Ferulago bracteata",
+  "F. persica": "Ferula persica",
+  "F. syriaca": "Ferulago syriaca",
+  "F. tingitana": "Ferula tingitana",
+  "O. syriacum": "Opopanax syriacum"
+ },
+ "iii-umbelliferae-4": {
+  "A. graveolens": "Anethum graveolens",
+  "A. maius": "Ammi maius",
+  "A. segetum": "Anethum segetum",
+  "A. visnaga": "Ammi visnaga",
+  "B. fontanesii": "Bupleurum fontanesii",
+  "B. protractum": "Bupleurum protractum",
+  "C. copticum": "Carum copticum",
+  "D. carota": "Daucus carota",
+  "D. maximus": "Daucus maximus",
+  "D. muricatus": "Daucus muricatus",
+  "E. campestre": "Eryngium campestre",
+  "E. creticum": "Eryngium creticum",
+  "E. glomeratum": "Eryngium glomeratum",
+  "E. heldreichii": "Eryngium heldreichii",
+  "F. communis": "Ferula communis",
+  "F. officinale": "Foeniculum officinale",
+  "F. sinaica": "Ferula sinaica",
+  "F. tingitana": "Ferula tingitana",
+  "F. vulgare": "Foeniculum vulgare",
+  "P. graveolens": "Peucedanum graveolens",
+  "P. officinale": "Peucedanum officinale",
+  "P. sativum": "Petroselinum sativum",
+  "S. australis": "Scandix australis",
+  "S. grandiflora": "Scandix grandiflora",
+  "S. palaestina": "Scandix palaestina",
+  "T. neglecta": "Torilis neglecta"
+ },
+ "iii-urticaceae": {
+  "P. iudaica": "Parietaria iudaica",
+  "P. lusitanica": "Parietaria lusitanica",
+  "U. urens": "Urtica urens"
+ },
+ "iii-valerianaceae": {
+  "N. grandiflora": "Nardostachys grandiflora",
+  "V. celtica": "Valeriana celtica"
+ },
+ "iii-verbenaceae": {
+  "A. officinalis": "Avicennia officinalis",
+  "V. supina": "Verbena supina"
+ },
+ "iii-zingiberaceae": {
+  "A. japonica": "Alpinia japonica",
+  "A. racemosum": "Amomum racemosum"
+ },
+ "iii-zygophyllaceae": {
+  "F. cretica": "Fagonia cretica",
+  "F. glutinosa": "Fagonia glutinosa",
+  "F. grandiflora": "Fagonia grandiflora",
+  "F. mollis": "Fagonia mollis",
+  "F. olivieri": "Fagonia olivieri",
+  "F. sinaica": "Fagonia sinaica",
+  "F. socotrana": "Fagonia socotrana",
+  "T. terrestris": "Tribulus terrestris",
+  "Z. album": "Zygophyllum album",
+  "Z. coccineum": "Zygophyllum coccineum",
+  "Z. decumbens": "Zygophyllum decumbens",
+  "Z. dumosum": "Zygophyllum dumosum",
+  "Z. simplex": "Zygophyllum simplex",
+  "Zyg. coccineum": "Zygophyllum coccineum"
+ },
  "iv-02-natursinn": {
   "C. acuta": "Carex acuta",
   "C. gracilis": "Carex gracilis",
