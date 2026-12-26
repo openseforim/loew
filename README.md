@@ -7,7 +7,7 @@ against hand-corrected pages, and translate them into English.
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** In progress · about 81%: Vols. I and II; Vol. III, pp. 1–222; Vol. IV, chapters 1–40
+- **Status:** In progress · about 83%: Vols. I and II; Vol. III, pp. 1–259; Vol. IV, chapters 1–40
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->
@@ -172,6 +172,9 @@ Made in the same way as volume I; [data/doubts-vol-2.md](data/doubts-vol-2.md) l
 | Rosaceae (Rose Family), 5: The Rose: Names, Rose Oil, Rose Water | 193–202 | 139 | [folder](data/entries/iii-rosaceae-5/) |
 | Rosaceae (Rose Family), 6: The Rose in Poetry, Legend, and Medicine | 202–211 | 203 | [folder](data/entries/iii-rosaceae-6/) |
 | Rosaceae (Rose Family), 7: The Apple: Bible, Names, Law, Poetry | 211–222 | 233 | [folder](data/entries/iii-rosaceae-7/) |
+| Rosaceae (Rose Family), 8: The Apple: Aggadah, Custom, Glosses | 222–235 | 217 | [folder](data/entries/iii-rosaceae-8/) |
+| Rosaceae (Rose Family), 9: Pear and Quince | 235–244 | 153 | [folder](data/entries/iii-rosaceae-9/) |
+| Rosaceae (Rose Family), 10: Azarole, Medlar, and Others | 244–259 | 225 | [folder](data/entries/iii-rosaceae-10/) |
 
 Made in the same way as volume I; [data/doubts-vol-3.md](data/doubts-vol-3.md) lists the open places.
 
