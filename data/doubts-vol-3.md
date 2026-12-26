@@ -43,7 +43,8 @@ with the text cited, words without an explanation.
 | Rutaceae (Citrus Family), 1: The Etrog: History, Names, the Bible | 278–289 | 21 | 21 |
 | Rutaceae (Citrus Family), 2: The Etrog: Law, Disputes, Trade | 289–300 | 8 | 17 |
 | Rutaceae (Citrus Family), 3: The Etrog: Parts, Food, Aggadah, Kabbalah | 300–311 | 5 | 11 |
-| Total | | 838 | 554 |
+| Rutaceae (Citrus Family), 4: Folklore, Art, Lemon, Orange; Rue | 311–321 | 20 | 17 |
+| Total | | 858 | 571 |
 
 ## Pedaliaceae (Sesame Family) (pp. 1–11)
 
@@ -1345,3 +1346,34 @@ with the text cited, words without an explanation.
 - p. 310, ¶51: `1, 211ᵃ`: So in the print; probably 221ᵃ. The passage (the etrog in the left hand, opposite the heart) stands in Vayechi (Sefaria 27:17), soon after the place that Löw cites as 1, 220ᵇ (27:2). No text with folio numbers is on disk, so the English keeps 211a without a bracket.
 - p. 302, ¶6: `Ps.-Haj zu Kil. 10₆. 11₆. 17₁₂`: So in the print. Kelim is meant (Kilayim has only 9 chapters, and the next reference is Oholot); the English has Mishnah Kelim.
 - p. 305, ¶22: `Aldabi 61ᵃ`: Not on fol. 61a of the edition on disk (Riva di Trento 1559), which treats the bladder and the womb. Löw cites the edition Amsterdam (so in the Flora on vinegar), which is not on disk.
+
+## Rutaceae (Citrus Family), 4: Folklore, Art, Lemon, Orange; Rue (pp. 311–321)
+
+- p. 314, ¶10: `פנזויר[?]`: The scan has פנזייר, and Löw's addendum on p. 517 explains it as پانزهر. Corrected in the German: `פנזויר[?] -> פנזייר`.
+- p. 316, ¶17: `ܠܡܘܢ[?]`: The scan has a yudh after the lamadh: ܠܝܡܘܢ. Maclean has limun, 'a lemon', from the Turkish. Corrected in the German: `ܠܡܘܢ[?] -> ܠܝܡܘܢ`.
+- p. 316, ¶19: `naranǵa`: The scan has a dot over the g (naranġa), not an acute. The English has naranġa already. Corrected in the German: `<i>naranǵa</i> -> <i>naranġa</i>`.
+- p. 317, ¶45: `*πήγανον`: The scan has *τήγανον, with tau; the following words with teth need it. The English has τήγανον already. Corrected in the German: `*πήγανον -> *τήγανον`.
+- p. 317, ¶45: `פיגנא[?]`: The scan has טיגנא. Corrected in the German: `פיגנא[?] -> טיגנא`.
+- p. 317, ¶45: `ܦܝܓܐܢܘܢ[?]`: The scan has ܛܝܓܢܘܣ; Bar Bahlul col. 801 (page image) has the same word: ܛܝܓܢܘܣ, rue. Corrected in the German: `ܦܝܓܐܢܘܢ[?] -> ܛܝܓܢܘܣ`.
+- p. 317, ¶45: `ܦ̈ܓ[?]`: The scan has teth and resh with a line above, the mark of a shortened word: the form with ܛܪ, that is ܛܪܝܓܢܘܣ in Bar Bahlul col. 827 (page image: rue). Corrected in the German: `ܦ̈ܓ[?] -> ܛܪ̄`.
+- p. 318, note 7: `ܦܝܓܢܐ ܕܒܪ̈ܐ[?]`: The scan has ܕܡܐ ܕܓܒܪܐ, 'blood of a man', and Bar Bahlul col. 113 (page image) gives this for ἀνδρόσαιμον. The question mark after it stands in the print. Corrected in the German: `ܦܝܓܢܐ ܕܒܪ̈ܐ[?] -> ܕܡܐ ܕܓܒܪܐ`.
+- p. 320, ¶64: `sadāb`: The scan has saḏāb, like saḏābie before it. The English has sadhāb already. Corrected in the German: `<i>sadāb</i> -> <i>saḏāb</i>`.
+- p. 321, ¶68: `ܕܡܠܚܐ[?] ܕܦܝܓܢܐ ܕܛܘܪܐ[?]`: The scan has ܕܘܥܬܐ (sweat, exudation), not a word with ܡܠܚ. The sense of the gloss rests on the common Syriac word and was not looked up. Corrected in the German: `ܕܡܠܚܐ[?] ܕܦܝܓܢܐ ܕܛܘܪܐ[?] -> ܕܘܥܬܐ ܕܦܝܓܢܐ ܕܛܘܪܐ`.
+- p. 316, ¶21: `Tōledōt hāāreš`: So in the print, a misprint for hāāreṣ. The English has the right title.
+- p. 316, ¶20: `Spr. 21, 11`: So in the print; the words stand in Proverbs 25:11 (checked). The English has [read: 25:11].
+- p. 315, ¶13: `מי לימונים, OCh. 204, 1`: Shulḥan Arukh, Oraḥ Ḥayyim 204:1 names broth (מרק) but no lemons; broth with lemon juice (מי לימונים) stands in Birkei Yosef on Oraḥ Ḥayyim 204.
+- p. 315, ¶13: `M. Ch. S. Morpurgo`: The German rows were cut after 'M. Ch.', but the letters are first names (taken as Moses Ḥayyim Shabbetai Morpurgo, who published his father's Shemesh Tzedakah: general knowledge). The rows were joined.
+- p. 316, ¶19: `RDbZ. 1, 44`: Not found: the words נארנג, נאראנג, נרנג do not stand in the six volumes of Radbaz on disk, nor in no. 44 of vol. 1.
+- p. 316, ¶21: `הרוגיינא`: The Yerushalmi on disk (Kilayim 1:4) has הרוגיינים beside הבכיים; the singular is Löw's form.
+- p. 318, ¶48: `Maimonides on Oktzin 1:2`: The printed Hebrew commentary at 1:2 does not have the quoted sentence; at 3:5 it speaks of asafoetida, its bad smell and the physicians' books on foodstuffs, without rue or the colder regions. Translator's note. Löw may quote from the Arabic.
+- p. 319, ¶55: `Richard II 3, 5`: The garden scene is act 3, scene 4. The English has [read: 3.4]; the scene number rests on general knowledge (no text on disk).
+- p. 316, ¶25: `Veigel`: So on the scan. Taken as birds (Yiddish feygl): Löw writes v and V for f here; violets is less likely. The Yiddish text of the poem is not on disk.
+- p. 313, ¶10: `אגאג' קואון`: Taken as Turkish ağaç kavunu, citron, literally 'tree melon': general knowledge, not checked in a dictionary on disk.
+- p. 315, note 4: `חרשים`: The print (vol. IV, p. 562) has חדשים: the second letter has the square corner of a dalet; the resh of the same page (ארצות) is round. Shibbolei ha-Leket 90 and Beit Yosef, Oraḥ Ḥayyim 320, also have חדשים. Löw himself translates 'new' on p. 315, so the addendum corrects his own text without saying what the word means. Corrected in the German: `חרשים -> חדשים`.
+- p. 316, note 5: `which in controlled; Audubeaus`: So in the print; Löw's English quotation is left as printed.
+- p. 312, ¶5: `Münze Simon's des Makkabäers`: The coins with lulav and etrog formerly given to Simon the Maccabee are now assigned to the revolts against Rome: general knowledge, no source on disk, so no translator's note.
+- p. 313, ¶10: `גרישה`: So on the scan. The sense (by the context probably diarrhea) is not confirmed, so the English gives none. The two editions of Shevilei Emunah on disk have other leaf numbers (74a and 77a do not have the passage); the word was not found in the corpus or in Otzaria.
+- p. 313, ¶10: `Aldabi 77ᵃ ... 74ᵃ`: The second leaf number stands at the end of the sentence on the lemon in the print; the English takes it with the following passage on the peel, which seems to be the etrog. Not checked: Löw's edition is not on disk.
+- p. 315, ¶14: `Lebusch, OCh. a. O.`: Checked in Levush ha-Ḥur 320:1 (page image): the ruling is there, but this edition has לימנוס ומרנצין for Löw's לימוניש and נארנצין.
+- p. 315, ¶15: `Birke Joß. a. O.`: Birkei Yosef, Oraḥ Ḥayyim 320:6, from Radbaz vol. 1, no. 10; the Radbaz text was checked.
+- p. 319, ¶61: `sadā́bije`: Addendum (vol. III, p. 517): Seligmann, Der böse Blick 2, 91, has the form zađābije. Not needed by the reader; the rest of that addendum stands again as note 11.

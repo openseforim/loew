@@ -6469,5 +6469,27 @@
  {"para": 6, "from": "Granat-*)", "to": "Granat-", "why": "read on the scan"},
  {"para": 13, "from": "קֵאות[?]", "to": "קִיאות", "why": "read on the scan"},
  {"drop_notes": [3], "why": "raised numbers of Löw's own lists, taken for footnotes; read on the scan"}
+],
+"9304": [
+ {"para": 9, "from": "<i>bĕriūṯ</i>[?]", "to": "<i>bĕriūṯ</i>", "why": "read on the scan"},
+ {"para": 10, "from": "פנזויר[?]", "to": "פנזייר", "why": "read on the scan"},
+ {"para": 13, "from": "מי לימנים[?]", "to": "מי לימנים", "why": "read on the scan"},
+ {"para": 17, "from": "ܠܡܘܢ[?]", "to": "ܠܝܡܘܢ", "why": "read on the scan"},
+ {"para": 19, "from": "ܢܪܢܓ[?]", "to": "ܢܪܢܓ", "why": "read on the scan"},
+ {"para": 19, "from": "<i>naranǵa</i>", "to": "<i>naranġa</i>", "why": "read on the scan"},
+ {"para": 45, "from": "ܦܝܓܢܐ[?]", "to": "ܦܝܓܢܐ", "why": "read on the scan"},
+ {"para": 45, "from": "ܦܓܢܐ[?]", "to": "ܦܓܢܐ", "why": "read on the scan"},
+ {"para": 45, "from": "*πήγανον", "to": "*τήγανον", "why": "read on the scan"},
+ {"para": 45, "from": "פיגנא[?]", "to": "טיגנא", "why": "read on the scan"},
+ {"para": 45, "from": "ܦܝܓܐܢܘܢ[?]", "to": "ܛܝܓܢܘܣ", "why": "read on the scan"},
+ {"para": 45, "from": "ܦ̈ܓ[?]", "to": "ܛܪ̄", "why": "read on the scan"},
+ {"para": 46, "from": "ܦܓܢܐ[?]", "to": "ܦܓܢܐ", "why": "read on the scan"},
+ {"note": 7, "from": "ܦܝܓܢܐ ܕܒܪ̈ܐ[?]", "to": "ܕܡܐ ܕܓܒܪܐ", "why": "read on the scan"},
+ {"para": 64, "from": "<i>sadāb</i>", "to": "<i>saḏāb</i>", "why": "read on the scan"},
+ {"para": 66, "from": "ܕܒܪܐ[?]", "to": "ܕܒܪܐ", "why": "read on the scan"},
+ {"para": 68, "from": "ܕܛܘܪܐ[?],", "to": "ܕܛܘܪܐ,", "why": "read on the scan"},
+ {"para": 68, "from": "ܕܡܠܚܐ[?] ܕܦܝܓܢܐ ܕܛܘܪܐ[?]", "to": "ܕܘܥܬܐ ܕܦܝܓܢܐ ܕܛܘܪܐ", "why": "read on the scan"},
+ {"para": 69, "from": "سپد[?]", "to": "سپد", "why": "read on the scan"},
+ {"note": 4, "from": "חרשים", "to": "חדשים", "why": "read on the scan"}
 ]
 }
