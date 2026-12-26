@@ -6,7 +6,7 @@ volume IV, with the addenda and corrections. The first part of the project, a te
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/loew](https://openseforim.org/loew/)**
 
-- **Status:** Complete · 4 volumes, 204 chapters
+- **Status:** Complete · 4 volumes, 205 chapters
 - **Cite:** Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/loew/>. DOI: [10.5281/zenodo.24458145](https://doi.org/10.5281/zenodo.24458145)
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/loew/issues) on this repository.
 <!-- end of top block -->

@@ -673,6 +673,9 @@ VOL4_DOCS = [
     {"slug": "iv-40-anhang", "kind": "entry", "entry": "iv-40-anhang", "vol": "IV",
      "pages": list(range(468, 483)), "source": "itkin", "title": "40. Appendix", "title_de": "Anhang",
      "short": "Vol. IV, ch. 40: Appendix", "sub": "Volume IV, pp. 468–482"},
+    {"slug": "iv-nachtrag-bloom", "kind": "entry", "entry": "iv-nachtrag-bloom", "vol": "IV",
+     "pages": list(range(578, 587)), "source": "itkin", "title": "Addendum to p. 323: Herbert I. Bloom on the Trade of the Jews of Amsterdam",
+     "title_de": "Nachtrag zu S. 323: Herbert I. Bloom", "short": "Vol. IV: Addendum to p. 323 (Bloom)", "sub": "Volume IV, pp. 578–586"},
 ]
 # tables of contents: page keys as in data/raw (Roman numerals, or scanNNNN for an unnumbered page)
 CONTENTS = [
@@ -783,6 +786,7 @@ def inline(text: str, page: int, ctx: dict) -> str:
     s = html.escape(text, quote=False)
     for tag in ("i", "b", "small"):
         s = s.replace(f"&lt;{tag}&gt;", f"<{tag}>").replace(f"&lt;/{tag}&gt;", f"</{tag}>")
+    s = re.sub(r'&lt;a href="([\w-]+\.html)"&gt;(.*?)&lt;/a&gt;', r'<a href="\1">\2</a>', s)  # a link to another chapter
     s = s.replace("&lt;br&gt;", "<br>").replace("&lt;br/&gt;", "<br>").replace("&lt;br /&gt;", "<br>")
     s = s.replace('&lt;span class="cit"&gt;', '<span class="cit">').replace("&lt;/span&gt;", "</span>")
     if "&lt;table&gt;" in s:  # a small table of the print; spans, because a table may not stand inside a <p>
@@ -1322,7 +1326,7 @@ def doc_html(doc: dict) -> str:
 # Words of the German text (Itkin's edition, tags taken off), to say how much of the work is done. The whole work is
 # all four volumes without the indexes and the lists of abbreviations. The addenda of volume IV (its sections 156 and 157)
 # stand as notes in the chapters and are counted there. The number of a chapter is its section there.
-WORK_WORDS = 896746
+WORK_WORDS = 899766
 SECTION_WORDS = {74: 2117, 75: 574, 112: 1759, 113: 117, 1: 420, 2: 18040, 3: 833, 4: 228, 501: 12118, 502: 13139, 503: 9950, 504: 8914, 505: 13315,
                  6: 6364, 7: 2898, 8: 2690, 9: 1207, 10: 701, 1101: 13155, 1102: 10780, 12: 2346, 13: 1232, 14: 97, 15: 3314, 16: 55, 17: 6817, 18: 1701, 19: 412, 20: 74,
                  21: 4386, 22: 522, 23: 1256, 24: 101, 25: 14, 26: 22, 27: 8626, 28: 1984, 2901: 15044, 2902: 7966, 2903: 10068, 30: 5822, 31: 516, 32: 631, 3301: 14368, 3302: 9052, 34: 10835, 35: 11964,
@@ -1342,7 +1346,7 @@ SECTION_WORDS = {74: 2117, 75: 574, 112: 1759, 113: 117, 1: 420, 2: 18040, 3: 83
                  115: 539, 116: 2873, 117: 6439, 118: 4247, 119: 1161, 120: 4245, 121: 2924, 122: 372, 123: 261, 124: 458, 125: 1239, 126: 888, 127: 2453, 128: 2857,
                  129: 14869, 130: 7143, 131: 2540, 132: 7281, 133: 4407, 134: 9690, 135: 9175, 136: 3706, 137: 2355,
                  138: 3407, 139: 13162, 140: 5027, 141: 4341, 142: 940, 143: 484, 144: 4986, 145: 3144, 146: 3453,
-                 147: 5174, 148: 5444, 149: 5660, 150: 1187, 151: 1076, 152: 4472, 153: 5713, 154: 13321, 155: 6002}
+                 147: 5174, 148: 5444, 149: 5660, 150: 1187, 151: 1076, 152: 4472, 153: 5713, 154: 13321, 155: 6002, 15601: 3020}
 
 
 def plain_reference_lines(page: str) -> str:
@@ -1422,7 +1426,7 @@ def index_html() -> str:
 <h1>Immanuel Löw, <i>Die Flora der Juden</i></h1>
 <p class="sub">The plants of Jewish literature (1924–34), in German with an English translation</p>
 <p class="about-link"><a href="background.html">Background for the reader →</a></p>
-<p class="about-link"><a href="plant-names.html">Latin plant names: alphabetical list →</a></p>
+<p class="about-link"><a href="plant-names.html">Plant names: Latin, with Hebrew, Aramaic, Syriac and Arabic →</a></p>
 {contents}
 <details class="os-edition"><summary>About this edition: the book and the method</summary>
 <p class="lede">Vienna and Leipzig, 1924–34, four volumes in five: the standard reference on plants in
@@ -1433,12 +1437,12 @@ Jewish literature, in German, with Hebrew, Aramaic, Syriac, Arabic and Greek on 
 There are lists of the doubtful readings (<a href="{REPO}/blob/main/data/doubts-vol-1.md">volume I</a>, <a href="{REPO}/blob/main/data/doubts-vol-2.md">volume II</a>, <a href="{REPO}/blob/main/data/doubts-vol-3.md">volume III</a>).
 Translated with Claude; a second Claude instance compared the English with the German. The Apocynaceae are an exception: English draft by Gemini, revised by OpenAI Codex.
 A warning mark there shows an uncertain reading. Letters lead to the translator's notes.</li>
-<li><b>Volume IV, chapters 1–40:</b> {ITKIN_CREDIT.split("; all")[0]}; chapters 1–17 were compared with the scans throughout, the later ones at the doubtful places:
-<code>[?]</code> marks an uncertain reading of the transcription, and there is
+<li><b>Volume IV, chapters 1–40:</b> {ITKIN_CREDIT.split("; all")[0]}; every page was compared with the scans.
+<code>[?]</code> marks an uncertain reading, and there is
 <a href="{REPO}/blob/main/data/doubts-vol-4.md">a list of the doubtful readings</a>.
 Translated with Claude, aligned sentence by sentence; a second Claude instance compared the English with the German.
 The German keeps Löw's spelling of Hebrew, Arabic and other words (<i>šīḥlajīm</i>); the English has a modern one (<i>shiḥlayim</i>).</li>
-<li><b>Not translated:</b> the indexes at the end of volume IV. The addenda and corrections of that volume stand as notes at their places in the chapters.</li>
+<li><b>Not translated:</b> the indexes at the end of volume IV. The addenda and corrections of that volume stand as notes at their places in the chapters; the longest addendum has its own page.</li>
 <li>Abbreviations are expanded from Löw's own list in Vol. IV pp. 731–740 where possible
 (<a href="abbreviations.html">table</a>).</li>
 <li>Code, data, method and costs: <a href="{REPO}">{REPO.split("//")[1]}</a>.</li>
@@ -1594,7 +1598,13 @@ table.abbr td:first-child{white-space:nowrap;font-weight:600}
 table.plants td:first-child{white-space:normal;font-weight:400;width:15rem}
 main a.sp{color:inherit;text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:.2em}
 main a.sp:hover,main a.sp:focus-visible{color:var(--accent);text-decoration-style:solid}
-@media (max-width:760px){table.plants td:first-child{width:9rem}}
+main.index.wide{max-width:1200px}table.plants{table-layout:fixed}
+table.plants th:nth-child(1){width:19%}table.plants th:nth-child(n+2):nth-child(-n+5){width:12.5%}
+table.plants bdi{display:inline-block}
+@media (max-width:760px){.nm td[data-l]::before{content:attr(data-l) " ";color:var(--muted);font-size:.8rem}
+table.plants,table.plants tbody,table.plants tr{display:block;width:100%}table.plants thead{display:none}
+table.plants tr{border-bottom:1px solid var(--line);padding:.4rem 0}
+table.plants td,table.abbr.plants td:nth-child(3){display:block;border:0;padding:.08rem 0;width:auto}table.plants td:empty{display:none!important}}
 .bgnote table.abbr td:nth-child(3),.bgnote table.abbr th:nth-child(3){display:table-cell}
 footer{max-width:1200px;margin:2rem auto;padding:1rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 @media (max-width:760px){body{font-size:16px}main.doc .row{grid-template-columns:1fr;gap:0}main.doc .cell.de{border-bottom:1px dashed var(--line)}table.abbr td:nth-child(3),table.abbr th:nth-child(3){display:none}}
@@ -1610,12 +1620,16 @@ JS = """(function(){
     box.addEventListener('change', apply); apply();
   });
   var f=document.getElementById('filter');
-  if(f){f.addEventListener('input',function(){var q=f.value.toLowerCase();
+  var only=document.getElementById('with-names'), bare=function(s){  // letters without points, so that a plain word finds a pointed one
+    return s.normalize('NFD').replace(/[\\u0591-\\u05BD\\u05BF-\\u05C7\\u064B-\\u0652\\u0670\\u0730-\\u074A\\u0308\\u0304]/g,'').normalize('NFC').toLowerCase();};
+  if(f){var run=function(){var q=bare(f.value.trim());
     document.querySelectorAll('table.abbr tbody tr').forEach(function(tr){
-      tr.style.display = tr.textContent.toLowerCase().indexOf(q)>=0 ? '' : 'none';});
+      if(tr.bare===undefined) tr.bare=bare(tr.textContent);
+      tr.style.display = tr.bare.indexOf(q)>=0 && !(only&&only.checked&&!tr.classList.contains('nm')) ? '' : 'none';});
     document.querySelectorAll('table.plants').forEach(function(t){  // a letter with no row left is hidden with its heading
       var box=t.parentNode, on=[].some.call(t.tBodies[0].rows,function(r){return r.style.display!=='none'});
-      box.style.display=box.previousElementSibling.style.display=on?'':'none';});});}
+      box.style.display=box.previousElementSibling.style.display=on?'':'none';});};
+    f.addEventListener('input',run); if(only) only.addEventListener('change',run);}
 })();
 """
 
@@ -1641,19 +1655,20 @@ def background_html() -> str:
 def plant_names_html(places: dict, table: dict) -> str:
     """docs/plant-names.html: the Latin plant names of the finished chapters (scripts/species.py)."""
     body = f"""{header("plant-names.html")}
-<main class="index">
-<nav class="crumb" aria-label="Parts"><span><a href="index.html">All sections</a> · Latin plant names</span></nav>
-<h1>Latin plant names</h1>
+<main class="index wide">
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All sections</a> · Plant names</span></nav>
+<h1>Plant names</h1>
 <p class="lede">The {sum(" " in n for n in places):,} names of species and {sum(" " not in n for n in places):,} names of genera, as Löw writes them, in the English of the chapters.
 Algae, fungi and lichens are included. A name with a short genus (<i>A. acaulis</i>) stands here under the full name (<i>Alcea acaulis</i>).
 The list is made by a script.</p>
-<p>A name links to its page in <a href="https://species.wikimedia.org/">Wikispecies</a>, or in <a href="https://www.worldfloraonline.org/">World Flora Online</a>
+{species.names_note()}<p>A name links to its page in <a href="https://species.wikimedia.org/">Wikispecies</a>, or in <a href="https://www.worldfloraonline.org/">World Flora Online</a>
 where Wikispecies has none. A genus stands in the list only where Löw names it alone (<i>Alcea</i>). Many names have changed since Löw's time: such a page leads to the name used today. A chapter link goes to the first place of the name in the chapter.</p>
-<input id="filter" type="search" placeholder="Filter, e.g. Crataegus or Rosaceae" aria-label="Filter">
+<input id="filter" type="search" placeholder="Filter, e.g. Crataegus, Rosaceae, שום or ثوم" aria-label="Filter">
+<div class="toggles"><label><input type="checkbox" id="with-names"> Only plants with Hebrew, Aramaic, Syriac or Arabic names</label></div>
 {species.body(places, table)}
 </main>"""
-    return page_html("Latin plant names · Löw, Flora der Juden", body,
-                     "The Latin plant names in Immanuel Löw's Flora der Juden, with links to species databases and to the chapters")
+    return page_html("Plant names · Löw, Flora der Juden", body,
+                     "The plant names in Immanuel Löw's Flora der Juden: Latin, with Hebrew, Aramaic, Syriac and Arabic names, links to species databases and to the chapters")
 
 
 def main():

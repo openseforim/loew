@@ -7,7 +7,7 @@
   "title": "Immanuel Löw, *Die Flora der Juden*",
   "short_title": "*Flora der Juden*",
   "author": "Immanuel Löw (1854–1944)",
-  "status_label": "Complete · 4 volumes, 204 chapters",
+  "status_label": "Complete · 4 volumes, 205 chapters",
   "start": "i-kryptogamae.html",
   "start_label": "Vol. I: Cryptogams",
   "summary": "German text and English translation of Löw's study of the plants of Jewish sources, aligned sentence by sentence: the plant families of Volumes I to III, from the cryptogams to the Zygophyllaceae (vine, fig, pistachio, balsam, wheat and barley, onion and garlic, myrtle, olive, date palm, lentil, pomegranate, rose, almond, etrog, willow, mandrake, cumin and others), and the forty chapters of Volume IV (the plants of the Bible, the New Testament, Josephus, the Koran, the Mishnah, the Targums and the Talmud; the Geonim, the medical writers, the medieval authors and the Karaites; modern Hebrew and Yiddish names; gardens, halakhah, ritual, kitchen, trade, folklore and more).",
@@ -19,7 +19,7 @@
       "url": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   },
-  "method": "Apocynaceae from Igor Mendel Itkin (ed.), Die Flora der Juden – digital edition, v1.0.0 (2026, DOI 10.5281/zenodo.24701838, CC BY 4.0), with doubtful readings checked on the Frankfurt UB scans; the rest of Vols. I to III from the same edition, compared with the scans throughout; the rest of Vols. I to III from the same edition, compared with the scans throughout; the rest of Vols. I to III from the same edition, compared with the scans throughout; Vol. IV, chapters 1–40 from the same edition (chapters 1–17 compared with the scans throughout, chapters 18–40 at the doubtful places); English translation with AI models.",
+  "method": "Apocynaceae from Igor Mendel Itkin (ed.), Die Flora der Juden – digital edition, v1.0.0 (2026, DOI 10.5281/zenodo.24701838, CC BY 4.0), with doubtful readings checked on the Frankfurt UB scans; the rest of Vols. I to III from the same edition, compared with the scans throughout; Vol. IV, chapters 1–40 from the same edition, also compared with the scans throughout; English translation with AI models.",
   "cite": "Immanuel Löw, *Die Flora der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim",
   "url": "https://openseforim.org/loew/",
   "repo": "https://github.com/openseforim/loew",

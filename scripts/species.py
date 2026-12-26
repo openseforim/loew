@@ -6,6 +6,7 @@ data/short-names.json: chapter -> {"A. acaulis": "Alcea acaulis"}: the full name
 genus in the same chapter, and the plant list of World Flora Online has the species in it; doubtful cases are left out.
 data/genera.json: genus -> [genus, link], for a genus that stands alone (Alcea); only genera with a plant page in Wikispecies. Left out by hand:
 words that are something else in Löw's text (Nardus is nard, Aulax a gall wasp). A capital species name ("— Murex L.", "var. Limon") gets no link.
+data/plant-names.json: the Hebrew, Aramaic, Syriac and Arabic names beside the Latin ones (scripts/plant_names.py).
 link() works on a finished page: the first place of each name in its English gets an id and, where there is one, the link.
 """
 import html
@@ -69,9 +70,28 @@ def link(page: str, table: dict, short: dict) -> tuple[str, list[str]]:
     return _CELL.sub(lambda c: _GENUS.sub(genus, _NAME.sub(one, c.group(0))), page), found
 
 
+LANGS = (("he", "Hebrew", "heb"), ("arc", "Aramaic", "heb"), ("syc", "Syriac", "syc"), ("ar", "Arabic", "ara"))
+
+
+def load_names() -> dict:
+    return json.loads((ROOT / "data" / "plant-names.json").read_text(encoding="utf-8"))
+
+
+def names_note() -> str:
+    names = load_names()
+    n = sum(len(ws) for r in names.values() for ws in r.values())
+    return (f"<p>{len(names)} of the plants have Hebrew, Aramaic, Syriac or Arabic names beside them, {n:,} in all. They come from the plant profiles of "
+            "Igor Mendel Itkin's digital edition; only a name that stands in our text of Löw's section on the plant is shown. A name here is one that Löw "
+            "discusses under the plant, not always one that he accepts for it: read the chapter.</p>\n")
+
+
 def body(places: dict, table: dict) -> str:
     """places: full name -> [(slug, chapter title), ...]. The list by letter."""
     url = {full: u for full, u in table.values()}
+    names_of = load_names()
+    lost = [n for n in names_of if n not in places]
+    if lost:
+        raise SystemExit(f"data/plant-names.json: not in the list of Latin names (run scripts/plant_names.py): {lost}")
     letters: dict[str, list[str]] = {}
     for n in sorted(places, key=str.casefold):
         letters.setdefault(n[0], []).append(n)
@@ -84,7 +104,10 @@ def body(places: dict, table: dict) -> str:
             if url.get(n):
                 name = f'<a href="{html.escape(url[n], quote=True)}" title="{site(url[n])}">{name}</a>'
             ch = "; ".join(f'<a href="{s}.html#{anchor(n)}">{html.escape(t)}</a>' for s, t in places[n])
-            rows.append(f"<tr><td>{name}</td><td>{ch}</td></tr>")
+            own = names_of.get(n, {})
+            cells = "".join(f'<td data-l="{lab}">' + ", ".join(f'<bdi class="{c}" lang="{k}" dir="rtl">{html.escape(w)}</bdi>' for w in own[k]) + "</td>"
+                            if own.get(k) else "<td></td>" for k, lab, c in LANGS)
+            rows.append(f'<tr{" class=nm" if own else ""}><td>{name}</td>{cells}<td>{ch}</td></tr>')
         out.append(f'<h2 id="letter-{k}">{k}</h2><div class="tablewrap"><table class="abbr plants"><thead><tr><th>Latin name</th>'
-                   f'<th>Chapters</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
+                   + "".join(f"<th>{lab}</th>" for _, lab, _ in LANGS) + f'<th>Chapters</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
     return "\n".join(out)

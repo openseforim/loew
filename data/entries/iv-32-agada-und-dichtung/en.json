@@ -1972,7 +1972,7 @@
    "marker": "",
    "page": 362,
    "para": 188,
-   "text": "A chapter on <i>siḥat dekalim</i> [the talk of palm trees] is given by Reggio in <span class=\"cit\"><i>Kerem Ḥemed</i>, vol. 2, p. 41</span> <span class=\"cit\">(all from Franz Delitzsch, <i>Kunst, Wissenschaft und Judentum</i>, p. 294; Zunz, <i>Gottesdienstliche Vorträge</i>, p. 100; Landsberger, p. 18)</span>."
+   "text": "A chapter on <i>siḥat dekalim</i> [the talk of palm trees] is given by Reggio in <span class=\"cit\"><i>Kerem Ḥemed</i>, vol. 2, p. 41</span> <span class=\"cit\">(all from Franz Delitzsch, <i>Kunst, Wissenschaft und Judentum</i>, p. 294; Zunz, <i>Gottesdienstliche Vorträge</i>, p. 100; Landsberger, p. XVIII)</span>."
   },
   {
    "type": "body",
@@ -2211,7 +2211,7 @@
    "type": "footnote",
    "kind": "addendum",
    "marker": "^{1})",
-   "text": "Addendum <span class=\"cit\">(vol. 4, p. 586)</span>: <b>358</b>: Naphtali Herz Imber, translator into Hebrew of the famous English rendering of the wine songs of Omar Khayyam: הכוס מאת המשורר הפרסי ... אמר קיים מתורגם עברית מאת נפתלי הערץ אימבער „בעל התקוה“ [The Cup, by the Persian poet ... Omar Khayyam, translated into Hebrew by Naphtali Herz Imber, “author of <i>Hatikvah</i>”]. The Rubaiyat of Omar Khayyam .... New-York — 1905 — XIV + 42 pp. With a foreword by Joseph Jacobs and a poem (also on wine) dedicated to the translator by G. A. Kohut. Page IX contains a poem of 5 stanzas (הגביע [The Goblet]) on wine by Imber himself. Page X a poetic dedication to Omar by Imber, with an English rendering. Then follows a poem with the heading למלאות הגליון [To fill the sheet], a translation of Carmen Sylva’s הגפן בוכיה [The vine weeps]. A second Hebrew translation of the English original of Edward FitzGerald, by Joseph Massel, appeared in Manchester. — Joseph Ezobi (13th century, <span class=\"cit\"><i>Encyclopaedia Judaica</i>, vol. 6, p. 778</span>) in <i>Ka'arat Kesef</i> <span class=\"cit\">(fols. 16b and 21a)</span>:{tn:l}",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 586)</span>: <b>358</b>: Naphtali Herz Imber, translator into Hebrew of the famous English rendering of the wine songs of Omar Khayyam: הכוס מאת המשורר הפרסי ... אמר קיים מתורגם עברית מאת נפתלי הערץ אימבער „בעל התקוה“ [The Cup, by the Persian poet ... Omar Khayyam, translated into Hebrew by Naphtali Herz Imber, “author of <i>Hatikvah</i>”]. The Rubaiyat of Omar Khayyam .... New-York — 1905 — XIV + 42 pp. With a foreword by Joseph Jacobs and a poem (also on wine) dedicated to the translator by G. A. Kohut. Page IX contains a poem of 5 stanzas (הגביע [The Goblet]) on wine by Imber himself. Page X a poetic dedication to Omar by Imber, with an English rendering. Then follows a poem with the heading למלאות הגליון [To fill the sheet], a translation of Carmen Sylva’s הגפן בוכיה [The vine weeps]. A second Hebrew translation of the English original of Edward FitzGerald, by Joseph Massel, appeared in Manchester. — Joseph Ezobi (13th century, <span class=\"cit\"><i>Encyclopaedia Judaica</i>, vol. 6, p. 778</span>) in <i>Ka'arat Kesef</i> <span class=\"cit\">(fols. 16b and 21a)</span>:<br>Avoid the wisdom of the Greeks in a wide curve,<br>Take yourself far away from its gloomy nearness —<br>Like the nazirite go around its vineyard,<br>It comes from Sodom’s vine, from Gomorrah’s vine!<br><br>ומחכמת יונית סוב נטה לך ואל תקרב לך אמרין נזירא<br>נטה מעל כרמיה הכי מן סדום גפנם ומשדמות עמורה!{tn:l}<br><br>Desist! Do not press rashly into God’s garden!<br>Do not climb the palm, do not reach for its foliage!<br>Many pressed forward and did not reach the cluster of dates,<br>A fall was the end, and uprooting in the garden!<br><br>חדל מבא בני אל גן אלדים בתמר לעלות לאחז פארה<br>וכמה מהרו לעלות והרסו וגרמו לעשות בגן עקירה.{tn:m}",
    "page": 358
   },
   {
@@ -2270,7 +2270,10 @@
   },
   {
    "id": "l",
-   "text": "Löw prints two short poems by Ezobi here, in German and in Hebrew (vol. 4, p. 587). In English: “Avoid the wisdom of the Greeks in a wide curve, / Take yourself far away from its gloomy nearness — / Like the nazirite go around its vineyard, / It comes from Sodom’s vine, from Gomorrah’s grapes!” And: “Desist! Do not press rashly into God’s garden! / Do not climb the palm, do not reach for its foliage! / Many pressed forward and did not reach the cluster of dates, / A fall was the end, and uprooting in the garden!”"
+   "text": "The German is free. The Hebrew says: “From Greek wisdom turn aside and do not come near; ‘Go,’ they say to the nazirite. Turn away from its vineyards, for their vine is from Sodom and from the fields of Gomorrah” (the proverb of the nazirite: Avodah Zarah 17a; the vine: Deuteronomy 32:32)."
+  }, {
+   "id": "m",
+   "text": "The Hebrew says: “Cease, my son, from entering the garden of God, from climbing the palm to take hold of a branch; how many hastened to climb and broke through, and caused an uprooting in the garden.” The dates and the fall are only in the German."
   }
  ],
  "meta": {
