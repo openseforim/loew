@@ -32,7 +32,10 @@ with the text cited, words without an explanation.
 | Rosaceae (Rose Family), 2: Apricot, Peach, Mahaleb Cherry | 155–163 | 37 | 12 |
 | Rosaceae (Rose Family), 3: Plum and Cherry | 163–175 | 60 | 22 |
 | Rosaceae (Rose Family), 4: Bramble and Small Herbs | 175–193 | 22 | 29 |
-| Total | | 603 | 331 |
+| Rosaceae (Rose Family), 5: The Rose: Names, Rose Oil, Rose Water | 193–202 | 15 | 14 |
+| Rosaceae (Rose Family), 6: The Rose in Poetry, Legend, and Medicine | 202–211 | 24 | 6 |
+| Rosaceae (Rose Family), 7: The Apple: Bible, Names, Law, Poetry | 211–222 | 8 | 44 |
+| Total | | 650 | 395 |
 
 ## Pedaliaceae (Sesame Family) (pp. 1–11)
 
@@ -905,3 +908,109 @@ with the text cited, words without an explanation.
 - p. 189, ¶103: `Smg. 113ᶜ Ven.`: Checked on disk: Sefer Mitzvot Gadol, positive commandment 27, has ופרייז״ש ומורא״ש. The leaf of the Venice edition is not checked.
 - p. 193, ¶129: `Mech. S. b. J. Mišp. 122 Hfm.`: Checked on disk: Mekhilta of R. Shimon bar Yoḥai 21:6 has הסיל ואת הסירה. Hoffmann's page is not checked.
 - p. 193, ¶130: `Sohorbaum.]`: The print has a closing bracket with no opening bracket. The English leaves it out.
+
+## Rosaceae (Rose Family), 5: The Rose: Names, Rose Oil, Rose Water (pp. 193–202)
+
+- p. 194, ¶6: `ܘ̄ ܚܡܪܐ[?]`: Read on the enlarged scan; Payne Smith, col. 1068; the same name in the chapter on the Ranunculaceae. Corrected in the German: `ܘ̄ ܚܡܪܐ[?] -> ܘ̄ ܣܪܝܐ`.
+- p. 194, ¶6: `ܘ̄ ܕܫܡܝܐ[?]`: Read on the enlarged scan; Payne Smith, col. 1068: rosa asinina. Corrected in the German: `ܘ̄ ܕܫܡܝܐ[?] -> ܘ̄ ܕܚܡܪܐ`.
+- p. 194, ¶6: `ܘ̄ ܕ ܢܥܡܐ[?]`: Read on the enlarged scan; the same gloss in vol. 2, p. 7, to which Löw refers here. Corrected in the German: `ܘ̄ ܕ ܢܥܡܐ[?] -> ܪܫܩܐ ܕܘ̄`.
+- p. 194, ¶6: `ܐܬܘܪܕ BA.`: The scan has a final nun; Payne Smith has this verb, to bear roses. Corrected in the German: `ܐܬܘܪܕ BA. -> ܐܬܘܪܕܢ BA.`.
+- p. 195, ¶7: `ܡܒܪܘܥ[?]`: Read on the enlarged scan; Maclean, p. 39. Corrected in the German: `ܡܒܪܘܥ[?] -> ܡܒܪܛ`.
+- p. 196, ¶15: `ܒܪܟܬ ܘܪ̈ܕܐ[?]`: Read on the enlarged scan, no plural dots; the same expression in the live chapter on the Apocynaceae (vol. 1). Corrected in the German: `ܒܪܟܬ ܘܪ̈ܕܐ[?] -> ܥܪܒܬ ܘܪܕܐ`.
+- p. 196, ¶15: `ܢܨܒܬ ܘܪ̈ܕܐ[?]`: Read on the enlarged scan, no plural dots. Corrected in the German: `ܢܨܒܬ ܘܪ̈ܕܐ[?] -> ܢܨܒܬ ܘܪܕܐ`.
+- p. 200, ¶48: `ܩ̈ܠܠܐ [?] ܪܘܕܝܕܣ [?]`: Read on the enlarged scan; Bar Bahlul, p. 1881, line 6, and Payne Smith, col. 1728. Corrected in the German: `ܩ̈ܠܠܐ [?] ܪܘܕܝܕܣ [?] -> ܟܟ̈ܠܬܐ ܕܪܘܕܝܢܘܢ`.
+- p. 194, note 2: `ܚܡܪܐ[?] ܘܘܪܕܢܐ[?]`: Read on the enlarged scan; Bar Bahlul, pp. 1880-1881. Corrected in the German: `ܚܡܪܐ[?] ܘܘܪܕܢܐ[?] -> ܥܩܪܐ ܘܪܕܢܝܐ`.
+- p. 197, note 5: `נחל ורד`: Clear on the scan of vol. IV, p. 557: the wrongly transmitted name. It stands in the English. Corrected in the German: `נחל ורד -> נחל זרד`.
+- p. 198, ¶39: `übergehen).`: The print has a closing bracket with no opening one; left out in the English.
+- p. 195, ¶9: `j. V 37ᵇ ₁₈`: So in the print. Folio 37b belongs to Yerushalmi Sheviit 7; the word דן, for which the commentators conjecture the rose, stands in 7:1 (והתני דן וצד). Bracket [rather 7] in the English.
+- p. 195, ¶9: `T. Sota XV 322 ₅ (Meg. Taan. 2 j. AZ. IV 43ᵈ ₄₄)`: All three texts read. Tosefta Sotah 15:8: wreaths of bridegrooms, of rose and myrtle permitted. Yerushalmi Avodah Zarah 4:2: wreaths of roses at an idol. Megillat Taanit, 27 Iyyar: wreaths of roses on the doors of pagan temples and shops. Translator's note 37a.
+- p. 197, ¶36: `Raši`: Read in the texts: Rashi on Bava Kamma 82b connects the rose garden with the incense and kippat ha-yarden; the commentary at Keritot 6a has only: a herb that grows on the bank of the Jordan. Maimonides, 7:14, names the rose garden without the incense. Translator's note 36a.
+- p. 195, ¶9: `VI 469 ₈`: Zuckermandel seems to have ורדי in the apparatus of this chapter; only the machine-read text was seen.
+- p. 198, ¶38: `פיקה`: Glossed as the node, by Löw's own words: vol. 4, p. 47 (node on the melon stalk, on the rose) and vol. 1, p. 536 (melon). The text is Yerushalmi Sheviit 7:1.
+- p. 201, ¶52: `I 44`: Read: Radbaz, vol. 1, no. 44 (Sefaria) has the preserves, the means of keeping healthy and the exemption from orlah, as Löw says.
+- p. 201, ¶52: `RDbZ. 76 f. 24ᶜ`: Not found: all six volumes on Sefaria were searched for the rose. Vol. 1, no. 76 is about the Sabbath; vol. 1, nos. 44 and 297 mention the view that the rose is planted for its scent, not for rose water. The Venice edition is not on disk.
+- p. 201, ¶52: `RŠbA. Nr. 397`: Part I, no. 397 is empty in the text on disk. The matter (roses are eaten in preserves, מרקחות) stands in part VII, no. 373, and is quoted in Beit Yosef, Oraḥ Ḥayyim 216. There Solomon ibn Adret decides for the blessing over fruits; on p. 201 below Löw lists him for wood: translator's note 53a.
+- p. 201, ¶52: `Tur J. D. 294`: The Tur itself has nothing on roses there; Beit Yosef on Yoreh De'ah 294 (Bedek ha-Bayit) treats the orlah of roses at length, from the responsa of Solomon ibn Adret. Bracket in the English.
+- p. 201, ¶52: `J. D. Nr. 191`: Samuel de Medina's responsa are not on disk (Sefaria's export has them: Responsa Maharashdam). The place is confirmed indirectly: the printed notes to Solomon ibn Adret, Responsa, part VII, no. 357 (orlah of roses), refer to Maharashdam, Yoreh De'ah 191.
+- p. 199, ¶47: `R. moschata Hern.`: So in the print; the author of the name is usually written Herrm. (general knowledge).
+- p. 198, ¶39: `für וירינון`: Read on the enlarged scan: two yods. The right word stands in the English. Corrected in the German: `für וירינון -> für ויירינון`.
+- p. 201, ¶53: `RAbD.; RŠbA. 397`: Listed with those who follow Maimonides (wood); both decide for fruit (Responsa, part VII, no. 373; Beit Yosef, Oraḥ Ḥayyim 216). Translator's note 53a.
+- p. 201, ¶52: `Birke Joßef OCh. 204, 7`: Looked for and not found: the parts of Birkei Yosef on disk (Wikisource) have no rose, and the later commentaries on Oraḥ Ḥayyim 204 on disk do not quote it on this.
+
+## Rosaceae (Rose Family), 6: The Rose in Poetry, Legend, and Medicine (pp. 202–211)
+
+- p. 205, ¶80: `(1, 179)`: so in the print; the lily is in vol. 2 (p. 179: shoshana in Jewish poetry; Israel as the lily, pp. 174 ff.); the English has the right volume in a bracket
+- p. 205, ¶84: `róża`: the print has roźa, a print slip; the German keeps the right Polish form
+- p. 206, ¶95: `Jore Dea 35, 1`: so in the print; עינוניתא דורדא stands in Shulḥan Arukh, Yoreh De'ah 35:2 (Tur, no. 35); bracket in the English; 65:4 is right
+- p. 207, ¶96: `גולקָ[?]`: the print has this word. Corrected in the German: `גולקָ[?] -> גולף`.
+- p. 207, ¶96: `אָרְדְּ[?] + ו`: the print has the word without points. Corrected in the German: `אָרְדְּ[?] + ו -> ארד + ו`.
+- p. 207, ¶98: `ורדאן Gitt.`: the print has this word. Corrected in the German: `ורדאן Gitt. -> וורדאן Gitt.`.
+- p. 207, ¶98: `ורדינאה Bez.`: the print has this word. Corrected in the German: `ורדינאה Bez. -> וורדינאה Bez.`.
+- p. 207, ¶99: `ܘܪܕܝܢܐ[?], ܘܪܕܐ`: the print has this word. Corrected in the German: `ܘܪܕܝܢܐ[?], ܘܪܕܐ -> ܘܪܕܢܝܐ, ܘܪܕܐ`.
+- p. 207, ¶99: `ܥܩܪܐ[?] ܘܪܕܝܢܐ[?]`: the print has this word (rhodia rhiza). Corrected in the German: `ܥܩܪܐ[?] ܘܪܕܝܢܐ[?] -> ܥܩܪܐ ܘܪܕܢܝܐ`.
+- p. 207, ¶99: `ܘܪܕܐ ܚܡܝܪܐ[?]`: read again, letter by letter; the same name, foul-smelling rose, stands in the Flora in the chapter Ranunculaceae; Payne Smith, col. 1068, has ܘܪܕܐ ܣܪܝܬܐ, rosa foetida. Corrected in the German: `ܘܪܕܐ ܚܡܝܪܐ[?] -> ܘܪܕܐ ܣܪܝܐ`.
+- p. 207, ¶99: `ܚܘܪܬܐ[?] ܕܗ̄[?] 8`: the first letter is ܒ: thin end of the upper stroke, as in ܟܠܒܐ on p. 211, where ܟ has a thick curled end; then ܘ̄, the short form of ܘܪܕܐ; Gottheil's text is not on disk, so the sense is open and has no gloss. Corrected in the German: `ܚܘܪܬܐ[?] ܕܗ̄[?] 8 -> ܒܘܪ̈ܬܐ ܕܘ̄ 8`.
+- p. 207, ¶99: `ܚܡܫܐ[?] ܕܗ̄[?] 44`: the print has this word; rose oil. Corrected in the German: `ܚܡܫܐ[?] ܕܗ̄[?] 44 -> ܡܫܚܐ ܕܘ̄ 44`.
+- p. 208, ¶101: `Soloun`: the sculptor of the Maharal statue is Ladislav Šaloun; the English has the right form
+- p. 209, ¶108: `ܘܪܕܐ ܙܢܓܪܐ[?]`: the print has this word; Payne Smith, col. 1068, has ܘܪܕܐ ܕܨܝܪ̈ܐ, cinnabaris. Corrected in the German: `ܘܪܕܐ ܙܢܓܪܐ[?] -> ܘܪܕܐ ܕܨܝܪ̈ܐ`.
+- p. 210, ¶110: `נפיק ורדא`: the print has this word. Corrected in the German: `נפיק ורדא -> נפיק וורדא`.
+- p. 210, ¶110: `ורדינא ist ein`: the print has this word. Corrected in the German: `ורדינא ist ein -> וורדינא ist ein`.
+- p. 211, ¶122: `איגלנטרש`: the print has this word. Corrected in the German: `איגלנטרש -> אייגלנטרש`.
+- p. 210, note 11: `ܐܣ̈ܩܢܐ[?]`: the print has ܓܘ̈ܢܢܐ (colors), read again letter by letter: gamal, waw with the plural points, two nuns, alaf. Corrected in the German: `ܐܣ̈ܩܢܐ[?] -> ܓܘ̈ܢܢܐ`.
+- p. 211, note 13: `ܡܫܚܐ ܕܢܣܪܝܢ[?]`: the print has this word. Corrected in the German: `ܡܫܚܐ ܕܢܣܪܝܢ[?] -> ܡܫܚܐ ܕܢܣܛܪܝܢܓ`.
+- p. 211, note 13: `ܢܣܪܝܢ[?] = نسرين`: the transcription agrees with the print; only the mark goes. Corrected in the German: `ܢܣܪܝܢ[?] = نسرين -> ܢܣܪܝܢ = نسرين`.
+- p. 211, note 13: `= ܢܣܪܝܢܐ[?]; LA.: ܢܣܪܝܢܐ[?]?`: the print, and Bar Bahlul, col. 519. Corrected in the German: `= ܢܣܪܝܢܐ[?]; LA.: ܢܣܪܝܢܐ[?]? -> = ܓܪܡܝܐ; LA.: ܓܪܡܢܐ?`.
+- p. 211, note 12: `רוזם R. Ašer`: so in the print (vol. 4, p. 558); R. Asher, Berakhot 6:37, has רוז"א in the text on disk, the Tur (Oraḥ Ḥayyim 216) רוז"ש; perhaps רוזס (final mem for samekh)
+- p. 207, ¶98: `Sota 10ᵃ`: the printed Talmud there has ורדוניא, not ורדינא; the place name itself is meant, no change
+
+## Rosaceae (Rose Family), 7: The Apple: Bible, Names, Law, Poetry (pp. 211–222)
+
+- p. 212, ¶4: `T. Bm. VII 385 3[?]`: The second small digit is broken in the print. The passage (grapes, apples and plums for a sick person) stands on line 34 of p. 385 in Zuckermandel’s edition (seen on the page). Corrected in the German: `385_{3[?]} -> 385₃₄`.
+- p. 212, ¶4: `ᵍ) T. IX 391₁₅ ת׳ מילימילה`: So in the print. Zuckermandel p. 391, line 15 has only apples and pomegranates; ת׳ מילימילה stands in Yerushalmi Maasrot 1 (49a), and a corrupt form in Tosefta Maasrot 1 (p. 81), that is in ᵉ). Translator’s note.
+- p. 212, ¶5: `אובשים`: Left without a sense; Löw discusses the word in vol. 1.
+- p. 212, ¶8: `R. Samuel b. Meir (Salfeld, HL. 48)`: Not found on disk after a search (Sefaria's list has his commentary on the Torah and on three tractates only; not in the Otzaria list).
+- p. 213, ¶9: `Gamliel Monselice, f. 136ᵇ; Kaspi SA. p. 8`: Neither was found on disk after a search (Sefaria list, Otzaria list, loew-references). The senses of פום, pumeyre and suflet are the translator’s (Romance words for apple, apple tree, bellows).
+- p. 213, ¶9: `sāmaḳ`: So in the print, without a dot under the s. The Yerushalmi has צמק (ṣāmaḳ); the English has tzamak.
+- p. 213, ¶9: `Men. 5, 1`: So in the print. The words are not in the Mishnah itself, but Yerushalmi Terumot 2:2 (41d) explains this very mishnah (“it was too little or too much”) with תפוח and צמק, and Bavli Menachot 54b, on it, has צמק וחזר ותפח. The reference is right in substance; no change.
+- p. 213, ¶9: `יתפחו, Mikw. 7, 1`: So in the print. The word (כדי שיתפחו המים) stands in Mishnah Mikvaot 7:7 on Sefaria. Bracket in the English.
+- p. 213, ¶9: `Tanch. Beschall 17 n. 93 Buber ms.`: The words were not found in the text of Midrash Tanchuma, ed. Buber, on Sefaria; the reference is to a note of Buber, which is not there.
+- p. 213, ¶9: `Sifre zutta 27₃`: Page and line of an edition that was not compared; the words (יתפח צוארה) stand in Sifrei Zuta 5:24.
+- p. 213, ¶9: `Fersenballen Adams`: Addendum (vol. 3, p. 515, on line 18): Grunwald, Jahrb. Volksk. 1923, 137. Only a book reference: no translator’s note.
+- p. 213, ¶10: `RG. nach Raši`: Settled: “R. Gershom, and after [him] Rashi” is meant. The next sentence says that Rashi follows R. Gershom, and the commentary of R. Gershom on Tamid 28b, Chullin 90b and Meilah 9a has “round like an apple”, which Rashi on Meilah repeats.
+- p. 213, ¶10: `R. Gerschon`: So in the print, a slip for Gerschom; the English has Gershom.
+- p. 213, ¶10: `T. VII 471₁₄-₁₇`: The count of Zuckermandel’s edition; on Sefaria the passage is Tosefta Avodah Zarah 8:2.
+- p. 213, ¶10: `RḤ. z. St. Az.; Gaon Hark. 24`: Settled: both were found. R. Ḥananel on Avodah Zarah 55b (Sefaria): והתפוח כגון כלי הוא. Harkavy: ונותנו לתפוח כלי הוא, in responsum 47 on Sefaria; so Löw’s 24 is a page, as his p. 23 in vol. 1.
+- p. 213, ¶11: `Klein, Corp. Inscr. 27, 105`: Not found on disk after a search; not clear whether these are pages or numbers.
+- p. 214, ¶12: `Jos. 12, 15`: So in the print; the king of Tappuah stands in Josh 12:17. Bracket in the English.
+- p. 214, ¶14: `(S. Bloch, Geogr. 1, 23ᵇ.)`: So in the print (seen), in a bracket of its own behind the treatise of 1907. Löw cites Bloch’s older geography by volume and leaf for plants in many places, so it hardly belongs to the sentence before it. What it proves is open; the book was not found on disk.
+- p. 214, ¶15: `S. 214 Z. 4`: Addendum (vol. 3, p. 515): tappūaḥ hā-ʿajin, Augapfel, Fünn WB. 27ᵇ. It repeats the entry f) of p. 217, where the leaf is 227ᵇ. Fuenn’s dictionary was not found on disk (Sefaria list, Otzaria list, loew-references); which number is right is open. Translator’s note.
+- p. 215, ¶16: `GA. Chaṯam Sofer VI Nr. 35`: Not found in the text of the responsa on disk by a search for the words; not checked.
+- p. 215, ¶18: `Dauberny`: So in the print, a slip for Daubeny (Charles Daubeny); the English has Daubeny.
+- p. 215, ¶18: `علعومل[?]`: The print has these letters without any dot; the third sign is a round loop, so an undotted f or q is possible (from غلقومل, glykymēl-, a misread dot would give galopomella). Sprengel’s Dioscorides is not on disk. The [?] stays.
+- p. 215, ¶18: `mischnisch ᶜ)`: So in the print; probably ᵉ) is meant: תפוחי מילימילה stands in Yerushalmi Maasrot 1:3 (49a), a corrupt form of it in Tosefta Maasrot 1; Krauss gives the same places. Bracket in the English.
+- p. 215, ¶19: `wieder WB. 234 Bacher)`: So in the print: the opening bracket is missing. The English has it.
+- p. 215, ¶21: `a) … Friedm. — בירותים … Wehizhir 190`: These variants were compared with the scan of Löw only, except the Arukh, which has הברתיים (seen).
+- p. 216, ¶25: `ܣܘܣܢܘ̈ܗ[?]`: The print has ܚܙܘܪ̈ܝܗ in Serto. Payne Smith, col. 1238, gives ܚܙܘܪܐ for the balls of the lampstand in these verses. Corrected in the German: `ܣܘܣܢܘ̈ܗ[?] -> ܚܙܘܪ̈ܝܗ`.
+- p. 216, ¶29: `Erdäpfel`: Addendum (vol. 3, p. 515): Behaim’s globe. Translator’s note.
+- p. 217, ¶34: `10 Nüssen`: So the Talmud, Eruvin 29a. Maimonides, Eruvin 1:11, has five nuts in the text on Sefaria. The three kav of carobs stand in Gifts to the Poor 6:8.
+- p. 213, ¶9: `תאפה … תפח lies תפה`: Mishnah Pesachim 3:4 has תפח תלטוש בצונן. R. Ḥananel on 48b (Sefaria) has “תפח … ויש אומרים תפח”, twice the same word; Löw reads one of them as תפה, that is תאפה. The English says so.
+- p. 219, ¶41: `P. Jicchak כ' 76ᵇ`: The print has the letter ס. The apple of the wedding feast was read in Paḥad Yitzḥak, letter ס, fol. 76b (entry ספק קידושין). The English already has ס. Corrected in the German: `Jicchak כ' 76ᵇ -> Jicchak ס' 76ᵇ`.
+- p. 217, note 1: `הזרר [?]`: The print (vol. 4, p. 558) has חזרר, the word that stands on p. 212. Corrected in the German: `הזרר [?] -> חזרר`.
+- p. 218, note 8: `לחמשים לרועה`: The print has לרועעה (vol. 4, p. 558, enlarged 14 times). The sense of this last word was not found; Ginzei Schechter is not on disk and the words are not in the corpus. The English says that the sense is not clear. Corrected in the German: `לחמשים לרועה -> לחמשים לרועעה`.
+- p. 218, ¶40: `in 80 Tagen`: Löw corrects 80 to 50 in vol. 4, p. 591 (note 7); the English has 50. So Song of Songs Rabbah 2:3 (seen).
+- p. 217, ¶37: `T. Sabb. XIV 132₈; j.`: Löw inserts “b 19ᵃ” here in vol. 4, p. 591 (note 6); the English has it. Shabbat 19a was seen: crushed garlic.
+- p. 218, ¶40: `Apfelbanme`: So in the print, a slip for Apfelbaume.
+- p. 218, ¶39: `V. 1, 638`: Settled: Vullers, vol. 1, p. 638 (seen) has خاسپ, “pomum, malum (سيب, ar. تفاح)”, so the reference is right. What “Appendix” is, and the word توفا (so in the print), stay open.
+- p. 218, ¶39: `J. D. 217, 4`: The apple wine stands in Yoreh De'ah 217:15 of the Shulḥan Arukh and in paragraph 24 of the Beit Yosef on Sefaria. Bracket in the English.
+- p. 218, ¶39: `T. Sabb. III, XIV; TAZ. IV; T. Beza I`: Löw follows the chapter count of Zuckermandel. On Sefaria the places are Tosefta Shabbat 4:15 and 15:13, Avodah Zarah 5:6, Beitzah 1:16.
+- p. 219, ¶42: `Lombardei MhrM. b. B., Berlin, Nr. 43`: Or Zarua II 58 (Sefaria) says that apple wine and pear wine are made “in England and in Lombardy” (באינגלטיר ובלומברדיאה). So Löw probably means that the Berlin edition of R. Meir’s responsa has “Lombardy” where another text has Normandy; the English follows this. The Berlin edition was not found on disk.
+- p. 219, ¶42: `Simlath Binjamin f. 169ᵇ`: Not on disk; not checked.
+- p. 219, ¶41: `R. Abraham b. David`: Settled: it is his commentary on the Sifra, Kedoshim, on the eight trees (ed. Weiss, machine-read text): he wonders about kinds of fruit that are not counted, “the apples, the azaroles, the chestnuts …”, in Löw’s order.
+- p. 219, ¶43: `Jehuda Halevi`: The Hebrew poems in Brody’s edition are not on disk. The English follows Löw’s German only.
+- p. 221, ¶130: `Rosin, Reime 1, 109`: Not on disk; the English follows the German only.
+- p. 222, ¶136: `Almoli, Pforte 2, 3 p. 65 Zolkiew`: Not on disk; not checked.
+- p. 222, ¶143: `Reichsapfel`: Addendum of vol. 3, p. 515 (compared with the scan): F. Babinger, Der Islam 12, 109 f.; R. Hartmann, Browne-Festschrift 179 ff. (from Horovitz). Only book references: no translator’s note.
+- p. 216, note 5: `Siehe 3, 515`: Addendum of vol. 3, p. 515 (compared with the scan): Martin Behaim’s globe. It is translator’s note in piece 7.1; no second note here.
+- p. 213, note 2: `Siehe 3, 515`: Addendum of vol. 3, p. 515: Fersenballen Adams: Grunwald, Jahrb. Volksk. 1923, 137. Only a book reference: no translator’s note.
+- p. 214, note 3: `Siehe 3, 515`: Addendum of vol. 3, p. 515: tappūaḥ hā-‘ajin, Augapfel, Fünn, WB. 27ᵇ. It is translator’s note in piece 7.1.
+- p. 218, ¶39: `חמרא סיפא`: Halakhot Gedolot, Berakhot (Sefaria 1:91) prescribes for חמרא סיפא the blessing over grape wine, which does not fit apple wine; Löw’s sense rests on the Persian word. The English gives his view as it stands.
