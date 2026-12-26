@@ -64,7 +64,10 @@ with the text cited, words without an explanation.
 | Urticaceae (Nettle Family) | 478–481 | 20 | 3 |
 | Valerianaceae (Valerian Family) | 482–488 | 32 | 12 |
 | Verbenaceae (Verbena Family) | 489–494 | 36 | 5 |
-| Total | | 1564 | 770 |
+| Violaceae (Violet Family) | 495–496 | 7 | 0 |
+| Zingiberaceae (Ginger Family) | 497–505 | 61 | 9 |
+| Zygophyllaceae (Caltrop Family) | 506–513 | 62 | 5 |
+| Total | | 1694 | 784 |
 
 ## Pedaliaceae (Sesame Family) (pp. 1–11)
 
@@ -2170,3 +2173,127 @@ with the text cited, words without an explanation.
 - p. 492, note 8: `Hiob 40, 23 (17)`: So in the print. The willows of the brook stand in Job 40:22 (17 in the Septuagint's count); the English keeps the number of the print. Note 3b says so.
 - p. 492, note 9: `ܠܩܪܢܝܬܐ[?] ܘܐܦܪܐܘ[?] and the words that follow`: The print has ܠܟܪ̈ܝܬܐ ܘܦܐܪܗ, variant ܠܟܪ̈ܝܣܝܬܐ, then ܠܩܪ̈ܢܬܐ (horns), ܠܟܘܠܝ̈ܬܐ (kidneys), ܩܪ̈ܢܬܐ, ܟܘܠܝ̈ܬܐ; ܟܪܫܐ is right. Corrected in the German: `ܠܩܪܢܝܬܐ[?] ܘܐܦܪܐܘ[?] -> ܠܟܪ̈ܝܬܐ ܘܦܐܪܗ; ܠܩܪܣܥܢܝܬܐ[?] -> ܠܟܪ̈ܝܣܝܬܐ; l. ܠܩܪܢܝܬܐ[?] -> l. ܠܩܪ̈ܢܬܐ; ܠܟܘܠܝܬܐ[?] -> ܠܟܘܠܝ̈ܬܐ; 915: ܩܪܢܝܬܐ[?] oder ܟܘܠܝܬܐ[?] -> 915: ܩܪ̈ܢܬܐ oder ܟܘܠܝ̈ܬܐ; ܟܪܫܐ[?] -> ܟܪܫܐ`.
 - p. 492, note 9: `Nöld. 22. V 915`: Read as 22 May 1915 (the print leaves the 1 of the year out).
+
+## Violaceae (Violet Family) (pp. 495–496)
+
+- p. 496, ¶9: `ܒܢܦܫܓ[?]`: The print has ܒܢܦܣܓ. Corrected in the German: `ܒܢܦܫܓ[?] -> ܒܢܦܣܓ`.
+- p. 496, ¶10: `ܐܝܘܢ[?]`: The print has ܡܢܝܫܟܐ. Read with its vowel points: manishka. Looked for in Payne Smith (cols. 2159-2168) and not found there; Bar Ali 6109 falls in the letter mem, which agrees. Corrected in the German: `ܐܝܘܢ[?] -> ܡܢܝܫܟܐ`.
+- p. 496, ¶9: `ܒܢܘܫܐ:`: The print has ܒܢܦܫܐ (pe, not waw). The English has the right word. Corrected in the German: `ܒܢܘܫܐ: -> ܒܢܦܫܐ:`.
+
+## Zingiberaceae (Ginger Family) (pp. 497–505)
+
+- p. 497, ¶5: `ܚܘܠܢܓܢ[?]`: The print has ܟܘܠܢܓܢ. Corrected in the German: `ܚܘܠܢܓܢ[?] -> ܟܘܠܢܓܢ`.
+- p. 498, ¶11: `ܡܐ[?]`: The print has ܣܐ. Corrected in the German: `ܡܐ[?] = -> ܣܐ =`.
+- p. 498, ¶11: `ܛܦ̈ܪܘܡܐ[?]`: The print has ܛܦܪܘܣܐ. Corrected in the German: `ܛܦ̈ܪܘܡܐ[?] von -> ܛܦܪܘܣܐ von`.
+- p. 498, ¶11: `ܛܦ̈ܪܐ[?]`: The print has ܛܪ̈ܦܐ. Corrected in the German: `ܛܦ̈ܪܐ[?] -> ܛܪ̈ܦܐ`.
+- p. 498, ¶11: `ܕܡܐ[?]`: The print has ܕܐܣܐ. Corrected in the German: `ܕܡܐ[?] -> ܕܐܣܐ`.
+- p. 498, ¶11: `ܛܦ̈ܪܘܡܐ[?]`: The print has ܛܪܦܘܣܐ. Corrected in the German: `ܛܦ̈ܪܘܡܐ[?] Blättchen? -> ܛܪܦܘܣܐ Blättchen?`.
+- p. 499, ¶18: `ܙܪܘܢܒ[?]`: The print has ܙܪܘܢܒܕ. Corrected in the German: `ܙܪܘܢܒ[?] -> ܙܪܘܢܒܕ`.
+- p. 499, ¶18: `ܙܘܪܢܒ[?]`: The print has ܙܘܪܒܢ. Corrected in the German: `a) ܙܘܪܢܒ[?], -> a) ܙܘܪܒܢ,`.
+- p. 499, ¶18: `ܙܘܪܢܒ[?]`: The print has ܙܘܢܒܪ. Corrected in the German: `. ܙܘܪܢܒ[?], -> . ܙܘܢܒܪ,`.
+- p. 499, ¶18: `ܙܘܪܘܙ[?]`: The print has ܙܕܘܐܪ. Corrected in the German: `ܙܘܪܘܙ[?] -> ܙܕܘܐܪ`.
+- p. 499, ¶19: `ܙܪܘܢܒ[?]`: The print has ܙܪܢܒ. Corrected in the German: `ܙܪܘܢܒ[?] -> ܙܪܢܒ`.
+- p. 499, ¶23: `ܩܩܘܡܐ[?]`: The print has ܟܝܪܒܘܐ. Bar Bahlul, p. 891, note 3, has it (checked). Corrected in the German: `ܩܩܘܡܐ[?] -> ܟܝܪܒܘܐ`.
+- p. 499, ¶23: `ܗܝܠܐ[?]`: The print has ܗܝܠ. Corrected in the German: `ܗܝܠܐ[?] -> ܗܝܠ`.
+- p. 499, ¶25: `ܩܘܩܡܣܝܬܐ[?]`: The print has ܫܘܫܡܢܝܬܐ. Corrected in the German: `ܩܘܩܡܣܝܬܐ[?] -> ܫܘܫܡܢܝܬܐ`.
+- p. 499, ¶25: `ܚܘܡܪܐ[?]`: The print has ܡܣܪܝܐ. Bar Bahlul, p. 1119, has it s.v. (checked). Corrected in the German: `ܚܘܡܪܐ[?] -> ܡܣܪܝܐ`.
+- p. 499, ¶25: `ܚܘܪܡܐ[?]`: The print has ܡܘܪܝܐ. Bar Bahlul, p. 1042 and note 24, has it (checked). Corrected in the German: `ܚܘܪܡܐ[?] -> ܡܘܪܝܐ`.
+- p. 499, ¶25: `ܩܘܩܡܢܐ[?]`: The print has ܫܘܫܡܢܐ. Corrected in the German: `ܩܘܩܡܢܐ[?] -> ܫܘܫܡܢܐ`.
+- p. 499, ¶25: `ܫܘܩܡܣܝܬܐ[?]`: The print has ܪ̈ܚܫܘܫܝܬܐ. Corrected in the German: `ܫܘܩܡܣܝܬܐ[?], -> ܪ̈ܚܫܘܫܝܬܐ,`.
+- p. 499, ¶25: `ܩܘܩܡܣ[?]`: The print has ܫܘܡܝܪ. Corrected in the German: `ܩܘܩܡܣ[?] -> ܫܘܡܝܪ`.
+- p. 499, ¶25: `ܩܡܩܡܣ[?]`: The print has ܫܡܫܝܪ. Corrected in the German: `ܩܡܩܡܣ[?] -> ܫܡܫܝܪ`.
+- p. 499, ¶25: `ܩܘܩܡܣܣ[?]`: The print has ܫܘܫܡܝܪ. Corrected in the German: `ܩܘܩܡܣܣ[?] -> ܫܘܫܡܝܪ`.
+- p. 499, ¶25: `ܫܘܩܡܣܝܬܐ[?]`: The print has ܪܚܫܘܫܬܐ, without yod after the second shin (seen enlarged); Bar Bahlul, col. 1896, has the same headword (checked). Corrected in the German: `heißt: ܫܘܩܡܣܝܬܐ[?] -> heißt: ܪܚܫܘܫܬܐ`.
+- p. 499, ¶25: `ܦܪܣܝܬܐ[?]`: The print has ܦܪܕܢܝܬܐ. Corrected in the German: `ܦܪܣܝܬܐ[?] -> ܦܪܕܢܝܬܐ`.
+- p. 500, ¶26: `ܩܩܘܠܢ[?]`: The print has ܩܩܘܠܓ. Corrected in the German: `ܩܩܘܠܢ[?] -> ܩܩܘܠܓ`.
+- p. 500, ¶27: `ܩܩܘܠܢ[?]`: The print has ܩܩܘܠܓ. Corrected in the German: `ܩܩܘܠܢ[?] -> ܩܩܘܠܓ`.
+- p. 500, ¶28: `ܩܩܘܠܢ[?]`: The print has ܩܩܘܠܓ. Corrected in the German: `ܩܩܘܠܢ[?] -> ܩܩܘܠܓ`.
+- p. 500, ¶28: `ܕܒܪܣܓܕܝ[?]`: The print has ܕܣܓܕܝ. Corrected in the German: `ܕܒܪܣܓܕܝ[?] -> ܕܣܓܕܝ`.
+- p. 502, ¶36: `ܙܢܓܒܝܠ̈ [?]`: The print has ܙܢܓܒܝܪ. Corrected in the German: `ܙܢܓܒܝܠ̈ [?] -> ܙܢܓܒܝܪ`.
+- p. 502, ¶36: `ܙܢܓܒܝܪܘܢ [?]`: The print has ܙܢܓܝܒܪܘܢ. Corrected in the German: `ܙܢܓܒܝܪܘܢ [?] -> ܙܢܓܝܒܪܘܢ`.
+- p. 502, ¶36: `ܚܡܡܘܡܐ [?]`: The print has ܚܡܣܐ. Corrected in the German: `ܚܡܡܘܡܐ [?] -> ܚܡܣܐ`.
+- p. 502, ¶36: `ܚܡܘܡܐ [?]`: The print has ܚܡܡܐ. Corrected in the German: `ܚܡܘܡܐ [?] -> ܚܡܡܐ`.
+- p. 502, ¶36: `ܩܢܒܐ [?]`: The print has ܩܝܢܝܐ. Corrected in the German: `ܩܢܒܐ [?] -> ܩܝܢܝܐ`.
+- p. 503, ¶41: `58 ד [?]`: The print has 58₇. Corrected in the German: `58 ד [?] -> 58₇`.
+- p. 503, ¶41: `ܟܢܫ [?]`: The print has ܟܪܟ. Corrected in the German: `ܟܢܫ [?] -> ܟܪܟ`.
+- p. 503, ¶41: `ܩܒܨ [?]`: The print has ܦܨܝ. There is a small mark above the word. Compared with Payne Smith, col. 1304: the same pair of senses, wrapped up. Corrected in the German: `ܩܒܨ [?] -> ܦܨܝ`.
+- p. 503, ¶41: `ܚܡܠܐ [?]`: The print has ܚܡܝܠܐ. Corrected in the German: `ܚܡܠܐ [?] = -> ܚܡܝܠܐ =`.
+- p. 503, ¶41: `ܡܟܢܫܢܐ [?]`: The print has ܡܬܟܪܟܐ. Corrected in the German: `ܡܟܢܫܢܐ [?] -> ܡܬܟܪܟܐ`.
+- p. 503, ¶41: `ܡܩܒܨܢܐ [?]`: The print has ܡܬܦܨܝܢܐ. There is a small mark above the word. Compared with Payne Smith, col. 1304: the same pair of senses, wrapped up. Corrected in the German: `ܡܩܒܨܢܐ [?] -> ܡܬܦܨܝܢܐ`.
+- p. 502, note 6: `ܓܝܢܒܪܐ [?]`: The print has ܓܢܒܪܐ. Corrected in the German: `ܓܝܢܒܪܐ [?] -> ܓܢܒܪܐ`.
+- p. 502, note 6: `ܓܐܠܒܪܐ [?]`: The print has ܓܝܐܒܪܐ. Corrected in the German: `ܓܐܠܒܪܐ [?] -> ܓܝܐܒܪܐ`.
+- p. 502, note 6: `ܓܠܒܪܐ [?]`: The print has ܓܢܐܒܪܐ. Corrected in the German: `ܓܠܒܪܐ [?] BB. -> ܓܢܐܒܪܐ BB.`.
+- p. 502, note 6: `ܓܠܒܪܐ [?]`: The print has ܓܢܐܒܪܐ. Corrected in the German: `ܓܠܒܪܐ [?] für -> ܓܢܐܒܪܐ für`.
+- p. 502, note 6: `ܕܣܡܐ [?]`: The print has ܣܐܡܐ. Corrected in the German: `ܕܣܡܐ [?] -> ܣܐܡܐ`.
+- p. 498, ¶10: `falschen LA. חמם`: The print has חמס, the false reading; חמם is the right word. Corrected in the German: `falschen LA. חמם -> falschen LA. חמס`.
+- p. 498, ¶16: `C. Zedoaria Rose`: So in the print; Roscoe is meant (Löw's addendum, vol. 4, p. 573, note 1 here). The English has Roscoe.
+- p. 499, ¶17: `زدوار`: The print has three dots on the first letter. Corrected in the German: `زدوار -> ژدوار`.
+- p. 499, ¶19: `زُرَنْباد`: The print has زَرُنْباذ. Corrected in the German: `زُرَنْباد -> زَرُنْباذ`.
+- p. 499, ¶19: `زَنْكِى`: The print has kaf with three dots above. Corrected in the German: `زَنْكِى -> زَنْڭى`.
+- p. 500, ¶29: `בגר סגנן`: The print has בגו. Corrected in the German: `בגר סגנן -> בגו סגנן`.
+- p. 502, ¶36: `זנגפיל`: The print has זוגפיל (waw). Probably a printer's error for זנגפיל; the prayer book was not seen. Corrected in the German: `זנגפיל -> זוגפיל`.
+- p. 503, ¶40: `Joma 84ᵇ`: So in the print. The passage stands in Yoma 81b (text on disk); translator's note.
+- p. 503, ¶40: `Ture Z. OCh. 204, 9)`: So in the print: a closing bracket with no opening one. Left out in the English. The place is right: Turei Zahav 204:9 has זנגביל רטיבתא (text on disk).
+- p. 504, ¶43: `203.`: The closing bracket is missing in the print. The English has it.
+- p. 502, ¶38: `RMO. OCh. 473, 3`: On disk cinnamon and ginger stand at 473:5; translator's note.
+- p. 504, ¶42: `Ingwerkonfekt (Pes. 42ᵇ)`: Pesachim 42b has זנגבילא רטיבא (text on disk); translator's note.
+- p. 498, ¶7: `j. Er. IX 25ᵈ ₄`: Confirmed: Yerushalmi Eruvin 9:4 on disk has הכושת והחכס וראשי בשמים.
+- p. 505, ¶46: `¹/₂ Liter Reis`: So in the print. Perhaps the old pound (litra) is meant; the source (Grunwald, Mitteilungen 34, p. 83) was not seen. The English keeps Liter.
+- p. 505, ¶46: `Blüte, Muskatnuß`: Taken as mace (Muskatblüte), as Löw explains Blit in the next list.
+- p. 498, ¶11: `ܛ̈ . . . ܡܐ[?]`: The print has t and r at the beginning. Corrected in the German: `ܛ̈ . . . -> ܛܪ̈ . . .`.
+- p. 504, ¶42: `קונדרויט`: The print has קונדוייט. Corrected in the German: `קונדרויט -> קונדוייט`.
+- p. 502, note 6: `ܡܥܛܣܡܐ ܕܣܡܐ`: The print has ܚܪ̈ܝ ܣܐܡܐ, dross of silver; Bar Bahlul, p. 502, has the same words s.v. ܓܢܐܒܪܐ (checked). Corrected in the German: `ܡܥܛܣܡܐ -> ܚܪ̈ܝ`.
+
+## Zygophyllaceae (Caltrop Family) (pp. 506–513)
+
+- p. 508, ¶37: `ܫܒܫܒܐ[?]`: The print has ܫܒܫܒܫܐ. Corrected in the German: `ܫܒܫܒܐ[?] -> ܫܒܫܒܫܐ`.
+- p. 508, ¶37: `ܒ̣ܫܒܫܐ[?]`: The print has ܒܫܘܫܐ. Corrected in the German: `ܒ̣ܫܒܫܐ[?] -> ܒܫܘܫܐ`.
+- p. 508, ¶37: `ܫܛܒܛܐ[?]`: The print has ܫܒܛܒܛܐ. Corrected in the German: `ܫܛܒܛܐ[?] -> ܫܒܛܒܛܐ`.
+- p. 508, ¶37: `ܠܒܠܒܐ[?]`: The print has ܚܒܠܒܠܐ. Corrected in the German: `ܠܒܠܒܐ[?] -> ܚܒܠܒܠܐ`.
+- p. 508, ¶38: `ܫܒܼܪܐ[?]`: The print has ܫܘܒܪܐ. Corrected in the German: `ܫܒܼܪܐ[?] -> ܫܘܒܪܐ`.
+- p. 508, ¶38: `ܫܒܘܪܐ[?]`: The print has ܫܒܗܪ̈ܐ. Corrected in the German: `ܫܒܘܪܐ[?] -> ܫܒܗܪ̈ܐ`.
+- p. 508, ¶38: `ܫܒܪܐ[?]`: The print has ܫܡܪܐ. Corrected in the German: `ܫܒܪܐ[?] BB. -> ܫܡܪܐ BB.`.
+- p. 508, ¶38: `ܫܒ̈ܪܐ[?]`: The print has ܫܒܪܐ. Corrected in the German: `ܫܒ̈ܪܐ[?] -> ܫܒܪܐ`.
+- p. 508, ¶38: `ܫܒܪܐ[?]`: The print has ܫܘܒܪܐ. Corrected in the German: `ܫܒܪܐ[?] 1804 -> ܫܘܒܪܐ 1804`.
+- p. 508, ¶38: `ܫܒܪܐ[?]`: Clear in the print; the reading is right. Corrected in the German: `ܫܒܪܐ[?] = -> ܫܒܪܐ =`.
+- p. 509, ¶38: `ܐܪܡܠܐ[?]`: The print has ܐܪܡܠܐܐ. Corrected in the German: `ܐܪܡܠܐ[?] -> ܐܪܡܠܐܐ`.
+- p. 509, ¶38: `ܙܢܕܟ[?]`: The print has ܨܝܕܓܪ. Corrected in the German: `ܙܢܕܟ[?] -> ܨܝܕܓܪ`.
+- p. 509, ¶39: `ܕܒܪܐ[?]`: Clear in the print; the reading is right. Corrected in the German: `54 ܦܝܓܢܐ ܕܒܪܐ[?] = -> 54 ܦܝܓܢܐ ܕܒܪܐ =`.
+- p. 509, ¶39: `ܒܫܘܫܐ[?]`: Clear in the print; the reading is right. Corrected in the German: `ܒܫܘܫܐ[?] 97 -> ܒܫܘܫܐ 97`.
+- p. 509, ¶39: `אספנדרי[?]`: The print has אספנדי. Corrected in the German: `אספנדרי[?] -> אספנדי`.
+- p. 509, ¶39: `ܕܒܪܐ[?]`: Clear in the print; the reading is right. Corrected in the German: `3: ܦܝܓܢܐ ܕܒܪܐ[?] = -> 3: ܦܝܓܢܐ ܕܒܪܐ =`.
+- p. 510, ¶40: `ܐܪܡܠܐ[?]`: Clear in the print; the reading is right. Corrected in the German: `ܐܪܡܠܐ[?] = -> ܐܪܡܠܐ =`.
+- p. 510, ¶40: `ܐܪܡܠܐ[?]`: The print has ܐܪܡܠܐܐ. Corrected in the German: `ܐܪܡܠܐ[?], -> ܐܪܡܠܐܐ,`.
+- p. 510, ¶40: `ܫܒܪܘܢܝ[?]`: The print has ܣܢܕܪܝܓ. Corrected in the German: `ܫܒܪܘܢܝ[?] -> ܣܢܕܪܝܓ`.
+- p. 510, ¶40: `ܫܘܪܘܢܝ[?]`: The print has ܡܘܪܕܝܢ. Corrected in the German: `ܫܘܪܘܢܝ[?] -> ܡܘܪܕܝܢ`.
+- p. 510, ¶42: `ܫܪܘܕ[?]`: The print has ܣܪܘܕ. Corrected in the German: `ܫܪܘܕ[?] -> ܣܪܘܕ`.
+- p. 510, ¶42: `ܫܪܘܥܠܐ[?]`: The print has ܣܪܘܓܬܐ. Corrected in the German: `ܫܪܘܥܠܐ[?] -> ܣܪܘܓܬܐ`.
+- p. 510, ¶42: `ܫܒܪܘܢܝ[?]`: The print has ܣܢܕܪܝܓ. Bar Bahlul, p. 1361, has the same word (checked). Corrected in the German: `ܫܒܪܘܢܝ[?] -> ܣܢܕܪܝܓ`.
+- p. 510, ¶42: `ܙܢܕܟ[?]`: The print has ܨܝܕܓܕ. Corrected in the German: `c) ܙܢܕܟ[?], -> c) ܨܝܕܓܕ,`.
+- p. 511, ¶42: `ܙܢܕܟ[?]`: The print has ܨܝܕܓܪ. Corrected in the German: `F.: ܙܢܕܟ[?], -> F.: ܨܝܕܓܪ,`.
+- p. 511, ¶42: `ܫܘܪܘܢܝ[?]`: The print has ܡܘܪܕܝܢ. Payne Smith, col. 2049, has the word (checked). Corrected in the German: `ܫܘܪܘܢܝ[?] -> ܡܘܪܕܝܢ`.
+- p. 511, ¶43: `ܐܣܦܢܕ[?]`: The print has ܐܣܦܝܕ: the letter before the last is a low tooth like the yod in ܨܝܕܓܪ on the same page, not the tall nun of ܨܢܕܠ (compared enlarged). The sense (= isfind) would ask for nun; the print is followed. Corrected in the German: `ܐܣܦܢܕ[?] -> ܐܣܦܝܕ`.
+- p. 511, ¶44: `ܙܢܕܠ[?]`: The print has ܨܢܕܠ. Corrected in the German: `ܙܢܕܠ[?] -> ܨܢܕܠ`.
+- p. 511, ¶44: `ܙܢܕܪ[?]`: The print has ܨܢܕܪ. Corrected in the German: `ܙܢܕܪ[?] -> ܨܢܕܪ`.
+- p. 511, ¶44: `ܙܢܕܪܟ[?]`: The print has ܨܢܕܪܓ. Corrected in the German: `ܙܢܕܪܟ[?] -> ܨܢܕܪܓ`.
+- p. 512, ¶50: `ܛܪܘܛܒܐ[?]`: The print has ܛܘܪ̈ܛܒܐ. Corrected in the German: `ܛܪܘܛܒܐ[?] -> ܛܘܪ̈ܛܒܐ`.
+- p. 512, ¶50: `ܘܡܫܒܪ[?]`: The print has ܘܡܦܪܟܟ. Corrected in the German: `ܘܡܫܒܪ[?] -> ܘܡܦܪܟܟ`.
+- p. 512, ¶50: `ܘܡܫܪܐ[?]`: The print has ܘܡܪܕܐ. The gloss makes flow is supported by Payne Smith, col. 3820 (Aphel: fluere fecit), the general sense by Galen XII 144 (breaks up the stones in the kidneys). Corrected in the German: `ܘܡܫܪܐ[?] -> ܘܡܪܕܐ`.
+- p. 512, ¶50: `ܟܠܐ[?]`: The print has ܚܠܐ. Corrected in the German: `ܟܠܐ[?] -> ܚܠܐ`.
+- p. 512, ¶53: `ܟܠܒܐ[?]`: The print has ܚܩܠܐ. Corrected in the German: `ܟܠܒܐ[?] -> ܚܩܠܐ`.
+- p. 512, ¶54: `ܣܩܘܘܢ[?]`: The print has ܣܓܘܗܓ. Bar Bahlul, p. 1299, has the same word (checked). Corrected in the German: `ܣܩܘܘܢ[?] -> ܣܓܘܗܓ`.
+- p. 506, ¶8: `Z. dumorum`: So in the print; p. 507 has dumosum. The English has dumosum; translator's note.
+- p. 507, ¶28: `bū ḳrāba`: The print has ḳräba. Corrected in the German: `bū ḳrāba -> bū ḳräba`.
+- p. 511, ¶44: `ܙ für pers. چ`: The print has the letter ܨ. Corrected in the German: `ܙ für pers. چ -> ܨ für pers. چ`.
+- p. 512, ¶50: `ܡܬܒܪ ܘܡܫܒܪ`: The print has ܡܪܟܟ as the first word. Corrected in the German: `XII 144 ܡܬܒܪ -> XII 144 ܡܪܟܟ`.
+- p. 512, ¶53: `auf ܟܘܒܐ حرشف`: The print has ܥܟܘܒܐ (Gundelia). Corrected in the German: `auf ܟܘܒܐ -> auf ܥܟܘܒܐ`.
+- p. 512, ¶54: `Composaceae`: So in the print; Compositae is meant. The English has Compositae.
+- p. 512, note 7: `ܩܘܪܛܒܐ`: The print has ܩܘܪ̈ܛܡܐ, safflower. Corrected in the German: `ܩܘܪܛܒܐ -> ܩܘܪ̈ܛܡܐ`.
+- p. 506, note 1: `Trib. alatris`: So in the print (vol. 4, p. 574). Tribulus alatus is meant; the English has alatus.
+- p. 506, note 1: `Trib. terv.`: So in the print (vol. 4, p. 574). Tribulus terrestris is meant; the English has terr.
+- p. 510, ¶41: `shima — azha — vanai — virai`: The dashes stand so in the transcription; probably these are hyphens in one Tamil name and one Telugu name. Hartwich was not seen.
+- p. 512, ¶53: `ܩܘܪܛܒ ܟܠܒܐ[?]`: The print has ܩܘܪܛܒܬ ܚܩܠܐ. Corrected in the German: `ܩܘܪܛܒ -> ܩܘܪܛܒܬ`.
+- p. 507, ¶20: `ʻenab eḏ-dīb`: The print has eḏ-ḏīb, with a line under both letters. Corrected in the German: `eḏ-dīb -> eḏ-ḏīb`.
+- p. 512, ¶55: `ܕܪܕܪܐ`: The print has ܕܪܕܪ̈ܐ (plural points). Corrected in the German: `ܕܪܕܪܐ -> ܕܪܕܪ̈ܐ`.
+- p. 512, ¶55: `ܩܘܪܛܒܐ`: The print has ܩܘܪ̈ܛܒܐ (plural points). Corrected in the German: `ܩܘܪܛܒܐ -> ܩܘܪ̈ܛܒܐ`.
+- p. 513, ¶56: `ܩܘܪܛܒܐ`: The print has ܩܘܪ̈ܛܒܐ (plural points). Corrected in the German: `ܩܘܪܛܒܐ -> ܩܘܪ̈ܛܒܐ`.
