@@ -6461,5 +6461,13 @@
  {"para": 25, "from": "יעניווא[?]", "to": "יעניווא", "why": "read on the scan"},
  {"para": 36, "from": "פרל", "to": "פול", "why": "read on the scan"},
  {"para": 46, "from": "miṣwōṭ", "to": "miṣwōt", "why": "read on the scan"}
+],
+"9303": [
+ {"note": 1, "from": "מעה[?] אחת", "to": "מעה אחת", "why": "read on the scan"},
+ {"para": 4, "from": "Blüten(rest) ניץ", "to": "Blüten(rest) נץ", "why": "read on the scan"},
+ {"note": 2, "from": "Lesarten für das Wort, neben", "to": "Lesarten für das Wort, neben der vulgären LA. פִֽטְמָה edd., Hg. 172 ₁₂ und MV. 429 u. A., <i>puṭmā</i>, <i>puṭṭūmōṯ</i>, B<small>ACHER</small>, S. b. S.; Hg. 172 ₈, <i>pĕṭemeṯ</i> Ps.-Haj Nid.; E<small>PSTEIN</small> p. 113 n. 19; <i>pĕṭōmeṯ</i> ᵃ) Is. Ghajjat 1, 106, Natronaj bei Ghajjat a. O., Gaon. Hark. 213, L<small>OWE</small> und Maim., Nid. 5, 8 D<small>ERNBG</small>.; <i>piṭṭōmeṯ</i> Ghajjat 1, 105; Geonica 2, 271 S<small>URENHUSIUS</small> ᵈ).", "why": "read on the scan"},
+ {"para": 6, "from": "Granat-*)", "to": "Granat-", "why": "read on the scan"},
+ {"para": 13, "from": "קֵאות[?]", "to": "קִיאות", "why": "read on the scan"},
+ {"drop_notes": [3], "why": "raised numbers of Löw's own lists, taken for footnotes; read on the scan"}
 ]
 }

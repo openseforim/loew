@@ -2,6 +2,8 @@
 
 data/species.json: name as printed -> [full name, link]. The link is Wikispecies, or World Flora Online where Wikispecies has no page
 for the name; it always goes to a page for Löw's own name (which leads to the name used today), never to a name guessed by a script.
+data/short-names.json: chapter -> {"A. acaulis": "Alcea acaulis"}: the full name where Löw shortens the genus. Made by a script: Löw names the
+genus in the same chapter, and the plant list of World Flora Online has the species in it; doubtful cases are left out.
 link() works on a finished page: the first place of each name in its English gets an id and, where there is one, the link.
 """
 import html
@@ -11,11 +13,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 _CELL = re.compile(r'<(p|div) class="en"[^>]*>.*?</\1>', re.S)
-_NAME = re.compile(r"<i>((?:\d+\. ?)?([A-Z][a-zë]{2,}) ([A-Za-zë][a-zë-]{2,})\b[^<]*)</i>")
+_NAME = re.compile(r"<i>((?:\d+\. ?)?([A-Z][a-zë]{2,}|[A-Z][a-z]{0,3}\.) ([A-Za-zë][a-zë-]{2,})\b[^<]*)</i>")
 
 
 def load() -> dict:
     return json.loads((ROOT / "data" / "species.json").read_text(encoding="utf-8"))
+
+
+def load_short() -> dict:
+    return json.loads((ROOT / "data" / "short-names.json").read_text(encoding="utf-8"))
 
 
 def anchor(name: str) -> str:
@@ -26,12 +32,14 @@ def site(url: str) -> str:
     return "Wikispecies" if "wikimedia" in url else "World Flora Online"
 
 
-def link(page: str, table: dict) -> tuple[str, list[str]]:
-    """The page with its species links, and the full names found."""
+def link(page: str, table: dict, short: dict) -> tuple[str, list[str]]:
+    """The page with its species links, and the full names found. short: the shortened names of this chapter."""
     found: list[str] = []
 
     def one(m: re.Match) -> str:
-        rec = table.get(f"{m.group(2)} {m.group(3).lower()}")  # Löw also writes Mespilus Azarolus
+        name = f"{m.group(2)} {m.group(3).lower()}"  # Löw also writes Mespilus Azarolus
+        cut = m.group(2).endswith(".")
+        rec = table.get(short.get(name, "") if cut else name)
         if not rec or rec[0] in found:
             return m.group(0)
         before = m.string[:m.start()]
@@ -40,7 +48,8 @@ def link(page: str, table: dict) -> tuple[str, list[str]]:
         found.append(rec[0])
         text = m.group(1)
         if rec[1]:
-            text = f'<a class="sp" href="{html.escape(rec[1], quote=True)}" title="{site(rec[1])}">{text}</a>'
+            full = f"{rec[0]} · " if cut else ""
+            text = f'<a class="sp" href="{html.escape(rec[1], quote=True)}" title="{full}{site(rec[1])}">{text}</a>'
         return f'<i id="{anchor(rec[0])}">{text}</i>'
     return _CELL.sub(lambda c: _NAME.sub(one, c.group(0)), page), found
 

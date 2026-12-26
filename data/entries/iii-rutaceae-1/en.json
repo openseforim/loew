@@ -593,7 +593,7 @@
    "marker": "",
    "page": 283,
    "para": 30,
-   "text": "<i>C. aurantium</i> <span class=\"cit\">L.</span> v. <i>vulgaris</i> <span class=\"cit\">W. et A.</span>: Dinsmore: <i>khushkhāsh</i>, <i>trunj</i>, <i>nārinj</i>, <i>kubbeid</i>, <i>abu ṣfēr</i>."
+   "text": "<i>C. aurantium</i> <span class=\"cit\">L.</span> v. <i>vulgaris</i> <span class=\"cit\">W. & A.</span>: Dinsmore: <i>khushkhāsh</i>, <i>trunj</i>, <i>nārinj</i>, <i>kubbeid</i>, <i>abu ṣfēr</i>."
   },
   {
    "type": "body",
@@ -705,7 +705,7 @@
    "marker": "",
    "page": 284,
    "para": 42,
-   "text": "— — — subvar. <i>Limetta</i> <span class=\"cit\">A. et S.</span>: <i>limūn adāliye ḥēlu</i>."
+   "text": "— — — subvar. <i>Limetta</i> <span class=\"cit\">A. & S.</span>: <i>limūn adāliye ḥēlu</i>."
   },
   {
    "type": "body",
@@ -733,7 +733,7 @@
    "marker": "",
    "page": 284,
    "para": 46,
-   "text": "<i>C. Limonum</i> var. <i>vulg.</i> <span class=\"cit\">Risso et Poit.</span>: Malta lemon, <span class=\"cit\"><i>Synopsis</i>, p. 295</span>: <i>līmūn zifr</i>, — <i>adāliye</i>, — <i>idāliye</i>, — <i>zifr</i>."
+   "text": "<i>C. Limonum</i> var. <i>vulg.</i> <span class=\"cit\">Risso & Poit.</span>: Malta lemon, <span class=\"cit\"><i>Synopsis</i>, p. 295</span>: <i>līmūn zifr</i>, — <i>adāliye</i>, — <i>idāliye</i>, — <i>zifr</i>."
   },
   {
    "type": "body",
@@ -824,7 +824,7 @@
    "marker": "",
    "page": 285,
    "para": 55,
-   "text": "Today the <i>etrog</i> is called <i>Citrus medica</i> <span class=\"cit\">L.</span> <i>lageniformis</i> <span class=\"cit\">Roem.</span> (= <i>C. med. cucurbitina</i> <span class=\"cit\">Risso et Poiteau</span> = <i>C. med.</i> var. <i>cylindrica</i> <span class=\"cit\">Hort. Panorm.</span>)."
+   "text": "Today the <i>etrog</i> is called <i>Citrus medica</i> <span class=\"cit\">L.</span> <i>lageniformis</i> <span class=\"cit\">Roem.</span> (= <i>C. med. cucurbitina</i> <span class=\"cit\">Risso & Poiteau</span> = <i>C. med.</i> var. <i>cylindrica</i> <span class=\"cit\">Hort. Panorm.</span>)."
   },
   {
    "type": "body",
@@ -1371,7 +1371,7 @@
    "type": "footnote",
    "kind": "footnote",
    "marker": "*)",
-   "text": "There is a species of lemon, <i>C. Limetta pomum Adami</i> <span class=\"cit\">Risso et Poiteau</span>.",
+   "text": "There is a species of lemon, <i>C. Limetta pomum Adami</i> <span class=\"cit\">Risso & Poiteau</span>.",
    "page": 283
   },
   {

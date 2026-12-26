@@ -1563,7 +1563,8 @@ def plant_names_html(places: dict, table: dict) -> str:
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All sections</a> · Latin plant names</span></nav>
 <h1>Latin plant names</h1>
 <p class="lede">The {len(places):,} names of species, as Löw writes them, in the English of the chapters done so far.
-Algae, fungi and lichens are included. The list is made by a script and grows with the translation.</p>
+Algae, fungi and lichens are included. A name with a short genus (<i>A. acaulis</i>) stands here under the full name (<i>Alcea acaulis</i>).
+The list is made by a script and grows with the translation.</p>
 <p>A name links to its page in <a href="https://species.wikimedia.org/">Wikispecies</a>, or in <a href="https://www.worldfloraonline.org/">World Flora Online</a>
 where Wikispecies has none. Many names have changed since Löw's time: such a page leads to the name used today. A chapter link goes to the first place of the name in the chapter.</p>
 <input id="filter" type="search" placeholder="Filter, e.g. Crataegus or Rosaceae" aria-label="Filter">
@@ -1582,14 +1583,14 @@ def main():
     (OUT / "index.html").write_text(index_html(), encoding="utf-8")
     (OUT / "abbreviations.html").write_text(abbreviations_html(), encoding="utf-8")
     (OUT / "background.html").write_text(background_html(), encoding="utf-8")
-    table, places = species.load(), {}
+    table, short, places = species.load(), species.load_short(), {}
     for d in DOCS + VOL1_DOCS + VOL2_DOCS + VOL3_DOCS + VOL4_DOCS + CONTENTS:
         if d["kind"] == "entry" and not (DATA / "entries" / d["entry"] / "en.json").exists():
             print(f"skip docs/{d['slug']}.html (no translation yet)")
             continue
         page = plain_reference_lines(doc_html(d))
         if d not in CONTENTS:
-            page, names = species.link(page, table)
+            page, names = species.link(page, table, short.get(d["slug"], {}))
             for n in names if d not in DOCS else ():  # the sample entries are parts of chapters
                 places.setdefault(n, []).append((d["slug"], d["title"]))
         (OUT / f"{d['slug']}.html").write_text(page, encoding="utf-8")

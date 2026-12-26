@@ -42,7 +42,8 @@ with the text cited, words without an explanation.
 | Rubiaceae (Madder Family), 2: Bedstraw and Madder | 269–277 | 20 | 19 |
 | Rutaceae (Citrus Family), 1: The Etrog: History, Names, the Bible | 278–289 | 21 | 21 |
 | Rutaceae (Citrus Family), 2: The Etrog: Law, Disputes, Trade | 289–300 | 8 | 17 |
-| Total | | 833 | 543 |
+| Rutaceae (Citrus Family), 3: The Etrog: Parts, Food, Aggadah, Kabbalah | 300–311 | 5 | 11 |
+| Total | | 838 | 554 |
 
 ## Pedaliaceae (Sesame Family) (pp. 1–11)
 
@@ -1325,3 +1326,22 @@ with the text cited, words without an explanation.
 - p. 291, ¶6: `Leket Jošer 1, 46`: So in the print. The words stand in vol. 1, p. 146 (Freimann's edition, seen on the page). The English has [read: 146]. The sense of ודארין לוכיר, perhaps “and thorn holes,” is not certain and is not given in the English.
 - p. 294, ¶25: `R. Mosche Sofer (Preßburg 1837)`: The ruling stands in Responsa Chatam Sofer, Oraḥ Ḥayyim 207, dated 10 Elul 5594 [1834]: no etrogim that are not from יעניווע without a certificate. Löw's 1837 was not found.
 - p. 294, ¶25: `Imre Esch, OCh. Nr. 47`: Not compared: only the volumes Yoreh De'ah and Even ha-Ezer of Imrei Esh are on disk (Ḥoshen Mishpat in the Otzaria library). Their index shows that the Oraḥ Ḥayyim volume treats the grafted etrog.
+
+## Rutaceae (Citrus Family), 3: The Etrog: Parts, Food, Aggadah, Kabbalah (pp. 300–311)
+
+- p. 300, ¶2: `„Körner des Landes“`: So in the print; “Sandes” is probably meant: Isa 48:19 speaks of the sand, and the next sentences of grains of sand. Translator’s note.
+- p. 300, note 1: `מעה[?] אחת`: The print has מעה אחת, clearly; so too Yerushalmi Kilayim 1:2. Corrected in the German: `מעה[?] אחת -> מעה אחת`.
+- p. 300, ¶3: `j. Ter. IX 46ᵈ ₄`: Found: Yerushalmi Terumot 9 (Sefaria 9:1) has the word of an onion, העביר פטומתו; there is no reference to the etrog there.
+- p. 300, ¶4: `der in der Toßefta Haar שיער heißt`: The print has נץ. The Tosefta place is confirmed through Samson of Sens on Mishnah Oktzin 2:3, who quotes Tosefta Oktzin, end of chapter 1: the Mishnah's נץ is there שער, the pitma עמוד. Corrected in the German: `Blüten(rest) ניץ -> Blüten(rest) נץ`.
+- p. 300–301, note 2: `neben / […] der vulgären LA.`: One note in the print, **) of p. 300; it runs over to p. 301, and the “[…]” is not in the print. The whole text of note 3 stands here. The sign behind the second “Hg. 172” looks like a small s in the print; it is read as 8 by the sense: in the Jerusalem edition, vol. 1, p. 353 (= p. 172 of the Berlin edition by the table there) the word stands twice, four lines apart, which fits lines 8 and 12, and the apparatus gives the Berlin reading פיטומתו at the first place. Corrected in the German: `Lesarten für das Wort, neben -> Lesarten für das Wort, neben der vulgären LA. פִֽטְמָה edd., Hg. 172 ₁₂ und MV. 429 u. A., <i>puṭmā</i>, <i>puṭṭūmōṯ</i>, B<small>ACHER</small>, S. b. S.; Hg. 172 ₈, <i>pĕṭemeṯ</i> Ps.-Haj Nid.; E<small>PSTEIN</small> p. 113 n. 19; <i>pĕṭōmeṯ</i> ᵃ) Is. Ghajjat 1, 106, Natronaj bei Ghajjat a. O., Gaon. Hark. 213, L<small>OWE</small> und Maim., Nid. 5, 8 D<small>ERNBG</small>.; <i>piṭṭōmeṯ</i> Ghajjat 1, 105; Geonica 2, 271 S<small>URENHUSIUS</small> ᵈ).`.
+- p. 301, ¶6: `Granat-*)`: False footnote: the print has no mark here. Note 3 is the end of note 2 (**) of p. 300), which runs over to p. 301. Corrected in the German: `Granat-*) -> Granat-`.
+- p. 303, ¶13: `קֵאות[?]`: The print has קיאות with one point low between י and א, a displaced ḥiriq: קִיאות. The Tosefta has שהקאות. Corrected in the German: `קֵאות[?] -> קִיאות`.
+- p. 304, ¶15: `Suk. 3, 7`: So in the print, here and in para 17. The words on the children are in Mishnah Sukkah 4:7. The English has [read: 4:7].
+- p. 306, ¶24: `OCh. 664, 8`: Shulḥan Arukh, Oraḥ Ḥayyim 664:8 speaks of not stepping on the hoshana. Nothing on a pregnant woman was found in 664, nor in its commentaries on disk (Magen Avraham, Taz, Eliyah Rabbah, Peri Megadim). It may be the number of a commentary. Nor was it found in a wider search (Sefaria and Otzaria texts). No note, because the right place is not known.
+- p. 306, ¶25: `B. r. 15, 6`: On Sefaria 15:7; in brackets in the English.
+- p. 306, ¶25: `הצמא״ה 3, 13`: The initials of הצופה מארץ הגר, the periodical that Löw elsewhere cites as Haṣōfe mēereṣ hāgār (vol. 3 also in the Flora, for Profiat Duran). The English gives the title. The page was not compared.
+- p. 305, ¶22: `Abudr. 105ᵇ. ᶜ`: The text is confirmed: Abudarham, Laws of Blessings, Fifth Gate, מורבא של אתרוג, cut up and boiled in honey. The folios were not compared.
+- p. 309, ¶48: `Miedzyborz 1770 — Uman 1811`: So in the print. The usual dates of Naḥman of Bratslav are 1772 and 1810 (general knowledge, no source on disk; no translator’s note).
+- p. 310, ¶51: `1, 211ᵃ`: So in the print; probably 221ᵃ. The passage (the etrog in the left hand, opposite the heart) stands in Vayechi (Sefaria 27:17), soon after the place that Löw cites as 1, 220ᵇ (27:2). No text with folio numbers is on disk, so the English keeps 211a without a bracket.
+- p. 302, ¶6: `Ps.-Haj zu Kil. 10₆. 11₆. 17₁₂`: So in the print. Kelim is meant (Kilayim has only 9 chapters, and the next reference is Oholot); the English has Mishnah Kelim.
+- p. 305, ¶22: `Aldabi 61ᵃ`: Not on fol. 61a of the edition on disk (Riva di Trento 1559), which treats the bladder and the womb. Löw cites the edition Amsterdam (so in the Flora on vinegar), which is not on disk.
