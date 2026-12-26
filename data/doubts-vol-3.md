@@ -57,7 +57,9 @@ with the text cited, words without an explanation.
 | Ternströmiaceae (Tea Family) | 405–407 | 1 | 3 |
 | Thymelaeaceae (Daphne Family) | 408–415 | 61 | 19 |
 | Ulmaceae (Elm Family) | 416–419 | 21 | 7 |
-| Total | | 1177 | 693 |
+| Umbelliferae (Carrot Family), 1: Ammi, Celery, Parsley | 420–435 | 67 | 7 |
+| Umbelliferae (Carrot Family), 2: Caraway, Cumin, Hemlock, Coriander | 435–447 | 74 | 7 |
+| Total | | 1318 | 707 |
 
 ## Pedaliaceae (Sesame Family) (pp. 1–11)
 
@@ -1801,3 +1803,128 @@ with the text cited, words without an explanation.
 - p. 419, ¶28: `ܐܝܠܢܐ[?] ܕܩܠ̈ܡܐ[?]`: Clear on the scan; so also Bar Bahlul, col. 534. Corrected in the German: `ܐܝܠܢܐ[?] ܕܩܠ̈ܡܐ[?] -> ܐܝܠܢܐ ܕܒܩ̈ܐ`.
 - p. 419, ¶31: `ܩܪܐܓܐܟ[?]`: Clear on the scan; so also Maclean, p. 284. Corrected in the German: `ܩܪܐܓܐܟ[?] -> ܩܪܓܟ`.
 - p. 417, note 5: `C<small>RAWFOOT</small>`: So in the print. The author's name is Crowfoot, as in the live chapters.
+
+## Umbelliferae (Carrot Family), 1: Ammi, Celery, Parsley (pp. 420–435)
+
+- p. 420, ¶3: `ἄμμι ܢܢܝܐ`: Read on the enlarged scan. Corrected in the German: `ἄμμι ܢܢܝܐ -> ἄμμι ܢܝܢܝܐ`.
+- p. 420, ¶3: `ܟܪܦܣܐ ܕܟܐܦܐ`: The print has ܕܫܘܥܐ (enlarged scan), the same name as on p. 433, no. 7. Corrected in the German: `ܟܪܦܣܐ ܕܟܐܦܐ -> ܟܪܦܣܐ ܕܫܘܥܐ`.
+- p. 420, ¶3: `ܕܒܪܐ, ܣܛܦܠܝܢܘܣ[?] ܕܒܪܐ`: Read on the enlarged scan. Corrected in the German: `ܕܒܪܐ, ܣܛܦܠܝܢܘܣ[?] ܕܒܪܐ -> ܕܒܪܐ, ܚܘܪܒܣܐ ܕܕܒܪܐ`.
+- p. 420, ¶3: `ܡܐܟܠܐ[?] ܕܐܝܠܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܡܐܟܠܐ[?] ܕܐܝܠܐ[?] -> ܪܥܝܐ ܕܐܝܠܐ`.
+- p. 420, ¶3: `ܫܘܟܐ[?] ܕܓܡܠܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܫܘܟܐ[?] ܕܓܡܠܐ[?] -> ܫܢܬ ܕܐܒܐ`.
+- p. 420, ¶3: `ܕܣܘܣܘܬܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܕܣܘܣܘܬܐ[?] -> ܕܣܘܣܝܐ`.
+- p. 420, ¶3: `ܪܒܐ[?] ܕܒܪܐ[?] ܚܡܣܢܐ[?]`: Read on the enlarged scan. It is the same name as on p. 433, no. 5. Corrected in the German: `ܪܒܐ[?] ܕܒܪܐ[?] ܚܡܣܢܐ[?] -> ܪܒܐ ܕܝܥܐ ܒܡܪܓܐ`.
+- p. 420, ¶3: `ܩܘܢܝܘܢ[?]`: Read on the enlarged scan. Corrected in the German: `ܩܘܢܝܘܢ[?] -> ܨܗܪܘܐ`.
+- p. 420, ¶3: `ܠܘܒܣܛܝܩܘܢ[?]`: Read on the enlarged scan. Two words in the print. Corrected in the German: `ܠܘܒܣܛܝܩܘܢ[?] -> ܬܒܠܐ ܦܬܝܐ`.
+- p. 420, ¶3: `ܡܘܐ[?]?`: Read on the enlarged scan. Corrected in the German: `ܡܘܐ[?]? -> ܡܘ?`.
+- p. 420, ¶3: `ܢܪܬܩܣ[?]`: Read on the enlarged scan. Corrected in the German: `ܢܪܬܩܣ[?] -> ܩܠܚܠܚܐ`.
+- p. 420, ¶3: `-Art ܚܘܪܐ[?]`: Read on the enlarged scan. Corrected in the German: `-Art ܚܘܪܐ[?] -> -Art ܝܪܘܪܐ`.
+- p. 420, ¶3: `σαγάπηνον ܚܘܪܐ[?], ܒܪ ܚܘܪܐ[?]`: Read on the enlarged scan. Corrected in the German: `σαγάπηνον ܚܘܪܐ[?], ܒܪ ܚܘܪܐ[?] -> σαγάπηνον ܝܪܘܪܐ, ܒܪ ܚܐܪܐ`.
+- p. 420, ¶3: `ܣܣܠܝܣ[?], ܟܦܪܘܣ[?]?`: Read on the enlarged scan. Corrected in the German: `ܣܣܠܝܣ[?], ܟܦܪܘܣ[?]? -> ܫܠܚܠܘܚܐ, ܨܘܪܒܐ?`.
+- p. 420, ¶3: `ܐܓܪܘܢ[?]`: Read on the enlarged scan. Corrected in the German: `ܐܓܪܘܢ[?] -> ܐܓܕܢܐ`.
+- p. 420, ¶3: `ܕܡܝܐ[?] ܐܚܪܢܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܕܡܝܐ[?] ܐܚܪܢܐ[?] -> ܕܥܠ ܡܝܐ`.
+- p. 420, ¶3: `ܫܘܫܢܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܫܘܫܢܐ[?] -> ܫܢܢܝܬܐ`.
+- p. 420, ¶3: `ܓܙܪ[?], ܐܣܛܦܠܝܢܘܣ[?]`: Read on the enlarged scan. Corrected in the German: `ܓܙܪ[?], ܐܣܛܦܠܝܢܘܣ[?] -> ܓܙܪ, ܐܣܛܦܠܝܢ`.
+- p. 421, ¶7: `wie ܡܣܟܒܬܐ[?]`: Read on the enlarged scan. The two forms of the word differ in their vowel dots only. Corrected in the German: `wie ܡܣܟܒܬܐ[?] -> wie ܚܘܡܝܬܐ`.
+- p. 421, ¶7: `757 ܡܣܘܦܬܐ[?]`: Read on the enlarged scan. Corrected in the German: `757 ܡܣܘܦܬܐ[?] -> 757 ܚܘܡܝܬܐ`.
+- p. 421, ¶7: `ܚܡܡ[?]`: Read on the enlarged scan. Corrected in the German: `ܚܡܡ[?] -> ܚܡ`.
+- p. 421, ¶7: `ܚܦܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܚܦܐ[?] -> ܚܡܝܐ`.
+- p. 421, ¶7: `ܚܦܠ[?]`: Read on the enlarged scan. Payne Smith, col. 1301, has ܚܡܐ with the sense verrit (checked). Corrected in the German: `ܚܦܠ[?] -> ܚܡܐ`.
+- p. 421, ¶10: `mit Kümmel, Pfefferkümmel, Stinkasant`: Avodah Zarah 29a has כמונא, כרוייא, אגדנא: cumin, caraway, asafoetida. Pfefferkümmel is cumin, so the English has “caraway, cumin.” The mixing in wine stands in Avodah Zarah 29a (checked); Gittin 69b has the three eggs with ninya, cumin and sesame, so the place of “(Gitt. 69ᵇ)” is one clause too early in the print. The English puts each reference with its own remedy.
+- p. 422, ¶12: `ܢܢܝܐ[?]`: Read on the enlarged scan. Payne Smith 2387 (seen) has Neo-Syriac ܢܢܚܐ, a hot grass, perhaps the same as ܢܝܢܝܐ. Corrected in the German: `ܢܢܝܐ[?] -> ܢܢܚܐ`.
+- p. 422, note 7: `ܢܢܥܘܥ[?]`: Read on the enlarged scan. Bar Bahlul, s.v. ܡܐܘܣ (seen), has the word, explained as nānkhwāh. Corrected in the German: `ܢܢܥܘܥ[?] -> ܢܢܟܘܗܓ`.
+- p. 424, ¶24: `ܕܥܩܪܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܕܥܩܪܐ[?] -> ܕܗܢܐ`.
+- p. 426, ¶37: `ܡܩܕܘܢܣܝܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܡܩܕܘܢܣܝܐ[?] -> ܪܗܘܡܝܐ`.
+- p. 426, note 11: `ההלב [?]`: Read on the scan of vol. IV, p. 570. Corrected in the German: `ההלב [?] -> החלב`.
+- p. 426, ¶37: `Maimūnī Švi 7, 2 zu נץ החלב`: The word stands in Mishnah Sheviit 7:1 (checked); 7:2 has החלבצין. See the translator's note.
+- p. 431, ¶62: `ܛܠܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܛܠܐ[?] -> ܚܠܝܐ`.
+- p. 432, ¶64: `ܟܪ̈ܘܣܣܘܠܝܘܢ[?]`: Read on the enlarged scan. So Payne Smith, col. 1813 (checked): apii semen. Corrected in the German: `ܟܪ̈ܘܣܣܘܠܝܘܢ[?] -> ܟܪ̈ܘܒܣܗܠܝܢܘܢ`.
+- p. 432, ¶64: `ܟܪ̈ܦܣܐ ܣܘܠܝܘܢ[?]`: Read on the enlarged scan. Corrected in the German: `ܟܪ̈ܦܣܐ ܣܘܠܝܘܢ[?] -> ܟܪ̈ܦܣܐ ܣܗܠܝܢܘܢ`.
+- p. 432, ¶64: `ܢܘܣܣܛܠܐ[?] ܕܒ̄[?]`: Read on the enlarged scan; so the note in Löw's Aramäische Pflanzennamen, p. 222: ܓܢܘܣܬܐ ܕܟܪܦܣܐ (seen). Corrected in the German: `ܢܘܣܣܛܠܐ[?] ܕܒ̄[?] -> ܓܢܘܣܬܐ ܕܟ̄`.
+- p. 432, ¶64: `ܪܦܕܐ[?] ܘܐܪܣܡܘ[?], LA. ܘܐܡܣܡܘ[?] = ܟܪ̈ܦܣܐ ܪܦܠܐ[?]`: Read on the enlarged scan; so Bar Bahlul 703 with note 2 (checked). Corrected in the German: `ܪܦܕܐ[?] ܘܐܪܣܡܘ[?], LA. ܘܐܡܣܡܘ[?] = ܟܪ̈ܦܣܐ ܪܦܠܐ[?] -> ܙܪܥܐ ܕܐܢܦܝܘܣ, LA. ܕܐܝܦܝܘܣ = ܙܪܥ ܟܪ̈ܦܣܐ`.
+- p. 432, ¶68: `ܟܪ̈ܦܣܐ ܕܒܪ̈ܐ[?] Gal`: Read on the enlarged scan. The print has two dalaths. Corrected in the German: `ܟܪ̈ܦܣܐ ܕܒܪ̈ܐ[?] Gal -> ܟܪ̈ܦܣܐ ܕܕܒܪ̈ܐ Gal`.
+- p. 433, ¶68: `ܕܒܪ̈ܝܬܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܕܒܪ̈ܝܬܐ[?] -> ܕܒܪ̈ܝܐ`.
+- p. 433, ¶68: `ܪܦܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܪܦܐ[?] -> ܪܒܐ`.
+- p. 433, ¶70: `ܟܪ̈ܦܣܘ[?] ܛܘܪܢ[?]`: Read on the enlarged scan. The book of Duval and Berthelot was not compared. Corrected in the German: `ܟܪ̈ܦܣܘ[?] ܛܘܪܢ[?] -> ܟܪ̈ܦܣ ܛܪ̈ܝ`.
+- p. 433, ¶71: `ܕܡܝܐ[?] Pf`: Clear on the scan; the word is right. Corrected in the German: `ܕܡܝܐ[?] Pf -> ܕܡܝܐ Pf`.
+- p. 433, ¶71: `ܠܡܘܛܘܡܘܣ[?], ܠܡܘܢܛܘܡܘܣ[?]`: Read on the enlarged scan: the letter is a zain, shorter than the alaph in the line above. They are corrupt forms of λινόζωστις: Payne Smith 1941 quotes such a form from Bar Bahlul with the sense “river celery,” and Löw, Aramäische Pflanzennamen, p. 223, has ܠܝܢܘܙܘܛܘܣ (both seen). Corrected in the German: `ܠܡܘܛܘܡܘܣ[?], ܠܡܘܢܛܘܡܘܣ[?] -> ܠܝܙܘܛܘܣ, ܠܝܢܙܘܛܘܣ`.
+- p. 433, ¶71: `ܕܚܠܠܐ[?] ܡܝܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܕܚܠܠܐ[?] ܡܝܐ[?] -> ܕܥܠ ܡܝܐ`.
+- p. 433, ¶72: `ܕܚܠܠܐ[?] ܡܝܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܕܚܠܠܐ[?] ܡܝܐ[?] -> ܕܥܠ ܡܝܐ`.
+- p. 433, ¶73: `ܟܪ̈ܦܣܣܘܣܝܐ[?] = ܟܪ̈ܦܣܐ ܪܒܐ[?] ܘܐܝܟ[?] ܟܢܘܫܝܐ[?]`: Read on the enlarged scan. The transcription had turned the two sides round; “letzteres Wort” is the second one. Corrected in the German: `ܟܪ̈ܦܣܣܘܣܝܐ[?] = ܟܪ̈ܦܣܐ ܪܒܐ[?] ܘܐܝܟ[?] ܟܢܘܫܝܐ[?] -> ܟܪ̈ܦܣܐ ܪܒܐ ܕܝܥܐ ܒܡܪ̈ܓܐ = ܟܪ̈ܦܣܘܣܝܐ`.
+- p. 433, ¶74: `ܟܪ̈ܦܣܐ ܡܩܕܘܢܝܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܟܪ̈ܦܣܐ ܡܩܕܘܢܝܐ[?] -> ܟܪ̈ܦܣܐ ܪܗܘܡܝܐ`.
+- p. 433, ¶74: `المَقَّدَونِس[?]`: Read on the enlarged scan. Corrected in the German: `المَقَّدَونِس[?] -> المَقْذَونِس`.
+- p. 433, ¶74: `ܡܩܕܘܢܝܣ[?]`: Read on the enlarged scan. Corrected in the German: `ܡܩܕܘܢܝܣ[?] -> ܡܩܕܘܢܝܘܣ`.
+- p. 433, ¶76: `ܟ̄ ܫܘܥܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܟ̄ ܫܘܥܐ[?] -> ܟ̄ ܫܘܥܝܐ`.
+- p. 433, ¶76: `ܛܘܪܢܝܐ[?]`: Read on the enlarged scan. Corrected in the German: `ܛܘܪܢܝܐ[?] -> ܛܘܪܝܐ`.
+- p. 430, ¶59: `Chok Jaakow OCh. 473, 4`: The recommendation of karpas because of the notarikon stands in Ḥok Ya'akov 473:12 (checked); 473:4 is the paragraph of the Shulḥan Arukh. Left as printed. See the translator's note.
+- p. 434, ¶77: `ܡܣܣܢܐ[?]`: Read on the enlarged scan; so Payne Smith, col. 1226 (checked). Corrected in the German: `ܡܣܣܢܐ[?] -> ܡܚܨܢܐ`.
+- p. 434, ¶77: `ܡܣܣ̈ܢܐ[?]`: Read on the enlarged scan; so Payne Smith, col. 1350 (checked). Corrected in the German: `ܡܣܣ̈ܢܐ[?] -> ܡܚܨܝܢܐ`.
+- p. 434, ¶78: `apje`: Löw corrects this to ápie (vol. IV, p. 591, note 15). The English has ápie; the German stays as printed.
+- p. 421, ¶7: `Echa r. 5 p. 6 Buber`: This is the fifth of the introductions (Petichta 5), p. 6 (checked in the machine-read text of Buber); Targum Amos 8:6 and Isa 14:23 are also checked.
+- p. 421, note 6: `Ukz. 1, 3`: In the usual text the mint stands in Mishnah Oktzin 1:2 (seen in the commentaries on disk). Left as printed. See the translator's note.
+- p. 425, ¶27: `Birkei Yosef 473, 14`: Confirmed: Birkei Yosef 473:14 quotes R. Manoaḥ that karpas was eaten in Egypt to heal limbs numbed by the forced labour. Also confirmed: Birkei Yosef 204 (פרישי״ל) and Maḥatzit ha-Shekel 473, subsection 4 (Zeller).
+- p. 431, ¶62: `ميوبزج`: The print has ya, not ba, after the waw (enlarged scan); raisin, mawīzaj. Corrected in the German: `ميوبزج -> ميويزج`.
+
+## Umbelliferae (Carrot Family), 2: Caraway, Cumin, Hemlock, Coriander (pp. 435–447)
+
+- p. 436, ¶9: `ܟܡܘܬܐ[?]`: Clear on the scan. The transcription beside it, kümtīta, is another word (Maclean: kūmtītā, f., cummin); the print has a slip there or left the second word out. Corrected in the German: `ܟܡܘܬܐ[?] -> ܟܡܘܢܐ`.
+- p. 436, ¶12: `שהור`: The enlarged scan has ח: Schwarzkümmel. Corrected in the German: `שהור -> שחור`.
+- p. 437, ¶16: `ܒܝܬܝܐ[?]`: Read on the scan. Corrected in the German: `ܒܝܬܝܐ[?] -> ܕܫܝܢܐ`.
+- p. 437, ¶16: `كرمانى[?] auch`: Clear on the scan. Corrected in the German: `كرمانى[?] auch -> كرمانى auch`.
+- p. 437, ¶16: `ܐܬܝܘܦܝܩܘܣ[?]`: The print has the corrupted form itself (the text says that it is miswritten). Corrected in the German: `ܐܬܝܘܦܝܩܘܣ[?] -> ܐܣܦܛܩܝ`.
+- p. 437, ¶16: `ܡܪܡܢܝܐ[?]`: Read on the scan. Corrected in the German: `ܡܪܡܢܝܐ[?] -> ܩܪܡܢܝܐ`.
+- p. 437, ¶16: `ܟܪܡܢ[?]`: Read on the scan. Corrected in the German: `ܟܪܡܢ[?] -> ܟܪܡܢܝ`.
+- p. 437, ¶16: `ܟ̄ ܕܒܪܐ H<small>ONEIN`: Read on the scan. Corrected in the German: `ܟ̄ ܕܒܪܐ H<small>ONEIN -> ܟ̄ ܕܕܒܪ̈ܐ H<small>ONEIN`.
+- p. 437, ¶16: `ܐܚܪܢܐ ܕܒܪܐ`: Read on the scan. Corrected in the German: `ܐܚܪܢܐ ܕܒܪܐ -> ܐܚܪܢܐ ܕܕܒܪܐ`.
+- p. 437, ¶16: `ܟ̄. ܕܒܪܐ`: Read on the scan. Corrected in the German: `ܟ̄. ܕܒܪܐ -> ܟ̄. ܕܕܒܪܐ`.
+- p. 437, ¶16: `ܟܡܘܢܝܐ ܣܦܘܠ[?]`: Read on the scan. Corrected in the German: `ܟܡܘܢܝܐ ܣܦܘܠ[?] -> ܓܘܪܫܢ ܟܡܘܢܝܐ`.
+- p. 438, ¶24: `ܟܪܘܝܐ auch`: Read on the scan. Corrected in the German: `ܟܪܘܝܐ auch -> ܟܪܰܘܝܐ auch`.
+- p. 438, ¶24: `ܟܪ̈ܰܘܝܳܐ[?]`: The vowel signs are small; the letters are certain. Corrected in the German: `ܟܪ̈ܰܘܝܳܐ[?] -> ܟܶܪܘܳܝܳܐ`.
+- p. 438, ¶26: `ܩܠܐܦܢܬ[?]`: Read on the enlarged scan; the same word stands in Löw’s Pflanzennamen, p. 207 (seen), from BB 483. Corrected in the German: `ܩܠܐܦܢܬ[?] -> ܡܐܪܬܝ`.
+- p. 438, ¶27: `ܣܝܣܘܢ[?] σίσωνος`: Read on the scan. Corrected in the German: `ܣܝܣܘܢ[?] σίσωνος -> ܣܝܢܘܢ σίσωνος`.
+- p. 438, ¶27: `ܣܝܣܘܢ[?] hat`: Read on the scan. Corrected in the German: `ܣܝܣܘܢ[?] hat -> ܣܝܘܢ hat`.
+- p. 438, ¶28: `ܙܪܥܐ[?]`: Read on the scan. Corrected in the German: `ܙܪܥܐ[?] -> ܝܪܩܐ`.
+- p. 439, ¶33: `ܕܛܘܪܐ[?]`: Read on the scan. Corrected in the German: `ܕܛܘܪܐ[?] -> ܕܒܪܝܬܐ`.
+- p. 439, ¶33: `ܘܟܟܠܐ[?] ܘܩܘܪܕܡܘܡ[?]`: Read on the scan. Corrected in the German: `ܘܟܟܠܐ[?] ܘܩܘܪܕܡܘܡ[?] -> ܗܒܒܐ ܕܩܘܪܡܒܘܢ`.
+- p. 439, ¶34: `ܩܘܪܕܡܢܐ[?]`: Bar Bahlul 1750 (seen) has ܟܪ̈ܘܝܐ ܟܘܪܣܢܝܐ, “Khorasanian caraway.”. Corrected in the German: `ܩܘܪܕܡܢܐ[?] -> ܟܘܪܣܢܝܐ`.
+- p. 439, ¶34: `زاب[?]`: Syriac in the print; Bar Bahlul 1750 (seen): “it comes from ܪܐܝ,” Rayy, with a variant. Corrected in the German: `زاب[?] -> ܪܐܝ`.
+- p. 439, ¶34: `زو[?]`: Syriac in the print; clear on the enlarged scan, and the variant of Bar Bahlul 1750, note 18 (seen). Corrected in the German: `زو[?] -> ܪܕ`.
+- p. 439, ¶36: `كُرْدمانه[?]`: Read on the scan. Corrected in the German: `كُرْدمانه[?] -> گرْدمانه`.
+- p. 439, ¶37: `ܕܛܘܪܐ[?]`: Read on the scan. Corrected in the German: `ܕܛܘܪܐ[?] -> ܕܒܪܝܬܐ`.
+- p. 440, ¶43: `ܨܗܪܘܐ[?] (A`: Confirmed on the scan. Corrected in the German: `ܨܗܪܘܐ[?] (A -> ܨܗܪܘܐ (A`.
+- p. 440, ¶43: `ܨܗܪܘܐ[?] =`: Read on the scan. Corrected in the German: `ܨܗܪܘܐ[?] = -> ܨܗܳܪܘܳܐ =`.
+- p. 440, ¶44: `ܩܪ̈ܢܝ[?] ܫܒܠܐ[?]`: Confirmed on the scan. Corrected in the German: `ܩܪ̈ܢܝ[?] ܫܒܠܐ[?] -> ܩܪ̈ܢܝ ܫܒܠܐ`.
+- p. 440, ¶44: `ܒܝܫ[?]`: Read on the scan. Corrected in the German: `ܒܝܫ[?] -> ܒܘܓܐ`.
+- p. 440, ¶45: `ܡܘܪܘܐ[?] PSm`: Read on the scan. Corrected in the German: `ܡܘܪܘܐ[?] PSm -> ܡܘܪܕܐ PSm`.
+- p. 440, ¶45: `ܡܘܪܘܐ[?], dem`: Read on the scan. Corrected in the German: `ܡܘܪܘܐ[?], dem -> ܡܘܪܕܐ, dem`.
+- p. 440, ¶46: `ܦܐܠܐ[?]`: Also a headword in Bar Bahlul 1473 (seen). Corrected in the German: `ܦܐܠܐ[?] -> ܦܐܛ`.
+- p. 441, ¶52: `ܛܘ̈ܠܐ G`: Read on the scan. Corrected in the German: `ܛܘ̈ܠܐ G -> ܬܘ̈ܠܐ G`.
+- p. 441, ¶52: `ܚܘܪܐ[?] ܕܛܘ̈ܠܐ`: Read on the scan. Corrected in the German: `ܚܘܪܐ[?] ܕܛܘ̈ܠܐ -> ܥܨܪܐ ܕܬܘ̈ܠܐ`.
+- p. 441, ¶52: `ܡܠܘܫ[?] ܒܚܠܒܐ ܕܢܫ̈ܐ[?] ܘܐܪܡܝ[?] ܒܥܝ̈ܢܐ[?]`: Read on the scan. Corrected in the German: `ܡܠܘܫ[?] ܒܚܠܒܐ ܕܢܫ̈ܐ[?] ܘܐܪܡܝ[?] ܒܥܝ̈ܢܐ[?] -> ܚܠܘܛ ܒܚܠܒܐ ܕܢܫ̈ܐ ܘܐܪܡܐ ܒܥܝ̈ܢܐ`.
+- p. 444, ¶66: `ܓܕ̈ܐ`: Read on the scan. Corrected in the German: `ܓܕ̈ܐ -> ܓܕܕܐ`.
+- p. 444, ¶66: `ܓܕ̈[?] ܕܡܚܟ[?]`: Bar Bahlul 449 (seen) has ܓܕܕ ܩܘܝܢ. Corrected in the German: `ܓܕ̈[?] ܕܡܚܟ[?] -> ܓܕܕ ܩܘܝܢ`.
+- p. 444, ¶67: `ܓܕ̈ܐ`: Nöldeke speaks of the doubly written d. Corrected in the German: `ܓܕ̈ܐ -> ܓܕܕ̈ܐ`.
+- p. 446, ¶76: `ארקייארה`: Agrees with Löw’s addendum (note 20). Corrected in the German: `ארקייארה -> אוקייארה`.
+- p. 446, ¶77: `ܩܘܪܝܐܢܘ[?] ܟܘܣܒܪܬܐ ܡܬܚܠܛ[?] ܚܝܠܐ[?] ܗܘ[?] ܡܩܘܒܠܐ[?] ܡܢ ܚܘ̈ܪܢܐ[?] ܡܫܪܐ[?] ܡܘܩܘܡܘܢܐ[?] ܚܙܝܪ̈ܐ[?]`: Read letter by letter on the enlarged scan: coriander is of mixed power, is of use against hot swellings and opens scrofula. ܦܬܝܟܬ ܚܝܠܐ is in Payne Smith 3563 (seen). Corrected in the German: `ܩܘܪܝܐܢܘ[?] ܟܘܣܒܪܬܐ ܡܬܚܠܛ[?] ܚܝܠܐ[?] ܗܘ[?] ܡܩܘܒܠܐ[?] ܡܢ ܚܘ̈ܪܢܐ[?] ܡܫܪܐ[?] ܡܘܩܘܡܘܢܐ[?] ܚܙܝܪ̈ܐ[?] -> ܩܘܪܝܐܢܢܘ ܟܘܣܒܪܬܐ ܦܬܝܟܬ ܚܝܠܐ ܗܘܝ ܡܘܬܪܐ ܡܢ ܥܘ̈ܒܝܢܐ ܚܡܝ̈ܡܐ ܘܡܦܩܚܐ ܚܙܝܪ̈ܬܐ`.
+- p. 446, ¶78: `ܟܘܙܒܪܬܐ[?] und`: Confirmed on the scan. Corrected in the German: `ܟܘܙܒܪܬܐ[?] und -> ܟܘܙܒܪܬܐ und`.
+- p. 446, ¶78: `ܠܩܘܡܘܢ[?]`: The headword stands in Bar Bahlul 957 (seen). Corrected in the German: `ܠܩܘܡܘܢ[?] -> ܠܘܩܘܢܘܢ`.
+- p. 446, ¶78: `ܣܡܠ[?] ܕܟܘܣܦܪܬܐ[?]`: Read on the scan. Corrected in the German: `ܣܡܠ[?] ܕܟܘܣܦܪܬܐ[?] -> ܝܪܩܐ ܕܟܘܣܒܪܬܐ`.
+- p. 446, ¶78: `ܟܘܣܦܪܬܐ[?] BB`: Bar Bahlul 879 (seen) has it with b. Corrected in the German: `ܟܘܣܦܪܬܐ[?] BB -> ܟܘܣܒܪܬܐ BB`.
+- p. 446, ¶78: `ܣܡܠ[?] ܕܟܘܣܒܪܬܐ 852`: Read on the scan. Corrected in the German: `ܣܡܠ[?] ܕܟܘܣܒܪܬܐ 852 -> ܝܪܩܐ ܕܟܘܣܒܪܬܐ 852`.
+- p. 447, ¶79: `ܓܫܢܝܙ [?]`: Read on the scan. Corrected in the German: `ܓܫܢܝܙ [?] -> ܓܫܢܝܨ`.
+- p. 447, ¶79: `ܓܫܢܝܙܐ [?]`: Read on the scan. Corrected in the German: `ܓܫܢܝܙܐ [?] -> ܓܫܢܝܐ`.
+- p. 447, ¶80: `ܦܠܐܓܝܢܣܘܢ [?]`: Agrees with Payne Smith 3563 (seen). Corrected in the German: `ܦܠܐܓܝܢܣܘܢ [?] -> ܦܠܛܪܝܡܘܢ`.
+- p. 438, note 9: `قرنبط[?]`: Read on the scan. Corrected in the German: `قرنبط[?] -> قرنبد`.
+- p. 440, note 14: `ܐܪܛܡܣܝܐ[?]`: The same word as in the Solanaceae chapter. Corrected in the German: `ܐܪܛܡܣܝܐ[?] -> ܬܪܬܠܘܢܐ`.
+- p. 440, note 14: `حغوطة`: Read on the scan. Corrected in the German: `حغوطة -> حغوطه`.
+- p. 440, note 15: `شجرة يمانية عرق ܩܘܢܝܘܢ[?] [?] D`: The order of the print; nothing stands for the second [?]. Corrected in the German: `شجرة يمانية عرق ܩܘܢܝܘܢ[?] [?] D -> ܩܘܢܝܘܢ عرق شجرة يمانية D`.
+- p. 436, ¶12: `Sabb. 69a`: So in the print; cumin does not stand there, but on 67a and 110a. Translator’s note.
+- p. 445, ¶69: `Joma 32a, 34d`: So in the print; 34b is probably meant. Translator’s note.
+- p. 435, note 2: `Snh. 7, 1`: So in the print; the verb stands in 7:10. Translator’s note.
+- p. 436, ¶11: `j. IIb vorl.`: Read as Yerushalmi Demai 2 (22b), where the cumin of Cyprus is named (checked).
+- p. 447, ¶85: `REJ. 53, 179. 542`: Löw strikes 542 (note 21); left out of the English, with a translator’s note.
+- p. 440, ¶44: `beš mišk nährt sich`: Bar Bahlul 363 (seen), s.v. ܒܘܓܐܝ, also ܒܘܓܐ, has a gloss that names ܩܘܢܝܘܢ; the Persian name beš mišk does not stand in this column. The English follows the German word for word.
+- p. 437, ¶16: `κυμ.. ἄγριον`: One point in the print. Corrected in the German: `κυμ.. ἄγριον -> κυμ. ἄγριον`.
+- p. 438, ¶22: `כרווייא`: Read on the enlarged scan; so also Avodah Zarah 29a. Corrected in the German: `כרווייא -> כרוייא`.
+- p. 439, ¶35: `قرنفار`: Read on the enlarged scan: the last letter is a nun. Corrected in the German: `قرنفار -> قرنفان`.
+- p. 444, ¶67: `Dialekten גד`: The enlarged scan has a narrow zayin, not the dalet of גיד in the same line. Lagarde’s book was not at hand to compare. Corrected in the German: `Dialekten גד -> Dialekten גז`.
+- p. 442, ¶57: `Tur J. D. 123 aus Agur`: So in the print; the words stand in the Beit Yosef on the Tur, Yoreh Deʿah 123, from the Agur in the name of Joseph Colon, not in the Tur itself.
