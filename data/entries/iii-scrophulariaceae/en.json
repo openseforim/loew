@@ -1,0 +1,492 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 350,
+   "para": 1,
+   "text": "<b>Scrophulariaceae (Figwort Family).</b> [p. 350]^{1})"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 350,
+   "para": 2,
+   "text": "Arabic Names of the Scrophulariaceae."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 3,
+   "text": "<i>Anarrhinum orientale</i> <span class=\"cit\">Bth.: Schweinfurth, p. 128</span>: <i>simbulet ennesem, sūsal</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 4,
+   "text": "<i>A. pubescens</i> <span class=\"cit\">Fresen.</span>: Post: <i>arfaiji</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 5,
+   "text": "<i>Antirrhinum</i>: <i>lisān ʿaṣfūr</i> [“sparrow’s tongue”], <i>tumm es-samake</i> [“fish’s mouth”]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 6,
+   "text": "<i>A. Orontium</i> <span class=\"cit\">L.: Schweinfurth, p. 160</span>: <i>qobūr</i>, Post: <i>saisam</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 7,
+   "text": "<i>A. ramosissimum</i>: Foureau: <i>getem</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 8,
+   "text": "<i>A. Siculum</i> <span class=\"cit\">Ucr.</span>: Roubinovitch: פי דג, “fish’s mouth.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 9,
+   "text": "<i>A. vulgare</i> <span class=\"cit\">Tournef</span>: Berggren, manuscript: <i>nares vituli sive os leonis</i> [“calf’s nostrils” or “lion’s mouth”] (= <i>A. Linaria</i> <span class=\"cit\">L.</span>) عين البقر [“ox eye”]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 10,
+   "text": "<i>Buddleya madagascarensis</i> <span class=\"cit\">Lam.: Ascherson-Schweinfurth, p. 116</span>: <i>zarf el-ʿarūs</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 10,
+   "text": "Cultivated."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 11,
+   "text": "<i>Celsia Ballii</i> <span class=\"cit\">Bott. & Trab.: <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 65, p. 344</span>: <i>ṣālaḥ el-anṣar</i>; cf. <i>Verbascum sinuatum</i> <span class=\"cit\">L.</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 12,
+   "text": "<i>C. parviflora</i> <span class=\"cit\">Dec.</span>: Post: <i>nefleh</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 13,
+   "text": "<i>Digitalis</i>: Post: <i>kaff eth-thaʿalab</i> [“fox’s paw”]; Foureau: <i>zahar el-keshatbine</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 14,
+   "text": "<i>Linaria</i>: Roubinovitch: פשתנית, “flaxweed.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 15,
+   "text": "<i>L. Acerbiana</i> <span class=\"cit\">Boiss.: Ascherson-Schweinfurth, p. 115</span>: <i>shejeret el-fār</i> [“mouse tree”]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 16,
+   "text": "<i>L. aegyptiaca</i> <span class=\"cit\">(L.) Doum. Cours.</span>: Ascherson-Schweinfurth, Post: <i>ʿesheb ed-dīb, ʿushb ed-dīb</i> [“wolf’s herb”], <i>dureishe, duweinet el-fār</i> [“mouse’s little ear”], <i>jawīm, rīḥeh, majennineh</i>; Roubinovitch: פשתנית מצרית [“Egyptian flaxweed”]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 17,
+   "text": "<i>L. fruticosa</i>: Foureau: <i>bu-l-jémel, ghesal, sferia, shegma</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 18,
+   "text": "<i>L. graeca</i> <span class=\"cit\">Bory & Chaub.</span>: Roubinovitch: פ׳ יונית [“Greek flaxweed”]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 19,
+   "text": "<i>L. haelaua</i> <span class=\"cit\">(Forsk.) Del.</span>: Post: <i>nimwār, shukeirah, ṣufeira</i>; <span class=\"cit\">Ascherson-Schweinfurth, p. 116; Schweinfurth, p. 28</span>: <i>ḥelaúa</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 20,
+   "text": "<i>L. macilenta</i> <span class=\"cit\">Sec.</span>: Post: <i>ḥalāwah</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 21,
+   "text": "<i>L. scalarum</i> <span class=\"cit\">Schwf.: Schweinfurth, p. 167</span>: <i>ʿánaṣ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 22,
+   "text": "<i>Lindenbergia sinaica</i> <span class=\"cit\">Bth.: Ascherson-Schweinfurth, p. 116; Schweinfurth, p. 28</span>: <i>sugget</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 23,
+   "text": "<i>Pedicillaria pentaphylla</i> <span class=\"cit\">Schr.: Schweinfurth, p. 34</span>: <i>tamalīka</i>, <span class=\"cit\">p. 169</span>: <i>khódesh, nimr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 350,
+   "para": 24,
+   "text": "<i>Scrophularia</i>, figwort: <span class=\"cit\">Sarre-Herzfeld, p. 161</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 25,
+   "text": "[p. 351]^{1}) <i>S. arguta</i> <span class=\"cit\">Lol.: Schweinfurth, p. 171</span>: <i>melīse, melsaʿ</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 26,
+   "text": "<i>S. deserti</i> <span class=\"cit\">Del.: Ascherson-Schweinfurth, p. 116</span>, Post: <i>zeiteh</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 27,
+   "text": "<i>S. Michoniana</i> <span class=\"cit\">Coss. & Kral.</span>: Dinsmore: <i>tissēre</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 28,
+   "text": "<i>Striga hermontica</i> <span class=\"cit\">Bth.: Schweinfurth, p. 171</span>: <i>ʿodār</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 29,
+   "text": "<i>Trixago apula</i> <span class=\"cit\">Stev.: Schweinfurth, p. 225</span>: <i>ʿánfez</i>; Post: <i>ʿāluq</i>, and following this Roubinovitch עלוק."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 30,
+   "text": "<i>Verbascum</i>, mullein: Dinsmore: <i>ṣaward, shajarat ed-dibq</i> [“birdlime tree”], <i>ʿamarwar</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 30,
+   "text": "In Lebanon, according to Schweinfurth, <i>ḥeluān eṣ-ṣabbī</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 31,
+   "text": "<i>V. Blattaria</i> <span class=\"cit\">L.</span> in Berggren, manuscript, بلاطة."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 32,
+   "text": "<i>V. Myconi</i> <span class=\"cit\">L., loc. cit.</span>: اذان الدب, <i>oreille d’ours</i> [“bear’s ear”]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 32,
+   "text": "Vullers has this name under <i>būṣīr</i>, which, also according to Vullers, is called ماهى زهره, “fish poison.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 33,
+   "text": "<i>V. sinaiticum</i> <span class=\"cit\">Benth.: Ascherson-Schweinfurth, p. 114</span>, Post: <i>kherma</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 34,
+   "text": "<i>V. sinuatum</i> <span class=\"cit\">L.: Schweinfurth, p. 225</span>: <i>sāle-lenzār, tuffélt, ṣalāḥ el-enṭār, ṣalalandhar</i> (cf. <i>Celsia</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 35,
+   "text": "<i>V. Thapsus</i> <span class=\"cit\">L.</span>, flower: <span class=\"cit\">Schweinfurth, p. 47</span>: <i>buzīr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 35,
+   "text": "Arabic physicians: <i>būṣīr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 36,
+   "text": "<i>V. Tripolitanum</i> <span class=\"cit\">Boiss.</span>: Dinsmore: <i>ʿawarwar</i>, which on the Carmel means thorn and thistle <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 30, p. 135)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 37,
+   "text": "<i>Veronica</i>: Dinsmore: <i>shīq</i>; Roubinovitch: אֱמון בגברים [“faithfulness in men”], speedwell."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 38,
+   "text": "<i>V. Anagallis aquatica</i> <span class=\"cit\">L.: Ascherson-Schweinfurth, p. 117; Schweinfurth, p. 47</span>: <i>ḥabaq</i>; Dinsmore: <i>ḥwērre, ḥwērne</i> *)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 39,
+   "text": "<i>V. anagalloides</i> <span class=\"cit\">Guss.: Ascherson-Schweinfurth, p. 117</span>: <i>ʿain el-quṭṭ</i> [“cat’s eye”]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 40,
+   "text": "<i>V. cymbalaria</i> <span class=\"cit\">Bod.</span> and <i>V. hederaefolia</i> <span class=\"cit\">L.</span>: <i>rebib el-ḥaraj</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 41,
+   "text": "The family is represented in Palestine and Syria by 130 species: 39 <i>Verbascum</i>, 24 <i>Veronica</i>, 23 <i>Linaria</i>, 19 <i>Scrophularia</i>, 7 <i>Celsia</i>, 3 each of <i>Antirrhinum</i> and <i>Odontides</i>, 2 each of <i>Anarrhinum</i> and <i>Euphrasia</i>, and 1 each of <i>Bungea</i>, <i>Digitalis</i>, <i>Lindenbergia</i>, <i>Rhynanthus</i>, <i>Rhynocorys</i>, <i>Siphonostegia</i>, <i>Trixago</i> and <i>Wulfenia</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 41,
+   "text": "With so rich a representation, the lack of demonstrable native names is striking."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 351,
+   "para": 42,
+   "text": "Greek names are: 1. <i>alectorolaphos</i> <span class=\"cit\">(Pliny)</span> = <i>Rhinanthus Crista galli</i> <span class=\"cit\">L.</span>, 2. ἀνάῤῥινον, 3. ἀντίῤῥινον [snapdragon], 4. γαλήοψις, 5. ἐλατίνη, 6. ἑλλέβορος λευκός [white hellebore], 7. ἡ ἑτέρα σιδηρῖτις [the other <i>sideritis</i>], 8. φλομίς, 9. φλόμος [mullein], 10. χαμαίκισσος."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 352,
+   "para": 43,
+   "text": "[p. 352] The translation of these names caused Sergius and Ḥunayn great difficulties. 2 and 3 are transcribed in Galen and Dioscorides."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 352,
+   "para": 43,
+   "text": "Gabriel: انف الحجل [“partridge’s nose”]{tn:a}, <i>Antirrhinum majus</i> <span class=\"cit\">L.</span> —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 352,
+   "para": 43,
+   "text": "4. According to Fraas: <i>Scroph. peregr.</i> <span class=\"cit\">L.</span>, سرمق احمر [red orache] ܩܛܦ̈ܐ ܣܘܡܩܐ?? <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, p. 337</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 352,
+   "para": 43,
+   "text": "5. <i>Linaria graeca</i> <span class=\"cit\">Bory.</span>, transcribed in the Syriac translation of Dioscorides. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 352,
+   "para": 43,
+   "text": "6. <i>Digitalis ferruginea</i> <span class=\"cit\">L.</span>? <i>Veratrum album</i>? —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 352,
+   "para": 43,
+   "text": "7. According to Fraas: <i>Scroph. chrysanthemifolia</i> <span class=\"cit\">L.</span>, transcribed in Dioscorides. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 352,
+   "para": 43,
+   "text": "8, 9. In Galen and Dioscorides ܒܘܨܝܢܐ. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 352,
+   "para": 43,
+   "text": "10. According to Fraas: <i>Antirrh. asarina</i>. Transcribed in Dioscorides."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 352,
+   "para": 44,
+   "text": "A real Syriac name I know only for <i>Verbascum</i>: ܒܘܨܝܢܐ (see also Cucurbitaceae!), according to the glossographers a woolly herb from which lamp wicks are made, Greek <i>phlomos</i>, Arabic <i>būṣīn</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 352,
+   "para": 45,
+   "text": "Sometimes the Syrians keep <i>phlomos</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 352,
+   "para": 45,
+   "text": "So it appears, transcribed, in the <i>Physiologus</i> <span class=\"cit\">(8.6, ed. Ahrens; Land, <i>Anecdota</i>, vol. 4, p. 38, line 31</span> ܦܣܡܘܣ, <i>pulmis</i>): the bear uses the root against wounds."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 352,
+   "para": 45,
+   "text": "In the translation of Dioscorides too, under <i>chrysogonon</i>, <span class=\"cit\">Bar Bahlul, p. 919</span>, it is only transcribed, likewise ܦܐܪܐ ܕܐܦܠܘܡܘܣ ثمرة فلوموس [fruit of the <i>phlomos</i>], and from Paul of Aegina Bar Bahlul <span class=\"cit\">(pp. 1567–9)</span> cites the flower of the white <i>phlomos</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 352,
+   "para": 45,
+   "text": "But the <i>Geoponica</i>, the translation of Galen and also the translation of Dioscorides have for it <i>butzina</i> as well <span class=\"cit\">(Lagarde, <i>Semitica</i>, vol. 1, p. 54)</span>, Arabic <i>būṣīr</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 352,
+   "para": 45,
+   "text": "Holma <span class=\"cit\">(<i>Kleine Beiträge</i>, p. 65; <i>Orientalistische Literaturzeitung</i>, 1913, p. 29; Zimmern, <i>Akkadische Fremdwörter</i>, pp. 35, 56)</span> finds the word again in Assyrian <i>būṣinnu</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 352,
+   "para": 45,
+   "text": "He agrees with the derivation of the word from <i>būṣ</i>, byssus: it originally means wick (Christian Palestinian Syriac, λύχνος [lamp], <span class=\"cit\">Schulthess, s.v.</span>), then the mullein used as a wick, and finally also a kind of cucumber."
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 565)</span>: <b>350</b>: <i>Herpestis Monniera</i> <span class=\"cit\">Kth.</span>: <i>nafal</i>, <span class=\"cit\">Burton, p. 277</span>. This plant, new for Palestine, is recorded by Eig <span class=\"cit\">(<i>Tosefet</i>, p. 27)</span>. — <i>Schweinfurthia pterosperma</i> <span class=\"cit\">Braun</span>: <i>khaṭra</i>, <span class=\"cit\">Philby</span>. A <i>Verbascum</i> sp.: <i>samma</i>, <span class=\"cit\">Burton, p. 277</span>. On <i>Linaria macilenta</i> <span class=\"cit\">Sec.</span>: <i>zuraymat el-himar</i>, on <i>Lindenbergia sinaica</i> <span class=\"cit\">Bth.</span>: <i>malliḥ</i>: <span class=\"cit\">Burton, loc. cit.</span>",
+   "page": 350
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 565)</span>: <b>351</b>, line 7: <i>ʿawarwar</i>, <i>Verbascum</i>, is impossible for חוורוור, Tosefta Pesaḥim 1 <span class=\"cit\">(p. 157, last line)</span>, despite <span class=\"cit\">Dalman, <i>Arbeit und Sitte in Palästina</i>, vol. 1, p. 347</span>.",
+   "page": 351
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Roubinovitch <span class=\"cit\">(<i>Dictionnaire arabe-hébreu</i>, s.v.)</span> suspects an error of Dalman’s. What is offered for sale in Jerusalem as <i>ḥwērre</i> is a crucifer. <i>Veronica</i> is not edible, whereas <i>ḥwērre</i> counts among the Bedouin as an important food: <i>lola el-ḥwērre u-el-qāṭaf kān el-bēdwi nāṭaf</i>: if it were not for <i>ḥw.</i> and <i>q</i>, the Bedouin would starve. <span class=\"cit\">Musil, vol. 3, p. 152</span>: <i>ḥweir, ḥwerre</i>, eaten raw.",
+   "page": 351
+  }
+ ],
+ "warnings": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "So in the print; probably العجل, “calf’s nose,” is meant. Dioscorides (4.131) compares the fruit of this plant to the nose of an ox."
+  }
+ ],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "III",
+  "section": 97,
+  "title": "Scrophulariaceae",
+  "pages": [
+   350,
+   351,
+   352
+  ],
+  "itkin_srefs_count": 4,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}
