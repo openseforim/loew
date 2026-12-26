@@ -1,0 +1,1796 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 80,
+   "para": 1,
+   "text": "Punicaceae (Pomegranate Family). [p. 80]"
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 80,
+   "para": 2,
+   "text": "<i>Punica granatum</i> L."
+  },
+  {
+   "type": "heading",
+   "marker": "",
+   "page": 80,
+   "para": 3,
+   "text": "Pomegranate."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 80,
+   "para": 4,
+   "text": "The pomegranate, native from the Balkan Peninsula to the Himalayas, has been spread by cultivation into all tropical and subtropical regions <span class=\"cit\">(Hager)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 80,
+   "para": 4,
+   "text": "Its cultivation goes back to prehistoric times <span class=\"cit\">(De Candolle, p. 252)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 80,
+   "para": 4,
+   "text": "It is found in Homer in the garden of Alcinous and in Hades, where it shows its tempting fruits to Tantalus in his punishment <span class=\"cit\">(Buchholz, <i>Die drei Naturreiche nach Homer</i>, p. 278)</span>, and it appears on the Assyrian and Egyptian monuments <span class=\"cit\">(Bonavia, <i>The Flora of the Assyrian Monuments</i>, p. 12; Woenig, pp. 323 ff.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 80,
+   "para": 4,
+   "text": "It adorns marble sculptures of the palace walls of Persepolis <span class=\"cit\">(Ritter, vol. 11, p. 555)</span>, monuments from the time of Sennacherib <span class=\"cit\">(Hehn, 8th ed., p. 248)</span>, the columns of Solomon’s Temple and the robe of the high priest."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 80,
+   "para": 4,
+   "text": "Besides the cultivated species only a fossil one is known (<i>P. Planchoni</i> <span class=\"cit\">Saporta</span>) and, since 1880, one that grows wild on Socotra: <i>P. Protopunica</i> <span class=\"cit\">Balf. fil. (Hehn, 8th ed., p. 246)</span>, which is called there, <span class=\"cit\">no. 92 f.</span>, <i>riʼéneh</i>, <i>riʼenih</i>, according to Schweinfurth <i>rihēneh</i> <span class=\"cit\">(plant names from Socotra, slips in the Oriental Institute, Vienna)</span>. Qazwīnī has the pomegranate occur only in hot regions <span class=\"cit\">(vol. 2, p. 15; E. Wiedemann, <i>Beiträge</i>, no. 51, p. 166; no. 54, p. 290)</span>; especially good ones are said to grow in Ardistan <span class=\"cit\">(Vullers, vol. 1, p. 26)</span>, the best of the Orient near Serug <span class=\"cit\">(Ritter, vol. 11, p. 291)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 80,
+   "para": 4,
+   "text": "For the rest, see Schrader <span class=\"cit\">(<i>Reallexikon</i>, p. 305)</span> and Joret <span class=\"cit\">(<i>Les plantes dans l’antiquité</i>, vol. 1, pp. 117 ff.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 80,
+   "para": 5,
+   "text": "A connection between Greek ῥοιά*) and Semitic <i>rimmon</i> [pomegranate] has been claimed, but rightly given up again <span class=\"cit\">(Schrader in Hehn, p. XIV; Lewy, <i>Die semitischen Fremdwörter im Griechischen</i>, p. 25)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 80,
+   "para": 5,
+   "text": "In general see <span class=\"cit\">Ritter, [p. 81]^{1}) vol. 11, pp. 549–561, and Hehn, loc. cit.</span> Hebrew <i>rimmon</i>, Aramaic <i>rummana</i>, Mandaic רומאנא <span class=\"cit\">(Nöldeke, <i>Mandäische Grammatik</i>, p. 123, and <i>Neue Beiträge</i>, p. 42:</span> Ethiopic <i>remmān</i>, Neo-Syriac <i>rammona</i>, <span class=\"cit\">Maʿlūla Glossary, p. 76)</span>, a word whose etymology, indeed whose homeland, is quite uncertain."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 5,
+   "text": "Palestinian Jewish Aramaic <i>rimmona</i> <span class=\"cit\">(Yerushalmi Sukkah 3 (53d, line 23))</span> may be a Hebraism, but may also be simply a misprint."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 5,
+   "text": "Coptic <i>herman</i>, Egyptian <i>anhamāni</i>?? <span class=\"cit\">(<i>Orientalistische Literaturzeitung</i> 1912, p. 76, n.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 5,
+   "text": "Arabic <i>rummān</i>{tn:a} is in any case a loanword from Aramaic <span class=\"cit\">(Fraenkel, p. 142)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 5,
+   "text": "It then traveled on into Spanish as <i>romāna</i> <span class=\"cit\">(Engelmann, p. 91)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 5,
+   "text": "Zimmern <span class=\"cit\">(<i>Akkadische Fremdwörter</i>, p. 54)</span> connects with it <i>armannu</i>, a fruit tree, perhaps also a foreign word."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 5,
+   "text": "Neo-Syriac <i>armota</i> <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 37, p. 298)</span>, <span class=\"cit\">Nöldeke, <i>Neusyrische Grammatik</i>, p. 22</span> ܥܪܡܘܢܬܐ, <span class=\"cit\">Payne Smith, col. 2993</span> ܐܪܡܘܢܬܐ, <span class=\"cit\">Maclean, p. 21</span>, according to the different Neo-Syriac dialects: <i>ermünta</i>, <i>rimuna</i> and <i>rimünta</i>, sometimes, after the Old Syriac, <i>rumana</i> <span class=\"cit\">(p. 291)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 5,
+   "text": "Bergsträsser records <i>rammuno</i> from Maʿlūla <span class=\"cit\">(p. 93, line 19)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 5,
+   "text": "Also in Neo-Syriac: <i>arumóta ḥamútzta</i>, <i>armóta ḥamútzta</i>, sour pomegranate <span class=\"cit\">(Socin, <i>Neuaramäische Dialekte</i>, p. 129, lines 2/3, 6/7)</span>; <i>ármoteila</i> (<i>habb errumān</i> [pomegranate seeds]) <span class=\"cit\">(p. 135, line 17)</span>; <i>rammounyáih</i>, <i>grenade</i> [pomegranate] <span class=\"cit\">(Duval, <i>Salamas</i>, p. 14, line 9)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 6,
+   "text": "In Syriac <i>rummana</i> stands for Hebrew <i>rimmon</i> in the Peshitta; for Greek ῥοιά in the Syro-Hexapla, the <i>Geoponica</i>, Sergius, and Ḥunayn in the translation of Dioscorides; <span class=\"cit\">Bar Bahlul, p. 1879</span>; also for <i>kephalia</i> [little heads], <span class=\"cit\">Dioscorides, vol. 1, p. 604, ed. Sprengel = vol. 2, p. 268, ed. Wellmann; Bar Bahlul, p. 1841; Payne Smith, col. 3745; Jacob of Edessa</span>. It is missing in <span class=\"cit\">Hjelt, <i>Orientalische Studien Theodor Nöldeke gewidmet</i>, p. 576</span>, but it does stand in the Leiden manuscript <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, p. 245)</span>; <span class=\"cit\">Barhebraeus, <i>List</i>, no. 223</span>: sweet and sour, ܚܠܝ̈ܬܐ ܘܚܡܘ̈ܨܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 6,
+   "text": "Incorrectly for <i>prinos</i> [holm oak] <span class=\"cit\">(Susanna 58; Payne Smith, col. 3867; Christian Palestinian Syriac, Schulthess, p. 195; Jewish Aramaic papyri, <i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 65, p. 837; <i>Geonica</i>, vol. 2, p. 167; <i>Halakhot Gedolot</i>, p. 56)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 6,
+   "text": "In Jewish Aramaic also <i>nara</i> <span class=\"cit\">(see below, p. 101)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 6,
+   "text": "On ܪ̄ ܕܫܥܠܐ [“cough pomegranate,” poppy], see <span class=\"cit\">Löw, <i>Aramäische Pflanzennamen</i>, p. 203</span>; ܪ̄ ܚܠܝܐ [“sweet pomegranate,” peony], translated from the Greek, <span class=\"cit\">ibid., p. 308</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 7,
+   "text": "ܒܗܠܝܬܐ <span class=\"cit\">Bar Ali</span>, بلخية <span class=\"cit\">Payne Smith, col. 457</span>, ܒܠܗܝܐ <span class=\"cit\">col. 531; Löw, <i>Aramäische Pflanzennamen</i>, p. 72</span>, البلخية شجر عظيم اشبه بالرمان له زهر حسن [the <i>balkhiyya</i> is a large tree, most like the pomegranate; it has a beautiful blossom] (ܒܠܗܢܐ نلخية <span class=\"cit\">Bar Bahlul, p. 375</span>). <span class=\"cit\">Golius</span> on بلخية: <i>arbor similis malo punicae, floris pulchritudine insignis</i> [a tree similar to the pomegranate, distinguished by the beauty of its blossom]; <span class=\"cit\">Ibn al-Bayṭār, vol. 1, p. 167, in Dozy, p. 109</span>: بِلِخْية."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 7,
+   "text": "When <span class=\"cit\">Bar Ali, in Payne Smith, col. 531</span>, puts ܒܠܗܝܐ = البسر ܒܠܘܛ ܕܩܠܐ [unripe dates; acorn of the palm], he means <i>balanos</i> [acorn, date]. [Nöldeke: The alternation of بلخ [Balkh] and ܒܗܠ [Bahl] leads to Bactra."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 7,
+   "text": "Can the tree be called the Bactrian one?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 7,
+   "text": "<i>Bahl</i> is older than <i>Balkh</i>, which alone prevails in Arabic.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 81,
+   "para": 8,
+   "text": "<i>Arabic</i>: <i>rummān</i> <span class=\"cit\">(Schweinfurth, pp. 38, 76, 151, 157, 170)</span>, <i>rummānā</i> <span class=\"cit\">(Foureau)</span>, <i>rummāne el-anhari</i>: <i>Androsaemum officinale</i>; <i>rummān</i> [p. 82] <i>el-anhār</i> [pomegranate of the rivers], a kind of <i>Hypericum</i> <span class=\"cit\">(Ibn al-Bayṭār, vol. 1, p. 504)</span>; <i>rummān, ḥabb er-rummān</i> [pomegranate, pomegranate seeds] <span class=\"cit\">(Steinschneider, <i>Heilmittelnamen der Araber</i>, nos. 520, 896)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 82,
+   "para": 9,
+   "text": "From Arabic there passed into Berber <i>tarrumant</i> <span class=\"cit\">(Foureau)</span>, <i>termint</i>, the tree, <i>armūn</i>, the fruit <span class=\"cit\">(Ascherson and Schweinfurth, p. 188)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 82,
+   "para": 9,
+   "text": "Lead and tin, <i>usrub raṣāṣ al-qalʿī</i>, form a kind of collar for the pomegranate tree in Ibn al-ʿAwwām <span class=\"cit\">(E. Wiedemann, <i>Beiträge</i>, no. 24, p. 86)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 82,
+   "para": 9,
+   "text": "To destroy pomegranate trees in large numbers, date stones, salt and groats are thrown between their rows <span class=\"cit\">(no. 43, p. 118)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 82,
+   "para": 9,
+   "text": "In modern Arabic <i>rummāne</i> is said to mean shoulder knot, epaulettes <span class=\"cit\">(König, s.v.)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 82,
+   "para": 9,
+   "text": "When Bar Bahlul repeatedly puts ميعة الرمان [storax of the pomegranate] or لبنى الرمان [storax of the pomegranate] for <i>storax</i> and <i>staktē</i> <span class=\"cit\">(pp. 223, 1039, 1168, 1328, 1333)</span>, this is a scribal error for رهبان [monks], as Payne Smith <span class=\"cit\">(cols. 298, 301)</span> has corrected it, following Ibn al-Bayṭār <span class=\"cit\">(vol. 2, p. 540; Dozy, vol. 2, pp. 514, 630)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 82,
+   "para": 9,
+   "text": "(In <span class=\"cit\">Bar Bahlul, p. 1328</span>, the gloss belongs to what follows, <i>not</i> to <i>statika</i>.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 82,
+   "para": 10,
+   "text": "On the distribution of the pomegranate in Palestine and Syria, Ritter offers abundant information."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 82,
+   "para": 10,
+   "text": "It grows near Gaza <span class=\"cit\">(vol. 16, p. 51)</span>, according to al-Idrīsī near Ashkelon <span class=\"cit\">(p. 88)</span>, in the valley of Eshkol <span class=\"cit\">(p. 154)</span>, near Hebron <span class=\"cit\">(pp. 214, 219)</span>, Bethlehem <span class=\"cit\">(p. 287)</span>, Jerusalem <span class=\"cit\">(p. 481)</span>, in Samaria <span class=\"cit\">(pp. 628, 647, 659)</span> and Galilee <span class=\"cit\">(p. 799)</span>, near Safed <span class=\"cit\">(vol. 15, pp. 254, 259)</span>, on the Sheriat <span class=\"cit\">(p. 374)</span>, near Jericho <span class=\"cit\">(p. 505)</span> and Kerak <span class=\"cit\">(p. 592)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 82,
+   "para": 10,
+   "text": "In the year 1483 Felix Faleri{tn:b} reports that the pilgrims supply themselves in Gaza with excellent, very large sour and sweet pomegranates, 45 to 50 of which cost only a few groschen <span class=\"cit\">(vol. 16, p. 55)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 82,
+   "para": 10,
+   "text": "In the Hauran they are rare <span class=\"cit\">(vol. 15, pp. 886, 986)</span>, wild ones near ancient Ammān <span class=\"cit\">(p. 1140)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 82,
+   "para": 10,
+   "text": "According to Abulfeda near es-Salt, where no trace of them is to be found today <span class=\"cit\">(p. 1128)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 82,
+   "para": 11,
+   "text": "In Syria near Zahleh <span class=\"cit\">(vol. 17, p. 203)</span>, Saida [Sidon] <span class=\"cit\">(p. 408)</span>, Beirut <span class=\"cit\">(pp. 448, 480)</span>, Tarābulus [Tripoli] <span class=\"cit\">(pp. 612 f.)</span> and Ladikieh [Latakia] <span class=\"cit\">(p. 929)</span>, in the highland of the Maronites <span class=\"cit\">(p. 662)</span> and the mountains of the Druze <span class=\"cit\">(p. 684)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 82,
+   "para": 11,
+   "text": "Abulfeda praises, near Harīm, “Little Damascus,” a peculiar variety of pomegranate that is quite transparent, exceedingly juicy and without seeds <span class=\"cit\">(p. 1646)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 82,
+   "para": 12,
+   "text": "In the garden of the Sinai monastery <span class=\"cit\">(vol. 14, pp. 604, 630)</span>, in Wadi Feiran <span class=\"cit\">(p. 719)</span>, near Wadi Tafyle <span class=\"cit\">(p. 1032)</span>, on Wadi Musa <span class=\"cit\">(p. 1127)</span> pomegranates likewise grow."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 82,
+   "para": 12,
+   "text": "These reports agree with the frequent occurrence of the tree*) and of the fruit**) in the Bible and [p. 83]^{1}) in the Tannaitic writings."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 12,
+   "text": "The tree is still cultivated everywhere in Palestine today, and also grows wild there <span class=\"cit\">(Post, p. 319; Dinsmore, no. 694)</span>, and also everywhere in Syria, but the Palestinian pomegranates are inferior to those of Damascus and its surroundings <span class=\"cit\">(Klein, <i>Eretz Yisrael</i>, p. 94)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 12,
+   "text": "The tree is still called <i>rummān</i> today <span class=\"cit\">(<i>Zeitschrift des Deutschen Palästina-Vereins</i> 11, p. 91; 30, p. 136)</span> and has survived in many a place name of Palestine."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 12,
+   "text": "Among the place names, however, some should probably be left out, because they go back to the Syrian god Rimmon."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 12,
+   "text": "The connection of the god and the plant name is widely disputed <span class=\"cit\">(Hehn, 8th ed., p. 248)</span>. In 1897 Hartwig Derenbourg still spoke quite freely of <i>le culte de la Grenade divinisée</i> [the cult of the deified pomegranate] <span class=\"cit\">(<i>Kohut Studies</i>, p. 120)</span>; now people look in the name for <i>rammān</i> = the Thunderer, Roarer, from <i>ramāmu</i>, to roar <span class=\"cit\">(Guthe, <i>Bibelwörterbuch</i>, p. 548)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 13,
+   "text": "The place names with Rimmon, among which some wrongly wanted to count <i>rimmoni</i> [my pomegranate] <span class=\"cit\">(Song 8:2)</span> too*), are compiled by S. Klein as follows:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 14,
+   "text": "a) Biblical: 1. ר׳ פרץ [Rimmon-perez] <span class=\"cit\">(Num 33:19)</span>, location unknown."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 14,
+   "text": "<i>Mali granati divisio</i> [division of the pomegranate] <span class=\"cit\">(<i>Onomastica</i>, p. 26, line 6, ed. Lagarde)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 15,
+   "text": "2. Rimmon <span class=\"cit\">(Josh 15:32)</span>, <i>ein r.</i> <span class=\"cit\">(19:17 [19:7]; Zech 14:10)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 15,
+   "text": "Location: Umm er-ramānūn, 27 km south of Bētgubrīn, north of Beersheba."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 15,
+   "text": "Perhaps = <span class=\"cit\">Neh 11:29</span>, <i>ein rimmon</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 15,
+   "text": "Cf. no. 9 <span class=\"cit\">(Schlatter, <i>Hebräische Namen bei Josephus</i>, p. 104)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 16,
+   "text": "3. <i>Sela ha-rimmon</i> [the rock of Rimmon] <span class=\"cit\">(Judg 20:45, 47; 21:13)</span>, <i>Rummān</i>, east of Bethel, 15 km north of Jerusalem."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 16,
+   "text": "Also in Eusebius and on the Madaba map."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 17,
+   "text": "4. <i>Rimmon ha-meto'ar</i> <span class=\"cit\">(Josh 19:13)</span> = <i>rimmono</i> <span class=\"cit\">(1 Chr 6:62)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 17,
+   "text": "Location: <i>Rummāne</i>, 10 km north of Nazareth."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 17,
+   "text": "Cf. no. 10 <span class=\"cit\">(<i>Kaftor va-Feraḥ</i>, ed. Luncz, p. 293)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 18,
+   "text": "5. <i>Gat Rimmon</i> <span class=\"cit\">(Josh 19:45; 21:24)</span> in the territory of Dan."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 18,
+   "text": "Location unknown."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 18,
+   "text": "In the Amarna letters: <i>giti rimūni</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 19,
+   "text": "6. <i>Gat Rimmon</i> <span class=\"cit\">(Josh 21:25)</span> in the territory of Manasseh."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 19,
+   "text": "Instead of it <span class=\"cit\">1 Chr 6:55</span> has בלעם [Bileam]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 19,
+   "text": "On a Rimmon in this region see no. 11."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 20,
+   "text": "b) Post-biblical: 7. <i>Rhoa</i> [pomegranate] is the translation in <span class=\"cit\">Josephus, <i>Antiquities</i> 5.2.12</span>, of no. 3 above; <span class=\"cit\">Boettger, <i>Topographisches Lexikon zu Josephus</i>, p. 212</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 83,
+   "para": 21,
+   "text": "8. <span class=\"cit\">Eusebius, ed. Klostermann, <i>Onomasticon</i>, p. 70, line 14</span>, claims to know <i>Gat Rimmon</i>: [p. 84] <i>gethrēmmon</i>, 12 Roman miles from Diospolis on the road to Eleutheropolis."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 21,
+   "text": "Perhaps: Tell eṣ-Ṣafiye."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 22,
+   "text": "9. No. 2 was known in Mishnaic times as מקום טרשין קסקסין [a place of rocks and rubble], Tosefta Sotah 11 <span class=\"cit\">(p. 316, line 14)</span>. <span class=\"cit\">Eusebius, p. 88, line 17</span>, too knows the place."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 22,
+   "text": "Is one to think here of <i>sela ha-rimmon</i>?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 23,
+   "text": "10. No. 4 was a Jewish place in Mishnaic times <span class=\"cit\">(S. Klein, <i>Beiträge</i>, p. 94, n. 3, from Tosefta Mikvaot 6 (p. 658, line 3); Tosefta Oholot 16 (p. 614, line 38); Pesachim 9a)</span>: <i>rimmon</i>; the plain east of it is called <i>bik'at rimmon</i> [valley of Rimmon] <span class=\"cit\">(Yerushalmi Chagigah 3 (78d, line 16))</span>, today Sahl Ṭurʿān."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 24,
+   "text": "11. A <i>bik'at rimmon</i> appears in <span class=\"cit\">Genesis Rabbah 64:10</span>: probably a part of the great plain of Jezreel, for here, south of el-Lejūn (Legio), lies a place <i>Rummāne</i>, in which Jerome looks for the Hadadrimmon named in <span class=\"cit\">Zech 12:11</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 24,
+   "text": "In his time, then, a place named <i>Rimmon</i> existed there."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 24,
+   "text": "Zechariah, loc. cit., does not mean a place name <span class=\"cit\">(Megillah 3a and Targum ad loc.)</span>. [<i>bik'at bet rimmon</i>, <span class=\"cit\">Lamentations Rabbah 1:45 (fol. 17b, ed. Romm)</span>, but <span class=\"cit\">ed. Buber, p. 82</span>, only <i>bik'ata</i> [the valley]; <span class=\"cit\">Neubauer, p. 106.</span>]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 25,
+   "text": "c) Modern names: 12. <i>Rummāne</i>, east of Saida (Sidon) in Lebanon <span class=\"cit\">(Fischer and Guthe)</span>, already lies outside Palestine proper."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 26,
+   "text": "13. <i>er-Rummān</i> in Transjordan, south of the Jabbok, and"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 27,
+   "text": "14. southwest of this, <i>er-Rumēmīn</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 27,
+   "text": "Both on the map of Fischer and Guthe."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 28,
+   "text": "15. In the Middle Ages Granada is translated <i>rimmon</i> <span class=\"cit\">(Zunz, <i>Gesammelte Schriften</i>, vol. 1, p. 14, n. 1; <i>Jewish Encyclopedia</i>, s.v. Granada; <i>Sokolow-Jubelschrift</i>, p. 343)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 28,
+   "text": "So Judah Halevi: To Judah Ibn Ghiyyat <span class=\"cit\">(vol. 1, no. 100, lines 57–60, p. 153)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 29,
+   "text": "Before Judah stayed with you, you were called"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 30,
+   "text": "Granada out of mere haste;"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 31,
+   "text": "Now I make my pilgrimage there, embrace her,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 32,
+   "text": "Pomegranate must is my healing."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 33,
+   "text": "“When I did not find R. Judah Ibn Ghiyyat in Granada” <span class=\"cit\">(vol. 1, no. 34, p. 43)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 34,
+   "text": "When I went, stirred, through Rimmon-Granada"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 35,
+   "text": "And looked about there intently for friend and helper,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 36,
+   "text": "It was Mahanaim to me, like the holy place"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 37,
+   "text": "Where Jacob’s hand wrested the victory in the fight with the angel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 38,
+   "text": "Had I met the master Judah too,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 39,
+   "text": "I would have named it Mahanaim and Penuel."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 84,
+   "para": 40,
+   "text": "Cf. <span class=\"cit\">Geiger, <i>Nachgelassene Schriften</i>, vol. 3, p. 160</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 41,
+   "text": "[p. 85]^{1}) Solomon Ibn al-Muʿallim to Judah Halevi <span class=\"cit\">(Brody and Albrecht, p. 130, line 17)</span>:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 42,
+   "text": "When I met you, I said: Behold, a divine camp!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 43,
+   "text": "After the name of your land I call you Mahanaim;"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 44,
+   "text": "Weeping I raise a heavy lament, as Jacob once did —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 45,
+   "text": "You are Joseph, and Granada is your Egypt!"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 46,
+   "text": "16. <i>bet rummane</i> [house of pomegranates] <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 68, p. 657, n.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 46,
+   "text": "The Greeks too have place names from the pomegranate <span class=\"cit\">(Hehn, p. 241)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 47,
+   "text": "A Benjaminite bears the name <i>Rimmon</i> <span class=\"cit\">(2 Sam 4:2; 4:5, 9)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 47,
+   "text": "Heilprin <span class=\"cit\">(<i>Erkhei ha-Kinnuyim</i>, p. 343)</span> lists <i>Rimmon</i> as a personal name, but that is a scribal error for Simon, as <span class=\"cit\">Midrash Shmuel 13, beginning, ed. Venice, 1546, and ed. Buber, fol. 42a</span>, show."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 47,
+   "text": "Chajes <span class=\"cit\">(<i>Beiträge zur nordsemitischen Onomatologie</i>, p. 42)</span> refers to a Nabataean name <i>rimman</i>, which, however, perhaps belongs to <i>rīm</i>,{tn:c} <i>onyx</i> (read <i>oryx</i>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 48,
+   "text": "Among the allegorical book titles of medieval Jewish literature are found: 1. <i>Sefer ha-Rimmon</i> [Book of the Pomegranate] by Moses de León <span class=\"cit\">(Benjacob, <i>Otzar ha-Sefarim</i>, letter <i>resh</i>, no. 157; Jellinek, <i>Moses ben Schem-Tob de Leon</i>, pp. 11, 44; <i>Zeitschrift für hebräische Bibliographie</i> 12, p. 77; wrongly ascribed to Nahmanides, Steinschneider, <i>Catalogus Librorum Hebraeorum in Bibliotheca Bodleiana</i>, col. 1950; Benjacob, letter <i>resh</i>, no. 156)</span>. 2. ר׳ גדוש [Brimming Pomegranate] <span class=\"cit\">(Benjacob, no. 158; Grunwald, <i>Mitteilungen</i> 33, p. 31)</span>. 3. <i>Rimmone Zahav</i> [Golden Pomegranates], Lemberg, 1788. 4. <i>Rimmon Paretz</i> [as the place name Rimmon-perez], Altona, 1823 <span class=\"cit\">(Benjacob, no. 159)</span>. 5. <i>Gat Rimmon</i> [as the place name] <span class=\"cit\">(Benjacob, no. 201)</span>. 6. <i>Pardes Rimmonim</i> [Orchard of Pomegranates] is what the physician Tobias Cohen calls the section of his medical work that deals with cheap and easily obtainable kinds of trees of use in medicine. 7. פרדס רמונים [Orchard of Pomegranates] is the name of works by Shem Tov Ibn Shaprut and Moses Cordovero, from whose book Samuel Gallico wrote an abridgment, 8. עסיס רמונים [Juice of Pomegranates], Venice, 1601. On this Menaḥem Azariah da Fano wrote notes under the title 9. פלח הרמון [Slice of the Pomegranate], Mantua, 1623, which appeared together with Gallico’s book as 10. פעמון ורמון [Bell and Pomegranate], Amsterdam, 1708."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 48,
+   "text": "Title 8 is borne also by two books in manuscript, title 9 by three other books <span class=\"cit\">(Benjacob, s.v.)</span>. 11. <i>Rimmon</i> is now the name of a new journal for Jewish art."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 49,
+   "text": "These book titles have abundant analogies in Oriental literature and echoes in European literature."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 49,
+   "text": "Thomas à Kempis, for example, wrote: <i>Hortulus rosarum</i> [Little Garden of Roses] and <i>Vallis liliorum</i> [Valley of Lilies]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 85,
+   "para": 50,
+   "text": "The most excellent*) variety of pomegranate in Palestine was, in Mishnaic times, the one grown northeast of Nablus in Wadi Bidān or Badān [p. 86]^{1}) <span class=\"cit\">(Leopold Löw, <i>Graphische Requisiten</i>, vol. 1, p. 90; <i>Zeitschrift für Assyriologie</i> 23, p. 279)</span>: בדן, בדאן, באדן; Adeni on Mishnah Kelim, manuscript variant: בַּדַּאן; Mishnah Orlah 3:7; Yerushalmi Orlah 3 <span class=\"cit\">(63a, last line; 63b, line 2)</span>: they were sold by the piece, Yerushalmi Demai 2 <span class=\"cit\">(22c, line 21)</span>; Mishnah Kelim 17:5 (where, with the parallel passages, R. Judah is to be read for R. Yose); Tosefta Kelim Bava Metzia 6 <span class=\"cit\">(p. 585, line 22)</span>; Beitzah 3b; Yevamot 81b; Avodah Zarah 74a; Zevachim 72b."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 51,
+   "text": "According to the parallel passages, <i>badan</i> will also have to be read in the saying of R. Judah in Tosefta Terumot 5 <span class=\"cit\">(p. 33, line 20)</span> for ר׳ מתוקים [sweet pomegranates]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 51,
+   "text": "The place name is not to be combined with <i>be-dana</i>, the Persian name of the seedless pomegranate <span class=\"cit\">(Ritter, vol. 11, p. 559)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 51,
+   "text": "While the Mishnah lays down that as first fruits one brings what has grown in the mountains, and only dates from the plain, the Tosefta specifies more exactly dates from Jericho and pomegranates from the valleys <span class=\"cit\">(Mishnah Bikkurim 1:10; Tosefta Bikkurim 1 (p. 100, line 15))</span>, רמוני עמקים [pomegranates of the valleys], which are therefore considered finer <span class=\"cit\">(Krauss, <i>Talmudische Archäologie</i>, vol. 2, p. 537)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 51,
+   "text": "According to Pliny, too, pomegranate trees are not easily seen on the mountains <span class=\"cit\">(16.30)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 51,
+   "text": "Apples and pomegranates could be planted in the same field <span class=\"cit\">(Tosefta Bava Metzia 9 (p. 391, line 15))</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 52,
+   "text": "According to the Greek geoponic writers <span class=\"cit\">(<i>Geoponica</i> 10.37)</span> the pomegranate was grafted on the myrtle."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 52,
+   "text": "According to <span class=\"cit\">Pliny 17.26</span>, fig and pomegranate can be grafted on any other tree."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 52,
+   "text": "In Mishnaic times it is forbidden to plant a שרביט [rod] or עוקצים [stalks] of the pomegranate tree in{tn:d} (בתוך, Elijah of Vilna and Ad. Schwarz, <span class=\"cit\">p. 153</span>) a felled block of a sycamore <span class=\"cit\">(<i>Zeitschrift für Assyriologie</i> 23, p. 289; <i>Revue des Études Juives</i> 64, p. 209)</span>. עוקץ, elsewhere the stalk of a fruit, is not clear to me here; שרביט is a pointed piece of the pomegranate tree, as thick as a thumb and a cubit long, which Palladius too <span class=\"cit\">(4.10, beginning)</span> has people use: <i>ramus cubitalis incisus manubrii crassitudine et capite utroque acuta falce levigatus scrobi velut obliquus immergitur</i> [a branch a cubit long, cut off, of the thickness of a handle and smoothed at both ends with a sharp sickle, is sunk into the pit slantwise, as it were]: only that the Mishnah <span class=\"cit\">(Tosefta Kilayim 1 (p. 74, line 9))</span> is thinking not of sinking into the earth but of grafting."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 53,
+   "text": "Among the cultivated plants that are the glory of Palestine the Bible counts wheat, barley, grape, fig, pomegranate, olive and date <span class=\"cit\">(Deut 8:8)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 53,
+   "text": "According to the Talmudic view there are two groups in this list: the end of the first group is formed by the pomegranate, which therefore ranks behind the grape and the fig as well as behind the olive and the date <span class=\"cit\">(Berakhot 41b, and Rashi on the passage)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 53,
+   "text": "A fanciful German Aggadah of the 15th century: the pomegranate points to the divine throne: <i>rimmon</i> comes from <i>ram</i>, high."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 86,
+   "para": 53,
+   "text": "The pomegranate is named last in the first group of the fruits of the Promised Land: one [p. 87]^{1}) should not press forward to honor, for whoever is modest, God exalts."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 53,
+   "text": "For this reason the image of the pomegranate was found worthy to enter the Holy of Holies on the priest’s robe <span class=\"cit\">(<i>Leket Yosher</i>, vol. 1, pp. 120 f.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 53,
+   "text": "But for all that, the pomegranate is not missing elsewhere either among the important cultivated plants of the land."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 53,
+   "text": "Joel laments, 1:12:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 54,
+   "text": "The vine is put to shame"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 55,
+   "text": "and the fig tree withered;"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 56,
+   "text": "pomegranate, palm too and apple tree,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 57,
+   "text": "all the trees of the field dry up."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 58,
+   "text": "The Midrash has Abraham entertain his guests with figs, grapes and pomegranates <span class=\"cit\">(Genesis Rabbah 54:6 (p. 583, ed. Theodor))</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 58,
+   "text": "The Talmudic chapter on the interpretation of dreams also shows which were the most familiar plants in Palestine."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 58,
+   "text": "The objects of interpretation are first the plants mentioned in Deuteronomy, then those that accompany the Feast of Tabernacles: myrtle, etrog and palm branch."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 58,
+   "text": "Then cucumbers, and perhaps nuts too, are also interpreted: Berakhot 57a (58a)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 58,
+   "text": "The Karaite pseudo-messiah Solomon ha-Kohen (second half of the 12th century) says that he eats no bread, but pomegranates, figs, almonds, nuts, sycamore figs, dates and apples <span class=\"cit\">(<i>Revue des Études Juives</i> 69, p. 133; 70, p. 71; 71, pp. 89, 103)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 59,
+   "text": "In Paradise, of course, the pomegranates must not be missing <span class=\"cit\">(<i>Gan Eden</i>, <i>Otzar Midrashim</i>, p. 84a)</span>, nor are they missing in Muhammad’s Paradise <span class=\"cit\">(Sura 55:68; J. Horovitz, <i>Das Koranische Paradies</i>, p. 9)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 60,
+   "text": "A pest of the pomegranate, תולעתא, worm, is spoken of in Sanhedrin 108b; Shabbat 90a: הה דרומני [the הה (a worm) of pomegranates] (variants חח, הח, הא), in the words of Judah b. Ezekiel, who names other small creatures too <span class=\"cit\">(Jawitz, vol. 7, appendix, p. 15)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 60,
+   "text": "“Several butterfly and moth caterpillars live in pomegranates."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 60,
+   "text": "In Egypt, especially in the Delta, the caterpillar of the blue butterfly <i>Virachola livia</i> <span class=\"cit\">Klug</span>; in India, besides the closely related <i>Virachola isocrates</i> <span class=\"cit\">Fabr.</span>, also <i>Euzophera punicacella</i> <span class=\"cit\">Mo.</span>”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 60,
+   "text": "(Communication of the Imperial Biological Institute for Agriculture and Forestry, by way of the Economic Institute for the Orient, Berlin, October 7, 1918)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 61,
+   "text": "In order of size there follow one another pulses, olives, nuts and pomegranates <span class=\"cit\">(Berakhot 41b, Rashi)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 61,
+   "text": "In a longer series: mustard, sesame, pepper, hazelnuts, walnuts, pomegranates and etrog <span class=\"cit\">(Yerushalmi Nazir 1 (51c, line 27); Bavli Nazir 8a)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 87,
+   "para": 61,
+   "text": "In order of hardness: barley, wheat, pomegranates, dates, figs, olives, grapes <span class=\"cit\">(Tosefta Bikkurim 2 (p. 101); Schwarz, <i>Tosefta</i>, p. 428)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 62,
+   "text": "[p. 88] The size of the pomegranates varied; there were small ones, קטן, דק, large ones, גדול, גס, and medium ones, בינוני <span class=\"cit\">(Mishnah Kelim 17:5; Tosefta Terumot 2 [3] (p. 28, line 31))</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 62,
+   "text": "There were also various kinds of pomegranates."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 62,
+   "text": "Tosefta Terumot 2 <span class=\"cit\">(p. 27, line 3)</span> (Tosefta Maaser Sheni 2 <span class=\"cit\">(p. 88, line 18)</span> is deleted by <span class=\"cit\">Schwarz, <i>Tosefta</i>, p. 354</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 63,
+   "text": "There are sour, tart, sour-sweet and sweet pomegranates <span class=\"cit\">(Barhebraeus, <i>List</i>, no. 223, from Galen; Pliny 13.34, 23.57)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 63,
+   "text": "Sour ones become sweet if henna seed, cucumber seed and cold water are brought to the roots <span class=\"cit\">(Duran, <i>Magen Avot</i>, fol. 36a, line 39)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 63,
+   "text": "Nuwairī too reports on sour and sweet pomegranates <span class=\"cit\">(E. Wiedemann, <i>Beiträge</i>, no. 51, p. 166)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 63,
+   "text": "Sour pomegranates cause forgetfulness <span class=\"cit\">(<i>Berliner-Festschrift</i>, p. 5)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 64,
+   "text": "[Kayser, <span class=\"cit\"><i>Causa Causarum</i>, p. 203, line 13</span>, mentions pomegranates, namely sweet and sour ones, tender ones and ܓܘܪ̈ܓܡܢܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 64,
+   "text": "He translates “grainy” or “stony,” which is guessed from ܓܪܡܐ [bone, kernel]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 64,
+   "text": "The word is not a kind of fruit <span class=\"cit\">(Brockelmann, p. 62)</span> but an adjective."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 64,
+   "text": "Nöldeke.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 65,
+   "text": "Sweet pomegranates: Syriac ܪ̄̈ ܚܠܝ̈ܐ is Sergius’s literal translation of <i>glykysidē</i> = peony <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>; Payne Smith, cols. 727, 2972, 3867)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 65,
+   "text": "Arabic ر̄ الحلو, <span class=\"cit\">Steinschneider, <i>Heilmittelnamen der Araber</i>, no. 898</span>, sweet pomegranates."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 66,
+   "text": "<i>Syriac.</i>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 66,
+   "text": "Kinds: 1. ܪ̄ ܕܒܪܩܘܩܝܐ [apricot pomegranate] is treated under the apricots,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 67,
+   "text": "2. ܪ̄ ܕܫܥܠܐ [cough pomegranate] under the poppy <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 366)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 68,
+   "text": "3. The cultivated pomegranate, in Galen: ܪ̄ ܕܓܢܬܐ [pomegranate of the garden]; the wild one, ܕܕܒܪܐ [of the wild]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 69,
+   "text": "4. ܪ̄ ܕܕܒܪܐ [wild pomegranate], <i>agria rhoia</i> <span class=\"cit\">(Steinschneider, <i>Heilmittelnamen der Araber</i>, no. 897)</span>. (See, moreover, no. 10 further below, and <i>Calycotome</i>, <span class=\"cit\"><i>Flora</i>, vol. 2, p. 426</span>.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 70,
+   "text": "5. ܪ̄̈ ܗܢܝ̈ܐܐ [pleasant pomegranates], Bar Seroshewai: ر̄ المَزّ [sour-sweet pomegranate]; manuscript F.: ܦܪܝܢܘܢ الر̄ الثمر <span class=\"cit\">(Bar Bahlul, p. 1888)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 71,
+   "text": "6. ܪ̄ ܡܨܪܝܐ [Egyptian pomegranate] or ܪܘܡܢ ܡܨܪܝܢ stands in Sergius’s translation of Galen <span class=\"cit\">(<i>Zeitschrift der Deutschen Morgenländischen Gesellschaft</i> 39, p. 254)</span>, in Barhebraeus, <span class=\"cit\"><i>List</i></span>, and in Gabriel ibn Bukhtīshūʿ <span class=\"cit\">(Bar Bahlul)</span> for <i>balaustion</i> = جلنار [pomegranate blossom]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 71,
+   "text": "<span class=\"cit\">Duval-Berthelot, p. 50 = p. 89</span>: <i>grenade d’Égypte</i> [Egyptian pomegranate]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 71,
+   "text": "Bar Ali and the Huntington manuscript <span class=\"cit\">(in Payne Smith, col. 3867)</span> equate it with (مصرى) جلنار [(Egyptian) pomegranate blossom] and explain: blossom of the wild pomegranate tree: فقاح ر̄ برّى."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 72,
+   "text": "7. Unexplained is the gloss in <span class=\"cit\">Bar Bahlul, p. 135</span>, on ܐܝܡܐܪܝܛܘ. <span class=\"cit\">Payne Smith, col. 156</span>, explains, after the variant of manuscript F.: Emerida, a city of Spain in the Roman Empire: ܐܣܦܢܝܐ ܐܘܟܝܬ ܪܘܡܝܐ [Spain, that is, Roman] من رومى."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 72,
+   "text": "Duval combines it with <i>armeniaka</i>, after the variant of his manuscripts = ܪ̈ܘܡܢܐ ܕܡܢ ܪܗܘܡܐ [pomegranates from Rome] رمّان من روميّة."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 88,
+   "para": 72,
+   "text": "Both explanations are to be rejected."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 73,
+   "text": "[p. 89]^{1}) 8. From <span class=\"cit\">Abu Salt, no. 42</span>, the green pomegranate, הר׳ הירוק (not: Harmon!), and <span class=\"cit\">no. 44</span>, the bitter one, הר׳ המר, “eigridolio,” are to be cited."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 74,
+   "text": "9. From <span class=\"cit\">Steinschneider, <i>Heilmittelnamen der Araber</i>, no. 899</span>: ر̄ صغير [small pomegranate]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 75,
+   "text": "10. ܪ̈ܘܡܢܐ ܕܕܒܪܐ [wild pomegranates] has yet another, quite different meaning."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 75,
+   "text": "Brockelmann, Audo and Brun explain: <i>centaurium</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 75,
+   "text": "That is a misunderstanding."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 75,
+   "text": "In <span class=\"cit\"><i>Aramäische Pflanzennamen</i>, p. 365</span>, I cited: <i>rummane de-dabra</i>, Arabic <i>qilqil</i>, <i>centaurium</i> <span class=\"cit\">(Novaria, p. 138)</span>. But <i>centaurium</i>, as <span class=\"cit\">Elias of Nisibis, p. 26, line 36</span>, shows, belongs to the word immediately before it, ܥܪܒܙܙ, which really is <i>centaurium</i>, whereas to <i>rummane de-dabra</i> belongs Arabic <i>qilqil</i>, as Cardahi too rightly has it: <i>ḥabb el-qilqil</i>, seed of the “wild pomegranate” <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, pp. 177, 365; Bar Bahlul, pp. 436, 703, 1888)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 75,
+   "text": "The equation is also in <span class=\"cit\">Vullers, vol. 1, p. 83</span>, on ارمنين <span class=\"cit\">(Salmasius, <i>Plinianae exercitationes</i>, pp. 925 f.)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 76,
+   "text": "<span class=\"cit\">Ibn al-Bayṭār, vol. 1, p. 26</span>: <i>horminon</i> is <i>not</i> the same as <i>qilqil</i>, <span class=\"cit\">vol. 2, p. 312</span>. [Nöldeke: <i>qilqil</i> as a characteristic plant of the Arabian desert: <span class=\"cit\"><i>Naqāʾiḍ</i>, p. 354, last line = al-Jāḥiẓ, <i>Bayān</i>, vol. 1, p. 199, line 3. Ibn Duraid, <i>Ishtiqāq</i>, p. 182</span>: أَنْتَقَضَ البَرْوَق سودا قلقله: there it is surely the grains of the <i>barwāq</i> that are meant by <i>qilqil</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 76,
+   "text": "The plural <i>qalāqil</i> in a verse of العجّاج [al-ʿAjjāj] in <span class=\"cit\">al-ʿAinī, vol. 3, p. 256, line 12</span> (not in Ahlwardt’s edition): وكل مُمْدٍ يُنْبِت القلاقلا.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 76,
+   "text": "On this I should like to remark that <i>barwāq</i>, as far as I can see, means only <i>Asphodelus</i> <span class=\"cit\">(<i>Flora</i>, vol. 2, p. 156)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 77,
+   "text": "11. Ḥunayn gives <i>qilqil</i> seeds for ܚܪܒܩܩܐ <span class=\"cit\">(Bar Bahlul, p. 771; Payne Smith, col. 1366; Löw, <i>Aramäische Pflanzennamen</i>, p. 177; Audo, s.v.)</span>. —"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 77,
+   "text": "<span class=\"cit\">Bar Ali, no. 4038</span> explains this Syriac word: a thorn bush that is called <i>qilqil</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 77,
+   "text": "When Cardahi adds that it is a tree related to the pomegranate tree, this is only inferred from the gloss treated here under no. 10."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 77,
+   "text": "To me the Syriac <i>ḥarbqaqa</i> is suspect."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 77,
+   "text": "Under <i>rummane de-dabra</i> the glossographers do not know it."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 77,
+   "text": "In spite of the testimony of Bar Ali it is probably corrupted from *ܚܒܩܠܩܠ, *ܚܒܩܐܩܐ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 77,
+   "text": "One should recall the errors established by S. Fraenkel, ܒܪܩܩܐ and רצצא for ܘܪܨܨܐ, and also ܒܪܓܙܬܐ, unmasked by Lagarde <span class=\"cit\">(Payne Smith, col. 584)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 78,
+   "text": "12. What did the Syrians take <i>rummane de-dabra</i> to be?"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 89,
+   "para": 78,
+   "text": "Besides <i>ḥabb el-qilqil</i> it is explained by: مُغاث <span class=\"cit\">(Mowat, p. 257; Bar Bahlul, pp. 1888, 1153)</span>, <i>mughāth</i> root = Adam’s root, ܥܩܪܐ ܕܐܕܡ <span class=\"cit\">(Bar Bahlul, pp. 1153, 1455; Payne Smith, cols. 2219, 2970)</span>; Bar Ali: ܡܪܕܪܘܓ, ܡܪܕܘܓ, ܡܪܕܢܪܘܓ, that is, مردان دارو, <i>remedium virorum</i> [remedy of men] <span class=\"cit\">(S. Fraenkel in Duval, Bar Bahlul, Index, p. 226c)</span> = [p. 90] Adam’s root."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 78,
+   "text": "The seed: ܒܫܕܕܢܓ <span class=\"cit\">(Bar Bahlul, p. 1153)</span> (بسددانه, <span class=\"cit\">Duval, Bar Bahlul, Index, p. 214c</span>), ܒܪܫܫܓܢ <span class=\"cit\">(Bar Bahlul, p. 703)</span>, ܫܫܓܢ <span class=\"cit\">(p. 435)</span>; ܒܪܫܓܢ."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 79,
+   "text": "When <i>mughāth</i> is put for <i>argemōnē</i> <span class=\"cit\">(Bar Bahlul, p. 149; Löw, <i>Aramäische Pflanzennamen</i>, p. 33)</span>, this is miswritten for غافث."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 79,
+   "text": "<i>Moghat</i>: <span class=\"cit\">Forsskål, <i>Descriptiones animalium</i>, p. 153, no. 67. Honigberger, <i>Früchte aus dem Morgenlande</i>, p. 524</span>: oval-leaved cassia, <i>Cassia tora</i> = <i>ḥabb el-qulqul</i>, Turkish <i>mughas</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 79,
+   "text": "<span class=\"cit\">Steinschneider, <i>Heilmittelnamen der Araber</i>, no. 1886</span>: the wild pomegranate tree معاد, read <i>mughāth</i>, <i>grenadier sauvage</i> [wild pomegranate tree] <span class=\"cit\">(Löw, <i>Aramäische Pflanzennamen</i>, pp. 33, 365)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 80,
+   "text": "13. Why <i>Cassia tora</i> should be called wild pomegranate is hard to say."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 80,
+   "text": "There is no striking similarity of any kind."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 80,
+   "text": "Dr. Handel-Mazzetti writes to me about this [December 10, 1912]: “<i>Cassia tora</i> has long, very narrow pods, which can be compared with pomegranates in nothing."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 80,
+   "text": "If the plants can be compared in anything at all, it is the leaves of <i>Punica granatum</i> with the leaflets of <i>C. tora</i>; a distant similarity exists perhaps in the leaves too.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 81,
+   "text": "<i>Cassia tora</i> <span class=\"cit\">L.</span> (frequent in the tropics of both hemispheres: <span class=\"cit\">Engler-Prantl, vol. 3, part 1, p. 159</span>, section <i>Prososperma</i> <span class=\"cit\">Vog.</span> of the genus <i>Cassia</i> <span class=\"cit\">L.</span>, 1. <i>Torae</i> <span class=\"cit\">Benth.</span>), according to <span class=\"cit\">Schweinfurth, pp. 88, 93, 111, 119</span>: <i>ʿashreq</i> عشرق, <i>diger elakbar</i> دجر الاكبر, <i>sunsub</i> سنسب and <i>qolqol</i> قلقل (<i>qolqol</i>, according to <span class=\"cit\">Schweinfurth, p. 111</span>, also <i>C. sophera</i> <span class=\"cit\">L.</span>, <i>Crotalaria retusa</i> <span class=\"cit\">L.</span>; <span class=\"cit\">p. 184</span>, <i>Abrus precatorius</i> <span class=\"cit\">L.</span>)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 81,
+   "text": "<span class=\"cit\">Honigberger, p. 524</span>: <i>ḥabb el-qulqul</i>; <span class=\"cit\">Steinschneider, <i>Heilmittelnamen der Araber</i>, no. 1597; Guigues</span>: <i>qilqil</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 81,
+   "text": "Mowat has both <i>qilqil</i> and <i>qulqul</i>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 82,
+   "text": "14. Misled by a combination of Küchler’s, Harry Holma <span class=\"cit\">(<i>Kleine Beiträge zum assyrischen Lexikon</i>, 1912, p. 82)</span> hits on the completely mistaken idea of looking for <i>Cassia tora</i> in the כסייא דטורי [<i>kasya</i> of the mountains] mentioned in Asaf (<i>kasayya de-ture</i> = τράγος or τράγιον, טראגון)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 83,
+   "text": "Since we have now established the Aramaic name of <i>C. tora</i> as <i>rummane de-dabra</i>, this is impossible."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 83,
+   "text": "[Ascherson, December 2, 1912: “Linnaeus gives in the <i>Flora zeylanica</i>: <i>Tala</i> <i>zeylaniensium</i> [<i>Tala</i> of the people of Ceylon]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 83,
+   "text": "It therefore seems probable to me that the plant is called <i>tora</i> in some South Indian language (Tamil?).”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 83,
+   "text": "According to Dr. Handel-Mazzetti it cannot be seen in Linnaeus where he took the species name <i>tora</i> from.]"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 90,
+   "para": 84,
+   "text": "Asaf <span class=\"cit\">(p. 156, ed. Venetianer)</span> says: ויועיל לעוצרי השתן ויפוצץ האבן [and it helps those who retain urine, and shatters the stone], from <span class=\"cit\">Dioscorides, vol. 1, p. 542, ed. Sprengel; vol. 2, p. 206, ed. Wellmann</span>: τράγιον . . . στραγγουρίαν ἰᾶται καὶ λίθους τοὺς ἐν κύστει θρύπτει [<i>tragion</i> . . . heals strangury and breaks up the stones in the bladder]."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 85,
+   "text": "[p. 91]^{1}) After what has been said I must also take a negative position toward Zimmern <span class=\"cit\">(<i>Akkadische Fremdwörter</i>, p. 57)</span>."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 85,
+   "text": "He says: “Akkadian <i>kasu</i>, written ideographically as ‘kid’ herb, <i>Cassia tora</i>, > Aramaic <i>kasya de-ture</i>, κασσία; to this belongs perhaps, with translation of the ideographic writing, τράγιον.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 86,
+   "text": "15. F. Perles <span class=\"cit\">(<i>Jewish Quarterly Review</i>, 1911, p. 109, cited in Gesenius, 16th ed., p. 716; earlier by letter, May 11, 1910)</span> looks in בלחם הקלקל [with the light bread], Num 21:5, for a plant name in an old broken-plural formation, like <i>aro'er</i> and, according to Hommel <span class=\"cit\">(<i>Orientalistische Literaturzeitung</i>, 1916, p. 82)</span>, שרוחן, Josh 19:6. I cannot agree with this conjecture."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 86,
+   "text": "Neither the meanings of <i>qilqil</i> communicated above from Schweinfurth nor those cited in Dozy, 1. <i>graines cuites</i> [cooked grains], which are said to be eaten in Iraq; 2. <i>qulqulān</i>: <i>Dolichos cuneifolius</i>, give a fitting sense for the passage in Numbers."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 86,
+   "text": "The Targums have hit on the right meaning with קליל [light]; the Samaritan simply keeps the Hebrew word (אקלקל)."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 87,
+   "text": "The pomegranate is crowned at the tip by the upright rim of the calyx."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 87,
+   "text": "Maimonides, on Mishnah Oktzin 2:3, describes this as follows: “On the peel of the pomegranate there is something like a cup."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 87,
+   "text": "It surrounds the head of the pomegranate and has projecting points, like the teeth of a comb."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 87,
+   "text": "From this the cup is called מסרק, the comb."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 87,
+   "text": "If it is peeled off, the seeds do not yet become visible; therefore R. Eleazar [Eliezer] does not regard it as a ‘protector’ of the fruit."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 87,
+   "text": "When the cup has been removed, something like a red nipple remains, which is called פיטמה."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 87,
+   "text": "If this is not cut off down to the root, the seeds still do not become visible."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 87,
+   "text": "The cup bears, even when the fruit is already ripe, saffron-colored, delicate petals; these are called הנץ שלו, ‘its blossom.’”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 88,
+   "text": "From Franz Delitzsch, <span class=\"cit\"><i>Zur Geschichte der jüdischen Poesie</i> (1836, p. 30)</span>, I should like to quote, on account of the pomegranate blossom:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 89,
+   "text": "The beauty of R. Yoḥanan <span class=\"cit\">(Bava Metzia 84a)</span> is described poetically: “R. Yoḥanan said: ‘I am left over from the beautiful ones of Jerusalem.’ Whoever wishes to gain an idea of the beauty of R. Yoḥanan, let him take a silver goblet as it comes still glowing from the casting, and fill it with crimson pomegranate blossoms, and wreathe its rim with a crimson garland of roses, and set it between sun and shade — the rays that it casts are a faint image of the beauty of R. Yoḥanan.”"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 89,
+   "text": "Translation by Franz Delitzsch."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 91,
+   "para": 89,
+   "text": "(See below, p. 98, the corrected translation of the passage.)"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 90,
+   "text": "[p. 92] From a later time, Alḥarizi:{tn:e}"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 91,
+   "text": "Pomegranates red — most fair to see,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 92,
+   "text": "Swayed like ships in the blowing wind;"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 93,
+   "text": "Like little bells the pomegranates stand around,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 94,
+   "text": "Like little bells about the priest’s toes."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 95,
+   "text": "<span class=\"cit\">(<i>Taḥkemoni</i>, fol. 62a.)</span>"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 96,
+   "text": "They look like chests,{tn:f}"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 97,
+   "text": "In which precious things rest,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 98,
+   "text": "Within, pearls press together,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 99,
+   "text": "Prepared for eating."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 100,
+   "text": "Pomegranates red, like maidens’ cheeks,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 101,
+   "text": "From the eye of man they are hidden:"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 102,
+   "text": "Opened — a chest of gold,"
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 103,
+   "text": "In which the pearls are sheltered."
+  },
+  {
+   "type": "body",
+   "marker": "",
+   "page": 92,
+   "para": 104,
+   "text": "<span class=\"cit\">(<i>Taḥkemoni</i>, gate 32, p. 44b.)</span>"
+  }
+ ],
+ "notes": [
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Ῥοΐσκος, explained from ῥῦσις [flowing] = water. <span class=\"cit\">Philo, <i>De vita Mosis</i> 3.12 (vol. 2, p. 153); <i>De monarchia</i> 2.6 (vol. 2, p. 226)</span>; Wis 18:11 [18:24].",
+   "page": 80
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 552)</span>: <b>81</b>: See <span class=\"cit\">vol. 3, p. 515</span>.",
+   "page": 81
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "Num 20:5; Deut 8:18 [8:8]; 1 Sam 14:2; Joel 1:12; Hag 2:19; Song 4:13, 6:11, 7:13.",
+   "page": 82
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "**)",
+   "text": "Exod 28:33 f., 39:24, 26; Num 13:23; 1 Kgs 7:18, 20, 42; 2 Kgs 25:17; Jer 52:22; Song 4:3, 6:7, 8:2; 2 Chr 3:16, 4:13; <span class=\"cit\">Delitzsch on the Song of Songs, p. 104</span>.",
+   "page": 82
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 591)</span>: <b>83</b>, line 13: <i>ramāmu</i> <span class=\"cit\">(F. Perles)</span>.",
+   "page": 83
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "<span class=\"cit\">Salfeld, <i>Hohelied</i>, p. 133</span>, from the Karaite Jacob b. Reuben <span class=\"cit\">(about 1099; <i>Jewish Encyclopedia</i>, vol. 8, p. 41; Steinschneider, <i>Sifrut Yisrael</i>, p. 171)</span>.",
+   "page": 83
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 553)</span>: <b>85</b>: <i>umm er-rummān</i>, <i>brummāna</i>. <span class=\"cit\">Keimer, vol. 1, p. 105.</span> — Line 14: See <span class=\"cit\">vol. 3, p. 515</span>. — Line 26: Samuel Gallico: <span class=\"cit\"><i>Revue des Études Juives</i> 80, p. 73</span>. <i>Pardes Rimmonei ha-Ḥokhmah</i> [Orchard of the Pomegranates of Wisdom] by Jacob b. Eleazar <span class=\"cit\">(<i>Ha-Tzofeh</i> 11, p. 96)</span>. — רמן in Aramaic inscriptions: <span class=\"cit\">Lidzbarski, <i>Handbuch</i>, in the glossary, s.v.</span> Name of a god <span class=\"cit\">(Horovitz)</span>.",
+   "page": 85
+  },
+  {
+   "type": "footnote",
+   "kind": "footnote",
+   "marker": "*)",
+   "text": "The variety of pomegranate intended for the prince’s treasury: <i>khazāʾinī</i> [of the treasuries] <span class=\"cit\">(E. Wiedemann, <i>Beiträge</i>, no. 51, p. 182, n.)</span>.",
+   "page": 85
+  },
+  {
+   "type": "footnote",
+   "kind": "correction",
+   "marker": "^{1})",
+   "text": "Correction <span class=\"cit\">(vol. 4, p. 591)</span>: <b>86</b>, line 8: for Sanskrit read Persian <span class=\"cit\">(Horovitz)</span>.",
+   "page": 86
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 553)</span>: <b>87</b>, line 26: הה: in Palestine <i>Virachola livia</i> <span class=\"cit\">Klug</span>, in Mesopotamia <i>Euzophera punicacella</i>: <span class=\"cit\"><i>Luncz-Gedenkbuch</i>, p. 313</span>. — Line 10 from the bottom: <i>Carpophilus hemipterus</i> <span class=\"cit\">F.</span> var. <i>luridus</i> <span class=\"cit\">Murray (Aharoni, <i>Yedi'ot</i> 2, p. 60)</span>.",
+   "page": 87
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 553)</span>: <b>89</b>, line 17: See <span class=\"cit\">vol. 3, p. 519</span>. — Line 4 from the bottom: <i>mughāt hindī</i> [Indian <i>mughāt</i>], root of <i>Glossostemon bruguieri</i> <span class=\"cit\">DC.</span>: <span class=\"cit\">Meyerhof, p. 136</span>, and the note there!",
+   "page": 89
+  },
+  {
+   "type": "footnote",
+   "kind": "addendum",
+   "marker": "^{1})",
+   "text": "Addendum <span class=\"cit\">(vol. 4, p. 553)</span>: <b>91</b>, line 15 from the bottom: The ripe fruit never bears petals: <span class=\"cit\">Dalman</span>.",
+   "page": 91
+  }
+ ],
+ "warnings": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "In the addenda to this volume (p. 515) Löw refers, for <i>rummān</i> in pre-Islamic poetry, to Horovitz, <i>Paradies</i>, p. 9."
+  },
+  {
+   "id": "b",
+   "text": "So in the print; probably the pilgrim Felix Fabri is meant, a Dominican of Ulm."
+  },
+  {
+   "id": "c",
+   "text": "In the addenda to this volume (p. 515) Löw adds that J. J. Hess has shown that <i>rīm</i> is not the oryx (<i>Zeitschrift für die alttestamentliche Wissenschaft</i> 35, 1915, p. 121)."
+  },
+  {
+   "id": "d",
+   "text": "The printed Tosefta has בצד, “beside,” a felled block of a sycamore."
+  },
+  {
+   "id": "e",
+   "text": "The lines stand in gate 49 of the <i>Taḥkemoni</i>. The Hebrew speaks of the pomegranate tree, “fair to look on and ruddy, which sways in every wind like a reed”; the ships and the priest’s toes belong to the German verse."
+  },
+  {
+   "id": "f",
+   "text": "In gate 32 the lines are divided between two speakers: the old man speaks of the chests, the youth of the maidens’ cheeks, and the old man answers with the chest of gold and the pearls."
+  }
+ ],
+ "meta": {
+  "source": "itkin",
+  "itkin_editor": "Igor Mendel Itkin",
+  "itkin_title": "Immanuel Löw, Die Flora der Juden – digital edition",
+  "itkin_version": "1.0.0",
+  "itkin_year": 2026,
+  "itkin_doi": "10.5281/zenodo.24701838",
+  "itkin_repo": "https://github.com/mitkin89/loew-flora-der-juden",
+  "itkin_commit": "4a7f713",
+  "itkin_licence": "CC BY 4.0",
+  "vol": "III",
+  "section": 8701,
+  "title": "Punicaceae",
+  "pages": [
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113
+  ],
+  "itkin_srefs_count": 170,
+  "scan_checked": false,
+  "layout": "paragraphs = Löw's paragraphs (Itkin's paragraph and <br> breaks, not checked on the scans); segments = aligned sentence pairs",
+  "rules": "v7",
+  "translator": "English translation by Claude (Anthropic); a second Claude instance compared each piece with the German"
+ }
+}
