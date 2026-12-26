@@ -1562,11 +1562,11 @@ def plant_names_html(places: dict, table: dict) -> str:
 <main class="index">
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All sections</a> · Latin plant names</span></nav>
 <h1>Latin plant names</h1>
-<p class="lede">The {len(places):,} names of species, as Löw writes them, in the English of the chapters done so far.
+<p class="lede">The {sum(" " in n for n in places):,} names of species and {sum(" " not in n for n in places):,} names of genera, as Löw writes them, in the English of the chapters done so far.
 Algae, fungi and lichens are included. A name with a short genus (<i>A. acaulis</i>) stands here under the full name (<i>Alcea acaulis</i>).
 The list is made by a script and grows with the translation.</p>
 <p>A name links to its page in <a href="https://species.wikimedia.org/">Wikispecies</a>, or in <a href="https://www.worldfloraonline.org/">World Flora Online</a>
-where Wikispecies has none. Many names have changed since Löw's time: such a page leads to the name used today. A chapter link goes to the first place of the name in the chapter.</p>
+where Wikispecies has none. A genus stands in the list only where Löw names it alone (<i>Alcea</i>). Many names have changed since Löw's time: such a page leads to the name used today. A chapter link goes to the first place of the name in the chapter.</p>
 <input id="filter" type="search" placeholder="Filter, e.g. Crataegus or Rosaceae" aria-label="Filter">
 {species.body(places, table)}
 </main>"""

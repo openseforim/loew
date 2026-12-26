@@ -4,6 +4,8 @@ data/species.json: name as printed -> [full name, link]. The link is Wikispecies
 for the name; it always goes to a page for Löw's own name (which leads to the name used today), never to a name guessed by a script.
 data/short-names.json: chapter -> {"A. acaulis": "Alcea acaulis"}: the full name where Löw shortens the genus. Made by a script: Löw names the
 genus in the same chapter, and the plant list of World Flora Online has the species in it; doubtful cases are left out.
+data/genera.json: genus -> [genus, link], for a genus that stands alone (Alcea); only genera with a plant page in Wikispecies. Left out by hand:
+words that are something else in Löw's text (Nardus is nard, Aulax a gall wasp). A capital species name ("— Murex L.", "var. Limon") gets no link.
 link() works on a finished page: the first place of each name in its English gets an id and, where there is one, the link.
 """
 import html
@@ -15,9 +17,12 @@ ROOT = Path(__file__).resolve().parent.parent
 _CELL = re.compile(r'<(p|div) class="en"[^>]*>.*?</\1>', re.S)
 _NAME = re.compile(r"<i>((?:\d+\. ?)?([A-Z][a-zë]{2,}|[A-Z][a-z]{0,3}\.) ([A-Za-zë][a-zë-]{2,})\b[^<]*)</i>")
 
+_GENUS = re.compile(r"<i>([A-Z][a-zë]{2,})</i>")
+_PART = re.compile(r"(?:[—–] ?\*?|[A-Z][a-zë]+ \*|\bPrunus|\bvar\.|\bv\.|\bssp\.|\bsubsp\.|\b[a-eα-ε]\.?)\s*$")  # before a word that is only a part of a name
+
 
 def load() -> dict:
-    return json.loads((ROOT / "data" / "species.json").read_text(encoding="utf-8"))
+    return {k: v for f in ("species", "genera") for k, v in json.loads((ROOT / "data" / f"{f}.json").read_text(encoding="utf-8")).items()}
 
 
 def load_short() -> dict:
@@ -51,7 +56,17 @@ def link(page: str, table: dict, short: dict) -> tuple[str, list[str]]:
             full = f"{rec[0]} · " if cut else ""
             text = f'<a class="sp" href="{html.escape(rec[1], quote=True)}" title="{full}{site(rec[1])}">{text}</a>'
         return f'<i id="{anchor(rec[0])}">{text}</i>'
-    return _CELL.sub(lambda c: _NAME.sub(one, c.group(0)), page), found
+
+    def genus(m: re.Match) -> str:
+        rec, before = table.get(m.group(1)), m.string[:m.start()]
+        if not rec or rec[0] in found or before.rfind("<a ") > before.rfind("</a>") or before.rfind('<span class="cit">') > before.rfind("</span>"):
+            return m.group(0)
+        if _PART.search(re.sub(r"<[^>]+>", "", before[-200:])):
+            return m.group(0)
+        found.append(rec[0])
+        return (f'<i id="{anchor(rec[0])}"><a class="sp" href="{html.escape(rec[1], quote=True)}" title="Genus {rec[0]} · {site(rec[1])}">'
+                f'{m.group(1)}</a></i>')
+    return _CELL.sub(lambda c: _GENUS.sub(genus, _NAME.sub(one, c.group(0))), page), found
 
 
 def body(places: dict, table: dict) -> str:
