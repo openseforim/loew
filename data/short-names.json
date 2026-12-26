@@ -304,11 +304,11 @@
   "S. foetida": "Salsola foetida",
   "S. glabra": "Spinacia glabra",
   "S. herbacea": "Salicornia herbacea",
-  "S. hortensis": "Suaeda hortensis",
+  "S. hortensis": "Schanginia hortensis",
   "S. inermis": "Salsola inermis",
   "S. kali": "Salsola kali",
   "S. longifolia": "Salsola longifolia",
-  "S. maritima": "Salsola maritima",
+  "S. maritima": "Suaeda maritima",
   "S. mollis": "Salsola mollis",
   "S. oleracea": "Spinacia oleracea",
   "S. rigida": "Salsola rigida",
@@ -316,7 +316,7 @@
   "S. spissa": "Salsola spissa",
   "S. tetragona": "Salsola tetragona",
   "S. tetrandra": "Spinacia tetrandra",
-  "S. vera": "Salsola vera",
+  "S. vera": "Suaeda vera",
   "S. volkensii": "Salsola volkensii",
   "S. zygophylla": "Salsola zygophylla"
  },
@@ -1682,7 +1682,7 @@
  "ii-malvaceae": {
   "A. acaulis": "Alcea acaulis",
   "A. aegyptiaca": "Alcea aegyptiaca",
-  "A. angulata": "Alcea angulata",
+  "A. angulata": "Althaea angulata",
   "A. apterocarpa": "Alcea apterocarpa",
   "A. armeniaca": "Althaea armeniaca",
   "A. bidentatum": "Abutilon bidentatum",
@@ -2027,7 +2027,7 @@
   "C. deodara": "Cedrus deodara",
   "C. horizontalis": "Cupressus horizontalis",
   "C. libani": "Cedrus libani",
-  "C. torulosa": "Cedrus torulosa",
+  "C. torulosa": "Cupressus torulosa",
   "J. phoenicea": "Juniperus phoenicea",
   "P. abies": "Pinus abies",
   "P. balsamea": "Pinus balsamea"
@@ -2205,8 +2205,8 @@
   "P. orientalis": "Prunus orientalis"
  },
  "iii-rosaceae-3": {
-  "C. prostrata": "Cassia prostrata",
-  "C. tortuosa": "Cassia tortuosa",
+  "C. prostrata": "Cerasus prostrata",
+  "C. tortuosa": "Cerasus tortuosa",
   "P. cerasia": "Prunus cerasia",
   "P. domestica": "Prunus domestica",
   "P. insititia": "Prunus insititia",

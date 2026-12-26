@@ -120,16 +120,18 @@ table.abbr td:first-child{white-space:nowrap;font-weight:600}
 .tablewrap{overflow-x:auto}
 .bgnote table.abbr td:first-child{white-space:normal}
 .letters a{display:inline-block;padding:.15rem .45rem}
-table.plants td:first-child{white-space:normal;font-weight:400;width:15rem}
+table.abbr.plants td:first-child{font-weight:400;color:var(--muted);font-size:.8rem}
 main a.sp{color:inherit;text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:.2em}
 main a.sp:hover,main a.sp:focus-visible{color:var(--accent);text-decoration-style:solid}
-main.index.wide{max-width:1200px}table.plants{table-layout:fixed}
-table.plants th:nth-child(1){width:19%}table.plants th:nth-child(n+2):nth-child(-n+5){width:12.5%}
-table.plants bdi{display:inline-block}
+main.index.wide{max-width:1280px}table.plants{table-layout:fixed}
+table.plants th:nth-child(1){width:4%}table.plants th:nth-child(2){width:17%}table.plants th:nth-child(3){width:14%}table.plants th:nth-child(4){width:23%}
+.wide .tablewrap{overflow:visible}table.plants th{position:sticky;top:var(--plants-top,0px);z-index:2;background:var(--bg);box-shadow:inset 0 -1px 0 var(--line)}
+table.plants tr.z td{background:color-mix(in srgb,var(--fg) 5%,transparent)}
+table.plants .ws{display:inline-block;max-width:100%;text-align:left;vertical-align:top}
 @media (max-width:760px){.nm td[data-l]::before{content:attr(data-l) " ";color:var(--muted);font-size:.8rem}
 table.plants,table.plants tbody,table.plants tr{display:block;width:100%}table.plants thead{display:none}
 table.plants tr{border-bottom:1px solid var(--line);padding:.4rem 0}
-table.plants td,table.abbr.plants td:nth-child(3){display:block;border:0;padding:.08rem 0;width:auto}table.plants td:empty{display:none!important}}
+table.plants td,table.abbr.plants td:nth-child(3){display:block;border:0;padding:.08rem 0;width:auto}table.plants tr.z{background:color-mix(in srgb,var(--fg) 5%,transparent)}table.plants tr.z td{background:none}table.plants tr{box-sizing:border-box;padding-left:.4rem;padding-right:.4rem}table.abbr.plants td.no{float:right}table.plants td:empty{display:none!important}}
 .bgnote table.abbr td:nth-child(3),.bgnote table.abbr th:nth-child(3){display:table-cell}
 footer{max-width:1200px;margin:2rem auto;padding:1rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 @media (max-width:760px){body{font-size:16px}main.doc .row{grid-template-columns:1fr;gap:0}main.doc .cell.de{border-bottom:1px dashed var(--line)}table.abbr td:nth-child(3),table.abbr th:nth-child(3){display:none}}

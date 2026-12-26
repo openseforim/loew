@@ -6,6 +6,7 @@ data/short-names.json: chapter -> {"A. acaulis": "Alcea acaulis"}: the full name
 genus in the same chapter, and the plant list of World Flora Online has the species in it; doubtful cases are left out.
 data/genera.json: genus -> [genus, link], for a genus that stands alone (Alcea); only genera with a plant page in Wikispecies. Left out by hand:
 words that are something else in Löw's text (Nardus is nard, Aulax a gall wasp). A capital species name ("— Murex L.", "var. Limon") gets no link.
+data/english-names.json: Latin name -> English name, for the page of plant names only; our addition, not Löw's.
 data/plant-names.json: the Hebrew, Aramaic, Syriac and Arabic names beside the Latin ones (scripts/plant_names.py).
 link() works on a finished page: the first place of each name in its English gets an id and, where there is one, the link.
 """
@@ -77,6 +78,10 @@ def load_names() -> dict:
     return json.loads((ROOT / "data" / "plant-names.json").read_text(encoding="utf-8"))
 
 
+def load_english() -> dict:
+    return json.loads((ROOT / "data" / "english-names.json").read_text(encoding="utf-8"))
+
+
 def names_note() -> str:
     names = load_names()
     n = sum(len(ws) for r in names.values() for ws in r.values())
@@ -89,14 +94,16 @@ def body(places: dict, table: dict) -> str:
     """places: full name -> [(slug, chapter title), ...]. The list by letter."""
     url = {full: u for full, u in table.values()}
     names_of = load_names()
-    lost = [n for n in names_of if n not in places]
+    english = load_english()
+    lost = [n for n in (*names_of, *english) if n not in places]
     if lost:
-        raise SystemExit(f"data/plant-names.json: not in the list of Latin names (run scripts/plant_names.py): {lost}")
+        raise SystemExit(f"data/plant-names.json or english-names.json: not in the list of Latin names (run scripts/plant_names.py): {lost}")
     letters: dict[str, list[str]] = {}
     for n in sorted(places, key=str.casefold):
         letters.setdefault(n[0], []).append(n)
     out = ['<nav class="letters" aria-label="Letters">'
            + " ".join(f'<a href="#letter-{k}">{k}</a>' for k in letters) + "</nav>"]
+    no = 0
     for k, names in letters.items():
         rows = []
         for n in names:
@@ -105,9 +112,11 @@ def body(places: dict, table: dict) -> str:
                 name = f'<a href="{html.escape(url[n], quote=True)}" title="{site(url[n])}">{name}</a>'
             ch = "; ".join(f'<a href="{s}.html#{anchor(n)}">{html.escape(t)}</a>' for s, t in places[n])
             own = names_of.get(n, {})
-            cells = "".join(f'<td data-l="{lab}">' + ", ".join(f'<bdi class="{c}" lang="{k}" dir="rtl">{html.escape(w)}</bdi>' for w in own[k]) + "</td>"
+            no += 1
+            cls = " ".join(c for c, on in (("nm", own), ("z", len(rows) % 2)) if on)
+            cells = "".join(f'<td data-l="{lab}"><span class="ws" dir="rtl">' + ", ".join(f'<bdi class="{c}" lang="{k}" dir="rtl">{html.escape(w)}</bdi>' for w in own[k]) + "</span></td>"
                             if own.get(k) else "<td></td>" for k, lab, c in LANGS)
-            rows.append(f'<tr{" class=nm" if own else ""}><td>{name}</td>{cells}<td>{ch}</td></tr>')
-        out.append(f'<h2 id="letter-{k}">{k}</h2><div class="tablewrap"><table class="abbr plants"><thead><tr><th>Latin name</th>'
-                   + "".join(f"<th>{lab}</th>" for _, lab, _ in LANGS) + f'<th>Chapters</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
+            rows.append(f'<tr{f' class="{cls}"' if cls else ""}><td class="no">{no}</td><td>{name}</td><td>{html.escape(english.get(n, ""))}</td><td>{ch}</td>{cells}</tr>')
+        out.append(f'<h2 id="letter-{k}">{k}</h2><div class="tablewrap"><table class="abbr plants"><thead><tr><th>No.</th><th>Latin name</th><th>English name</th><th>Chapters</th>'
+                   + "".join(f"<th>{lab}</th>" for _, lab, _ in LANGS) + f'</tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
     return "\n".join(out)

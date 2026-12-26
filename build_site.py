@@ -1426,7 +1426,7 @@ def index_html() -> str:
 <h1>Immanuel Löw, <i>Die Flora der Juden</i></h1>
 <p class="sub">The plants of Jewish literature (1924–34), in German with an English translation</p>
 <p class="about-link"><a href="background.html">Background for the reader →</a></p>
-<p class="about-link"><a href="plant-names.html">Plant names: Latin, with Hebrew, Aramaic, Syriac and Arabic →</a></p>
+<p class="about-link"><a href="plant-names.html">Plant names: Latin and English, with Hebrew, Aramaic, Syriac and Arabic →</a></p>
 {contents}
 <details class="os-edition"><summary>About this edition: the book and the method</summary>
 <p class="lede">Vienna and Leipzig, 1924–34, four volumes in five: the standard reference on plants in
@@ -1595,16 +1595,18 @@ table.abbr td:first-child{white-space:nowrap;font-weight:600}
 .tablewrap{overflow-x:auto}
 .bgnote table.abbr td:first-child{white-space:normal}
 .letters a{display:inline-block;padding:.15rem .45rem}
-table.plants td:first-child{white-space:normal;font-weight:400;width:15rem}
+table.abbr.plants td:first-child{font-weight:400;color:var(--muted);font-size:.8rem}
 main a.sp{color:inherit;text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:.2em}
 main a.sp:hover,main a.sp:focus-visible{color:var(--accent);text-decoration-style:solid}
-main.index.wide{max-width:1200px}table.plants{table-layout:fixed}
-table.plants th:nth-child(1){width:19%}table.plants th:nth-child(n+2):nth-child(-n+5){width:12.5%}
-table.plants bdi{display:inline-block}
+main.index.wide{max-width:1280px}table.plants{table-layout:fixed}
+table.plants th:nth-child(1){width:4%}table.plants th:nth-child(2){width:17%}table.plants th:nth-child(3){width:14%}table.plants th:nth-child(4){width:23%}
+.wide .tablewrap{overflow:visible}table.plants th{position:sticky;top:var(--plants-top,0px);z-index:2;background:var(--bg);box-shadow:inset 0 -1px 0 var(--line)}
+table.plants tr.z td{background:color-mix(in srgb,var(--fg) 5%,transparent)}
+table.plants .ws{display:inline-block;max-width:100%;text-align:left;vertical-align:top}
 @media (max-width:760px){.nm td[data-l]::before{content:attr(data-l) " ";color:var(--muted);font-size:.8rem}
 table.plants,table.plants tbody,table.plants tr{display:block;width:100%}table.plants thead{display:none}
 table.plants tr{border-bottom:1px solid var(--line);padding:.4rem 0}
-table.plants td,table.abbr.plants td:nth-child(3){display:block;border:0;padding:.08rem 0;width:auto}table.plants td:empty{display:none!important}}
+table.plants td,table.abbr.plants td:nth-child(3){display:block;border:0;padding:.08rem 0;width:auto}table.plants tr.z{background:color-mix(in srgb,var(--fg) 5%,transparent)}table.plants tr.z td{background:none}table.plants tr{box-sizing:border-box;padding-left:.4rem;padding-right:.4rem}table.abbr.plants td.no{float:right}table.plants td:empty{display:none!important}}
 .bgnote table.abbr td:nth-child(3),.bgnote table.abbr th:nth-child(3){display:table-cell}
 footer{max-width:1200px;margin:2rem auto;padding:1rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 @media (max-width:760px){body{font-size:16px}main.doc .row{grid-template-columns:1fr;gap:0}main.doc .cell.de{border-bottom:1px dashed var(--line)}table.abbr td:nth-child(3),table.abbr th:nth-child(3){display:none}}
@@ -1619,6 +1621,11 @@ JS = """(function(){
     var apply=function(){document.body.classList.toggle(cls, box.checked); store.set(key, box.checked?'1':'0');};
     box.addEventListener('change', apply); apply();
   });
+  if(document.querySelector('table.plants')){  // the column headings stay under the bars that float at the top
+    var top=function(){var h=0; document.querySelectorAll('.os-strip,header').forEach(function(e){
+      var p=getComputedStyle(e).position; if(p==='fixed'||p==='sticky') h=Math.max(h,(parseFloat(getComputedStyle(e).top)||0)+e.offsetHeight);});
+      document.documentElement.style.setProperty('--plants-top',h+'px');};
+    top(); addEventListener('load',top); addEventListener('resize',top);}
   var f=document.getElementById('filter');
   var only=document.getElementById('with-names'), bare=function(s){  // letters without points, so that a plain word finds a pointed one
     return s.normalize('NFD').replace(/[\\u0591-\\u05BD\\u05BF-\\u05C7\\u064B-\\u0652\\u0670\\u0730-\\u074A\\u0308\\u0304]/g,'').normalize('NFC').toLowerCase();};
@@ -1627,7 +1634,7 @@ JS = """(function(){
       if(tr.bare===undefined) tr.bare=bare(tr.textContent);
       tr.style.display = tr.bare.indexOf(q)>=0 && !(only&&only.checked&&!tr.classList.contains('nm')) ? '' : 'none';});
     document.querySelectorAll('table.plants').forEach(function(t){  // a letter with no row left is hidden with its heading
-      var box=t.parentNode, on=[].some.call(t.tBodies[0].rows,function(r){return r.style.display!=='none'});
+      var box=t.parentNode, on=0; [].forEach.call(t.tBodies[0].rows,function(r){if(r.style.display!=='none') r.classList.toggle('z',on++%2===1);});
       box.style.display=box.previousElementSibling.style.display=on?'':'none';});};
     f.addEventListener('input',run); if(only) only.addEventListener('change',run);}
 })();
@@ -1661,14 +1668,15 @@ def plant_names_html(places: dict, table: dict) -> str:
 <p class="lede">The {sum(" " in n for n in places):,} names of species and {sum(" " not in n for n in places):,} names of genera, as Löw writes them, in the English of the chapters.
 Algae, fungi and lichens are included. A name with a short genus (<i>A. acaulis</i>) stands here under the full name (<i>Alcea acaulis</i>).
 The list is made by a script.</p>
-{species.names_note()}<p>A name links to its page in <a href="https://species.wikimedia.org/">Wikispecies</a>, or in <a href="https://www.worldfloraonline.org/">World Flora Online</a>
+{species.names_note()}<p>The English names are our addition. A plant without an established English name has none here.</p>
+<p>A name links to its page in <a href="https://species.wikimedia.org/">Wikispecies</a>, or in <a href="https://www.worldfloraonline.org/">World Flora Online</a>
 where Wikispecies has none. A genus stands in the list only where Löw names it alone (<i>Alcea</i>). Many names have changed since Löw's time: such a page leads to the name used today. A chapter link goes to the first place of the name in the chapter.</p>
-<input id="filter" type="search" placeholder="Filter, e.g. Crataegus, Rosaceae, שום or ثوم" aria-label="Filter">
+<input id="filter" type="search" placeholder="Filter, e.g. Crataegus, garlic, Rosaceae, שום or ثوم" aria-label="Filter">
 <div class="toggles"><label><input type="checkbox" id="with-names"> Only plants with Hebrew, Aramaic, Syriac or Arabic names</label></div>
 {species.body(places, table)}
 </main>"""
     return page_html("Plant names · Löw, Flora der Juden", body,
-                     "The plant names in Immanuel Löw's Flora der Juden: Latin, with Hebrew, Aramaic, Syriac and Arabic names, links to species databases and to the chapters")
+                     "The plant names in Immanuel Löw's Flora der Juden: Latin and English, with Hebrew, Aramaic, Syriac and Arabic names, links to species databases and to the chapters")
 
 
 def main():
