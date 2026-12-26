@@ -7,11 +7,15 @@ and English side by side, and a searchable abbreviation table. Built only from f
 no model calls. Scans are shown from Frankfurt's IIIF server.
 """
 
+import difflib
 import html
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
+
+from oskit import translit
 
 import fetch
 import translate as T
@@ -637,6 +641,15 @@ def page_label(key) -> str:
     return f"unnumbered (scan {int(key[4:])})" if key.startswith("scan") else f"p.&nbsp;{key}"
 
 
+def is_translit(bracket: str, tr: str, cls: str) -> bool:
+    """Is the bracket behind a foreign word its transliteration (and not its sense)?"""
+    def plain(s: str) -> str:
+        s = "".join(c for c in unicodedata.normalize("NFD", s.lower()) if c.isalpha())
+        return re.sub("[aeiou]", "", s) if cls == "ara" else s
+    a, b = plain(bracket), plain(tr)
+    return bool(a and b) and difflib.SequenceMatcher(None, a, b).ratio() >= (0.8 if cls == "ara" else 0.9)
+
+
 def script_class(run: str) -> str:
     c = ord(run[0])
     if 0x0370 <= c <= 0x03FF or 0x1F00 <= c <= 0x1FFF:
@@ -691,17 +704,15 @@ def inline(text: str, page: int, ctx: dict) -> str:
         cls = script_class(m.group(1))
         direction = "ltr" if cls == "grc" else "rtl"
         out = f'<bdi class="{cls}" dir="{direction}">{m.group(1)}</bdi>'
-        br = m.group(3)
-        # a bracket is a transliteration only where the rules add one: Syriac -> Hebrew letters,
-        # Arabic/Greek -> Latin. Any other bracket (e.g. Löw's own "[בית]") stays text.
-        is_tr = br and ((cls == "syc" and re.match(r"[א-ת]", br)) or
-                        (cls in ("ara", "grc") and re.match(r"[A-Za-zʾʿĀ-ž(]", br)))
-        if br and not is_tr:
-            return out + " [" + RUN.sub(run, br) + "]"
+        br, tr = m.group(3), translit.translit(m.group(1))
+        # a bracket behind the word is its sense and stays text ("ἀκανθῶν [of thorns]"); only a bracket that
+        # is itself the transliteration (first pages of 2026) becomes the form that shows on pointing or a tap
+        if br and is_translit(br, tr, cls):
+            tr, br = re.sub(r"<[^>]+>|&lt;/?i&gt;", "", br), None
+        if tr:
+            out = f'<span class="nl" data-tr="{html.escape(html.unescape(tr), quote=True)}" tabindex="-1">{out}</span>'
         if br:
-            tr = html.escape(m.group(3), quote=True)
-            out = (f'<span class="nl" data-tr="{tr}" tabindex="0">{out}</span>'
-                   f'<span class="tr"> [{m.group(3)}]</span>')
+            out += " [" + RUN.sub(run, br) + "]"
         return out
     s = RUN.sub(run, s)
     s = EXPANSION.sub(lambda m: f'<abbr title="{html.escape(m.group(2), quote=True)}">{m.group(1)}</abbr>'
@@ -1305,6 +1316,7 @@ def index_html() -> str:
 <main class="index">
 <h1>Immanuel Löw, <i>Die Flora der Juden</i></h1>
 <p class="sub">The plants of Jewish literature (1924–34), in German with an English translation</p>
+<p class="about-link"><a href="background.html">Background for the reader →</a></p>
 {contents}
 <details class="os-edition"><summary>About this edition: the book and the method</summary>
 <p class="lede">Vienna and Leipzig, 1924–34, four volumes in five: the standard reference on plants in
@@ -1457,8 +1469,7 @@ h2#notes{margin-top:2rem}
 bdi.heb{font-family:"Noto Serif Hebrew",serif;font-size:1.08em}
 bdi.syc{font-family:"Noto Sans Syriac",sans-serif;font-size:1.08em}
 bdi.ara{font-family:"Noto Naskh Arabic",serif;font-size:1.05em}
-.nl{border-bottom:1px dotted var(--muted);cursor:help;position:relative}
-.nl:hover::after,.nl:focus::after{content:attr(data-tr);position:absolute;left:0;top:1.6em;background:var(--fg);color:var(--bg);font:14px/1.3 "Noto Serif",serif;padding:.2rem .45rem;border-radius:4px;white-space:nowrap;z-index:2}
+/*TRANSLIT*/
 abbr{text-decoration:underline dotted var(--muted);cursor:help}
 .exp,.tr{display:none;color:var(--muted)}
 .cn{color:var(--muted);font-size:.92em}
@@ -1472,6 +1483,9 @@ input#filter{width:100%;padding:.5rem .7rem;font:inherit;border:1px solid var(--
 table.abbr{width:100%;border-collapse:collapse;font-size:.92rem}
 table.abbr th,table.abbr td{text-align:left;vertical-align:top;padding:.35rem .5rem;border-bottom:1px solid var(--line)}
 table.abbr td:first-child{white-space:nowrap;font-weight:600}
+.tablewrap{overflow-x:auto}
+.bgnote table.abbr td:first-child{white-space:normal}
+.bgnote table.abbr td:nth-child(3),.bgnote table.abbr th:nth-child(3){display:table-cell}
 footer{max-width:1200px;margin:2rem auto;padding:1rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 @media (max-width:760px){body{font-size:16px}main.doc .row{grid-template-columns:1fr;gap:0}main.doc .cell.de{border-bottom:1px dashed var(--line)}table.abbr td:nth-child(3),table.abbr th:nth-child(3){display:none}}
 """
@@ -1493,14 +1507,33 @@ JS = """(function(){
 """
 
 
+def background_html() -> str:
+    """docs/background.html from BACKGROUND.md (its first '# ' line is replaced by the page's h1)."""
+    import markdown  # comes with the build kit
+    md = re.sub(r"^# .*\n", "", (ROOT / "BACKGROUND.md").read_text(encoding="utf-8"), count=1)
+    text = markdown.markdown(md, extensions=["extra", "sane_lists"])
+    text = text.replace("<table>", '<div class="tablewrap"><table class="abbr">').replace("</table>", "</table></div>")
+    body = f"""{header("background.html")}
+<main class="index">
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All sections</a> · Background</span></nav>
+<h1>Background for the reader</h1>
+<article class="bgnote">
+{text}
+</article>
+</main>"""
+    return page_html("Background for the reader · Löw, Flora der Juden", body,
+                     "Immanuel Löw and his Flora der Juden: the author, the history of the book, its plan, and later research")
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
-    (OUT / "style.css").write_text(CSS, encoding="utf-8")
+    (OUT / "style.css").write_text(CSS.replace("/*TRANSLIT*/\n", translit.CSS), encoding="utf-8")
     (OUT / "app.js").write_text(JS, encoding="utf-8")
     check_status()
     (OUT / "index.html").write_text(index_html(), encoding="utf-8")
     (OUT / "abbreviations.html").write_text(abbreviations_html(), encoding="utf-8")
+    (OUT / "background.html").write_text(background_html(), encoding="utf-8")
     for d in DOCS + VOL1_DOCS + VOL2_DOCS + VOL3_DOCS + VOL4_DOCS + CONTENTS:
         if d["kind"] == "entry" and not (DATA / "entries" / d["entry"] / "en.json").exists():
             print(f"skip docs/{d['slug']}.html (no translation yet)")

@@ -99,8 +99,11 @@ h2#notes{margin-top:2rem}
 bdi.heb{font-family:"Noto Serif Hebrew",serif;font-size:1.08em}
 bdi.syc{font-family:"Noto Sans Syriac",sans-serif;font-size:1.08em}
 bdi.ara{font-family:"Noto Naskh Arabic",serif;font-size:1.05em}
-.nl{border-bottom:1px dotted var(--muted);cursor:help;position:relative}
-.nl:hover::after,.nl:focus::after{content:attr(data-tr);position:absolute;left:0;top:1.6em;background:var(--fg);color:var(--bg);font:14px/1.3 "Noto Serif",serif;padding:.2rem .45rem;border-radius:4px;white-space:nowrap;z-index:2}
+.nl{border-bottom:1px dotted var(--muted,#888);cursor:help;position:relative}
+.nl:focus{outline:none}
+.nl:hover::after,.nl:focus::after{content:attr(data-tr);position:absolute;left:0;top:1.7em;background:var(--fg,#222);color:var(--bg,#fff);font:14px/1.35 "Noto Serif","Noto Serif Hebrew",serif;padding:.2rem .5rem;border-radius:4px;width:max-content;max-width:24rem;z-index:5;unicode-bidi:plaintext}
+@media(max-width:760px){.nl:hover::after{content:none}.nl:focus::after{content:attr(data-tr);position:fixed;left:1rem;right:1rem;top:auto;bottom:4.5rem;width:auto;max-width:none;font-size:17px;padding:.6rem .8rem;text-align:center;z-index:50}}
+@media print{.nl{border:0}}
 abbr{text-decoration:underline dotted var(--muted);cursor:help}
 .exp,.tr{display:none;color:var(--muted)}
 .cn{color:var(--muted);font-size:.92em}
@@ -114,5 +117,8 @@ input#filter{width:100%;padding:.5rem .7rem;font:inherit;border:1px solid var(--
 table.abbr{width:100%;border-collapse:collapse;font-size:.92rem}
 table.abbr th,table.abbr td{text-align:left;vertical-align:top;padding:.35rem .5rem;border-bottom:1px solid var(--line)}
 table.abbr td:first-child{white-space:nowrap;font-weight:600}
+.tablewrap{overflow-x:auto}
+.bgnote table.abbr td:first-child{white-space:normal}
+.bgnote table.abbr td:nth-child(3),.bgnote table.abbr th:nth-child(3){display:table-cell}
 footer{max-width:1200px;margin:2rem auto;padding:1rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 @media (max-width:760px){body{font-size:16px}main.doc .row{grid-template-columns:1fr;gap:0}main.doc .cell.de{border-bottom:1px dashed var(--line)}table.abbr td:nth-child(3),table.abbr th:nth-child(3){display:none}}
