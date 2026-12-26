@@ -1102,9 +1102,11 @@ def doc_html(doc: dict) -> str:
             if fig:  # a drawing or a plate of the print: once, over both columns; its caption is the next row
                 row_cls += " fig"
                 alt = html.escape(re.sub(r"<[^>]+>", "", d["en"][grp[0] + 1]["text"]), quote=True)
-                if alt[:1].islower():  # a small drawing inside a sentence: the next row goes on with the sentence
+                if alt[:1].islower() or alt.startswith("*"):  # a small drawing inside a sentence: the next row goes on with it
                     alt = "Small drawing in the text"
-                cells = [f'<p class="figure"><img src="figures/{fig.group(1)}.png" alt="{alt}" loading="lazy"></p>']
+                scan = re.match(r'<a class="scanlink" [^>]*>[^<]*</a>', de_parts[0])  # the page can begin with the drawing
+                cells = [f'<p class="figure">{scan.group(0) + " " if scan else ""}'
+                         f'<img src="figures/{fig.group(1)}.png" alt="{alt}" loading="lazy"></p>']
             row_html = f'<div class="{row_cls}" id="u{row_idx}" data-label="{lbl}"><a class="ln" href="#u{row_idx}">{row_idx}</a>{"".join(cells)}</div>'
             subhead = en.get("subhead")
             if en.get("group") == "botlist":
