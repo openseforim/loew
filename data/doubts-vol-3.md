@@ -29,7 +29,10 @@ with the text cited, words without an explanation.
 | Resedaceae (Mignonette Family) | 127–132 | 15 | 18 |
 | Rhamnaceae (Buckthorn Family) | 133–141 | 35 | 5 |
 | Rosaceae (Rose Family), 1: The Almond | 142–155 | 20 | 22 |
-| Total | | 484 | 268 |
+| Rosaceae (Rose Family), 2: Apricot, Peach, Mahaleb Cherry | 155–163 | 37 | 12 |
+| Rosaceae (Rose Family), 3: Plum and Cherry | 163–175 | 60 | 22 |
+| Rosaceae (Rose Family), 4: Bramble and Small Herbs | 175–193 | 22 | 29 |
+| Total | | 603 | 331 |
 
 ## Pedaliaceae (Sesame Family) (pp. 1–11)
 
@@ -751,3 +754,154 @@ with the text cited, words without an explanation.
 - p. 153, ¶85: `paragraph`: No new paragraph in the print: the sentence of para 84 (B. Hebr. REJ. 14, 158 und) runs on over the page break into para 85.
 - p. 155, ¶103: `אמנדלייר`: Sefaria's text of Tosafot on Bekhorot 8a has אמנדליי"ד.
 - p. 151, ¶65: `Malacca`: Perhaps Málaga is meant (general knowledge only; Brody's edition is not on disk).
+
+## Rosaceae (Rose Family), 2: Apricot, Peach, Mahaleb Cherry (pp. 155–163)
+
+- p. 156, ¶5: `ܒܪܩܘܩܐ`: the print has the word with yod before the alaph; so Bar Bahlul, pp. 296, 1071, 1748, 1888, and Payne Smith, col. 392. Corrected in the German: `ܒܪܩܘܩܐ [?] -> ܒܪܩܘܩܝܐ`.
+- p. 156, ¶6: `barkūk`: the print has barḳūk, with a dot under the first k. Corrected in the German: `<i>barkūk</i> -> <i>barḳūk</i>`.
+- p. 156, ¶7: `אלוצה`: the print has a dot over the tsade. Corrected in the German: `אלוצה [?] -> אלוצׄה`.
+- p. 156, ¶8: `ܒܪܩܘܩܐ`: the print has the word with yod before the alaph; so Bar Bahlul, pp. 296, 1071, 1748, 1888, and Payne Smith, col. 392. Corrected in the German: `ܒܪܩܘܩܐ [?] -> ܒܪܩܘܩܝܐ`.
+- p. 156, ¶9: `ܒܪܩܘܩܐ`: the print has the word with yod before the alaph; so Bar Bahlul, pp. 296, 1071, 1748, 1888, and Payne Smith, col. 392. Corrected in the German: `ܒܪܩܘܩܐ [?] -> ܒܪܩܘܩܝܐ`.
+- p. 157, ¶9: `ܙܪܕܐܠܘܟ`: the print has a final gamal (zardaluj); so Bar Bahlul, pp. 296, 1888, and Payne Smith, col. 392. Corrected in the German: `ܙܪܕܐܠܘܟ[?] ܪ̈ܘܡܢܐ ܕܒܪܩܘܩܐ[?] -> ܙܪܕܐܠܘܓ ܪ̈ܘܡܢܐ ܕܒܪܩܘܩܝܐ`.
+- p. 157, ¶9: `ܡܫܡܫܬܐ`: so in the print; Bar Bahlul, p. 1748, end of the entry ܩܘܩܝܐ, has the word with the prefixed lamadh before المشمش; a diminutive of ḥaḥa, plum. Corrected in the German: `ܡܫܡܫܬܐ[?] -> ܚܚܘ̈ܢܝܬܐ`.
+- p. 157, ¶9: `the Syriac words of Bar Ali`: so in the print and in Bar Bahlul, p. 296; Payne Smith, col. 392, gives ܠܥܒܪ̈ܬܐ to Bar Bahlul, not to Bar Ali. The sense of ܠܥܒܪ̈ܬܐ is not certain; the bracket in the English says so. Corrected in the German: `ܙܪܕ[?] ܪܘܡܢܐ ܕܒܪܐ[?] ܗܘܐ[?] ܘܦܐܪܐ[?] ܠܒܒܪ̈ܬܐ[?] ܙܪܕܐܠܘܟ[?] -> ܙܪܥ ܪܘܡܢܐ ܥܩܪܐ ܗܢܐ ܕܡ̇ܐ ܠܥܒܪ̈ܬܐ ܙܪܕܐܠܘܓ`.
+- p. 157, ¶9: `ܡܫܡܫܐ, mišmiša`: the print has yod; so Maclean, p. 203. Corrected in the German: `neusyrischen ܡܫܡܫܐ[?] -> neusyrischen ܡܫܡܝܫܐ`.
+- p. 157, ¶9: `ܩܝܣܓܝ`: the print has qof, yod, semkath, yod, and ḳēsīgī beside it; Maclean, p. 278, has ܩܝܣܝ̈ܐ qésîyî, pl., Turkish قيسى, dried apricots stewed in butter. So the g is a slip; the English has kesiyi. Corrected in the German: `ܩܝܣܓܝ[?] -> ܩܝܣܝ`.
+- p. 157, ¶9: `ܚ̈ܢܐ ܡܫܡܫܐ`: so in the print; Bar Bahlul, p. 407, has ܒܢ̈ܬ ܩܘܩܝܐ (as if 'daughters of quqya') with the gloss مشمش, and p. 1748 the entry ܩܘܩܝܐ. Corrected in the German: `ܚ̈ܢܐ[?] ܡܫܡܫܐ[?] zerlegt! 1748 zu ܡܫܡܫܐ[?] -> ܒܢ̈ܬ ܩܘܩܝܐ zerlegt! 1748 zu ܩܘܩܝܐ`.
+- p. 158, ¶10: `ܟܡܫܟܡܫܐ`: the print has one kaph only; the star behind the word marks a form that Löw reconstructed, it is not a footnote mark. Corrected in the German: `ܟܡܫܟܡܫܐ[?] -> ܟܡܫܡܫܐ`.
+- p. 160, ¶18: `ܚܘ̈ܚܐ ܦܪ̈ܣܝܐ`: the print has no waw in the first word; the second is right. Corrected in the German: `ܚܘ̈ܚܐ[?] ܦܪ̈ܣܝܐ[?] -> ܚܚ̈ܐ ܦܪ̈ܣܝܐ`.
+- p. 160, ¶18: `ܕܘܪܩܢܐ`: the print has yod before the nun; the English has it. Corrected in the German: `ܕܘܪܩܢܐ -> ܕܘܪܩܝܢܐ`.
+- p. 160, ¶18: `ܫܦܛܠܘ`: the print ends in two lamadhs (the ligature lamadh-alaph has another form in this type, see p. 134), a misprint for waw: Löw writes šaftalū beside it, and Bar Bahlul, p. 547, has شفطلوج, in a variant ܕܫܦܛܠܘܓ. The English has ܫܦܛܠܘ. Corrected in the German: `ܫܦܛܠܘ -> ܫܦܛܠܠ`.
+- p. 160, ¶20: `ܕܘܪܩܢܐ`: the print has yod before the nun; the English has it. Corrected in the German: `ܕܘܪܩܢܐ -> ܕܘܪܩܝܢܐ`.
+- p. 160, ¶20: `ܦܪ̈ܣܐ`: the print has one dot, no plural points. Corrected in the German: `ܦܪ̈ܣܐ[?] -> ܦܪܣܐ`.
+- p. 160, ¶20: `ܦܘܪ̈ܣܐ`: so in the print and in Payne Smith, col. 3272. Corrected in the German: `ܦܘܪ̈ܣܐ[?] -> ܦܪܣܝܐ`.
+- p. 161, ¶20: `ܦܪܣܐ ܡܐܘܪܐ`: so in the print: 'Persian apple' (Payne Smith, cols. 2090, 3272). Corrected in the German: `ܦܪܣܐ[?] ܡܐܘܪܐ[?] -> ܚܙܘܪܐ ܦܪܣܝܐ`.
+- p. 163, ¶29: `אפרשגש`: the print has אנפרשגש; the English has it. Corrected in the German: `אפרשגש -> אנפרשגש`.
+- p. 163, ¶33: `ܕܚܽܒܐ`: so in the print; Payne Smith, col. 2266: seeds like cherry stones, محلب, from Lex. Adl. and Lex. Bibl. Ind. Corrected in the German: `ܕܚܽܒܐ[?] -> ܢܒܳܕܐ`.
+- p. 163, ¶33: `ܪܚܒܐ`: the print has nun, beth, dalath with points over the nun; so Audo, vol. 2, p. 80: ܢܒܕܐ, محلب. Corrected in the German: `ܪܚܒܐ[?] -> ܢܒܕܐ`.
+- p. 163, ¶33: `Bornm.`: so in the print, among lexicographers of Syriac; Bornmüller, the botanist, does not suit. Probably a slip for Brun (Dictionarium Syriaco-Latinum), whom Löw often cites; translator's note
+- p. 163, ¶34: `ܡܫܠܠܐ`: so in the print; Bar Bahlul, p. 1916, and Payne Smith, col. 1274 (mulctrum, milk pail). Corrected in the German: `ܡܫܠܠܐ[?] -> ܡܚ̈ܠܒܐ`.
+- p. 163, ¶34: `ܐܠܘܣܐ, ܐܠܝܬܐ`: so in the print; Payne Smith, cols. 1274, 4473 (ܬܢܩ̈ܝܬܐ), and Bar Bahlul, p. 2074. Corrected in the German: `ܐܠܘܣܐ[?], ܐܠܝܬܐ[?] -> ܬܢܩܬܐ, ܬܢܓ̈ܝܬܐ`.
+- p. 163, ¶34: `ܪܘܡܡܓܝܢ`: so in the print, without a colon before BB.; Bar Bahlul, p. 1916, glossed ܡܚ̈ܠܒܐ محلب. Corrected in the German: `ܪܘܡܡܓܝܢ[?]: BB. 1916 -> ܪܩܘܣܛܝܪ BB. 1916`.
+- p. 157, note 2: `مشمِشی`: the print has the word without a vowel. Corrected in the German: `مشمِشی[?] -> مشمشى`.
+- p. 158, note 4: `ܟܡ̂ܫ, ܟܡܫ̆`: the print has the vowel e in the first form and a in the second: peal and pael (Payne Smith, col. 1759). Corrected in the German: `ܟܡ̂ܫ, ܟܡܫ̆[?] -> ܟܡܶܫ, ܟܰܡܫ`.
+- p. 158, note 4: `ܐܘܟܡܫ`: the print has ܐܘܒܫ, 'to dry'; the English has it. Corrected in the German: `ܐܘܟܡܫ -> ܐܘܒܫ`.
+- p. 158, note 4: `ܟܡܝܫܐ = ܡܟܡܫܐ`: the print explains the word by ܝܒܝܫܐ, dry. Corrected in the German: `ܟܡܝܫܐ[?] = ܡܟܡܫܐ -> ܟܡܝܫܐ = ܝܒܝܫܐ`.
+- p. 158, note 4: `ܟܡܟܡܫܘܬܐ`: so in the print; Payne Smith, col. 1759. Corrected in the German: `ܟܡܟܡܫܘܬܐ[?] -> ܟܡܘܫܘܬܐ`.
+- p. 158, note 4: `ܟܡܟܡܫܐ`: so in the print; Payne Smith: granum uvae. Corrected in the German: `ܟܡܟܡܫܐ[?] -> ܟܡܫܘܢܐ`.
+- p. 158, note 4: `ܟܡܫܘ̈ܫܐ ܕܒܢܬܐ`: so in the print: 'seeds of raisins'. Corrected in the German: `ܟܡܫܘ̈ܫܐ[?] ܕܒܢܬܐ[?] -> ܟܡܫܘ̈ܢܐ ܕܝܒܝ̈ܫܬܐ`.
+- p. 160, note 5: `safarġal`: the print has safarǵal. Corrected in the German: `safarġal -> safarǵal`.
+- p. 156, note 1: `Marille`: the mark of this note stands in the print behind 'gedrungen' (para 5), but the note explains 'Marille' in the heading; left as printed
+- p. 163, ¶28: `Aprikose`: the sentence on the Trinity stands in the chapter on the peach but names the apricot; so in the print, and the English keeps it. Goldfahn's edition (Kovetz al Yad 1899) was looked for in loew-references, in CORPORA-ON-DISK.md and in the list of the Otzaria books, and not found
+- p. 156, ¶9: `Vullers 1555; V. II 1541`: both places seen in Vullers, vol. 2: p. 1555 هلیک, prunum s. malum armeniacum, with a reference to مشمشا and هلیچو (this one: prunum, plum); p. 1541 پنک, prunum (آلوچه). The English gives the volume for p. 1555, which Löw leaves out
+- p. 161, ¶21: `Maasrot, Tosefta p. 86, 1 and p. 81, 13`: seen: hazelnuts, peaches, pine nuts together (Tosefta), pistachios in Yerushalmi Maasrot 1:2; Löw's correction rests on this
+- p. 161, ¶21: `Genesis Rabbah 41:3`: seen on disk as 42:5 in the usual division; bracket in the English
+- p. 161, ¶21: `references not found on disk or not found by a search`: Megillat Taanit is on disk (Adar): nuts, pomegranates, peaches, as Löw says. Pesikta 187b: no peach found in the texts of Pesikta de-Rav Kahana and Pesikta Rabbati on disk. Sha'ar ha-Shamayim (Gershon b. Solomon) is in the Otzaria library and speaks of the peach tree several times; fol. 19a cannot be fixed there. Geonica II is not on disk; the Mordekhai on Berakhot is in the list of the Otzaria books, but could not be opened there under its title. Mishnah Demai 6:12 reads גלסקן
+- p. 162, ¶24: `Kaftor va-Feraḥ I 340 Luncz`: seen in Luncz, part 1, p. 340, note 1: the editions of the Tosefta have ופסקלאות, and the right reading seems to him to be והאפרסקאות. Tosefta Demai 1 (Zuckermandel, p. 45) has both פסליא and פסלקאות, as Löw says
+- p. 158, ¶12: `references not found on disk`: seen: Saadia ibn Danan's responsum (Pe'er ha-Dor, no. 226, in the Otzaria library; Iggerot ha-Rambam, Ḥiddushei ha-Rambam 192, in the Sefaria folder): apricots (פגי המשמש, אלבירקוקיש), quinces and azaroles come under פגיעין, פרישין, עוזרדין, as Löw says; the fols. 63c and 49a cannot be checked there. Birkei Yosef, Oraḥ Ḥayyim 202 (para 10): קאמא"ר הידי"ן שעושין מהמשמישי"ם, quoted in Dor ha-Melaktim (Otzaria). Alfasi, R. Asher, Shibbolei ha-Leket 90, Orḥot Ḥayyim (פקיעין), Beit Yosef 320 (פגין). Toratan shel Rishonim is on disk (Sefaria folder), but the word was not found in it. Ravyah I 370 and R. Meir of Rothenburg (Berlin), p. 10: not found on disk
+- p. 162, ¶25: `j. Sota IX 17b`: the passage of fol. 17b stands in chapter 1 (1:8), seen on disk; bracket in the English
+- p. 161, ¶24: `Nüsse, dann Granaten, endlich Pfirsiche`: the order is that of Megillat Taanit (Adar), which Löw cites first; Taanit 23a names nuts, almonds, peaches and pomegranates. No note needed
+- p. 158, ¶10: `א״ר`: the print has yod: א״י, S. Klein's book Eretz Yisrael, which Löw cites in volume II as Ereṣ jisrael. Corrected in the German: `א״ר 95 -> א״י 95`.
+- p. 158, note 4: `S. 47: kašalmiš`: S. is Schweinfurth: his p. 47 has kaschalmisch, and his Arabic list explains it as the dried fruit of Vitis vinifera f. corinthiaca; the English names him
+
+## Rosaceae (Rose Family), 3: Plum and Cherry (pp. 163–175)
+
+- p. 164, ¶4: `ܡܪ̈ܢܣܬܐ[?]`: Clear on the scan; Payne Smith, col. 3757: urtica, the plural for knidai, Hex. Job 31:40. Corrected in the German: `ܡܪ̈ܢܣܬܐ[?] -> ܩܪ̈ܨܒܝܬܐ`.
+- p. 165, ¶8: `ܕܡܣܩܢܐ[?]`: The scan has the plural dots and a low tooth after the qof. Corrected in the German: `ܕܡܣܩܢܐ[?] -> ܕܡܣܩ̈ܝܐ`.
+- p. 165, ¶8: `ܚ̈ܚܐ ܚܘܪ̈ܐ[?]`: The scan has a taw before the last alaph. Corrected in the German: `ܚ̈ܚܐ ܚܘܪ̈ܐ[?] -> ܚ̈ܚܐ ܚܘܪ̈ܬܐ`.
+- p. 166, ¶12: `ܚܚܘܪ̈ܬܐ[?]`: No plural dots on the scan; Payne Smith, col. 1244: placenta (a cake). Corrected in the German: `ܚܚܘܪ̈ܬܐ[?] -> ܚܚܘܪܬܐ`.
+- p. 166, ¶13: `ܚܒܘܪܥܐ[?]`: Scan; Bar Bahlul, p. 733, has the word as a name of the plum tree. Corrected in the German: `ܚܒܘܪܥܐ[?] -> ܚܘܪܫܐ`.
+- p. 166, ¶13: `ܒܪ̈ܘܣܡܐ[?]`: The letters are clear on the enlarged scan; the word was not found in Payne Smith. Corrected in the German: `ܒܪ̈ܘܣܡܐ[?] -> ܒܪܘܡܫܐ`.
+- p. 166, ¶14: `ܚ̈ܚܐ ܕܒܪ̈ܐ[?]`: Scan; Payne Smith, col. 1243, from Bar Bahlul: plums of the field. Corrected in the German: `ܚ̈ܚܐ ܕܒܪ̈ܐ[?] -> ܚ̈ܚܐ ܕܕܒܪܐ`.
+- p. 166, ¶14: `ܐܘܟ̈ܡܐ[?] und`: Confirmed on the enlarged scan. Corrected in the German: `ܐܘܟ̈ܡܐ[?] und -> ܐܘܟ̈ܡܐ und`.
+- p. 166, ¶14: `ܕܪܡܣܘܩܝܐ[?]`: Read from the scan. Bar Bahlul, p. 579, has ܕܡܐܣܩ̈ܝܢܐ ܚܠܦ ܙܘܙܦܐ ܐܡܪ ܣܪܓܝܣ, with a yod that Löw's print does not have. Corrected in the German: `ܕܪܡܣܘܩܝܐ[?] -> ܕܡܐܣܩܢܐ`.
+- p. 166, ¶14: `ܙܘܪܩܐ[?]`: Read from the scan; confirmed in Bar Bahlul, pp. 579 and 679 (Sergius). Corrected in the German: `ܙܘܪܩܐ[?] -> ܙܘܙܦܐ`.
+- p. 167, ¶17: `דורמסקינין[?]`: Clear on the scan: a (broken) vav after the qof, unlike the word at k). Geonica was not checked. Corrected in the German: `דורמסקינין[?] -> דורמסקונין`.
+- p. 168, ¶20: `ܗܠܘܓܐ[?]`: Read from the scan; Maclean, p. 77, has a like form. Corrected in the German: `ܗܠܘܓܐ[?] -> ܗܠܘܟܐ`.
+- p. 168, ¶20: `ܩܪ̈ܠܘܓܐ[?]`: Clear on the scan; Maclean, p. 285. Corrected in the German: `ܩܪ̈ܠܘܓܐ[?] -> ܩܪܠܘܓ`.
+- p. 168, ¶22: `ܫܘܡܐ[?]`: Clear on the enlarged scan. Corrected in the German: `ܫܘܡܐ[?] -> ܚܘܚܐ`.
+- p. 168, ¶22: `ܫܬ̈ܠܐ[?]`: Clear on the enlarged scan. Corrected in the German: `ܫܬ̈ܠܐ[?] -> ܚ̈ܚܐ`.
+- p. 168, ¶23: `ܩܘܦܥܐ[?]`: Clear on the enlarged scan; the word of number 5 above. Corrected in the German: `ܩܘܦܥܐ[?] -> ܚܘܪܫܐ`.
+- p. 168, ¶23: `ܕܘܪܡܣܩܢܐ[?] = ܐܘܟ̈ܡܐ[?] ܫܬ̈ܠܐ[?]`: Clear on the scan; Bar Bahlul, p. 582. Corrected in the German: `ܕܘܪܡܣܩܢܐ[?] = ܐܘܟ̈ܡܐ[?] ܫܬ̈ܠܐ[?] -> ܕܡܣܩܢܐ = ܚ̈ܚܐ ܐܘܟ̈ܡܐ`.
+- p. 168, ¶23: `ܣܡܩܡܐ[?]`: Clear on the scan; Payne Smith, col. 2621. Corrected in the German: `ܣܡܩܡܐ[?] -> ܣܝܪܝܩܐ`.
+- p. 168, ¶23: `ܣܡܩܐ[?]`: Scan; Payne Smith, col. 2621, Lex. Adl. Corrected in the German: `ܣܡܩܐ[?] -> ܣܝܩܪܐ`.
+- p. 168, ¶23: `ܣܡܩܠܐ[?]`: Read from the scan. Corrected in the German: `ܣܡܩܠܐ[?] -> ܣܩܪܬܐ`.
+- p. 164, ¶4: `آلو بخارا`: Löw's correction, vol. III p. 519: S. 164 Z. 11 read آلوى. It stands in the English; the German is unchanged.
+- p. 164, ¶4: `Mischn. Švi 7, 2`: The thistles (החוחים והדרדרים) stand in 7:1 in the editions. The English has the correction in brackets.
+- p. 167, ¶17: `j. VIII 45ᵈ₂₀`: The Yerushalmi on Sefaria (Terumot 8:3) reads ענבים ואובשין לחולה and has no word for damascenes there; translator's note 17a.
+- p. 167, ¶17: `j. Sabb. I 4ᵃ₄₈ = j. Beza III 62ᵃ₁₉`: Found at the place; Sefaria reads דרמסקינא and דורמסקנה, Löw דורמסקנית.
+- p. 166, ¶9: `Hg. 7ᵉ Ven.`: The list was looked for in the edition on disk (volumes 1-3) and not found; the Venice edition is not on disk.
+- p. 168, ¶20: `a. O. 2.`: It is not clear to what place this points; translated literally.
+- p. 168, ¶20: `āluiǵi, kārālūigi`: The print has an accent on the i: āluíǵi, kārālūígi. So in the English.
+- p. 169, ¶28: `polnisch: powídl`: Löw's correction, vol. IV p. 591 (the first note mark of p. 169): Czech, povidli. It stands in the English; the German is unchanged.
+- p. 169, ¶29: `RJbM. Steinach`: The person was not resolved; not in the lists of abbreviations. Translated as a work on Yoreh De'ah, no. 27, as in the other chapters. The work is not on disk.
+- p. 169, ¶29: `ח 12ᵇ`: The scan has tav. Confirmed in Paḥad Yitzḥak, letter tav, fol. 12b: כשהגדגניות התליעו בודקין שלשה מהם. Corrected in the German: `ח 12ᵇ -> ת 12ᵇ`.
+- p. 169, ¶33: `ܩܣܝܐ[?]`: The print has qof, dalath, semkath, alaf (a miswriting that Löw quotes from Duval-Berthelot). Corrected in the German: `ܩܣܝܐ[?] -> ܩܕܣܐ`.
+- p. 169, ¶33: `ܩܣܝܐܠ[?]`: The letters qof, dalath, semkath, alaf are clear. The first sign is a slanted stroke with a loop, either taw or an odd alaf. Duval-Berthelot is not on disk, so the mark stays. Corrected in the German: `ܩܣܝܐܠ[?] -> ܐܩܕܣܐ[?]`.
+- p. 169, ¶35: `ܓܠܐܙܝ[?]`: The print has gamal, lamadh, zain, alaf. Corrected in the German: `ܓܠܐܙܝ[?] -> ܓܠܙܐ`.
+- p. 170, ¶35: `ܓܝܠܐܣܬܐ[?]`: The print has no alaf after the lamadh; Maclean p. 50 has the word (gilasta, white cherry). Corrected in the German: `ܓܝܠܐܣܬܐ[?] -> ܓܝܠܣܬܐ`.
+- p. 170, ¶35: `ܓܝܠܐܣ[?]`: The print has gamal, lamadh, nun, resh; Maclean p. 50 has gilanar, a black cherry (spelled there with yod). Corrected in the German: `ܓܝܠܐܣ[?] -> ܓܠܢܪ`.
+- p. 170, ¶35: `ܒܠܒܠܘܟ[?]`: The last letter is qof, as Löw's romanization balbālūḳ also shows. Corrected in the German: `ܒܠܒܠܘܟ[?] -> ܒܠܒܠܘܩ`.
+- p. 170, ¶36: `ארנוקירון`: The print has alef, vav, nun; it is Löw's oknēron. Corrected in the German: `ארנוקירון -> אונוקירון`.
+- p. 170, ¶36: `ܓܘܣܛܪ̈ܐ[?]`: The print has a resh after the waw and no plural dots; Löw's Aramäische Pflanzennamen p. 51 has the same form. Corrected in the German: `ܓܘܣܛܪ̈ܐ[?] -> ܓܘܪܣܛܪܐ`.
+- p. 170, ¶37: `ܓܘܣܛܪ̈ܐ[?]`: The print has a resh after the waw and no plural dots; Löw's Aramäische Pflanzennamen p. 51 has the same form. Corrected in the German: `ܓܘܣܛܪ̈ܐ[?] -> ܓܘܪܣܛܪܐ`.
+- p. 170, ¶36: `ἑλίσσετα`: So in the print; the regular form is ἑλίσσεται. Kept.
+- p. 170, ¶36: `römische akoron`: In Berendes' Dioscorides (IV 144) akairon and oknēron both stand among the names of the wild myrtle and the Romans call it ruscus. Wellmann II 286 was not seen.
+- p. 172, ¶42: `Hierfür`: The sentence follows item 3 (dates), but in the text on disk (Otzar Midrashim: גדגדניות ועלי ענבים ופני תמרים) the grape leaves stand in the place of item 2, the palm spadix. The English says “Instead of the second”.
+- p. 172, ¶43: `hinzufügen`: So in the print, a slip for hinzufügten; translated by the sense.
+- p. 172, ¶46: `Kirschkerne`: Sense, not letters: Kern here is the stone (Tosafot, Berakhot 36b: גרעינין).
+- p. 173, ¶47: `174`: Not in no. 174 (salted fish), but in no. 172 (worms in boiled cherries). The English has the correction in brackets.
+- p. 173, ¶47: `Mhril ... 1427`: The year was not found; that several kinds are named stands in the Minhagim, Ninth of Av.
+- p. 173, ¶48: `ח 12ᵇ`: The scan has tav, as in para 29. Confirmed in Paḥad Yitzḥak, letter tav, fol. 12b: כשהגדגניות התליעו בודקין שלשה מהם. Corrected in the German: `ח 12ᵇ -> ת 12ᵇ`.
+- p. 174, ¶56: `צירוזא[?]`: The print has ציריזא, as Beit Yosef, Oraḥ Ḥayyim 204. Corrected in the German: `צירוזא[?] -> ציריזא`.
+- p. 174, ¶57: `Schibbole 62`: The word ציראסי stands in § 86; 62 is probably a page (or folio) of Buber's edition. The English says p. 62, not verified.
+- p. 175, ¶58: `שיריזאש RMO.`: In the printed Shulḥan Arukh (225:4) the word stands in Karo's own text. Translator's note.
+- p. 175, ¶59: `Schibbole 82`: No cerises found in the text of Shibbolei ha-Leket on disk, only ציראסי in § 86. The English says p. 82, not verified.
+- p. 175, ¶61: `Terum. had. Nr. 131`: This is no. 131 of part II (Pesakim u-Khetavim): קירש״ן ואמריל״ן.
+- p. 167, note 2: `צמע [?] קומא`: The print has a dot over the ayin (= ġ). Corrected in the German: `צמע [?] קומא -> צמע̇ קומא`.
+- p. 169, note 6: `Der erste Adar`: So in the print. The date of the feast was not checked: the encyclopedias named were not looked for on disk.
+- p. 171, ¶41: `Ms. M. Ber. edd. Erub. 28ᵃ`: Read as: the Munich manuscript at Berakhot (57b), the editions at Eruvin 28a.
+
+## Rosaceae (Rose Family), 4: Bramble and Small Herbs (pp. 175–193)
+
+- p. 176, ¶5: `diese verbrennen, jene nicht, jene löschen, diese nicht`: So in the print. The commas after the verbs disturb the sense; the Midrash says that the fire does not consume the bush and the bush does not quench the fire. The English follows the sense.
+- p. 176, ¶4: `Mech. 119ᵇ Friedm.; p. 177: 114ᵇ`: So in the print, both numbers. The text is that of the Mekhilta of R. Shimon bar Yoḥai on Exod 3 (checked on disk). Friedmann's edition is not on disk, so the two leaves are not checked; there is no proof that one of them is wrong.
+- p. 178, ¶14: `Schem. r. 2, 4`: Löw gives it for sene / Sinai. In Exodus Rabbah 2:4 stands the play Sinai / hatred (sin'a); sene = Sinai stands in Pirkei DeRabbi Eliezer 41 and Lekaḥ Tov. Reference as printed.
+- p. 178, ¶14: `Männer des Gebüsches 204`: Not a title: it is the Qur'an's expression 'the men of the thicket', probably discussed by Geiger in the same book (general knowledge; Geiger's book is not on disk, so p. 204 is not checked). The English translates the words.
+- p. 178, ¶18: `Tanch. Schem. 12, Buber 14`: Checked on disk: Tanḥuma, Shemot 14, and ed. Buber, Shemot 12. Note 1b.
+- p. 180, ¶31: `Dornbursch`: So in the print, a misprint for Dornbusch.
+- p. 181, ¶32: `הסנה בוער, באש`: The comma stands in the print at the end of the line; Exod 3:2 has no break there (הסנה בער באש).
+- p. 182, ¶35: `Konstantinos V. Porphyrogennetes (911—959)`: So in the print; Constantine VII is meant. Note 1c.
+- p. 184, ¶40: `das es Rubus discolor ist`: So in the print, for 'daß es'.
+- p. 184, ¶43: `T. B. K. VII 362₂₉`: So in the print. Zuckermandel's page has chapter 8 in its head (8:17 in Lieberman's edition). Correction in brackets in the English.
+- p. 184, ¶43: `Kaftor wa-F. 1, 189 Luncz`: Confirmed on the page of Luncz (read by the coordinator); it quotes the Tosefta (chapter 8) with the spelling הסונאין.
+- p. 184, ¶45: `משינקידי`: So in the print; the Yerushalmi (Maasrot 1:2) has משינקידו.
+- p. 185, ¶45: `ܥܢܒ̈ܐ [?] ܣܢܝܐ [?]`: The print (Serto) has the first word with a final yod: the construct plural, 'berries of'. Corrected in the German: `ܥܢܒ̈ܐ [?] ܣܢܝܐ [?] -> ܥܢܒ̈ܝ ܣܢܝܐ`.
+- p. 185, ¶45: `Luc. 6, 22`: So in the print; the verse is Luke 6:44, as Löw cites it in Aramäische Pflanzennamen, p. 275. Correction in brackets in the English.
+- p. 185, ¶46: `שיהין`: So in the print, it seems; Tanḥuma, Ki Tisa 2, has שיחין (shrubs).
+- p. 185, ¶46: `קנים וסנאים וטינא`: The usual text of Bava Metzia 117a has קינים וסנאין. Löw's spelling is kept.
+- p. 187, ¶79: `ܥܘܣܓ [?]`: Print: ܦܛܠ, as in Payne Smith, col. 3089. Corrected in the German: `ܥܘܣܓ [?] -> ܦܛܠ`.
+- p. 187, ¶79: `ܚܘܚܐ [?]`: Print: ܣܢܝܐ. Corrected in the German: `ܚܘܚܐ [?] -> ܣܢܝܐ`.
+- p. 188, ¶82: `ܣܢܝܐ ܕܡܢܐ [?] ܟܐܡܒ [?] ܛܘܪܐ [?]`: Print: ܣܢܝܐ ܕܝܥܐ ܒܐܝܕܝ ܛܘܪܐ; the same words in Bar Bahlul, p. 349. Corrected in the German: `ܣܢܝܐ ܕܡܢܐ [?] ܟܐܡܒ [?] ܛܘܪܐ [?] -> ܣܢܝܐ ܕܝܥܐ ܒܐܝܕܝ ܛܘܪܐ`.
+- p. 188, ¶82: `BB. 249`: So in the print. The gloss stands on p. 349 of Bar Bahlul; not on p. 249 (both seen). German not changed; correction in brackets in the English.
+- p. 188, ¶93: `ܐܪܓܡܘܢܝ [?]`: Print: ܐܝܪܝܬܡܘܢ; so also Bar Bahlul, p. 149. Corrected in the German: `ܐܪܓܡܘܢܝ [?] -> ܐܝܪܝܬܡܘܢ`.
+- p. 188, ¶93: `ܥܩܪ̈ ܩܩܠܐ [?] oder ܩܩܠܐ [?]`: Print: ܥܩܪ ܣܒ̈ܐ and ܣܩ̈ܒܐ; both readings stand in Bar Bahlul, p. 1455 (the second in note 14). Corrected in the German: `ܥܩܪ̈ ܩܩܠܐ [?] oder ܩܩܠܐ [?] -> ܥܩܪ ܣܒ̈ܐ oder ܣܩ̈ܒܐ`.
+- p. 189, ¶101: `توت شوكى`: The print has توث; Löw corrects it to توت in his addenda (vol. III, p. 519: p. 189, line 19), so the text is right. No change.
+- p. 189, ¶101: `Weile et Nees`: So in the print, a misprint: Löw writes Weihe et Nees for the same plant in the roses (section iii-rosaceae, para 93). The English has the right form.
+- p. 191, ¶118: `ܦܢܛܦܘܠܠܘܢ [?]`: Print: ܛܪ̈ܦܝܗ. Corrected in the German: `ܦܢܛܦܘܠܠܘܢ [?] -> ܛܪ̈ܦܝܗ`.
+- p. 190, ¶118: `pentaphyllum`: Löw's addendum (vol. III, p. 515), p. 190, second line from below: Tschirch 3, 104. Note 2d, at footnote 6.
+- p. 191, ¶119: `ܣܢܓܣܦܘܝܐ [?]`: Print: ܣܝܢܓܣܒܘܝܗ; so also Payne Smith, col. 2614. Corrected in the German: `ܣܢܓܣܦܘܝܐ [?] -> ܣܝܢܓܣܒܘܝܗ`.
+- p. 191, ¶119: `سَنْگَسپويه [?]`: Print: سَنْگسَپويه. Corrected in the German: `سَنْگَسپويه [?] -> سَنْگسَپويه`.
+- p. 191, ¶119: `ܡܫܚܘܬܐ [?]`: Print: ܡܫܚܘܢܐ, which also suits Löw's 'little ointment'. Corrected in the German: `ܡܫܚܘܬܐ [?] -> ܡܫܚܘܢܐ`.
+- p. 192, ¶127: `לֵיש אֶפינש[?]`: Print, enlarged: a shewa under the alef, not a segol. It is French les épines. Corrected in the German: `לֵיש אֶפינש[?] -> לֵיש אְפינש`.
+- p. 193, ¶131: `ܨܡܥ̈ܐ[?]`: Print: ܩܝܫܪ̈ܐ; so also Payne Smith, col. 3613. Corrected in the German: `ܨܡܥ̈ܐ[?] -> ܩܝܫܪ̈ܐ`.
+- p. 193, ¶131: `στοίβη`: So in the print; the usual accent is στοιβή. Left.
+- p. 193, ¶128: `Kerit. 3, 8 בסירה הוערה`: The Mishnah (Keritot 3:8) has only ותוחבו בסירה; the words stand in the Pesikta and the parallels. Note 2c.
+- p. 193, ¶128: `M. Till. 7, 4`: On disk the passage is 7:5 (Sefaria's count); 7:4 is probably Buber's count. Left.
+- p. 185, ¶70: `S. 154, 42`: The fable of the smith was not found on disk: Berechiah's Mishlei Shu'alim is not there. Löw names the author himself in the last sentence of piece 4.1.
+- p. 186, ¶73: `Sabb. 67ᵃ Ms. M.`: Editions have הסנה; the Munich manuscript is not on disk, so its reading is not checked.
+- p. 186, ¶72: `Gaon. Hark. 141`: Checked on disk: Teshuvot HaGeonim (Harkavy), no. 286, has Löw's words; 141 is probably the page. Not on disk: MhrM. b. Baruch 299 Berlin (para 78), the works of Roubinovitch and Luncz's Jerusalem.
+- p. 192, ¶124: `Dict. latin.-arabe-hébreu`: Point after latin in the print; the English writes latin-arabe-hébreu.
+- p. 189, ¶103: `Smg. 113ᶜ Ven.`: Checked on disk: Sefer Mitzvot Gadol, positive commandment 27, has ופרייז״ש ומורא״ש. The leaf of the Venice edition is not checked.
+- p. 193, ¶129: `Mech. S. b. J. Mišp. 122 Hfm.`: Checked on disk: Mekhilta of R. Shimon bar Yoḥai 21:6 has הסיל ואת הסירה. Hoffmann's page is not checked.
+- p. 193, ¶130: `Sohorbaum.]`: The print has a closing bracket with no opening bracket. The English leaves it out.
