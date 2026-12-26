@@ -28,7 +28,8 @@ with the text cited, words without an explanation.
 | Ranunculaceae (Buttercup Family) | 114–126 | 66 | 19 |
 | Resedaceae (Mignonette Family) | 127–132 | 15 | 18 |
 | Rhamnaceae (Buckthorn Family) | 133–141 | 35 | 5 |
-| Total | | 464 | 246 |
+| Rosaceae (Rose Family), 1: The Almond | 142–155 | 20 | 22 |
+| Total | | 484 | 268 |
 
 ## Pedaliaceae (Sesame Family) (pp. 1–11)
 
@@ -710,3 +711,43 @@ with the text cited, words without an explanation.
 - p. 137, ¶19: `Ber. 40ᵇ`: Checked: the printed Talmud has כנדי, not kennare; see the translator's note.
 - p. 139, ¶26: `j. Kil. I 27ᵃ₅`: Checked: the Yerushalmi on disk has רימון (pomegranate), not רימין; see the translator's note.
 - p. 139, ¶30: `Tur J. D. 295 falsch שאפין`: The Tur on disk has והשרפין והרימון, and the Bach on the passage also quotes השרפין. שאפין stands so in Löw's print; his edition is not known. Beit Yosef on section 295 gives the names as Löw says (שזפין עונאבל, רימין אל נבק).
+
+## Rosaceae (Rose Family), 1: The Almond (pp. 142–155)
+
+- p. 143, ¶9: `karyon apterōton`: So in the print. The English gives only the literal sense, “unwinged nut”; which nut is meant was not found on disk.
+- p. 143, ¶13: `ᶠ) b. 25ᵇ`: So in the print, behind the passages from Maasrot, which has no Bavli. The place is Chullin 25b (seen in the text); the English says so.
+- p. 144, ¶14: `ᵇ. ᵉ. ᶠ. ʲ. ʰ`: So in the print. The last letter is probably a slip for ᵏ (Tosefta Chullin 1:12, bitter and sweet almonds); ʰ (Tosefta Beitzah 3:9) has only nuts and almonds. Translator’s note.
+- p. 144, ¶17: `ק׳ החיצונה ˡ)`: So in the print. Genesis Rabbah (ˡ) says nothing of the husk; קליפתן החיצונה stands in Tosefta Maasrot 1 (ᶜ). Translator’s note.
+- p. 144, ¶16: `GA. Nr. 428 (R. Salomo b. Adret)`: Not found: part I of the responsa on disk ends at no. 413, and part VII no. 428 is on another matter.
+- p. 144, ¶16: `im 17. Jahrh.`: So in the print. Löw has the right century in vol. 1, p. 754. Livorno no. 43 is vol. 4, no. 1116 of the later count (the volume begins with no. 1074); the passage on the almonds of Egypt was read there. Translator’s note.
+- p. 144, ¶16: `Magen Abot 36ᵃ₃₉`: Not on disk; not checked.
+- p. 144, ¶16: `Rabija 105; Mord. Ber. 6, 114`: Not on disk; not checked. The same holds for Mord. Ber. 118 in para 20 (p. 145), but the matter of it stands in Tosafot on Berakhot 36b.
+- p. 145, ¶17: `R. Tam, Daath Zekenim 16ᵇ`: Not found in the text of Da'at Zekenim on Sefaria. Pa'aneaḥ Raza, Vayetzei, has R. Tam on luz = almond and the 21 days, but nothing of the haftarah.
+- p. 145, ¶18: `Alkalaj, Zachor leabraham I 21ᵃ: III 4ᵈ`: Not on disk; not checked.
+- p. 146, ¶20: `Zeda lederech 63ᵇ`: Not on disk; not checked.
+- p. 146, ¶21: `G. A. Bpest Nr. 179`: Not on disk; not checked. Shibbolei ha-Leket 160 has almond milk.
+- p. 146, ¶23: `Schebile Emuna 79ᵇ, 63ᵃ, 62ᵃ, 61ᵇ`: Not on disk; not checked.
+- p. 146, ¶25: `Leket jošer 1, 73`: Seen in Freimann’s edition: the almonds of the author’s country are taken for ḥaroset while still in their shells.
+- p. 147, ¶27: `Raši zu Num.`: Löw gives no verse; it is Num 17:23, added in the English.
+- p. 147, ¶27: `T. Joma III 186₁₃`: Löw follows the chapter count of his edition. In the text on Sefaria it is Tosefta Yoma 2:13.
+- p. 147, ¶27: `Midresche hatora 168; Ozar Jisrael 2, 297ᵃ`: Not on disk; not checked.
+- p. 148, ¶37: `De Pavest hadd einen drögen Staff`: Paras 37 to 44: the old verses stay in the English, each line with its translation in brackets (rule for old German texts). “stötte” is taken as “stieß”, thrust.
+- p. 149, ¶59: `שהם; Adam, Mose, Ahron, Josua, David`: The Book of Zerubbabel in Otzar Midrashim has a staff of almond wood hidden in Rakkat, which is Tiberias, and names Aaron, Moses and David. Löw’s longer list and the reading שהם were not found on disk (he cites REJ 68).
+- p. 152, ¶76: `ܢܘܿܓܐ [?]`: The print has ܨ before the last letter. Corrected in the German: `ܢܘܿܓܐ [?] -> ܢܘܨܐ`.
+- p. 152, ¶76: `ܢܘܓ [?]`: The print has ܨ as the last letter. Corrected in the German: `ܢܘܓ [?] -> ܢܘܨ`.
+- p. 152, ¶76: `ܢܨܓ [?]`: The print has ܒ and ܨ. Brockelmann, Lexicon syriacum (1895), p. 198, has ܢܒܨ, pullulavit. Corrected in the German: `ܢܨܓ [?] -> ܢܒܨ`.
+- p. 152, ¶78: `ܫܓ̈ܕܐ ܪ̈ܘܪܒܬܐ`: The print has no taw in the second word. Corrected in the German: `ܫܓ̈ܕܐ ܪ̈ܘܪܒܬܐ -> ܫܓ̈ܕܐ ܪ̈ܘܪܒܐ`.
+- p. 152, ¶78: `ܗܢܕܘܝܬܐ`: The print has the plural with two dots and without taw. Corrected in the German: `ܗܢܕܘܝܬܐ -> ܗܢܕܘܝ̈ܐ`.
+- p. 152, ¶78: `ܣܡܟܪܓܠ [?]`: The print has ܣܟܪܨܠ, clearly on the enlarged scan; so also Bar Bahlul, p. 949, and Payne Smith, col. 1906, under ܠܘܙܐ ܗܢܕܘܝܐ (Indian almond). Corrected in the German: `ܣܡܟܪܓܠ [?] -> ܣܟܪܨܠ`.
+- p. 152, ¶80: `ܒܛܡܬܐ [?]`: The letters are right; the print has the two dots of the plural. Corrected in the German: `ܒܛܡܬܐ [?] -> ܒܛܡ̈ܬܐ`.
+- p. 152, ¶82: `ܫܡܫܓ̈ܕܐ [?]`: The second letter is a taw; so also Payne Smith, col. 4348. Corrected in the German: `ܫܡܫܓ̈ܕܐ [?] -> ܫܬܫܓ̈ܕܐ`.
+- p. 152, ¶83: `ܫ̇ܕܐ [?]`: The mark is the vowel; so Payne Smith, col. 4066. Corrected in the German: `ܫ̇ܕܐ [?] -> ܫܵܕܐ`.
+- p. 152, ¶84: `ܫܕ̈ܪܐ [?]`: The order of the letters is r, d; so Payne Smith, col. 4326. Corrected in the German: `ܫܕ̈ܪܐ [?] -> ܫܵܪܕܐ`.
+- p. 153, ¶85: `ܒܝܬ ܫܓ̈ܕܐ [?]`: The print has r before d and no gamal; so Payne Smith, col. 4326. Corrected in the German: `ܒܝܬ ܫܓ̈ܕܐ [?] -> ܒܝܬ ܫܪ̈ܕܐ`.
+- p. 153, ¶86: `ܡܛܫܕܪܐ [?]`: Read on the scan; Löw, Pflanzennamen, p. 338, has the same word with the same meaning. Corrected in the German: `ܡܛܫܕܪܐ [?] -> ܩܛܝܪܩܐ`.
+- p. 152, note 10: `ܒܛܡܬܐ [?] ܪ̈ܘܪܒܬܐ`: The print has no taw in either word; so also Payne Smith, col. 4057. Corrected in the German: `ܒܛܡܬܐ [?] ܪ̈ܘܪܒܬܐ -> ܒܛܡ̈ܐ ܪ̈ܘܪܒܐ`.
+- p. 152, note 10: `ܩܡܩܡܐ [?] ܕܫܓ̈ܪܐ`: The print has ܩܡܘܙ ܕܫܓ̈ܕܐ. Payne Smith, col. 3645, has ܩܡܘܙ, gummi arabicum; so “almond gum”. The note itself says that the Florence manuscript has r. Corrected in the German: `ܩܡܩܡܐ [?] ܕܫܓ̈ܪܐ -> ܩܡܘܙ ܕܫܓ̈ܕܐ`.
+- p. 152, note 10: `ܕܘܠܛܐ [?]`: The print has ܕܘܥܬܐ, resin; so also Bar Bahlul, col. 545, and Löw, Pflanzennamen, p. 374. Corrected in the German: `ܕܘܠܛܐ [?] -> ܕܘܥܬܐ`.
+- p. 153, ¶85: `paragraph`: No new paragraph in the print: the sentence of para 84 (B. Hebr. REJ. 14, 158 und) runs on over the page break into para 85.
+- p. 155, ¶103: `אמנדלייר`: Sefaria's text of Tosafot on Bekhorot 8a has אמנדליי"ד.
+- p. 151, ¶65: `Malacca`: Perhaps Málaga is meant (general knowledge only; Brody's edition is not on disk).

@@ -6064,5 +6064,27 @@
  {"para": 43, "from": "גק[?]", "to": "גף", "why": "read on the scan"},
  {"para": 35, "from": "Alfabēṯōṯ", "to": "Alfabéṯōṯ", "why": "read on the scan"},
  {"para": 59, "from": "Glast, [p. 113] In Reihen", "to": "Glast,<br>[p. 113] In Reihen", "why": "read on the scan"}
+],
+"9101": [
+ {"para": 17, "from": "מגורה[?]", "to": "מגורה", "why": "read on the scan"},
+ {"para": 76, "from": "ܢܘܿܓܐ [?]", "to": "ܢܘܨܐ", "why": "read on the scan"},
+ {"para": 76, "from": "ܢܘܓ [?]", "to": "ܢܘܨ", "why": "read on the scan"},
+ {"para": 76, "from": "ܢܨܓ [?]", "to": "ܢܒܨ", "why": "read on the scan"},
+ {"para": 78, "from": "ܫܓ̈ܕܐ ܪ̈ܘܪܒܬܐ", "to": "ܫܓ̈ܕܐ ܪ̈ܘܪܒܐ", "why": "read on the scan"},
+ {"para": 78, "from": "ܗܢܕܘܝܬܐ", "to": "ܗܢܕܘܝ̈ܐ", "why": "read on the scan"},
+ {"para": 78, "from": "ܣܡܟܪܓܠ [?]", "to": "ܣܟܪܨܠ", "why": "read on the scan"},
+ {"para": 79, "from": "ܫܩܕܬܐ [?]", "to": "ܫܩܕܬܐ", "why": "read on the scan"},
+ {"para": 80, "from": "ܒܛܡܬܐ [?]", "to": "ܒܛܡ̈ܬܐ", "why": "read on the scan"},
+ {"para": 82, "from": "ܫܡܫܓ̈ܕܐ [?]", "to": "ܫܬܫܓ̈ܕܐ", "why": "read on the scan"},
+ {"para": 83, "from": "ܫ̇ܕܐ [?]", "to": "ܫܵܕܐ", "why": "read on the scan"},
+ {"para": 84, "from": "ܫܕ̈ܪܐ [?]", "to": "ܫܵܪܕܐ", "why": "read on the scan"},
+ {"para": 85, "from": "ܒܝܬ ܫܓ̈ܕܐ [?]", "to": "ܒܝܬ ܫܪ̈ܕܐ", "why": "read on the scan"},
+ {"para": 86, "from": "ܡܛܫܕܪܐ [?]", "to": "ܩܛܝܪܩܐ", "why": "read on the scan"},
+ {"para": 95, "from": "לֹמוד וֹזֹכרון [?]", "to": "לֹמוד וֹזֹכרון", "why": "read on the scan"},
+ {"note": 10, "from": "ܒܛܡܬܐ [?] ܪ̈ܘܪܒܬܐ", "to": "ܒܛܡ̈ܐ ܪ̈ܘܪܒܐ", "why": "read on the scan"},
+ {"note": 10, "from": "الكبير [?]", "to": "الكبير", "why": "read on the scan"},
+ {"note": 10, "from": "ܩܡܩܡܐ [?] ܕܫܓ̈ܪܐ", "to": "ܩܡܘܙ ܕܫܓ̈ܕܐ", "why": "read on the scan"},
+ {"note": 10, "from": "ܕܘܠܛܐ [?]", "to": "ܕܘܥܬܐ", "why": "read on the scan"},
+ {"note": 10, "from": "Oben 42. [?]", "to": "Oben 42.", "why": "read on the scan"}
 ]
 }
