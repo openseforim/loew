@@ -119,6 +119,11 @@ table.abbr th,table.abbr td{text-align:left;vertical-align:top;padding:.35rem .5
 table.abbr td:first-child{white-space:nowrap;font-weight:600}
 .tablewrap{overflow-x:auto}
 .bgnote table.abbr td:first-child{white-space:normal}
+.letters a{display:inline-block;padding:.15rem .45rem}
+table.plants td:first-child{white-space:normal;font-weight:400;width:15rem}
+main a.sp{color:inherit;text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:.2em}
+main a.sp:hover,main a.sp:focus-visible{color:var(--accent);text-decoration-style:solid}
+@media (max-width:760px){table.plants td:first-child{width:9rem}}
 .bgnote table.abbr td:nth-child(3),.bgnote table.abbr th:nth-child(3){display:table-cell}
 footer{max-width:1200px;margin:2rem auto;padding:1rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 @media (max-width:760px){body{font-size:16px}main.doc .row{grid-template-columns:1fr;gap:0}main.doc .cell.de{border-bottom:1px dashed var(--line)}table.abbr td:nth-child(3),table.abbr th:nth-child(3){display:none}}

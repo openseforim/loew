@@ -19,6 +19,7 @@ from oskit import translit
 
 import fetch
 import translate as T
+from scripts import species
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -1032,6 +1033,8 @@ def doc_html(doc: dict) -> str:
             if fig:  # a drawing or a plate of the print: once, over both columns; its caption is the next row
                 row_cls += " fig"
                 alt = html.escape(re.sub(r"<[^>]+>", "", d["en"][grp[0] + 1]["text"]), quote=True)
+                if alt[:1].islower():  # a small drawing inside a sentence: the next row goes on with the sentence
+                    alt = "Small drawing in the text"
                 cells = [f'<p class="figure"><img src="figures/{fig.group(1)}.png" alt="{alt}" loading="lazy"></p>']
             row_html = f'<div class="{row_cls}" id="u{row_idx}" data-label="{lbl}"><a class="ln" href="#u{row_idx}">{row_idx}</a>{"".join(cells)}</div>'
             subhead = en.get("subhead")
@@ -1336,6 +1339,7 @@ def index_html() -> str:
 <h1>Immanuel Löw, <i>Die Flora der Juden</i></h1>
 <p class="sub">The plants of Jewish literature (1924–34), in German with an English translation</p>
 <p class="about-link"><a href="background.html">Background for the reader →</a></p>
+<p class="about-link"><a href="plant-names.html">Latin plant names: alphabetical list →</a></p>
 {contents}
 <details class="os-edition"><summary>About this edition: the book and the method</summary>
 <p class="lede">Vienna and Leipzig, 1924–34, four volumes in five: the standard reference on plants in
@@ -1504,6 +1508,11 @@ table.abbr th,table.abbr td{text-align:left;vertical-align:top;padding:.35rem .5
 table.abbr td:first-child{white-space:nowrap;font-weight:600}
 .tablewrap{overflow-x:auto}
 .bgnote table.abbr td:first-child{white-space:normal}
+.letters a{display:inline-block;padding:.15rem .45rem}
+table.plants td:first-child{white-space:normal;font-weight:400;width:15rem}
+main a.sp{color:inherit;text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:.2em}
+main a.sp:hover,main a.sp:focus-visible{color:var(--accent);text-decoration-style:solid}
+@media (max-width:760px){table.plants td:first-child{width:9rem}}
 .bgnote table.abbr td:nth-child(3),.bgnote table.abbr th:nth-child(3){display:table-cell}
 footer{max-width:1200px;margin:2rem auto;padding:1rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 @media (max-width:760px){body{font-size:16px}main.doc .row{grid-template-columns:1fr;gap:0}main.doc .cell.de{border-bottom:1px dashed var(--line)}table.abbr td:nth-child(3),table.abbr th:nth-child(3){display:none}}
@@ -1521,7 +1530,10 @@ JS = """(function(){
   var f=document.getElementById('filter');
   if(f){f.addEventListener('input',function(){var q=f.value.toLowerCase();
     document.querySelectorAll('table.abbr tbody tr').forEach(function(tr){
-      tr.style.display = tr.textContent.toLowerCase().indexOf(q)>=0 ? '' : 'none';});});}
+      tr.style.display = tr.textContent.toLowerCase().indexOf(q)>=0 ? '' : 'none';});
+    document.querySelectorAll('table.plants').forEach(function(t){  // a letter with no row left is hidden with its heading
+      var box=t.parentNode, on=[].some.call(t.tBodies[0].rows,function(r){return r.style.display!=='none'});
+      box.style.display=box.previousElementSibling.style.display=on?'':'none';});});}
 })();
 """
 
@@ -1544,6 +1556,23 @@ def background_html() -> str:
                      "Immanuel Löw and his Flora der Juden: the author, the history of the book, its plan, and later research")
 
 
+def plant_names_html(places: dict, table: dict) -> str:
+    """docs/plant-names.html: the Latin plant names of the finished chapters (scripts/species.py)."""
+    body = f"""{header("plant-names.html")}
+<main class="index">
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All sections</a> · Latin plant names</span></nav>
+<h1>Latin plant names</h1>
+<p class="lede">The {len(places):,} names of species, as Löw writes them, in the English of the chapters done so far.
+Algae, fungi and lichens are included. The list is made by a script and grows with the translation.</p>
+<p>A name links to its page in <a href="https://species.wikimedia.org/">Wikispecies</a>, or in <a href="https://www.worldfloraonline.org/">World Flora Online</a>
+where Wikispecies has none. Many names have changed since Löw's time: such a page leads to the name used today. A chapter link goes to the first place of the name in the chapter.</p>
+<input id="filter" type="search" placeholder="Filter, e.g. Crataegus or Rosaceae" aria-label="Filter">
+{species.body(places, table)}
+</main>"""
+    return page_html("Latin plant names · Löw, Flora der Juden", body,
+                     "The Latin plant names in Immanuel Löw's Flora der Juden, with links to species databases and to the chapters")
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
@@ -1553,13 +1582,20 @@ def main():
     (OUT / "index.html").write_text(index_html(), encoding="utf-8")
     (OUT / "abbreviations.html").write_text(abbreviations_html(), encoding="utf-8")
     (OUT / "background.html").write_text(background_html(), encoding="utf-8")
+    table, places = species.load(), {}
     for d in DOCS + VOL1_DOCS + VOL2_DOCS + VOL3_DOCS + VOL4_DOCS + CONTENTS:
         if d["kind"] == "entry" and not (DATA / "entries" / d["entry"] / "en.json").exists():
             print(f"skip docs/{d['slug']}.html (no translation yet)")
             continue
-        (OUT / f"{d['slug']}.html").write_text(plain_reference_lines(doc_html(d)), encoding="utf-8")
+        page = plain_reference_lines(doc_html(d))
+        if d not in CONTENTS:
+            page, names = species.link(page, table)
+            for n in names if d not in DOCS else ():  # the sample entries are parts of chapters
+                places.setdefault(n, []).append((d["slug"], d["title"]))
+        (OUT / f"{d['slug']}.html").write_text(page, encoding="utf-8")
         print(f"wrote docs/{d['slug']}.html")
-    print("wrote docs/index.html, docs/abbreviations.html")
+    (OUT / "plant-names.html").write_text(plant_names_html(places, table), encoding="utf-8")
+    print(f"wrote docs/index.html, docs/abbreviations.html, docs/plant-names.html ({len(places)} names)")
 
 
 if __name__ == "__main__":
